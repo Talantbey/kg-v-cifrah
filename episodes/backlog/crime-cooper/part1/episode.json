@@ -1,0 +1,139 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Дело Дэна Купера",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Дело Дэна Купера — часть 1 из 3 ✈️\n\nРеальная история: 24 ноября 1971 года мужчина, назвавшийся Дэном Купером, захватил самолёт, получил 200 000 долларов выкупа и выпрыгнул с парашютом. Его так и не нашли.\n\nИсточники: ФБР (fbi.gov), Britannica, HistoryLink.org, History.com.\n\n#реальныеистории #truecrime #тру_крайм #загадки #нераскрытыедела #дбкупер #история",
+ "package": {
+  "title": "Дело Дэна Купера · часть 1/3",
+  "source": "ФБР (fbi.gov): «The D.B. Cooper Mystery», NORJAK; Britannica: D. B. Cooper; HistoryLink.org: угон рейса 305; History.com: Who Was D.B. Cooper?"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/airport",
+   "subtitle": "Портленд — Сиэтл · 24 ноября 1971",
+   "parts": [
+    [
+     "Дело Дэна Купера. Часть первая.",
+     ""
+    ]
+   ],
+   "prompt": "Night airport terminal in the rain, 1971. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/airport",
+   "pan": "in",
+   "parts": [
+    [
+     "Двадцать четвёртое ноября тысяча девятьсот семьдесят первого года.",
+     "24 ноября 1971 года."
+    ],
+    [
+     "Канун Дня благодарения.",
+     "Канун Дня благодарения."
+    ],
+    [
+     "В аэропорту Портленда мужчина покупает билет до Сиэтла.",
+     "В аэропорту Портленда мужчина покупает билет до Сиэтла."
+    ]
+   ],
+   "prompt": "Night airport terminal in the rain. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/money",
+   "pan": "left",
+   "parts": [
+    [
+     "Он платит наличными и называет себя Дэном Купером.",
+     "Он платит наличными и называет себя Дэном Купером."
+    ],
+    [
+     "На вид ему около сорока пяти: тёмный костюм, белая рубашка, чёрный галстук.",
+     "На вид ему около 45: тёмный костюм, белая рубашка, чёрный галстук."
+    ]
+   ],
+   "prompt": "Cash on a ticket counter. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/plane",
+   "pan": "out",
+   "parts": [
+    [
+     "Рейс триста пять авиакомпании Нортвест Ориент, Боинг семьсот двадцать семь.",
+     "Рейс 305 авиакомпании Нортвест Ориент, Боинг‑727."
+    ],
+    [
+     "Купер садится в хвосте салона и заказывает бурбон с содовой.",
+     "Купер садится в хвосте салона и заказывает бурбон с содовой."
+    ]
+   ],
+   "prompt": "1970s airliner on a wet runway. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/rain",
+   "pan": "right",
+   "parts": [
+    [
+     "После взлёта он передаёт стюардессе записку: в моём портфеле бомба.",
+     "После взлёта он передаёт стюардессе записку: в моём портфеле бомба."
+    ],
+    [
+     "Он просит её сесть рядом.",
+     "Он просит её сесть рядом."
+    ]
+   ],
+   "prompt": "Rain on an airplane window at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/room",
+   "pan": "up",
+   "parts": [
+    [
+     "Купер приоткрывает дешёвый портфель.",
+     "Купер приоткрывает дешёвый портфель."
+    ],
+    [
+     "Внутри провода и красные цилиндры, похожие на динамит.",
+     "Внутри провода и красные цилиндры, похожие на динамит."
+    ]
+   ],
+   "prompt": "Dim cabin, an open cheap briefcase in shadow. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/door",
+   "pan": "in",
+   "parts": [
+    [
+     "Требования стюардесса относит капитану: двести тысяч долларов двадцатками и четыре парашюта.",
+     "Требования стюардесса относит капитану: 200 000 долларов двадцатками и четыре парашюта."
+    ],
+    [
+     "Записку Купер потом забирает обратно.",
+     "Записку Купер потом забирает обратно."
+    ]
+   ],
+   "prompt": "Closed cockpit door in dim light. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/airport_air",
+   "pan": "down",
+   "parts": [
+    [
+     "Почти два часа самолёт кружит над заливом Пьюджет-Саунд, пока на земле собирают деньги и парашюты.",
+     "Почти два часа самолёт кружит над заливом Пьюджет-Саунд, пока на земле собирают деньги и парашюты."
+    ]
+   ],
+   "prompt": "Aerial view of an airport at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  }
+ ]
+}

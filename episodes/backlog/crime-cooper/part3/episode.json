@@ -1,0 +1,175 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Дело Дэна Купера",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Дело Дэна Купера — часть 3 из 3 ✈️\n\nРеальная история: 24 ноября 1971 года мужчина, назвавшийся Дэном Купером, захватил самолёт, получил 200 000 долларов выкупа и выпрыгнул с парашютом. Его так и не нашли.\n\nИсточники: ФБР (fbi.gov), Britannica, HistoryLink.org, History.com.\n\n#реальныеистории #truecrime #тру_крайм #загадки #нераскрытыедела #дбкупер #история",
+ "package": {
+  "title": "Дело Дэна Купера · часть 3/3",
+  "source": "ФБР (fbi.gov): «The D.B. Cooper Mystery», NORJAK; Britannica: D. B. Cooper; HistoryLink.org: угон рейса 305; History.com: Who Was D.B. Cooper?"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/forest",
+   "subtitle": "Портленд — Сиэтл · 24 ноября 1971",
+   "parts": [
+    [
+     "Дело Дэна Купера. Часть третья.",
+     ""
+    ]
+   ],
+   "prompt": "Dark forest at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/stairs",
+   "pan": "in",
+   "parts": [
+    [
+     "ФБР начинает расследование под кодовым названием Норджек.",
+     "ФБР начинает расследование под кодовым названием Норджек."
+    ],
+    [
+     "Опрашивают сотни людей.",
+     "Опрашивают сотни людей."
+    ]
+   ],
+   "prompt": "Dark stairwell of an old office building. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/corridor",
+   "pan": "left",
+   "parts": [
+    [
+     "Имя Ди Би Купер — ошибка журналистов.",
+     "Имя Ди Би Купер — ошибка журналистов."
+    ],
+    [
+     "Сам угонщик назвался просто Дэном.",
+     "Сам угонщик назвался просто Дэном."
+    ]
+   ],
+   "prompt": "Long dim corridor. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/door",
+   "pan": "out",
+   "parts": [
+    [
+     "К пятой годовщине — больше восьмисот подозреваемых.",
+     "К пятой годовщине — больше 800 подозреваемых."
+    ],
+    [
+     "Почти всех исключили.",
+     "Почти всех исключили."
+    ],
+    [
+     "Но ни одного доказанного имени.",
+     "Но ни одного доказанного имени."
+    ]
+   ],
+   "prompt": "Closed door in dim light. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/forest",
+   "pan": "right",
+   "parts": [
+    [
+     "В семьдесят восьмом охотник находит в лесу табличку с инструкцией, как опустить заднюю лестницу Боинга семьсот двадцать семь.",
+     "В 1978-м охотник находит в лесу табличку с инструкцией, как опустить заднюю лестницу Боинга‑727."
+    ],
+    [
+     "Её связывают с тем самым самолётом.",
+     "Её связывают с тем самым самолётом."
+    ]
+   ],
+   "prompt": "Dark forest, wet leaves. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/river",
+   "pan": "up",
+   "parts": [
+    [
+     "Февраль тысяча девятьсот восьмидесятого.",
+     "Февраль 1980-го."
+    ],
+    [
+     "Восьмилетний мальчик копает песок на берегу реки Колумбия.",
+     "Восьмилетний мальчик копает песок на берегу реки Колумбия."
+    ]
+   ],
+   "prompt": "Wide river shore at dusk. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/cooper_money",
+   "pan": "in",
+   "parts": [
+    [
+     "Он находит свёртки двадцатидолларовых купюр.",
+     "Он находит свёртки двадцатидолларовых купюр."
+    ],
+    [
+     "Пять тысяч восемьсот долларов.",
+     "5 800 долларов."
+    ],
+    [
+     "Номера совпадают с выкупом.",
+     "Номера совпадают с выкупом."
+    ]
+   ],
+   "prompt": "Old decayed banknotes. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/fog",
+   "pan": "down",
+   "parts": [
+    [
+     "Остальные деньги так и не нашли.",
+     "Остальные деньги так и не нашли."
+    ],
+    [
+     "В две тысячи шестнадцатом ФБР прекратило активное расследование.",
+     "В 2016-м ФБР прекратило активное расследование."
+    ]
+   ],
+   "prompt": "Fog over water. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/moon",
+   "pan": "left",
+   "parts": [
+    [
+     "Кем был Дэн Купер и пережил ли он тот прыжок, неизвестно до сих пор.",
+     "Кем был Дэн Купер и пережил ли он тот прыжок, неизвестно до сих пор."
+    ]
+   ],
+   "prompt": "Moon behind clouds. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hsource",
+   "hold": 3.2,
+   "sources": [
+    "ФБР (fbi.gov): «The D.B. Cooper Mystery», NORJAK",
+    "Britannica: D. B. Cooper",
+    "HistoryLink.org: угон рейса 305",
+    "History.com: Who Was D.B. Cooper?"
+   ],
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

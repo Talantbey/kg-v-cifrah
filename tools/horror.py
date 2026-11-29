@@ -148,6 +148,9 @@ def h_title(ctx, t, c):
     yl = y0 + (len(lines) - 1) * size * 1.15 + 70
     w = 340 * eo(p(t, 0.5, 0.6))
     ctx.rectangle(540 - w / 2, yl, w, 4); ctx.set_source_rgba(*hexc(RED)[:3], a); ctx.fill()
+    if sc.get("subtitle"):
+        sub = sc["subtitle"]
+        text(ctx, sub, 540, y0 - size - 30, fit(ctx, sub, 34, 940, False), "#C8C8C8", "c", False, eo(p(t, 0.05, 0.5)) * a, spacing=1)
     pt = f"ЧАСТЬ {ep.get('part', 1)} ИЗ {ep.get('parts_total', 3)}"
     text(ctx, pt, 543, yl + 93, 52, "#000000", "c", True, 0.8 * eo(p(t, 0.7, 0.4)) * a, spacing=6)
     text(ctx, pt, 540, yl + 90, 52, RED, "c", True, eo(p(t, 0.7, 0.4)) * a, spacing=6)
@@ -185,7 +188,32 @@ def h_end(ctx, t, c):
             text(ctx, l, 540, 1330 + j * 28, 22, "#8A8A8A", "c", False, 0.9 * eo(p(t, 0.6, 0.4)) * a)
 
 
-E.SCENES.update(htitle=h_title, hstory=h_story, hend=h_end)
+def h_source(ctx, t, c):
+    """Silent closing card for the last part: sources + photo credits (no «продолжение»)."""
+    sc = c.sc; a = c.out(t)
+    ctx.set_source_rgb(0, 0, 0); ctx.paint()
+    overlay(ctx, t, c.T, t)
+    old = E.FONT; E.FONT = SERIF
+    q = eo(p(t, 0.1, 0.5)) * a
+    text(ctx, sc.get("heading", "Источники"), 540, 700, 52, "#EDEDED", "c", True, q, spacing=3)
+    ctx.rectangle(440, 735, 200, 3); ctx.set_source_rgba(*hexc(RED)[:3], q); ctx.fill()
+    E.FONT = old
+    y = 820
+    for s in sc.get("sources", [])[:5]:
+        for l in wrap(ctx, s, 34, 900, False, False)[:2]:
+            text(ctx, l, 540, y, 34, "#BDBDBD", "c", False, q); y += 44
+        y += 14
+    cr = credits(E.CURRENT_EP)
+    if cr:
+        ls = wrap(ctx, "Фото: " + "; ".join(cr), 22, 980, False, False)
+        if len(ls) > 3:
+            ls = ["Фото: Wikimedia Commons (CC0, Public domain, CC BY)", "авторы и лицензии — в описании"]
+        for j, l in enumerate(ls):
+            text(ctx, l, 540, max(y + 40, 1240) + j * 28, 22, "#8A8A8A", "c", False, 0.9 * q)
+
+
+E.SCENES.update(htitle=h_title, hstory=h_story, hend=h_end, hsource=h_source)
+E.NO_HEADER.add("hsource")
 
 
 def credits(ep):

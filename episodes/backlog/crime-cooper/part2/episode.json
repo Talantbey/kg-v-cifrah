@@ -1,0 +1,167 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Дело Дэна Купера",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Дело Дэна Купера — часть 2 из 3 ✈️\n\nРеальная история: 24 ноября 1971 года мужчина, назвавшийся Дэном Купером, захватил самолёт, получил 200 000 долларов выкупа и выпрыгнул с парашютом. Его так и не нашли.\n\nИсточники: ФБР (fbi.gov), Britannica, HistoryLink.org, History.com.\n\n#реальныеистории #truecrime #тру_крайм #загадки #нераскрытыедела #дбкупер #история",
+ "package": {
+  "title": "Дело Дэна Купера · часть 2/3",
+  "source": "ФБР (fbi.gov): «The D.B. Cooper Mystery», NORJAK; Britannica: D. B. Cooper; HistoryLink.org: угон рейса 305; History.com: Who Was D.B. Cooper?"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/plane",
+   "subtitle": "Портленд — Сиэтл · 24 ноября 1971",
+   "parts": [
+    [
+     "Дело Дэна Купера. Часть вторая.",
+     ""
+    ]
+   ],
+   "prompt": "Jet airliner on a dark runway. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/airport",
+   "pan": "in",
+   "parts": [
+    [
+     "В Сиэтле самолёт садится.",
+     "В Сиэтле самолёт садится."
+    ],
+    [
+     "Купер получает четыре парашюта и деньги: десять тысяч купюр по двадцать долларов.",
+     "Купер получает четыре парашюта и деньги: 10 000 купюр по 20 долларов."
+    ]
+   ],
+   "prompt": "Airport runway lights at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/plane",
+   "pan": "left",
+   "parts": [
+    [
+     "И отпускает всех тридцать шесть пассажиров.",
+     "И отпускает всех 36 пассажиров."
+    ],
+    [
+     "Несколько членов экипажа остаются с ним на борту.",
+     "Несколько членов экипажа остаются с ним на борту."
+    ]
+   ],
+   "prompt": "Airliner parked on a dark apron. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/money",
+   "pan": "out",
+   "parts": [
+    [
+     "Он требует лететь в Мехико с дозаправкой в Рино.",
+     "Он требует лететь в Мехико с дозаправкой в Рино."
+    ],
+    [
+     "Шасси не убирать, салон не герметизировать.",
+     "Шасси не убирать, салон не герметизировать."
+    ]
+   ],
+   "prompt": "Banknotes in a canvas bag. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/corridor",
+   "pan": "right",
+   "parts": [
+    [
+     "Экипажу он приказывает оставаться в кабине пилотов.",
+     "Экипажу он приказывает оставаться в кабине пилотов."
+    ],
+    [
+     "В салоне Купер остаётся один.",
+     "В салоне Купер остаётся один."
+    ]
+   ],
+   "prompt": "Empty dim aircraft aisle. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/rain",
+   "pan": "up",
+   "parts": [
+    [
+     "Самолёт снова поднимается в ночь.",
+     "Самолёт снова поднимается в ночь."
+    ],
+    [
+     "Где-то между Сиэтлом и Рино, вскоре после восьми вечера, Купер опускает заднюю лестницу.",
+     "Где-то между Сиэтлом и Рино, вскоре после 20:00, Купер опускает заднюю лестницу."
+    ]
+   ],
+   "prompt": "Rain on glass at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/forest",
+   "pan": "in",
+   "parts": [
+    [
+     "И прыгает с парашютом в темноту.",
+     "И прыгает с парашютом в темноту."
+    ],
+    [
+     "Вместе с деньгами.",
+     "Вместе с деньгами."
+    ]
+   ],
+   "prompt": "Dark forest from above at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/airport",
+   "pan": "down",
+   "parts": [
+    [
+     "Около десяти вечера самолёт садится в Рино.",
+     "Около 22:00 самолёт садится в Рино."
+    ],
+    [
+     "Его обыскивают от носа до хвоста.",
+     "Его обыскивают от носа до хвоста."
+    ]
+   ],
+   "prompt": "Runway lights at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/room",
+   "pan": "left",
+   "parts": [
+    [
+     "На борту остались два парашюта, чёрный галстук на клипсе и заколка.",
+     "На борту остались два парашюта, чёрный галстук на клипсе и заколка."
+    ],
+    [
+     "Купера нет.",
+     "Купера нет."
+    ]
+   ],
+   "prompt": "Dim empty cabin. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/winter_forest",
+   "pan": "out",
+   "parts": [
+    [
+     "Больше его никто никогда не видел.",
+     "Больше его никто никогда не видел."
+    ]
+   ],
+   "prompt": "Cold winter forest at night. Cinematic true-crime reconstruction, 1970s period look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore."
+  }
+ ]
+}

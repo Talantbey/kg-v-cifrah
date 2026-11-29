@@ -30,11 +30,14 @@ def tts(ep, outdir):
     sr = voice.config.sample_rate
     timing = []
     for i, sc in enumerate(ep["scenes"]):
-        text = " ".join(pt[0] for pt in sc["parts"])
+        text = " ".join(pt[0] for pt in sc["parts"]).strip()
         pcs = []
-        for ch in voice.synthesize(text, syn_config=cfg):
-            pcs.append(np.frombuffer(ch.audio_int16_bytes, dtype=np.int16))
-            pcs.append(np.zeros(int(sr * 0.14), np.int16))
+        if text:
+            for ch in voice.synthesize(text, syn_config=cfg):
+                pcs.append(np.frombuffer(ch.audio_int16_bytes, dtype=np.int16))
+                pcs.append(np.zeros(int(sr * 0.14), np.int16))
+        if not pcs:  # silent scene (e.g. a source card): hold for "hold" seconds
+            pcs.append(np.zeros(int(sr * float(sc.get("hold", 3.0))), np.int16))
         audio = np.concatenate(pcs)
         with wave.open(os.path.join(outdir, f"scene{i:02d}.wav"), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(audio.tobytes())
