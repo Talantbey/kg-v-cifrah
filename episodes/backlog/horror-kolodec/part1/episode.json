@@ -1,0 +1,125 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Не отвечай колодцу",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Не отвечай колодцу — часть 1 из 3 🕯️\n\nПродолжение — в следующем видео.\n\nВымышленная история. Подпишись, чтобы не пропустить новые.\n\n#страшныеистории #ужасы #крипипаста #мистика #страшилки #историинаночь #хоррор",
+ "package": {
+  "title": "Не отвечай колодцу · часть 1/3"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/house",
+   "parts": [
+    [
+     "Не отвечай колодцу. Часть первая.",
+     ""
+    ]
+   ],
+   "prompt": "Old wooden village house at dusk under a heavy sky. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/house",
+   "pan": "in",
+   "parts": [
+    [
+     "Каждое лето меня отправляли к бабушке в деревню.",
+     "Каждое лето меня отправляли к бабушке в деревню."
+    ]
+   ],
+   "prompt": "Slow push-in on an old wooden house in a village at dusk. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/well",
+   "pan": "in",
+   "parts": [
+    [
+     "За её домом стоял старый колодец,",
+     "За её домом стоял старый колодец,"
+    ],
+    [
+     "накрытый тяжёлой деревянной крышкой.",
+     "накрытый тяжёлой деревянной крышкой."
+    ]
+   ],
+   "prompt": "An old wooden well with a heavy lid in an overgrown yard, fog creeping. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore.",
+   "focus": 0.9
+  },
+  {
+   "type": "hstory",
+   "image": "horror/well",
+   "pan": "out",
+   "parts": [
+    [
+     "Бабушка повторяла одно правило:",
+     "Бабушка повторяла одно правило:"
+    ],
+    [
+     "если ночью из колодца тебя позовут — не отвечай.",
+     "если ночью из колодца тебя позовут — не отвечай."
+    ]
+   ],
+   "prompt": "Close-up of the dark well opening, camera slowly pulling back. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore.",
+   "focus": 0.9
+  },
+  {
+   "type": "hstory",
+   "image": "horror/window",
+   "pan": "left",
+   "parts": [
+    [
+     "Я смеялся. Пока однажды ночью не проснулся от голоса.",
+     "Я смеялся. Пока однажды ночью не проснулся от голоса."
+    ]
+   ],
+   "prompt": "A dark bedroom window at night, curtain moving slightly. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/door",
+   "pan": "in",
+   "parts": [
+    [
+     "Он звал меня по имени.",
+     "Он звал меня по имени."
+    ],
+    [
+     "Голосом бабушки.",
+     "Голосом бабушки."
+    ]
+   ],
+   "prompt": "An old wooden door ajar in a dark hallway, faint light behind it. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/room",
+   "pan": "right",
+   "parts": [
+    [
+     "Но бабушка спала в соседней комнате.",
+     "Но бабушка спала в соседней комнате."
+    ],
+    [
+     "Я слышал, как она дышит.",
+     "Я слышал, как она дышит."
+    ]
+   ],
+   "prompt": "A dim old village room at night, shadows on the walls. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hend",
+   "text": "Продолжение — в части 2",
+   "parts": [
+    [
+     "Продолжение — во второй части.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

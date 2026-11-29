@@ -4,6 +4,8 @@
       downloads candidates to assets/photos/<kind>/cand/ and writes cand/sheet.png (numbered) — LOOK at it.
   python3 tools/photos.py pick <kind> <number>
       makes assets/photos/<kind>/main.png (cut-out, transparent) + bg.jpg (original) + meta.json (author, licence, url).
+  python3 tools/photos.py pick horror/<key> <number> --full
+      keeps the whole picture as full.jpg (no cut-out) — story backgrounds for the horror theme.
   python3 tools/photos.py list
 
 Only CC0, Public domain and CC BY (any version) are accepted: no BY-SA, NC or ND (those would put conditions on the video).
@@ -32,29 +34,39 @@ def get(url, binary=False, tries=5):
             raise
 
 
-def fetch(url):
-    """Download an image (prefers a 1280px thumbnail on upload.wikimedia.org, falls back to the original)."""
-    import subprocess, hashlib
+def fetch(url, width=None):
+    """Download a 1280px (or 960px for small originals) thumbnail from upload.wikimedia.org.
+    Honours 429 Retry-After (up to 90 s per try); never hammers originals (they are rate-limited hard)."""
+    import subprocess, time
     p = urllib.parse.urlparse(url).path  # /wikipedia/commons/a/ab/Name.jpg
     parts = p.split("/")
+    step = "1280px" if (width or 2000) >= 1280 else "960px"
     tries = []
     if len(parts) >= 6 and parts[3] != "thumb":
         name = parts[-1]
-        tries.append(f"https://upload.wikimedia.org/{'/'.join(parts[1:3])}/thumb/{'/'.join(parts[3:])}/1280px-{name}")
+        tries.append(f"https://upload.wikimedia.org/{'/'.join(parts[1:3])}/thumb/{'/'.join(parts[3:])}/{step}-{name}")
     tries.append(url)
-    import time
     for u in tries:
-        for k in range(4):
-            r = subprocess.run(["curl", "-sS", "-L", "-m", "120", "-A", UA, "-w", "%{http_code}", "-o", "/tmp/_wm.bin", u],
-                               capture_output=True, text=True)
+        for k in range(5):
+            r = subprocess.run(["curl", "-sS", "-L", "-m", "120", "-A", UA, "-D", "/tmp/_wm.hdr", "-w", "%{http_code}",
+                                "-o", "/tmp/_wm.bin", u], capture_output=True, text=True)
             code = r.stdout.strip()[-3:]
             if code == "200" and os.path.getsize("/tmp/_wm.bin") > 5000:
-                time.sleep(1.5)
+                time.sleep(2.0)
                 return open("/tmp/_wm.bin", "rb").read()
             if code != "429":
                 break
-            time.sleep(8 * (k + 1))
-    raise RuntimeError(f"download failed: {url}")
+            ra = 10
+            try:
+                for line in open("/tmp/_wm.hdr"):
+                    if line.lower().startswith("retry-after:"):
+                        ra = int(line.split(":")[1].strip())
+            except Exception:
+                pass
+            if ra > 90:
+                break
+            time.sleep(ra + 2 + 5 * k)
+    raise RuntimeError(f"download failed (rate-limited?): {url}")
 
 
 def licence_ok(lic):
@@ -80,7 +92,7 @@ def search(kind, query, n=12):
             continue
         if ii.get("size", 0) > 15_000_000 or not urllib.parse.urlparse(ii["url"]).path.lower().endswith((".jpg", ".jpeg", ".png")):
             continue
-        out.append({"title": pg["title"], "thumb": ii["url"].split("?")[0], "page": ii.get("descriptionurl"),
+        out.append({"title": pg["title"], "thumb": ii["url"].split("?")[0], "width": ii.get("width", 0), "page": ii.get("descriptionurl"),
                     "licence": lic, "licence_url": m.get("LicenseUrl", {}).get("value", ""),
                     "author": strip_html(m.get("Artist", {}).get("value", "")) or "unknown"})
         if len(out) >= n:
@@ -91,15 +103,19 @@ def search(kind, query, n=12):
     from PIL import Image, ImageDraw
     thumbs = []
     for i, c in enumerate(out):
-        print("  downloading", i + 1, c["title"][:50], flush=True); data = fetch(c["thumb"])
+        print("  downloading", i + 1, c["title"][:50], flush=True)
+        try:
+            data = fetch(c["thumb"], c.get("width"))
+        except RuntimeError as e:
+            print("  skip:", e, flush=True); continue
         p = os.path.join(cdir, f"{i + 1:02d}.jpg"); open(p, "wb").write(data)
-        im = Image.open(io.BytesIO(data)).convert("RGB"); im.thumbnail((360, 360)); thumbs.append(im)
+        im = Image.open(io.BytesIO(data)).convert("RGB"); im.thumbnail((360, 360)); thumbs.append((i, im))
     json.dump(out, open(os.path.join(cdir, "candidates.json"), "w"), ensure_ascii=False, indent=1)
     if thumbs:
         cols = 4; rows = (len(thumbs) + cols - 1) // cols
         sheet = Image.new("RGB", (cols * 370, rows * 400), "white"); d = ImageDraw.Draw(sheet)
-        for i, im in enumerate(thumbs):
-            x, y = (i % cols) * 370 + 5, (i // cols) * 400 + 5
+        for j, (i, im) in enumerate(thumbs):
+            x, y = (j % cols) * 370 + 5, (j // cols) * 400 + 5
             sheet.paste(im, (x, y)); d.text((x + 4, y + 365), f"#{i + 1} {out[i]['licence']}", fill="black")
         sheet.save(os.path.join(cdir, "sheet.png"))
     print(f"{len(out)} candidates -> {cdir}/sheet.png")
@@ -107,13 +123,18 @@ def search(kind, query, n=12):
         print(f"#{i + 1}", c["licence"], "|", c["author"][:40], "|", c["title"][:70])
 
 
-def pick(kind, num):
+def pick(kind, num, full=False):
     cdir = os.path.join(ROOT, kind, "cand")
     c = json.load(open(os.path.join(cdir, "candidates.json")))[int(num) - 1]
     src = os.path.join(cdir, f"{int(num):02d}.jpg")
     from PIL import Image
-    from rembg import remove, new_session
     im = Image.open(src).convert("RGB")
+    if full:  # whole picture, no cut-out (used for story backgrounds)
+        d = os.path.join(ROOT, kind)
+        big = im.copy(); big.thumbnail((2400, 2400)); big.save(os.path.join(d, "full.jpg"), quality=88)
+        _meta(kind, c, d, cdir)
+        return
+    from rembg import remove, new_session
     cut = remove(im, session=new_session("isnet-general-use"))
     bbox = cut.getbbox()
     if bbox:
@@ -123,14 +144,18 @@ def pick(kind, num):
     d = os.path.join(ROOT, kind)
     cut.save(os.path.join(d, "main.png"), optimize=True)
     bg = im.copy(); bg.thumbnail((1400, 1400)); bg.save(os.path.join(d, "bg.jpg"), quality=86)
+    _meta(kind, c, d, cdir)
+
+
+def _meta(kind, c, d, cdir):
     meta = {k: c[k] for k in ("title", "page", "licence", "licence_url", "author")}
-    who = meta["author"] if meta["author"].lower() not in ("unknown", "") else ""
+    who = meta["author"] if "unknown" not in meta["author"].lower() and meta["author"].strip() else ""
     meta["credit"] = (f"{who} / " if who else "") + f"Wikimedia Commons, {meta['licence']}"
     json.dump(meta, open(os.path.join(d, "meta.json"), "w"), ensure_ascii=False, indent=1)
     for f in glob.glob(os.path.join(cdir, "*")):
         os.remove(f)
     os.rmdir(cdir)
-    print("ok ->", os.path.join(d, "main.png"), "|", meta["credit"])
+    print("ok ->", d, "|", meta["credit"])
 
 
 def credit(kind):
@@ -148,9 +173,9 @@ if __name__ == "__main__":
         n = int(a[a.index("--n") + 1]) if "--n" in a else 12
         search(a[1], a[2], n)
     elif a and a[0] == "pick":
-        pick(a[1], a[2])
+        pick(a[1], a[2], full="--full" in a)
     elif a and a[0] == "list":
-        for d in sorted(glob.glob(os.path.join(ROOT, "*", "meta.json"))):
-            print(os.path.basename(os.path.dirname(d)), "|", json.load(open(d))["credit"])
+        for d in sorted(glob.glob(os.path.join(ROOT, "**", "meta.json"), recursive=True)):
+            print(os.path.relpath(os.path.dirname(d), ROOT), "|", json.load(open(d))["credit"])
     else:
         print(__doc__)

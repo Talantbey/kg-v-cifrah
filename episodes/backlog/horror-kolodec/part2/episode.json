@@ -1,0 +1,127 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Не отвечай колодцу",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Не отвечай колодцу — часть 2 из 3 🕯️\n\nНачало истории — в части 1. Продолжение — в следующем видео.\n\nВымышленная история. Подпишись, чтобы не пропустить новые.\n\n#страшныеистории #ужасы #крипипаста #мистика #страшилки #историинаночь #хоррор",
+ "package": {
+  "title": "Не отвечай колодцу · часть 2/3"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/well",
+   "parts": [
+    [
+     "Не отвечай колодцу. Часть вторая.",
+     ""
+    ]
+   ],
+   "prompt": "The old well in the fog at night. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/fog",
+   "pan": "in",
+   "parts": [
+    [
+     "Голос не умолкал.",
+     "Голос не умолкал."
+    ],
+    [
+     "Он стал ближе. Будто уже не в колодце, а во дворе.",
+     "Он стал ближе. Будто уже не в колодце, а во дворе."
+    ]
+   ],
+   "prompt": "Thick night fog over a village yard, something barely visible. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/window",
+   "pan": "in",
+   "parts": [
+    [
+     "Я подошёл к окну.",
+     "Я подошёл к окну."
+    ],
+    [
+     "Крышка колодца была сдвинута.",
+     "Крышка колодца была сдвинута."
+    ]
+   ],
+   "prompt": "View through a dark window toward a yard at night. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/field",
+   "pan": "left",
+   "parts": [
+    [
+     "А на мокрой траве — следы.",
+     "А на мокрой траве — следы."
+    ],
+    [
+     "Босые. Они вели к нашему дому.",
+     "Босые. Они вели к нашему дому."
+    ]
+   ],
+   "prompt": "Wet grass at night with faint footprints leading toward a house. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/room",
+   "pan": "out",
+   "parts": [
+    [
+     "Я разбудил бабушку.",
+     "Я разбудил бабушку."
+    ],
+    [
+     "Она побледнела и спросила только одно:",
+     "Она побледнела и спросила только одно:"
+    ]
+   ],
+   "prompt": "An old woman's silhouette sitting up in bed in a dark room. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/candle",
+   "pan": "in",
+   "parts": [
+    [
+     "«Ты ему ответил?»",
+     "«Ты ему ответил?»"
+    ]
+   ],
+   "prompt": "A single candle flame trembling in darkness. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/stairs",
+   "pan": "down",
+   "parts": [
+    [
+     "Я не помнил.",
+     "Я не помнил."
+    ],
+    [
+     "Кажется, сквозь сон я сказал: «Иду».",
+     "Кажется, сквозь сон я сказал: «Иду»."
+    ]
+   ],
+   "prompt": "An old wooden staircase descending into darkness. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hend",
+   "text": "Продолжение — в части 3",
+   "parts": [
+    [
+     "Продолжение — в третьей части.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "theme": "horror",
+ "audio": "horror",
+ "title": "Не отвечай колодцу",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.0,
+ "caption": "Не отвечай колодцу — часть 3 из 3 🕯️\n\nНачало истории — в части 1. Конец истории.\n\nВымышленная история. Подпишись, чтобы не пропустить новые.\n\n#страшныеистории #ужасы #крипипаста #мистика #страшилки #историинаночь #хоррор",
+ "package": {
+  "title": "Не отвечай колодцу · часть 3/3"
+ },
+ "scenes": [
+  {
+   "type": "htitle",
+   "image": "horror/candle",
+   "parts": [
+    [
+     "Не отвечай колодцу. Часть третья.",
+     ""
+    ]
+   ],
+   "prompt": "Candle in a dark old house. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/door",
+   "pan": "in",
+   "parts": [
+    [
+     "Бабушка зажгла свечу",
+     "Бабушка зажгла свечу"
+    ],
+    [
+     "и закрыла все двери на засов.",
+     "и закрыла все двери на засов."
+    ]
+   ],
+   "prompt": "An old door being bolted, candlelight flickering. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/window",
+   "pan": "right",
+   "parts": [
+    [
+     "Всю ночь кто-то ходил вокруг дома",
+     "Всю ночь кто-то ходил вокруг дома"
+    ],
+    [
+     "и стучал в окна. Тихо. По одному разу.",
+     "и стучал в окна. Тихо. По одному разу."
+    ]
+   ],
+   "prompt": "A dark window at night, a faint shape outside. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/forest",
+   "pan": "in",
+   "parts": [
+    [
+     "И каждый раз звал. То её голосом, то моим.",
+     "И каждый раз звал. То её голосом, то моим."
+    ]
+   ],
+   "prompt": "A dark forest edge at night, mist between the trees. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/field",
+   "pan": "out",
+   "parts": [
+    [
+     "На рассвете всё стихло.",
+     "На рассвете всё стихло."
+    ],
+    [
+     "Крышка колодца снова лежала на месте.",
+     "Крышка колодца снова лежала на месте."
+    ]
+   ],
+   "prompt": "Grey foggy dawn over a field, cold light. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/street",
+   "pan": "left",
+   "parts": [
+    [
+     "Бабушка сказала, что больше мне сюда приезжать нельзя.",
+     "Бабушка сказала, что больше мне сюда приезжать нельзя."
+    ]
+   ],
+   "prompt": "An empty village road in grey morning light. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/phone",
+   "pan": "in",
+   "parts": [
+    [
+     "Я не приезжал двадцать лет.",
+     "Я не приезжал 20 лет."
+    ],
+    [
+     "А вчера мне позвонили с её номера.",
+     "А вчера мне позвонили с её номера."
+    ]
+   ],
+   "prompt": "An old rotary telephone on a table in a dark room. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hstory",
+   "image": "horror/moon",
+   "pan": "in",
+   "parts": [
+    [
+     "Бабушки нет уже пять лет.",
+     "Бабушки нет уже 5 лет."
+    ],
+    [
+     "А в трубке кто-то тихо сказал:",
+     "А в трубке кто-то тихо сказал:"
+    ],
+    [
+     "«Ты же обещал прийти».",
+     "«Ты же обещал прийти»."
+    ]
+   ],
+   "prompt": "A pale moon behind clouds over a dark landscape. Cinematic dark horror, desaturated cold teal palette, heavy fog, film grain, low-key lighting, slow creeping camera, eerie atmosphere, vertical 9:16, no text, no logos, no watermarks, no gore."
+  },
+  {
+   "type": "hend",
+   "text": "Конец",
+   "parts": [
+    [
+     "Конец.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

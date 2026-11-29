@@ -657,7 +657,7 @@ NO_HEADER = {"title", "outro", "hook", "cta", "fruit", "finale"}
 
 
 def scene_dur(sc, tm):
-    tail = OUTRO_TAIL if sc["type"] in ("outro", "cta", "finale") else (0.15 if sc["type"] == "hook" else TAIL)
+    tail = OUTRO_TAIL if sc["type"] in ("outro", "cta", "finale") else (0.15 if sc["type"] == "hook" else (1.8 if sc["type"] == "hend" else TAIL))
     return round((LEAD + tm["dur"] + tail) * FPS) / FPS
 
 

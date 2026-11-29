@@ -14,6 +14,7 @@ import engine as E
 import tech  # noqa: F401  (registers tech scenes)
 import fruits  # noqa: F401  (registers fresh/fruit scenes)
 import splash  # noqa: F401  (registers the light «splash» theme)
+import horror  # noqa: F401  (registers the horror story theme)
 
 _VD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 VOICE = os.environ.get("KG_VOICE") or next((os.path.join(_VD, f) for f in ("ru_RU-ruslan-medium.onnx", "ru-irinia-medium.onnx")
@@ -68,7 +69,7 @@ def _tc(x):
 def write_caption(ep, epdir):
     """caption.txt = episode caption + photo credits (publish THIS text)."""
     cap = ep.get("caption", "")
-    cr = fruits.photo_credits(ep)
+    cr = horror.credits(ep) if ep.get("theme") == "horror" else fruits.photo_credits(ep)
     if cr:
         line = "Фото: " + "; ".join(cr)
         if line not in cap:
@@ -154,10 +155,24 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(work, "list.txt"),
                     "-c", "copy", os.path.join(work, "video_only.mp4")], check=True)
     tmp = os.path.join(epdir, "video.tmp.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video_only.mp4"), "-i", os.path.join(work, "voice.wav"),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000",
-                    "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp], check=True)
+    if ep.get("audio") == "horror":
+        # deeper voice + light echo, over a synthesized drone/wind bed with hits on picture changes
+        starts = [o + 0.0 for o in offs]
+        hb = offs[-1] if ep["scenes"][-1]["type"] == "hend" else None
+        amb = os.path.join(work, "ambient.wav")
+        horror.make_ambient(amb, total + 0.5, starts, heartbeat_from=hb, seed=int(ep.get("part", 1)) + len(ep.get("title", "")))
+        fc = ("[1:a]aresample=48000,asetrate=48000*0.92,aresample=48000,atempo=1.0869565,highpass=f=70,"
+              "acompressor=threshold=-18dB:ratio=3:attack=5:release=80,aecho=0.8:0.55:60|120:0.22|0.12[v];"
+              "[2:a]volume=0.75[b];[v][b]amix=inputs=2:normalize=0:duration=first,"
+              "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video_only.mp4"), "-i", os.path.join(work, "voice.wav"),
+                        "-i", amb, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                        "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video_only.mp4"), "-i", os.path.join(work, "voice.wav"),
+                        "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                        "-af", "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000",
+                        "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp], check=True)
     os.replace(tmp, os.path.join(epdir, "video.mp4"))
     write_caption(ep, epdir)
     write_package(ep, timing, epdir)
