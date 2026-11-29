@@ -78,6 +78,8 @@ its facts quickly, `git mv` the folder to `episodes/YYYY-MM-DD-crime/`, then con
    each part 55–65 s (adjust text, not speed beyond 0.95–1.05).
 4. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crime/partN --reuse-audio` → `video.mp4`, `caption.txt`,
    `package.md`, `subtitles.srt`. Spot-check 3 frames per part.
+   `--reuse-audio` takes subtitle text from `build/timing.json`: after changing any text, run `--stills` again (no reuse)
+   first. In the subtitle (2nd) string write numbers as digits in every grammatical case (e.g. «Боинга‑727»).
 5. Copy to `videos/YYYY-MM-DD-crime-p1.mp4`, `-p2.mp4`, `-p3.mp4`; delete files in `videos/` older than 14 days.
    Commit the episode folders (episode.json, caption.txt, package.md, subtitles.srt), new pictures and the videos;
    `git pull --rebase origin main`; push.
