@@ -234,7 +234,12 @@ def header(ctx, s, a):
     text(ctx, s, x0 + 34, 252, size, MUTED, "l", True, a, spacing=2.5)
 
 
+SUB_HOOKS = {}
+
+
 def subtitle(ctx, tm, t):
+    if THEME in SUB_HOOKS:
+        return SUB_HOOKS[THEME](ctx, tm, t)
     ta = t - LEAD
     parts = tm["parts"]; cur = None
     for i, (s, e, sub) in enumerate(parts):

@@ -1,7 +1,7 @@
 # Daily true-crime stories — runbook (night.mare.share)
 
 One **real, documented criminal case per day**, told in **3 Reels of about 1 minute each** (part 1/3, 2/3, 3/3), Russian
-voice-over (Ruslan, deepened, with echo) over dark atmospheric photos, for Instagram account **night.mare.share**
+clear voice-over (Ruslan, natural pitch, no echo; quiet ambient bed that ducks under the voice) over cinematic photos, for Instagram account **night.mare.share**
 (Windsor.ai connector `instagram`, account id `17841455308124550`). All three are published at **21:00 Asia/Bishkek**
 one right after another in the order **part 3 → part 2 → part 1**, so part 1 ends up on top of the profile grid.
 No «Продолжение» cards: parts 1 and 2 simply end on a strong line; part 3 ends with a silent sources card.
@@ -44,7 +44,7 @@ its facts quickly, `git mv` the folder to `episodes/YYYY-MM-DD-crime/`, then con
 {"theme": "horror", "audio": "horror", "title": "<Дело …>", "part": 1, "parts_total": 3, "speed": 1.0,
  "caption": "...", "package": {"title": "...", "source": "..."},
  "scenes": [
-   {"type": "htitle", "image": "horror/<key>", "subtitle": "<place · date>", "parts": [["<Title>. Часть первая.", ""]]},
+   {"type": "htitle", "image": "horror/<key>", "hook": "<2–5 word headline, «|» = line break>", "subtitle": "<place · date>", "parts": [["<Title>. Часть первая.", ""]]},
    {"type": "hstory", "image": "horror/<key>", "pan": "in|out|left|right|up|down", "focus": 0.5,
     "parts": [["tts", "subtitle"], ...], "prompt": "..."},
    ...  (6–9 hstory scenes; change picture every 5–8 s)
@@ -52,11 +52,21 @@ its facts quickly, `git mv` the folder to `episodes/YYYY-MM-DD-crime/`, then con
  ]}
 ```
 - `prompt` per scene: English AI-video prompt ending with:
-  `Cinematic true-crime reconstruction, period-accurate look, desaturated cold palette, rain and night, film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore.`
+  `Cinematic true-crime reconstruction, period-accurate look, teal-and-orange cinematic grade, warm practical light, night, light film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore.`
 - `caption`: `<Title> — часть N из 3`, 1–2 sentence factual summary without gore, `Источники: …`, 5–8 hashtags
   (#реальныеистории #truecrime #загадки #нераскрытыедела #история …). Photo credits are appended automatically in
   `caption.txt` — **publish caption.txt**.
 - Reference: `episodes/backlog/crime-cooper/` (until used) or the latest `episodes/*-crime/`.
+
+## Look (like late.night.stories__ covers)
+
+- Cover (`htitle`): picture, small «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», red pill «ЧАСТЬ N», a big **hook** headline in Oswald
+  (line 1 white, the rest yellow→orange), the case title in yellow at the bottom and «place · date» under it. Every part
+  gets its OWN hook that teases that part, e.g. Cooper: «200 000 $|и парашют», «Прыжок|в темноту», «800 подозреваемых|0 ответов».
+  Pick the most striking picture of the part for the cover (it becomes the Instagram thumbnail).
+- Story scenes: brighter teal/orange grade, round lens vignette, red «ЧАСТЬ N» + yellow case title at the top, bold
+  white outlined captions (numbers in yellow).
+- Fonts: tools/fonts/Oswald-*.ttf (installed by setup.sh), Inter.
 
 ## Pictures (Wikimedia Commons, free licences only)
 
@@ -86,7 +96,7 @@ its facts quickly, `git mv` the folder to `episodes/YYYY-MM-DD-crime/`, then con
 6. Wait for GitHub Pages: poll `https://api.github.com/repos/Talantbey/kg-v-cifrah/deployments` until the deployment for your
    pushed sha (or newer) has status `success`.
 7. At 21:00 Asia/Bishkek (if already past, go on) publish with Windsor `execute_action`: connector `instagram`, action
-   `create_video_post`, account `17841455308124550`, params `{video_url, caption: <caption.txt>, share_to_feed: true, thumb_offset: 500}`,
+   `create_video_post`, account `17841455308124550`, params `{video_url, caption: <caption.txt>, share_to_feed: true, thumb_offset: 1000}`,
    **in this order: part 3, then part 2, then part 1**, waiting for each call to return before the next.
    On a failure retry that part once after 2 minutes; never publish part 2 or 3 after part 1 has gone out.
 8. Append three rows to `episodes.md` (date, slot `crime-p3/p2/p1`, case title, video path, media id); pull --rebase, commit, push.

@@ -159,15 +159,17 @@ def main():
                     "-c", "copy", os.path.join(work, "video_only.mp4")], check=True)
     tmp = os.path.join(epdir, "video.tmp.mp4")
     if ep.get("audio") == "horror":
-        # deeper voice + light echo, over a synthesized drone/wind bed with hits on picture changes
+        # narrator over a synthesized drone/wind bed with soft hits on picture changes
         starts = [o + 0.0 for o in offs]
         hb = offs[-1] if ep["scenes"][-1]["type"] == "hend" else None
         amb = os.path.join(work, "ambient.wav")
         horror.make_ambient(amb, total + 0.5, starts, heartbeat_from=hb, seed=int(ep.get("part", 1)) + len(ep.get("title", "")))
-        fc = ("[1:a]aresample=48000,asetrate=48000*0.92,aresample=48000,atempo=1.0869565,highpass=f=70,"
-              "acompressor=threshold=-18dB:ratio=3:attack=5:release=80,aecho=0.8:0.55:60|120:0.22|0.12[v];"
-              "[2:a]volume=0.75[b];[v][b]amix=inputs=2:normalize=0:duration=first,"
-              "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+        # clear, natural narrator (no pitch shift, no echo) with presence EQ; the ambient bed is quiet and ducks under the voice
+        fc = ("[1:a]aresample=48000,highpass=f=80,equalizer=f=220:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3.5,"
+              "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,asplit=2[v][k];"
+              "[2:a]aresample=48000,volume=0.32[b0];[b0][k]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=450[b];"
+              "[v][b]amix=inputs=2:normalize=0:duration=first,"
+              "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video_only.mp4"), "-i", os.path.join(work, "voice.wav"),
                         "-i", amb, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
                         "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp], check=True)

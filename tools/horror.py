@@ -31,13 +31,20 @@ def img_path(key):
     return p_ if os.path.exists(p_) else None
 
 
+TITLE_FONT = "Oswald"
+SUB_FONT = "Inter Black"
+UI_FONT = "Inter"
+UI_B = "Inter Bold"
+YEL1, YEL2 = "#FFE066", "#FF9F1C"   # yellow -> orange gradient used for titles
+
+
 def graded(key, blur=0, dark=1.0, focus=0.5):
-    """Cover-cropped (with 25% margin for panning), desaturated, darkened, cold-tinted picture as a cairo surface.
-    focus: 0 = keep the left part of a wide picture, 1 = the right part."""
+    """Cover-cropped (25% margin for panning) cinematic grade: slightly muted colours, S-curve contrast,
+    teal shadows / warm highlights. focus: 0 = keep the left part of a wide picture, 1 = the right part."""
     ck = (key, blur, dark, focus)
     if ck in _S:
         return _S[ck]
-    from PIL import Image, ImageEnhance, ImageFilter
+    from PIL import Image, ImageFilter
     path = img_path(key)
     if not path:
         _S[ck] = None
@@ -48,13 +55,23 @@ def graded(key, blur=0, dark=1.0, focus=0.5):
     im = im.resize((max(W2, int(im.width * sc)), max(H2, int(im.height * sc))), Image.LANCZOS)
     l, t = int((im.width - W2) * focus), (im.height - H2) // 2
     im = im.crop((l, t, l + W2, t + H2))
-    im = ImageEnhance.Color(im).enhance(0.3)
-    im = ImageEnhance.Contrast(im).enhance(1.25)
-    im = ImageEnhance.Brightness(im).enhance(0.6 * dark)
-    tint = Image.new("RGB", im.size, (10, 26, 36))
-    im = Image.blend(im, tint, 0.22)
     if blur:
         im = im.filter(ImageFilter.GaussianBlur(blur))
+    a = np.asarray(im).astype(np.float32) / 255
+    lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    # lift very dark pictures a little so something is visible
+    m = float(lum.mean())
+    if m < 0.28:
+        g = np.log(0.30) / np.log(max(m, 0.03))
+        a = a ** min(g, 1.0) if g < 1 else a
+        a = np.clip(a ** 0.85, 0, 1) if m < 0.12 else a
+        lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    a = lum[..., None] + (a - lum[..., None]) * 0.85
+    a = np.clip((a - 0.5) * 1.15 + 0.5, 0, 1)
+    sh, hi = ((1 - lum) ** 2)[..., None], (lum ** 2)[..., None]
+    a = a + sh * np.array([-0.03, 0.025, 0.05], np.float32) + hi * np.array([0.09, 0.035, -0.05], np.float32)
+    a = np.clip(a * 0.95 * dark, 0, 1)
+    im = Image.fromarray((a * 255).astype(np.uint8))
     buf = io.BytesIO(); im.save(buf, "PNG"); buf.seek(0)
     _S[ck] = cairo.ImageSurface.create_from_png(buf)
     return _S[ck]
@@ -65,7 +82,7 @@ def grain_surfaces():
         rnd = np.random.default_rng(7); out = []
         for _ in range(4):
             n = rnd.integers(0, 255, (480, 270), dtype=np.uint8)
-            a = np.full((480, 270), 34, np.uint8)
+            a = np.full((480, 270), 16, np.uint8)
             arr = np.dstack([n, n, n, a]).astype(np.uint16)
             arr[..., :3] = arr[..., :3] * arr[..., 3:4] // 255  # premultiply
             arr = arr.astype(np.uint8)[..., [2, 1, 0, 3]].copy()
@@ -75,26 +92,24 @@ def grain_surfaces():
     return _S["grain"]
 
 
-def overlay(ctx, t, T, tg):
-    # fog
-    for i, (y, sp, r) in enumerate([(700, 18, 520), (1250, -14, 600), (300, 10, 420)]):
-        x = (200 + i * 350 + tg * sp) % 1600 - 260
-        rg = cairo.RadialGradient(x, y, 0, x, y, r)
-        rg.add_color_stop_rgba(0, 0.8, 0.85, 0.9, 0.07); rg.add_color_stop_rgba(1, 0, 0, 0, 0)
-        ctx.set_source(rg); ctx.paint()
-    # vignette
-    vg = cairo.RadialGradient(540, 900, 300, 540, 900, 1150)
-    vg.add_color_stop_rgba(0, 0, 0, 0, 0); vg.add_color_stop_rgba(1, 0, 0, 0, 0.88)
+def vgrad(ctx, y0, y1, a0, a1):
+    g = cairo.LinearGradient(0, y0, 0, y1)
+    g.add_color_stop_rgba(0, 0, 0, 0, a0); g.add_color_stop_rgba(1, 0, 0, 0, a1)
+    ctx.rectangle(0, min(y0, y1), E.W, abs(y1 - y0)); ctx.set_source(g); ctx.fill()
+
+
+def overlay(ctx, t, T, tg, top=0.55, bottom=0.6):
+    # round "lens" vignette like cinematic true-crime covers
+    vg = cairo.RadialGradient(540, 930, 430, 540, 930, 1080)
+    vg.add_color_stop_rgba(0, 0, 0, 0, 0); vg.add_color_stop_rgba(0.6, 0, 0, 0, 0.35); vg.add_color_stop_rgba(1, 0, 0, 0, 0.92)
     ctx.set_source(vg); ctx.paint()
-    # grain
+    if top:
+        vgrad(ctx, 0, 520, top, 0)
+    if bottom:
+        vgrad(ctx, 1150, 1920, 0, bottom)
     g, _ = grain_surfaces()[int(tg * 24) % 4]
     ctx.save(); ctx.scale(4, 4); ctx.set_source(cairo.SurfacePattern(g)); ctx.get_source().set_filter(cairo.FILTER_NEAREST)
     ctx.paint(); ctx.restore()
-    # flicker (deterministic)
-    f = 0.06 * (0.5 + 0.5 * math.sin(tg * 13.7) * math.sin(tg * 5.3))
-    if (int(tg * 10) % 53) == 0:
-        f += 0.35
-    ctx.set_source_rgba(0, 0, 0, f); ctx.paint()
 
 
 def picture(ctx, key, t, T, pan="in", blur=0, dark=1.0, a=1.0, focus=0.5):
@@ -120,96 +135,226 @@ def picture(ctx, key, t, T, pan="in", blur=0, dark=1.0, a=1.0, focus=0.5):
     return True
 
 
+# ---------------- typography ----------------
+
+def _face(ctx, family, size):
+    bold = family in (TITLE_FONT, UI_B)
+    ctx.select_font_face(UI_FONT if family == UI_B else family, cairo.FONT_SLANT_NORMAL,
+                         cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(size)
+
+
+def twf(ctx, s, size, family, spacing=0):
+    _face(ctx, family, size)
+    return ctx.text_extents(s).x_advance + spacing * max(len(s) - 1, 0)
+
+
+def fitf(ctx, s, size, maxw, family, minsize=20, spacing=0):
+    while size > minsize and twf(ctx, s, size, family, spacing) > maxw:
+        size -= 2
+    return size
+
+
+def wrapf(ctx, s, size, maxw, family):
+    words, lines, cur = s.split(" "), [], ""
+    for wd in words:
+        trial = (cur + " " + wd).strip()
+        if twf(ctx, trial, size, family) > maxw and cur:
+            lines.append(cur); cur = wd
+        else:
+            cur = trial
+    lines.append(cur)
+    if len(lines) == 2:  # balance two lines
+        best = None
+        for k in range(1, len(words)):
+            a_, b_ = " ".join(words[:k]), " ".join(words[k:])
+            m = max(twf(ctx, a_, size, family), twf(ctx, b_, size, family))
+            if m <= maxw and (best is None or m < best[0]):
+                best = (m, [a_, b_])
+        if best:
+            lines = best[1]
+    return lines
+
+
+def _path(ctx, s, x0, y, spacing):
+    if spacing:
+        cx = x0
+        for ch in s:
+            ctx.move_to(cx, y); ctx.text_path(ch); cx += ctx.text_extents(ch).x_advance + spacing
+    else:
+        ctx.move_to(x0, y); ctx.text_path(s)
+
+
+def ttext(ctx, s, x, y, size, color, family=TITLE_FONT, alpha=1.0, align="c", stroke=0, spacing=0, shadow=0.55, grad=None):
+    """Text with soft drop shadow, optional black outline and optional vertical gradient fill (grad=(top, bottom))."""
+    if alpha <= 0 or not s:
+        return 0
+    w = twf(ctx, s, size, family, spacing)
+    x0 = x - w / 2 if align == "c" else (x - w if align == "r" else x)
+    if shadow:
+        for d, aa in ((size * 0.07, shadow * 0.5), (size * 0.035, shadow * 0.5)):
+            _path(ctx, s, x0 + d * 0.3, y + d, spacing); ctx.set_source_rgba(0, 0, 0, aa * alpha); ctx.fill()
+    _path(ctx, s, x0, y, spacing)
+    if stroke:
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(stroke)
+        ctx.set_source_rgba(0, 0, 0, 0.9 * alpha); ctx.stroke_preserve()
+    if grad:
+        g = cairo.LinearGradient(0, y - size * 0.8, 0, y)
+        r0, g0, b0, _ = hexc(grad[0]); r1, g1, b1, _ = hexc(grad[1])
+        g.add_color_stop_rgba(0, r0, g0, b0, alpha); g.add_color_stop_rgba(1, r1, g1, b1, alpha)
+        ctx.set_source(g)
+    else:
+        ctx.set_source_rgba(*hexc(color)[:3], alpha)
+    ctx.fill()
+    return w
+
+
+def red_pill(ctx, s, cx, cy, a, size=34):
+    if a <= 0:
+        return
+    w = twf(ctx, s, size, SUB_FONT, 3) + 44; h = size * 1.55
+    E.rrect(ctx, cx - w / 2, cy - h / 2, w, h, 10); ctx.set_source_rgba(*hexc(RED)[:3], a); ctx.fill()
+    ttext(ctx, s, cx, cy + size * 0.36, size, "#FFFFFF", SUB_FONT, a, spacing=3, shadow=0)
+
+
+def part_label(ep):
+    return f"ЧАСТЬ {ep.get('part', 1)}"
+
+
 def story_tag(ctx, a):
     ep = E.CURRENT_EP
-    s = f"{ep.get('title', '').upper()}  ·  ЧАСТЬ {ep.get('part', 1)}/{ep.get('parts_total', 3)}"
-    old = E.FONT; E.FONT = SERIF
-    size = fit(ctx, s, 28, 900)
-    text(ctx, s, 540, 262, size, "#D4D4D4", "c", True, 0.85 * a, spacing=2)
-    E.FONT = old
+    red_pill(ctx, part_label(ep), 540, 170, a, 28)
+    s = ep.get("title", "").upper()
+    ttext(ctx, s, 540, 268, fitf(ctx, s, 62, 940, TITLE_FONT), YEL1, TITLE_FONT, a, stroke=4, grad=(YEL1, YEL2), shadow=0.6)
 
 
 def h_title(ctx, t, c):
+    """Cover: «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», red «ЧАСТЬ N», big hook headline (white + yellow),
+    case title in yellow at the bottom. Everything is visible by 0.4 s (Instagram thumbnail)."""
     sc = c.sc; a = c.out(t); ep = E.CURRENT_EP
-    tg = t
     key = sc.get("image")
-    if key:
-        picture(ctx, key, t, c.T + 1.0, "in", blur=6, dark=0.7)
-    overlay(ctx, t, c.T, tg)
-    old = E.FONT; E.FONT = SERIF
-    title = ep.get("title", "")
-    lines = wrap(ctx, title.upper(), 96, 940, True, True)[:3]
-    size = min(fit(ctx, max(lines, key=len), 96, 960), 96)
-    y0 = 860 - (len(lines) - 1) * size * 0.6
-    fl = 1.0 if t > 0.9 else (0.0 if int(t * 22) % 3 == 0 else 1.0)
+    if not (key and picture(ctx, key, t, c.T + 1.0, "in", dark=0.95, focus=float(sc.get("focus", 0.5)))):
+        ctx.set_source_rgb(0.03, 0.03, 0.04); ctx.paint()
+    overlay(ctx, t, c.T, t, top=0.85, bottom=0.9)
+    q = lambda d: eo(p(t, d, 0.25)) * a
+    ttext(ctx, "ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ", 540, 150, 26, "#E6E6E6", UI_B, 0.9 * q(0), spacing=5, shadow=0.4)
+    red_pill(ctx, part_label(ep), 540, 228, q(0.05), 34)
+    title = ep.get("title", "").upper()
+    hook = sc.get("hook", "").upper()
+    head = hook or title
+    # "|" in the hook forces a line break
+    lines = [l.strip() for l in head.split("|")] if "|" in head else wrapf(ctx, head, 150, 960, TITLE_FONT)
+    lines = lines[:3]
+    size = min(min(fitf(ctx, l, 170, 970, TITLE_FONT) for l in lines), 170)
+    lh = size * 1.02
+    y = 330 + size * 0.95
     for i, l in enumerate(lines):
-        q = eo(p(t, 0.15 + 0.12 * i, 0.5)) * fl
-        text(ctx, l, 540 + (1 - q) * 6 * math.sin(t * 50), y0 + i * size * 1.15, size, "#F5F5F5", "c", True, q * a)
-    yl = y0 + (len(lines) - 1) * size * 1.15 + 70
-    w = 340 * eo(p(t, 0.5, 0.6))
-    ctx.rectangle(540 - w / 2, yl, w, 4); ctx.set_source_rgba(*hexc(RED)[:3], a); ctx.fill()
-    if sc.get("subtitle"):
+        k = eo(p(t, 0.08 + 0.06 * i, 0.3))
+        ctx.save(); ctx.translate(540, y - size * 0.4); s_ = 0.92 + 0.08 * k; ctx.scale(s_, s_); ctx.translate(-540, -(y - size * 0.4))
+        if i == 0 and len(lines) > 1:
+            ttext(ctx, l, 540, y, size, "#FFFFFF", TITLE_FONT, k * a, stroke=6, shadow=0.7)
+        else:
+            ttext(ctx, l, 540, y, size, YEL1, TITLE_FONT, k * a, stroke=6, shadow=0.7, grad=(YEL1, YEL2))
+        ctx.restore()
+        y += lh
+    if hook:
+        ts = fitf(ctx, title, 96, 960, TITLE_FONT)
+        ttext(ctx, title, 540, 1700, ts, YEL1, TITLE_FONT, q(0.15), stroke=6, grad=(YEL1, YEL2), shadow=0.7)
+        if sc.get("subtitle"):
+            sub = sc["subtitle"]
+            ttext(ctx, sub, 540, 1772, fitf(ctx, sub, 34, 940, UI_B), "#E0E0E0", UI_B, q(0.2), shadow=0.6)
+    elif sc.get("subtitle"):
         sub = sc["subtitle"]
-        text(ctx, sub, 540, y0 - size - 30, fit(ctx, sub, 34, 940, False), "#C8C8C8", "c", False, eo(p(t, 0.05, 0.5)) * a, spacing=1)
-    pt = f"ЧАСТЬ {ep.get('part', 1)} ИЗ {ep.get('parts_total', 3)}"
-    text(ctx, pt, 543, yl + 93, 52, "#000000", "c", True, 0.8 * eo(p(t, 0.7, 0.4)) * a, spacing=6)
-    text(ctx, pt, 540, yl + 90, 52, RED, "c", True, eo(p(t, 0.7, 0.4)) * a, spacing=6)
-    E.FONT = old
+        ttext(ctx, sub, 540, y + 20, fitf(ctx, sub, 36, 940, UI_B), "#E0E0E0", UI_B, q(0.2), shadow=0.6)
 
 
 def h_story(ctx, t, c):
     sc = c.sc; a = c.out(t)
-    tg = c.T * 0 + t + 100 * (hash(sc.get("image", "")) % 7)
+    tg = t + 100 * (hash(sc.get("image", "")) % 7)
     if not picture(ctx, sc.get("image", ""), t, c.T, sc.get("pan", "in"), focus=float(sc.get("focus", 0.5))):
         ctx.set_source_rgb(0.02, 0.02, 0.03); ctx.paint()
     overlay(ctx, t, c.T, tg)
-    story_tag(ctx, eo(p(t, 0.1, 0.4)) * a)
-    # fade to black at the end of each picture
-    ctx.set_source_rgba(0, 0, 0, p(t, c.T - 0.3, 0.3)); ctx.paint()
+    story_tag(ctx, a)
+    # short dip to black at the end of each picture
+    ctx.set_source_rgba(0, 0, 0, 0.85 * p(t, c.T - 0.25, 0.25)); ctx.paint()
 
 
 def h_end(ctx, t, c):
     sc = c.sc; a = c.out(t)
     ctx.set_source_rgb(0, 0, 0); ctx.paint()
-    overlay(ctx, t, c.T, t)
-    old = E.FONT; E.FONT = SERIF
-    s = sc.get("text", "Продолжение следует…")
-    fl = 0.0 if (0.4 < t < 0.5 or 0.62 < t < 0.68) else 1.0
-    lines = wrap(ctx, s, 72, 920, True, True)[:3]
-    for i, l in enumerate(lines):
-        text(ctx, l, 540, 900 + i * 86 - (len(lines) - 1) * 43, fit(ctx, l, 72, 960), "#EDEDED", "c", True, eo(p(t, 0.2, 0.6)) * fl * a)
-    E.FONT = old
-    cr = credits(E.CURRENT_EP)
-    if cr:
-        ls = wrap(ctx, "Фото: " + "; ".join(cr), 22, 980, False, False)
-        if len(ls) > 3:
-            ls = ["Фото: Wikimedia Commons (CC0, Public domain, CC BY)", "авторы и лицензии — в описании"]
-        for j, l in enumerate(ls):
-            text(ctx, l, 540, 1330 + j * 28, 22, "#8A8A8A", "c", False, 0.9 * eo(p(t, 0.6, 0.4)) * a)
+    overlay(ctx, t, c.T, t, top=0, bottom=0)
+    s = sc.get("text", "Конец").upper()
+    for i, l in enumerate(wrapf(ctx, s, 110, 940, TITLE_FONT)[:3]):
+        ttext(ctx, l, 540, 940 + i * 120, fitf(ctx, l, 110, 960, TITLE_FONT), YEL1, TITLE_FONT, eo(p(t, 0.1, 0.4)) * a, grad=(YEL1, YEL2))
 
 
 def h_source(ctx, t, c):
     """Silent closing card for the last part: sources + photo credits (no «продолжение»)."""
     sc = c.sc; a = c.out(t)
     ctx.set_source_rgb(0, 0, 0); ctx.paint()
-    overlay(ctx, t, c.T, t)
-    old = E.FONT; E.FONT = SERIF
-    q = eo(p(t, 0.1, 0.5)) * a
-    text(ctx, sc.get("heading", "Источники"), 540, 700, 52, "#EDEDED", "c", True, q, spacing=3)
-    ctx.rectangle(440, 735, 200, 3); ctx.set_source_rgba(*hexc(RED)[:3], q); ctx.fill()
-    E.FONT = old
-    y = 820
+    overlay(ctx, t, c.T, t, top=0, bottom=0)
+    q = eo(p(t, 0.1, 0.4)) * a
+    ttext(ctx, sc.get("heading", "Источники").upper(), 540, 700, 92, YEL1, TITLE_FONT, q, grad=(YEL1, YEL2), spacing=4)
+    ctx.rectangle(450, 740, 180, 6); ctx.set_source_rgba(*hexc(RED)[:3], q); ctx.fill()
+    y = 840
     for s in sc.get("sources", [])[:5]:
-        for l in wrap(ctx, s, 34, 900, False, False)[:2]:
-            text(ctx, l, 540, y, 34, "#BDBDBD", "c", False, q); y += 44
-        y += 14
+        for l in wrapf(ctx, s, 36, 900, UI_B)[:2]:
+            ttext(ctx, l, 540, y, 36, "#D6D6D6", UI_B, q, shadow=0); y += 48
+        y += 16
     cr = credits(E.CURRENT_EP)
     if cr:
+        old = E.FONT; E.FONT = UI_FONT
         ls = wrap(ctx, "Фото: " + "; ".join(cr), 22, 980, False, False)
+        E.FONT = old
         if len(ls) > 3:
             ls = ["Фото: Wikimedia Commons (CC0, Public domain, CC BY)", "авторы и лицензии — в описании"]
         for j, l in enumerate(ls):
-            text(ctx, l, 540, max(y + 40, 1240) + j * 28, 22, "#8A8A8A", "c", False, 0.9 * q)
+            text(ctx, l, 540, max(y + 40, 1260) + j * 30, 22, "#8A8A8A", "c", False, 0.9 * q)
+
+
+def subtitle(ctx, tm, t):
+    """Bold white captions with a black outline; words with digits in yellow. No box."""
+    ta = t - E.LEAD
+    parts = tm["parts"]; cur = None
+    for i, (s, e, sub) in enumerate(parts):
+        end = parts[i + 1][0] if i + 1 < len(parts) else e + E.TAIL
+        if s - 0.05 <= ta < end:
+            cur = (s, sub)
+    if cur is None or not cur[1]:
+        return
+    s, sub = cur
+    a = eo(p(ta, s - 0.05, 0.12))
+    size = 60
+    lines = wrapf(ctx, sub, size, 930, SUB_FONT)
+    if len(lines) > 3:
+        size = 50; lines = wrapf(ctx, sub, size, 950, SUB_FONT)
+    lh = size * 1.22
+    y0 = 1430 - (len(lines) - 1) * lh / 2 + (1 - a) * 10
+    _face(ctx, SUB_FONT, size)
+    sp = ctx.text_extents(" ").x_advance
+    for pass_ in ("shadow", "stroke", "fill"):
+        for i, l in enumerate(lines):
+            words = l.split(" ")
+            ws = [twf(ctx, w_, size, SUB_FONT) for w_ in words]
+            x = 540 - (sum(ws) + sp * (len(words) - 1)) / 2; y = y0 + i * lh
+            for w_, wd in zip(words, ws):
+                _face(ctx, SUB_FONT, size)
+                if pass_ == "shadow":
+                    ctx.move_to(x + 3, y + 6); ctx.text_path(w_); ctx.set_source_rgba(0, 0, 0, 0.45 * a); ctx.fill()
+                elif pass_ == "stroke":
+                    ctx.move_to(x, y); ctx.text_path(w_); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(9)
+                    ctx.set_source_rgba(0, 0, 0, 0.92 * a); ctx.stroke()
+                else:
+                    core = w_.rstrip(",.!?:;»…"); tail_ = w_[len(core):]
+                    hl = any(ch.isdigit() for ch in core) or core.lstrip("«").startswith("$")
+                    ctx.move_to(x, y); ctx.text_path(core); ctx.set_source_rgba(*hexc("#FFD23F" if hl else "#FFFFFF")[:3], a); ctx.fill()
+                    if tail_:
+                        ctx.move_to(x + twf(ctx, core, size, SUB_FONT), y); ctx.text_path(tail_)
+                        ctx.set_source_rgba(1, 1, 1, a); ctx.fill()
+                x += wd + sp
+
+
+E.SUB_HOOKS["horror"] = subtitle
 
 
 E.SCENES.update(htitle=h_title, hstory=h_story, hend=h_end, hsource=h_source)
@@ -253,7 +398,7 @@ def make_ambient(path, dur, scene_starts, sr=48000, heartbeat_from=None, seed=1)
         if L <= 0:
             continue
         tt = np.arange(L) / sr
-        boom = np.sin(2 * np.pi * (48 - 10 * tt) * tt) * np.exp(-tt * 2.2) * 0.55
+        boom = np.sin(2 * np.pi * (48 - 10 * tt) * tt) * np.exp(-tt * 2.2) * 0.4
         boom += _lowpass_noise(L, sr, 200, rnd) * np.exp(-tt * 5) * 0.25
         y[i0:i0 + L] += boom
     if heartbeat_from is not None:

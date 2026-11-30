@@ -19,5 +19,7 @@ if [ ! -f voice/ru_RU-ruslan-medium.onnx ] && [ ! -f voice/ru-irinia-medium.onnx
   tar xzf voice/v.tgz -C voice && rm voice/v.tgz
 fi
 which ffmpeg >/dev/null || { echo "ffmpeg missing"; exit 1; }
+mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null 2>&1 || true
+fc-list | grep -qi "Oswald" || echo "WARN: Oswald font missing"
 fc-list | grep -qi "Inter" || echo "WARN: Inter font missing, fallback font will be used"
 python3 -c "import cairo, piper; print('setup ok')"
