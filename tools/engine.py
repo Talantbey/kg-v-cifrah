@@ -697,7 +697,7 @@ def render_scene(ep, idx, timing, offs, outdir):
     tmp = os.path.join(outdir, f"scene{idx:02d}.part.mp4")
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
-                             "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
+                             "-crf", "18", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
     for i in range(n):
         proc.stdin.write(bytes(draw(ep, idx, i / FPS, timing, offs).get_data()))
     proc.stdin.close()
