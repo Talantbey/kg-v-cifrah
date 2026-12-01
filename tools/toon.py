@@ -875,7 +875,12 @@ def pr_note(c, x, y, s, t, o):
     c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -6))); c.scale(s, s)
     src(c, C["paper"]); c.rectangle(-110, -75, 220, 150); c.fill()
     if o.get("text"):
-        label(c, o["text"], 0, 10, 34, C["red"], HEADF, shadow=False)
+        lines = o["text"].split("|"); fs = 34
+        while fs > 16 and max(tw(c, l, HEADF, fs) for l in lines) > 196:
+            fs -= 1
+        y0 = 10 - (len(lines) - 1) * fs * 0.55
+        for i, l in enumerate(lines):
+            label(c, l, 0, y0 + i * fs * 1.1, fs, C["red"], HEADF, shadow=False)
     else:
         for k in range(4):
             src(c, "#4B5263", 0.85); c.rectangle(-85, -45 + k * 30, 150 - k * 22, 8); c.fill()
