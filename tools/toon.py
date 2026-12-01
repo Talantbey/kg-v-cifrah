@@ -1522,8 +1522,27 @@ E.SUB_HOOKS["toon"] = subtitle
 INHERIT = ("bg", "figs", "props", "fx", "mood", "focus")
 
 
-def prepare(ep):
+def series_cover(ep, epdir):
+    """All parts of a case show the SAME cover headline and subtitle (taken from part1), so the three Reels look like a series."""
+    if not epdir:
+        return
+    p1 = os.path.join(os.path.dirname(os.path.abspath(epdir)), "part1", "episode.json")
+    if not os.path.exists(p1) or os.path.abspath(os.path.dirname(p1)) == os.path.abspath(epdir):
+        return
+    try:
+        c1 = next(s for s in json.load(open(p1))["scenes"] if s["type"] == "cover")
+    except Exception:
+        return
+    for sc in ep["scenes"]:
+        if sc["type"] == "cover":
+            for k in ("hook", "subtitle"):
+                if c1.get(k):
+                    sc[k] = c1[k]
+
+
+def prepare(ep, epdir=None):
     """Fill inherited fields and vary the camera so consecutive shots never look the same."""
+    series_cover(ep, epdir)
     prev = {}
     n = 0
     for sc in ep["scenes"]:

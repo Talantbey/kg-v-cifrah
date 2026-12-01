@@ -130,7 +130,7 @@ def main():
             keep.append(sc)
         ep["scenes"] = keep
     if ep.get("theme") == "toon":
-        toon.prepare(ep)
+        toon.prepare(ep, epdir)
     E.apply_theme(ep)
     work = os.path.join(epdir, "build"); os.makedirs(work, exist_ok=True)
     tpath = os.path.join(work, "timing.json")

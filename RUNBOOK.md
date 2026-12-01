@@ -7,11 +7,11 @@ slow, weighty Russian narrator (Ruslan) over continuous dark-ambient music and s
 
 | slot | publish time (Asia/Bishkek) | episode folder | video files |
 |------|-----------------------------|----------------|-------------|
-| `17` | **17:00** | `episodes/YYYY-MM-DD-crime17/part1..3/` | `videos/YYYY-MM-DD-crime17-p1..p3.mp4` |
-| `21` | **21:00** | `episodes/YYYY-MM-DD-crime21/part1..3/` | `videos/YYYY-MM-DD-crime21-p1..p3.mp4` |
+| `17` | **part 1 at 17:00, part 2 at 17:20, part 3 at 17:40** | `episodes/YYYY-MM-DD-crime17/part1..3/` | `videos/YYYY-MM-DD-crime17-p1..p3.mp4` |
+| `21` | **part 1 at 21:00, part 2 at 21:20, part 3 at 21:40** | `episodes/YYYY-MM-DD-crime21/part1..3/` | `videos/YYYY-MM-DD-crime21-p1..p3.mp4` |
 
-Each scheduled run makes ONE slot. The three parts of a case are published one right after another in the order
-**part 3 → part 2 → part 1**, so part 1 ends up on top of the profile grid.
+Each scheduled run makes ONE slot. The three parts of a case are published **in order part 1 → part 2 → part 3,
+20 minutes apart** (user's wish, 2026-12-01; the old 3 → 2 → 1 order is no longer used).
 
 The user's wishes (keep them):
 - The narrator never says the part number. On screen the part number appears ONLY as the silent paper sticker
@@ -44,9 +44,11 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
 
 ## Script rules (the user's 20 rules, adapted to true crime)
 
-1. **Hook in the first 3 seconds** (the `cover` shot): drop the viewer into a frightening or intriguing situation —
-   «Рядом с тобой сидит человек с бомбой.», «Представь: ты охранник, и сейф уже пуст.» No greeting, no intro.
-   Parts 2 and 3 also open with their own hook (a tense moment of that part), never with a recap or a part number.
+1. **Hook in the first 3 seconds** (the `cover` shot) — the user wants it VERY strong: start with the most shocking /
+   frightening moment of the case (flash-forward), as a concrete scene the viewer is inside: «Рядом с тобой сидит человек
+   с бомбой.», «Ты открываешь сейф. Он пуст. А охрана — на месте.» No greeting, no intro, no date first.
+   Shot 2 must raise the stakes immediately (a number, a danger, a question). Parts 2 and 3 open the same way with the
+   most gripping moment of THAT part — never a recap or a part number.
 2. **A promise that holds them to the end** (early in part 1, and once in parts 2–3): «Досмотри до конца. Там улика,
    которую не разгадали до сих пор.», «Он сделал всего одну ошибку.» The promise must be paid off later in the case.
 3. **Exact numbers** instead of vague words: «200 000 долларов», «36 пассажиров», «за 4 минуты», «−20°C», «3 метра».
@@ -57,8 +59,13 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
    so it's a story, not a lecture.
 6. **Riddles inside the facts**: unexpected turns («Платит наличными. Имя в билете — Дэн Купер. Но такого человека
    не существует.»).
-7. **Open ending of parts 1–2**: the last spoken line is a cliffhanger (danger, a question), then the silent sticker
-   «ЧАСТЬ 2 →». Part 3 ends with the outcome / the unanswered question, often with a stamp («НЕ РАСКРЫТО», «ПОЙМАН»).
+7. **Parts 1 and 2 end at the MOST interesting point** (user's wish): cut the story right at the peak — the door opens,
+   the guard turns around, the plan goes wrong, a shocking discovery is about to be revealed — and stop BEFORE the answer.
+   Build the last 3–4 shots up (shorter sentences, `mood: danger`, `cam: shake`, `sfx: riser` / `heart`), the final line
+   is a sharp unfinished moment or a burning question («Он открывает дверь. А за ней…», «И тут в коридоре — шаги.»),
+   never a calm summary («Это письмо изменит всё» is too weak). Plan the split of the case so each part's end lands
+   on such a peak. Then the silent sticker «ЧАСТЬ 2 →». Part 3 ends with the reveal / the unanswered question, often
+   with a stamp («НЕ РАСКРЫТО», «ПОЙМАН»).
 8. **Short sentences: 3–7 words, one sentence = one shot.** 30–45 shots per part.
 
 ## Visual rules
@@ -72,6 +79,9 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
 12. **Chapter stickers**: white paper stickers («1. БИЛЕТ», «НОЧЬ 1», «ДЕНЬ 2») open each chapter.
 13. **Stamps**: a red stamp for the key moment / rule («УГОН», «ПУСТО», «ПОЙМАН», «НЕ РАСКРЫТО»).
 14. **Faceless characters**: simple silhouettes, so the viewer can put themselves in their place.
+- **Series cover** (user's wish): the cover headline (`hook`) and the place/date line (`subtitle`) are the SAME in all three
+  parts of a case, so the three Reels look like one series in the grid. make.py copies them from part1 automatically;
+  write the headline as the case's strongest 2–4 words («ГОЛОВА|БЕЗ ТЕЛА»). The cover illustration may differ per part.
 
 ## Subtitles and sound
 
@@ -93,7 +103,7 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
 {"theme": "toon", "audio": "toon", "title": "<Дело …>", "part": 1, "parts_total": 3, "speed": 1.06,
  "caption": "...", "package": {"title": "...", "source": "<sources, internal>"},
  "scenes": [
-   {"type": "cover", "hook": "<2–4 words, «|» = line break>", "subtitle": "<place · date>", "bg": "...", "figs": [...],
+   {"type": "cover", "hook": "<2–4 words, «|» = line break — SAME in all 3 parts>", "subtitle": "<place · date — SAME in all 3 parts>", "bg": "...", "figs": [...],
     "parts": [["<spoken hook sentence>", ""]]},
    {"type": "shot", "bg": "...", "figs": [...], "props": [...], "fx": [...], "mood": "...", "info": {...},
     "sticker": "...", "stamp": "...", "sfx": "...", "frame": "close", "focus": [x, y],
@@ -126,7 +136,7 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
   ```
   <Title> — часть N из 3
   <2–4 sentences about what happens in THIS part; tease, don't spoil later parts; no gore>
-  <part 1: «Смотрите все 3 части 👆» / parts 2–3: «Начало — в части 1.»>
+  <part 1: «Часть 2 — в профиле 👉» / part 2: «Начало — в части 1, финал — в части 3.» / part 3: «Начало — в части 1.»>
 
   #реальныеистории #truecrime #загадки #историипреступлений … (5–8 hashtags)
   ```
@@ -145,12 +155,13 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
    `git pull --rebase origin main`; push (on a push conflict pull and push again).
 6. Wait for GitHub Pages: poll `https://api.github.com/repos/Talantbey/kg-v-cifrah/deployments` until the deployment for your
    pushed sha (or newer) has status `success`.
-7. At the slot time (17:00 or 21:00 Asia/Bishkek; if already past, go on) publish with Windsor `execute_action`: connector
-   `instagram`, action `create_video_post`, account `17841455308124550`, params
-   `{video_url, caption: <caption.txt>, share_to_feed: true, thumb_offset: 1000}`,
-   **in this order: part 3, then part 2, then part 1**, waiting for each call to return before the next.
-   On a failure retry that part once after 2 minutes; never publish part 2 or 3 after part 1 has gone out.
-8. Append three rows to `episodes.md` (date, slot `crimeS-p3/p2/p1`, case title, video path, media id); pull --rebase,
+7. Publish with Windsor `execute_action`: connector `instagram`, action `create_video_post`, account `17841455308124550`,
+   params `{video_url, caption: <caption.txt>, share_to_feed: true, thumb_offset: 1000}`:
+   **part 1 at the slot time (17:00 / 21:00), part 2 at +20 min (17:20 / 21:20), part 3 at +40 min (17:40 / 21:40)**
+   Asia/Bishkek. Wait in the session with `sleep` between posts (check the clock with `TZ=Asia/Bishkek date`); if a time
+   has already passed, publish that part now and keep 20 minutes before the next one. Never publish a later part before
+   an earlier one. On a failure retry that part once after 2 minutes, then continue with the next part on schedule.
+8. Append three rows to `episodes.md` (date, slot `crimeS-p1/p2/p3`, case title, video path, media id); pull --rebase,
    commit, push.
 9. Check the repo size (`https://api.github.com/repos/Talantbey/kg-v-cifrah` → `size`, in KB). If it is over 3 000 000,
    mention in the report that the repo history needs a cleanup (don't rewrite history yourself).
