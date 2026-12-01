@@ -72,7 +72,8 @@ def _tc(x):
 def write_caption(ep, epdir):
     """caption.txt = episode caption + photo credits (publish THIS text)."""
     cap = ep.get("caption", "")
-    cr = horror.credits(ep) if ep.get("theme") == "horror" else fruits.photo_credits(ep)
+    # true crime: the description is only about the video (no sources, no photo credits; CC BY credits are on the end card)
+    cr = [] if ep.get("theme") == "horror" else fruits.photo_credits(ep)
     if cr:
         line = "Фото: " + "; ".join(cr)
         if line not in cap:
@@ -118,6 +119,15 @@ def write_package(ep, timing, epdir):
 def main():
     epdir = sys.argv[1]; stills = "--stills" in sys.argv; reuse = "--reuse-audio" in sys.argv
     ep = json.load(open(os.path.join(epdir, "episode.json")))
+    if ep.get("theme") == "horror":
+        keep = []
+        for sc in ep["scenes"]:
+            if sc["type"] == "hsource":
+                sc["credits"] = horror.series_credits(epdir)
+                if not sc["credits"]:
+                    continue  # nothing needs attribution -> no end card
+            keep.append(sc)
+        ep["scenes"] = keep
     E.apply_theme(ep)
     work = os.path.join(epdir, "build"); os.makedirs(work, exist_ok=True)
     tpath = os.path.join(work, "timing.json")

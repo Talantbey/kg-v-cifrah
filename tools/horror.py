@@ -223,13 +223,12 @@ def part_label(ep):
 
 def story_tag(ctx, a):
     ep = E.CURRENT_EP
-    red_pill(ctx, part_label(ep), 540, 170, a, 28)
     s = ep.get("title", "").upper()
-    ttext(ctx, s, 540, 268, fitf(ctx, s, 62, 940, TITLE_FONT), YEL1, TITLE_FONT, a, stroke=4, grad=(YEL1, YEL2), shadow=0.6)
+    ttext(ctx, s, 540, 200, fitf(ctx, s, 62, 940, TITLE_FONT), YEL1, TITLE_FONT, a, stroke=4, grad=(YEL1, YEL2), shadow=0.6)
 
 
 def h_title(ctx, t, c):
-    """Cover: «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», red «ЧАСТЬ N», big hook headline (white + yellow),
+    """Cover: «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», short red line, big hook headline (white + yellow),
     case title in yellow at the bottom. Everything is visible by 0.4 s (Instagram thumbnail)."""
     sc = c.sc; a = c.out(t); ep = E.CURRENT_EP
     key = sc.get("image")
@@ -238,7 +237,7 @@ def h_title(ctx, t, c):
     overlay(ctx, t, c.T, t, top=0.85, bottom=0.9)
     q = lambda d: eo(p(t, d, 0.25)) * a
     ttext(ctx, "ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ", 540, 150, 26, "#E6E6E6", UI_B, 0.9 * q(0), spacing=5, shadow=0.4)
-    red_pill(ctx, part_label(ep), 540, 228, q(0.05), 34)
+    ctx.rectangle(470, 196, 140, 5); ctx.set_source_rgba(*hexc(RED)[:3], q(0.05)); ctx.fill()
     title = ep.get("title", "").upper()
     hook = sc.get("hook", "").upper()
     head = hook or title
@@ -247,7 +246,7 @@ def h_title(ctx, t, c):
     lines = lines[:3]
     size = min(min(fitf(ctx, l, 170, 970, TITLE_FONT) for l in lines), 170)
     lh = size * 1.02
-    y = 330 + size * 0.95
+    y = 270 + size * 0.95
     for i, l in enumerate(lines):
         k = eo(p(t, 0.08 + 0.06 * i, 0.3))
         ctx.save(); ctx.translate(540, y - size * 0.4); s_ = 0.92 + 0.08 * k; ctx.scale(s_, s_); ctx.translate(-540, -(y - size * 0.4))
@@ -289,27 +288,19 @@ def h_end(ctx, t, c):
 
 
 def h_source(ctx, t, c):
-    """Silent closing card for the last part: sources + photo credits (no «продолжение»)."""
+    """Silent end card of the last part: only the photo credits that the CC BY licence requires (no sources, no part number).
+    make.py fills sc["credits"] for the whole case and drops this card when no picture needs attribution."""
     sc = c.sc; a = c.out(t)
     ctx.set_source_rgb(0, 0, 0); ctx.paint()
     overlay(ctx, t, c.T, t, top=0, bottom=0)
     q = eo(p(t, 0.1, 0.4)) * a
-    ttext(ctx, sc.get("heading", "Источники").upper(), 540, 700, 92, YEL1, TITLE_FONT, q, grad=(YEL1, YEL2), spacing=4)
-    ctx.rectangle(450, 740, 180, 6); ctx.set_source_rgba(*hexc(RED)[:3], q); ctx.fill()
-    y = 840
-    for s in sc.get("sources", [])[:5]:
-        for l in wrapf(ctx, s, 36, 900, UI_B)[:2]:
-            ttext(ctx, l, 540, y, 36, "#D6D6D6", UI_B, q, shadow=0); y += 48
-        y += 16
-    cr = credits(E.CURRENT_EP)
-    if cr:
-        old = E.FONT; E.FONT = UI_FONT
-        ls = wrap(ctx, "Фото: " + "; ".join(cr), 22, 980, False, False)
-        E.FONT = old
-        if len(ls) > 3:
-            ls = ["Фото: Wikimedia Commons (CC0, Public domain, CC BY)", "авторы и лицензии — в описании"]
-        for j, l in enumerate(ls):
-            text(ctx, l, 540, max(y + 40, 1260) + j * 30, 22, "#8A8A8A", "c", False, 0.9 * q)
+    cr = sc.get("credits") or []
+    ttext(ctx, "ФОТО", 540, 760, 64, "#9A9A9A", TITLE_FONT, q, spacing=6, shadow=0)
+    y = 860
+    for l in cr[:8]:
+        for ln in wrapf(ctx, l, 30, 940, UI_B)[:2]:
+            ttext(ctx, ln, 540, y, 30, "#B8B8B8", UI_B, q, shadow=0); y += 42
+        y += 10
 
 
 def subtitle(ctx, tm, t):
@@ -361,7 +352,8 @@ E.SCENES.update(htitle=h_title, hstory=h_story, hend=h_end, hsource=h_source)
 E.NO_HEADER.add("hsource")
 
 
-def credits(ep):
+def credits(ep, attrib_only=False):
+    """Photo credits of the pictures in this part. attrib_only: only licences that require naming the author (CC BY)."""
     out = []
     for sc in ep.get("scenes", []):
         k = sc.get("image")
@@ -370,6 +362,19 @@ def credits(ep):
         m = os.path.join(PHOTO_DIR, k, "meta.json")
         if os.path.exists(m):
             c = json.load(open(m))["credit"]
+            if attrib_only and "CC BY" not in c:
+                continue
+            if c not in out:
+                out.append(c)
+    return out
+
+
+def series_credits(epdir):
+    """CC BY credits of all parts of the same case (sibling part*/episode.json), for the end card of the last part."""
+    import glob
+    out = []
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(epdir)), "part*", "episode.json"))):
+        for c in credits(json.load(open(f)), attrib_only=True):
             if c not in out:
                 out.append(c)
     return out
