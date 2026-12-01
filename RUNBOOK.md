@@ -1,6 +1,6 @@
 # Daily true-crime stories — runbook (night.mare.share)
 
-**Two real, documented criminal cases per day**, each told in **3 Reels of 60–105 s** (parts 1, 2, 3) as **2D animation**
+**Two real, documented criminal cases per day**, each told in **3 Reels of 45–60 s** (parts 1, 2, 3) as **2D animation**
 (flat night illustration, faceless silhouettes, infographics, stickers, stamps — theme `toon`, tools/toon.py), with a
 slow, weighty Russian narrator (Ruslan) over continuous dark-ambient music and sound effects, for Instagram account
 **night.mare.share** (Windsor.ai connector `instagram`, account id `17841455308124550`).
@@ -42,13 +42,26 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
   (official/FBI/police/courts/archives, Britannica, major media, serious history sites). If it can't be confirmed, leave it
   out. Keep the sources in `package.source` (internal, never published).
 
-## Script rules (the user's 20 rules, adapted to true crime)
+## Script rules (the user's 20 rules, adapted to true crime + lessons from the statistics, 2026-12-02)
 
-1. **Hook in the first 3 seconds** (the `cover` shot) — the user wants it VERY strong: start with the most shocking /
-   frightening moment of the case (flash-forward), as a concrete scene the viewer is inside: «Рядом с тобой сидит человек
-   с бомбой.», «Ты открываешь сейф. Он пуст. А охрана — на месте.» No greeting, no intro, no date first.
-   Shot 2 must raise the stakes immediately (a number, a danger, a question). Parts 2 and 3 open the same way with the
-   most gripping moment of THAT part — never a recap or a part number.
+What the numbers showed (first 9 Reels, all views from non-followers): viewers leave at 17–26 s on average; a concrete
+creepy image in the first line was skipped least («В тюремной кровати лежит голова без тела.» — 25 % skip,
+«Охранник трогает спящего. А это кукла.» — 27 %), «Представь: ты…» openings did worse (37–38 %), and a hook that gave
+away the ending was worst («В номере отеля лежит украденная «Мона Лиза».» — 51 %). Parts 2 and 3 are shown to people
+who never saw part 1. Nobody commented. Hence:
+
+1. **Hook formula (first 3 s, the `cover` shot)** — ONE concrete, visual, creepy or impossible detail, stated as a fact:
+   «В тюремной кровати лежит голова без тела.», «Пассажир в костюме протягивает записку: у меня бомба.»,
+   «Сейф открыт. Денег нет. А охрана ничего не слышала.»
+   - NOT: «Представь: ты…», a date, a place, a name, a question to the viewer, a greeting, or ANY spoiler of how it ends.
+   - Shot 2 raises the stakes at once: a number, a danger or a riddle («И это — лучшая тюрьма Америки.»).
+   - Parts 2 and 3 open the same way with the most gripping image of THAT part (not a recap, not a part number).
+1a. **Context line for parts 2 and 3** — viewers of parts 2/3 usually haven't seen part 1. Right after the hook
+   (shot 2 or 3) give ONE short sentence of context so the part works on its own: «1962-й. Трое бегут из Алькатраса.»,
+   «Париж, 1911-й. Из Лувра пропала «Мона Лиза».» Then go on.
+1b. **Re-hook every 15–20 seconds** — viewers drop around 15–25 s, so at ~15 s and ~35 s (and ~50 s) put a sentence
+   that reopens curiosity: «Но это была не главная ошибка.», «И тут — деталь, которую заметят только через год.»,
+   «Охрана уже рядом. А дыра ещё не готова.» Give it `sfx: riser` or `heart`, or a stamp / sticker on that shot.
 2. **A promise that holds them to the end** (early in part 1, and once in parts 2–3): «Досмотри до конца. Там улика,
    которую не разгадали до сих пор.», «Он сделал всего одну ошибку.» The promise must be paid off later in the case.
 3. **Exact numbers** instead of vague words: «200 000 долларов», «36 пассажиров», «за 4 минуты», «−20°C», «3 метра».
@@ -66,7 +79,14 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
    never a calm summary («Это письмо изменит всё» is too weak). Plan the split of the case so each part's end lands
    on such a peak. Then the silent sticker «ЧАСТЬ 2 →». Part 3 ends with the reveal / the unanswered question, often
    with a stamp («НЕ РАСКРЫТО», «ПОЙМАН»).
-8. **Short sentences: 3–7 words, one sentence = one shot.** 30–45 shots per part.
+8. **Short sentences: 3–7 words, one sentence = one shot.** 20–28 shots per part (45–60 s). With the shorter length,
+   keep only the strongest facts: cut background, keep the action, the numbers and the twists.
+8a. **A reason to comment** (comments and shares push Reels to new viewers):
+   - Part 3: the LAST spoken line (after the reveal / stamp) is a short either-or question to the viewer, e.g.
+     «Выжил ли Купер? Пиши: да или нет.», «Утонули или доплыли? Твоя версия — в комментариях.» Subtitle it with the
+     answer words in yellow. Keep it one sentence, then end.
+   - Parts 1 and 2: no question in the voice (they end on the cliffhanger), but the description asks one
+     (see `caption`).
 
 ## Visual rules
 
@@ -94,10 +114,13 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
 
 ## Format
 
-19. 9:16, **60–105 s per part** (aim 70–90 s). Instagram text: «<Title> — часть N из 3» (description only).
+19. 9:16, **45–60 s per part** (aim 50–58 s; ≈ 110–140 words). Instagram text: «<Title> — часть N из 3» (description only).
 20. Every part ends with a hook into the next one (rule 7).
 
 ## Episode format (one `episode.json` per part) — see `tools/examples/toon_cooper_part1.json`
+
+(The example shows the JSON format only: it is 37 shots / 83 s and has no context line or re-hooks — the current target
+is 20–28 shots / 45–60 s with the rules above.)
 
 ```
 {"theme": "toon", "audio": "toon", "title": "<Дело …>", "part": 1, "parts_total": 3, "speed": 1.06,
@@ -108,7 +131,7 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
    {"type": "shot", "bg": "...", "figs": [...], "props": [...], "fx": [...], "mood": "...", "info": {...},
     "sticker": "...", "stamp": "...", "sfx": "...", "frame": "close", "focus": [x, y],
     "parts": [["<TTS: one sentence, 3–7 words>", "<subtitle with [yellow] / {red} words, digits>"]]},
-   ...  (30–45 shots)
+   ...  (20–28 shots)
    parts 1–2 only, last: {"type": "next", "text": "ЧАСТЬ 2 →", "hold": 1.6, "parts": [["", ""]]}
  ]}
 ```
@@ -136,7 +159,11 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
   ```
   <Title> — часть N из 3
   <2–4 sentences about what happens in THIS part; tease, don't spoil later parts; no gore>
-  <part 1: «Часть 2 — в профиле 👉» / part 2: «Начало — в части 1, финал — в части 3.» / part 3: «Начало — в части 1.»>
+  <a question that invites a comment, tied to this part's cliffhanger / ending:
+   part 1: «Как думаете, что будет дальше? 👇» + «Часть 2 — в профиле 👉»;
+   part 2: «Ваша версия — получится у них или нет? 👇» + «Начало — в части 1, финал — в части 3.»;
+   part 3: the same either-or question as in the voice («Выжил ли Купер? Да или нет 👇») + «Начало — в части 1.»>
+  <one line asking to share: «Отправь тому, кто любит загадки.»>
 
   #реальныеистории #truecrime #загадки #историипреступлений … (5–8 hashtags)
   ```
@@ -146,7 +173,7 @@ Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/vide
 1. `bash tools/setup.sh`
 2. Pull, choose and research the case; write `episodes/YYYY-MM-DD-crimeS/part1|part2|part3/episode.json`.
 3. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crimeS/partN --stills` → LOOK at `stills/sheet.png`: text
-   readable, infographics not hitting the subtitles, figures visible, nothing cut off; fix. Each part 60–105 s.
+   readable, infographics not hitting the subtitles, figures visible, nothing cut off; fix. Each part 45–60 s (if longer, cut sentences, don't speed up the voice).
 4. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crimeS/partN --reuse-audio` → `video.mp4`, `caption.txt`,
    `package.md`, `subtitles.srt` (~2 min per part). Spot-check 3 frames per part.
    `--reuse-audio` takes subtitle text from `build/timing.json`: after changing any text, run `--stills` again (no reuse) first.
