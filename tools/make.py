@@ -15,6 +15,7 @@ import tech  # noqa: F401  (registers tech scenes)
 import fruits  # noqa: F401  (registers fresh/fruit scenes)
 import splash  # noqa: F401  (registers the light «splash» theme)
 import horror  # noqa: F401  (registers the horror story theme)
+import toon  # noqa: F401  (registers the 2D animated true-crime theme)
 
 _VD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 VOICE = os.environ.get("KG_VOICE") or next((os.path.join(_VD, f) for f in ("ru_RU-ruslan-medium.onnx", "ru-irinia-medium.onnx")
@@ -73,7 +74,7 @@ def write_caption(ep, epdir):
     """caption.txt = episode caption + photo credits (publish THIS text)."""
     cap = ep.get("caption", "")
     # true crime: the description is only about the video (no sources, no photo credits; CC BY credits are on the end card)
-    cr = [] if ep.get("theme") == "horror" else fruits.photo_credits(ep)
+    cr = [] if ep.get("theme") in ("horror", "toon") else fruits.photo_credits(ep)
     if cr:
         line = "Фото: " + "; ".join(cr)
         if line not in cap:
@@ -128,6 +129,8 @@ def main():
                     continue  # nothing needs attribution -> no end card
             keep.append(sc)
         ep["scenes"] = keep
+    if ep.get("theme") == "toon":
+        toon.prepare(ep)
     E.apply_theme(ep)
     work = os.path.join(epdir, "build"); os.makedirs(work, exist_ok=True)
     tpath = os.path.join(work, "timing.json")
@@ -142,10 +145,11 @@ def main():
             T = E.scene_dur(sc, tm); t = max(0.0, T - 0.6)
             f = os.path.join(sd, f"scene{i:02d}.png")
             E.draw(ep, i, t, timing, offs).write_to_png(f); ims.append(Image.open(f).convert("RGB"))
-        cols = 4; rows = (len(ims) + cols - 1) // cols
-        sheet = Image.new("RGB", (540 * cols, 960 * rows), "black")
+        cols = 4 if len(ims) <= 16 else 6; cw = 540 if cols == 4 else 360; ch = cw * 16 // 9
+        rows = (len(ims) + cols - 1) // cols
+        sheet = Image.new("RGB", (cw * cols, ch * rows), "black")
         for k, im in enumerate(ims):
-            sheet.paste(im.resize((540, 960)), ((k % cols) * 540, (k // cols) * 960))
+            sheet.paste(im.resize((cw, ch)), ((k % cols) * cw, (k // cols) * ch))
         sheet.save(os.path.join(sd, "sheet.png")); print("stills ->", sd)
         return
     n = len(ep["scenes"])
@@ -168,7 +172,19 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(work, "list.txt"),
                     "-c", "copy", os.path.join(work, "video_only.mp4")], check=True)
     tmp = os.path.join(epdir, "video.tmp.mp4")
-    if ep.get("audio") == "horror":
+    if ep.get("audio") == "toon":
+        # slow, weighty narrator (warm low end, clear presence) over continuous dark-ambient music + sound effects
+        bed = os.path.join(work, "bed.wav")
+        toon.make_bed(bed, total + 0.5, toon.events_for(ep, offs, timing), seed=int(ep.get("part", 1)) + len(ep.get("title", "")))
+        fc = ("[1:a]aresample=48000,highpass=f=70,equalizer=f=140:t=q:w=1:g=2,equalizer=f=320:t=q:w=1:g=-2,"
+              "equalizer=f=3200:t=q:w=1.2:g=3.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,asplit=2[v][k];"
+              "[2:a]aresample=48000,volume=0.42[b0];[b0][k]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[b];"
+              "[v][b]amix=inputs=2:normalize=0:duration=first,"
+              "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video_only.mp4"), "-i", os.path.join(work, "voice.wav"),
+                        "-i", bed, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                        "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp], check=True)
+    elif ep.get("audio") == "horror":
         # narrator over a synthesized drone/wind bed with soft hits on picture changes
         starts = [o + 0.0 for o in offs]
         hb = offs[-1] if ep["scenes"][-1]["type"] == "hend" else None

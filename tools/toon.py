@@ -1,0 +1,1652 @@
+"""2D animated true-crime theme (episode "theme": "toon", "audio": "toon") for night.mare.share.
+
+Every scene is ONE short shot (one sentence of 3–7 words, ~1–2 s). Flat 2D night illustration drawn with cairo:
+dark blue backgrounds with parallax, faceless silhouettes, props, infographics, paper stickers, red stamps.
+Nothing stands still: every shot has a camera move; long shots get a punch-in cut in the middle.
+
+Scene types
+  cover — first shot (hook sentence): illustration + «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», big "hook" headline
+          («|» = line break), case title in yellow. No subtitles on the cover.
+  shot  — {"bg": "<background>", "figs": [...], "props": [...], "fx": [...], "mood": "night|danger|warm",
+           "cam": "push|pull|pan_l|pan_r|up|down|shake", "frame": "wide|close", "focus": [x, y],
+           "info": {...}, "sticker": "1. БИЛЕТ", "stamp": "ЗАХВАЧЕН", "sfx": "boom|whoosh|tick|riser|thunder|siren|heart",
+           "parts": [["tts text", "subtitle with [yellow] and {red} words"]]}
+          bg / figs / props / fx / mood are inherited from the previous shot when omitted; cam/frame vary automatically.
+  next  — silent end sticker of parts 1–2: {"type": "next", "text": "ЧАСТЬ 2 →", "hold": 1.6, "parts": [["", ""]]}
+
+Backgrounds: city, street, airport, sky, cabin, forest, river, office, board, vault, prison, road, museum, black, map, rail
+Figures: {"k": "man|woman|cop|crowd", "pose": "stand|walk|run|sit|point|hold|hands_up|jump|fall|think|crouch|kneel",
+          "x": 0..1, "y": ground 0..1 (default per background), "s": scale, "dir": 1|-1, "acc": ["hat","cap","briefcase","bag",
+          "note","coat","tie"], "move": px/s, "rim": "cool|warm|red"}
+Props:   {"k": "<name>", "x": 0..1, "y": 0..1, "s": scale, ...}  names in PROPS below.
+Info:    counter, timer, thermo, date, clock, route, radius, people, list, big  (see draw_info)
+"""
+import math, random, os, json, wave
+import numpy as np
+import cairo
+import engine as E
+from engine import p, eo, hexc
+
+W, H = 1080, 1920
+C = dict(sky0="#0A1530", sky1="#1B3157", far="#1A2C50", mid="#111F3A", near="#080F1E", sil="#03060C",
+         warm="#FFB547", cool="#86B6FF", yel="#FFC83D", ora="#FF8A1F", red="#E5262A", paper="#F3EEE2", ink="#15171D",
+         win="#FFCF6B", moon="#EAF0FA", wall="#1A2A47", floor="#0B1426", money="#B9D38E", wood="#3A2A1C")
+SUBF = "Montserrat Black"
+HEADF = "Montserrat Black"
+LABF = "Montserrat ExtraBold"
+
+E.THEMES["toon"] = dict(BG1=C["sky0"], BG2="#000000", CARD="#101A30", GOLD=C["yel"], DARK="#FFFFFF", MUTED="#9AA7C0",
+                        TEXT="#FFFFFF", LEAD=0.05,
+                        PAL={"gold": C["yel"], "teal": C["cool"], "red": C["red"], "grey": "#5B6B8A", "blue": C["mid"],
+                             "violet": "#3B2A6B", "green": "#2E6B4F", "orange": C["ora"], "white": "#FFFFFF", "muted": "#9AA7C0"})
+E.NO_HEADER.update({"shot", "cover", "next"})
+E.TYPE_TAIL.update({"shot": 0.10, "cover": 0.30, "next": 0.0})
+E.NO_FADE.add("toon")
+E.BG_HOOKS["toon"] = lambda ctx, tg: (ctx.set_source_rgb(0, 0, 0), ctx.paint())
+
+_CACHE = {}
+
+
+def rgb(h, a=1.0):
+    r, g, b = (h[:3] if isinstance(h, tuple) else hexc(h)[:3])
+    return (r, g, b, a)
+
+
+def src(ctx, h, a=1.0):
+    ctx.set_source_rgba(*rgb(h, a))
+
+
+def mix(h1, h2, k):
+    a, b = hexc(h1)[:3], hexc(h2)[:3]
+    return tuple(a[i] + (b[i] - a[i]) * k for i in range(3))
+
+
+def sm(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def pop(t, t0, d=0.25):
+    """0 -> overshoot -> 1 scale for pop-ins."""
+    k = p(t, t0, d)
+    if k <= 0:
+        return 0.0
+    if k >= 1:
+        return 1.0
+    c1 = 1.70158
+    return 1 + (c1 + 1) * (k - 1) ** 3 + c1 * (k - 1) ** 2
+
+
+def rrect(ctx, x, y, w, h, r):
+    r = min(r, w / 2, h / 2)
+    ctx.new_sub_path()
+    ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
+    ctx.close_path()
+
+
+def glow(ctx, x, y, r, col, a):
+    g = cairo.RadialGradient(x, y, 0, x, y, r)
+    g.add_color_stop_rgba(0, *rgb(col, a)); g.add_color_stop_rgba(1, *rgb(col, 0))
+    ctx.set_source(g); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.fill()
+
+
+def face(ctx, fam, size):
+    ctx.select_font_face(fam, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)
+
+
+def tw(ctx, s, fam, size):
+    face(ctx, fam, size)
+    return ctx.text_extents(s).x_advance
+
+
+def label(ctx, s, x, y, size, col="#FFFFFF", fam=LABF, a=1.0, align="c", stroke=0, spacing=0, shadow=True):
+    if a <= 0 or not s:
+        return 0
+    s = str(s).replace("\u2011", "-")
+    face(ctx, fam, size)
+    w = ctx.text_extents(s).x_advance + spacing * max(0, len(s) - 1)
+    x0 = x - w / 2 if align == "c" else (x - w if align == "r" else x)
+
+    def path(dx=0, dy=0):
+        cx = x0 + dx
+        if spacing:
+            for ch in s:
+                ctx.move_to(cx, y + dy); ctx.text_path(ch); cx += ctx.text_extents(ch).x_advance + spacing
+        else:
+            ctx.move_to(cx, y + dy); ctx.text_path(s)
+    if shadow:
+        path(size * 0.03, size * 0.07); ctx.set_source_rgba(0, 0, 0, 0.45 * a); ctx.fill()
+    path()
+    if stroke:
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(stroke); ctx.set_source_rgba(0, 0, 0, 0.9 * a)
+        ctx.stroke_preserve()
+    src(ctx, col, a); ctx.fill()
+    return w
+
+
+# ============================================================ camera
+
+CAMS = ["push", "pan_r", "pull", "pan_l", "up", "push", "down", "pan_r"]
+
+
+class Cam:
+    def __init__(self, sc, t, T):
+        mode = sc.get("cam", "push"); k = sm(p(t, 0, max(T, 0.1)))
+        self.fx, self.fy = (sc.get("focus") or [0.5, 0.62])
+        self.fx *= W; self.fy *= H
+        z, ox, oy = 1.0, 0.0, 0.0
+        if mode == "push":
+            z = 1.0 + 0.12 * k
+        elif mode == "pull":
+            z = 1.12 - 0.12 * k
+        elif mode in ("pan_l", "pan_r"):
+            z = 1.08; ox = (90 - 180 * k) * (1 if mode == "pan_l" else -1)
+        elif mode in ("up", "down"):
+            z = 1.08; oy = (70 - 140 * k) * (1 if mode == "up" else -1)
+        elif mode == "shake":
+            z = 1.06 + 0.05 * k
+        if sc.get("frame") == "close":
+            z *= 1.38
+        if T > 2.6 and t > T * 0.5:   # punch-in cut so no shot holds still for long
+            z *= 1.14
+        sh = 0.0
+        if mode == "shake":
+            sh = 7.0
+        st = sc.get("_stamp_t")
+        if st is not None and st <= t < st + 0.3:
+            sh = max(sh, 18 * (1 - (t - st) / 0.3))
+        if sh:
+            ox += sh * math.sin(t * 91.0); oy += sh * math.cos(t * 77.0)
+        self.z, self.ox, self.oy = z, ox, oy
+
+    def apply(self, ctx, depth):
+        ctx.translate(self.fx + self.ox * (0.3 + 0.7 * depth), self.fy + self.oy * (0.3 + 0.7 * depth))
+        zz = 1 + (self.z - 1) * (0.35 + 0.65 * depth)
+        ctx.scale(zz, zz); ctx.translate(-self.fx, -self.fy)
+
+
+class Layer:
+    def __init__(self, ctx, cam, depth):
+        self.ctx, self.cam, self.d = ctx, cam, depth
+
+    def __enter__(self):
+        self.ctx.save(); self.cam.apply(self.ctx, self.d); return self.ctx
+
+    def __exit__(self, *a):
+        self.ctx.restore()
+
+
+# ============================================================ background pieces
+
+def sky(ctx, top=None, bot=None):
+    g = cairo.LinearGradient(0, -200, 0, H)
+    g.add_color_stop_rgb(0, *hexc(top or C["sky0"])[:3]); g.add_color_stop_rgb(1, *hexc(bot or C["sky1"])[:3])
+    ctx.set_source(g); ctx.rectangle(-400, -400, W + 800, H + 800); ctx.fill()
+
+
+def stars(ctx, t, n=80, ymax=1000, seed=3):
+    rnd = random.Random(seed)
+    for _ in range(n):
+        x, y, r = rnd.uniform(-200, W + 200), rnd.uniform(-200, ymax), rnd.uniform(1.2, 3.0)
+        a = 0.35 + 0.65 * abs(math.sin(t * rnd.uniform(0.6, 2.2) + rnd.uniform(0, 6)))
+        ctx.arc(x, y, r, 0, 2 * math.pi); src(ctx, "#FFFFFF", a * 0.8); ctx.fill()
+
+
+def moon(ctx, x, y, r=70):
+    glow(ctx, x, y, r * 4.5, C["cool"], 0.22)
+    ctx.arc(x, y, r, 0, 2 * math.pi); src(ctx, C["moon"]); ctx.fill()
+    for dx, dy, rr in ((-20, -12, 14), (18, 16, 10), (8, -26, 7)):
+        ctx.arc(x + dx * r / 70, y + dy * r / 70, rr * r / 70, 0, 2 * math.pi); src(ctx, "#C9D3E6", 0.7); ctx.fill()
+
+
+def ground(ctx, gy, col=None, top_col=None):
+    g = cairo.LinearGradient(0, gy, 0, H + 300)
+    g.add_color_stop_rgb(0, *hexc(top_col or col or C["near"])[:3]); g.add_color_stop_rgb(1, *hexc(col or C["near"])[:3])
+    ctx.set_source(g); ctx.rectangle(-400, gy, W + 800, H); ctx.fill()
+
+
+def skyline(ctx, t, seed, base, hmin, hmax, col, win_p=0.25, win_a=0.9, wmin=80, wmax=170):
+    rnd = random.Random(seed); x = -320
+    while x < W + 320:
+        w = rnd.uniform(wmin, wmax); h = rnd.uniform(hmin, hmax)
+        src(ctx, col); ctx.rectangle(x, base - h, w, h + 900); ctx.fill()
+        if rnd.random() < 0.3:
+            ctx.rectangle(x + w * 0.45, base - h - 40, 5, 40); ctx.fill()
+            ctx.arc(x + w * 0.45 + 2.5, base - h - 42, 4, 0, 2 * math.pi); src(ctx, C["red"], 0.5 + 0.5 * math.sin(t * 3 + x)); ctx.fill()
+        cw, chh = 16, 22
+        for yy in np.arange(base - h + 24, base - 20, 40):
+            for xx in np.arange(x + 14, x + w - 20, 30):
+                if rnd.random() < win_p:
+                    fl = 1.0 if rnd.random() > 0.05 else (0.4 + 0.6 * (math.sin(t * 7 + xx) > 0))
+                    src(ctx, C["win"], win_a * rnd.uniform(0.45, 1.0) * fl); ctx.rectangle(xx, yy, cw, chh); ctx.fill()
+        x += w + rnd.uniform(0, 14)
+
+
+def pine(ctx, x, base, h, col):
+    w = h * 0.42
+    ctx.move_to(x, base - h)
+    for i in range(1, 5):
+        yy = base - h + h * i * 0.2; ww = w * (0.35 + 0.65 * i / 4) / 2
+        ctx.line_to(x + ww, yy); ctx.line_to(x + ww * 0.45, yy - h * 0.02)
+    ctx.line_to(x + w * 0.08, base - h * 0.05); ctx.line_to(x + w * 0.08, base); ctx.line_to(x - w * 0.08, base)
+    ctx.line_to(x - w * 0.08, base - h * 0.05)
+    for i in range(4, 0, -1):
+        yy = base - h + h * i * 0.2; ww = w * (0.35 + 0.65 * i / 4) / 2
+        ctx.line_to(x - ww * 0.45, yy - h * 0.02); ctx.line_to(x - ww, yy)
+    ctx.close_path(); src(ctx, col); ctx.fill()
+
+
+def treeline(ctx, seed, base, hmin, hmax, col, step=(40, 90)):
+    rnd = random.Random(seed); x = -320
+    while x < W + 320:
+        pine(ctx, x, base, rnd.uniform(hmin, hmax), col); x += rnd.uniform(*step)
+    src(ctx, col); ctx.rectangle(-400, base - 2, W + 800, 1200); ctx.fill()
+
+
+def fog_band(ctx, t, y, h, a=0.18, speed=12, col="#9FB6DA"):
+    for i in range(5):
+        x = ((i * 380 + t * speed * (1 + i * 0.2)) % (W + 900)) - 450
+        g = cairo.RadialGradient(x, y, 0, x, y, h)
+        g.add_color_stop_rgba(0, *rgb(col, a)); g.add_color_stop_rgba(1, *rgb(col, 0))
+        ctx.save(); ctx.translate(x, y); ctx.scale(2.6, 0.55); ctx.translate(-x, -y)
+        ctx.set_source(g); ctx.arc(x, y, h, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+
+
+def lamp_post(ctx, x, gy, t, h=760, a=1.0):
+    src(ctx, C["sil"]); ctx.rectangle(x - 7, gy - h, 14, h); ctx.fill()
+    ctx.rectangle(x - 7, gy - h, 90, 10); ctx.fill()
+    rrect(ctx, x + 60, gy - h + 4, 60, 26, 8); ctx.fill()
+    fl = 0.92 + 0.08 * math.sin(t * 23) * math.sin(t * 7)
+    cx, cy = x + 90, gy - h + 30
+    g = cairo.LinearGradient(cx, cy, cx, gy)
+    g.add_color_stop_rgba(0, *rgb(C["warm"], 0.42 * fl * a)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.02))
+    ctx.move_to(cx - 26, cy); ctx.line_to(cx + 26, cy); ctx.line_to(cx + 260, gy); ctx.line_to(cx - 260, gy); ctx.close_path()
+    ctx.set_source(g); ctx.fill()
+    ctx.save(); ctx.translate(cx, gy); ctx.scale(1, 0.18); glow(ctx, 0, 0, 300, C["warm"], 0.35 * fl * a); ctx.restore()
+    glow(ctx, cx, cy, 70, C["warm"], 0.9 * fl * a)
+
+
+def plane_side(ctx, x, y, s, t, col=None, lights=True, dir=1, windows=True):
+    col = col or C["sil"]
+    ctx.save(); ctx.translate(x, y); ctx.scale(s * dir, s)
+    src(ctx, col)
+    # fuselage
+    ctx.move_to(-300, 0); ctx.curve_to(-300, -38, -270, -46, -230, -46); ctx.line_to(250, -46)
+    ctx.curve_to(290, -46, 320, -30, 330, -8); ctx.curve_to(320, 14, 290, 18, 250, 18); ctx.line_to(-230, 18)
+    ctx.curve_to(-280, 18, -300, 10, -300, 0); ctx.close_path(); ctx.fill()
+    # T-tail (727 style) + rear engines
+    ctx.move_to(-230, -46); ctx.line_to(-285, -150); ctx.line_to(-250, -150); ctx.line_to(-170, -46); ctx.close_path(); ctx.fill()
+    ctx.rectangle(-310, -158, 110, 14); ctx.fill()
+    rrect(ctx, -220, -40, 90, 26, 12); ctx.fill()
+    # wing
+    ctx.move_to(-20, 4); ctx.line_to(80, 4); ctx.line_to(-60, 70); ctx.line_to(-110, 70); ctx.close_path(); ctx.fill()
+    if windows:
+        for i in range(18):
+            wx = -170 + i * 22
+            ctx.arc(wx, -22, 4.5, 0, 2 * math.pi); src(ctx, C["win"], 0.85); ctx.fill()
+        ctx.move_to(285, -30); ctx.line_to(305, -30); ctx.line_to(312, -18); ctx.line_to(285, -18); ctx.close_path()
+        src(ctx, C["win"], 0.6); ctx.fill()
+    if lights:
+        on = (t * 1.3) % 1 < 0.15
+        glow(ctx, -290, -152, 26, C["red"], 0.9 if on else 0.25)
+        glow(ctx, -60, 70, 18, "#38E07B", 0.7)
+    ctx.restore()
+
+
+# ============================================================ backgrounds
+
+def bg_city(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c); stars(c, t, 90, 900); moon(c, 790, 360, 64)
+    with Layer(ctx, cam, 0.25) as c:
+        skyline(c, t, 11, 1420, 300, 700, C["far"], 0.18, 0.5)
+    with Layer(ctx, cam, 0.5) as c:
+        fog_band(c, t, 1380, 260, 0.12)
+        skyline(c, t, 23, 1560, 200, 520, C["mid"], 0.25, 0.85, 120, 220)
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1650, C["near"]); lamp_post(c, 170, 1660, t)
+
+
+def bg_street(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1430", "#172A4C"); stars(c, t, 40, 500)
+    with Layer(ctx, cam, 0.4) as c:
+        src(c, C["mid"]); c.rectangle(-400, 380, W + 800, 1400); c.fill()
+        rnd = random.Random(5)
+        for row in range(5):
+            for col in range(-1, 6):
+                x, y = 40 + col * 210, 470 + row * 230
+                lit = rnd.random() < 0.45
+                src(c, "#0A1222"); c.rectangle(x, y, 120, 160); c.fill()
+                if lit:
+                    src(c, C["win"], rnd.uniform(0.55, 0.9)); c.rectangle(x + 8, y + 8, 104, 144); c.fill()
+                    src(c, "#0A1222"); c.rectangle(x + 57, y + 8, 6, 144); c.fill()
+        src(c, "#060B16"); c.rectangle(-400, 1430, W + 800, 30); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1650, "#070C18", "#0E1A30")
+        # wet reflections
+        for i in range(10):
+            x = (i * 137) % W
+            src(c, C["win"], 0.08); c.rectangle(x, 1680 + (i % 3) * 40, 70, 8); c.fill()
+        lamp_post(c, 900, 1660, t, 820)
+    if "rain" not in sc.get("fx", []):
+        pass
+
+
+def bg_airport(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081228", "#1D3459"); stars(c, t, 60, 800)
+    with Layer(ctx, cam, 0.25) as c:
+        skyline(c, t, 41, 1300, 60, 160, C["far"], 0.35, 0.6, 50, 110)
+    with Layer(ctx, cam, 0.5) as c:
+        # terminal with big lit windows
+        src(c, C["mid"]); c.rectangle(-400, 1020, W + 800, 520); c.fill()
+        c.move_to(-400, 1020); c.line_to(W + 400, 1020); c.line_to(W + 400, 990); c.line_to(-400, 1000); c.close_path(); c.fill()
+        for i in range(-2, 12):
+            src(c, C["win"], 0.55 + 0.25 * ((i * 7) % 3) / 2); c.rectangle(i * 110 + 10, 1080, 86, 200); c.fill()
+        src(c, "#0B1426"); c.rectangle(-400, 1300, W + 800, 240); c.fill()
+        # control tower
+        src(c, C["mid"]); c.rectangle(860, 640, 60, 400); c.fill(); rrect(c, 820, 580, 140, 80, 10); c.fill()
+        src(c, C["win"], 0.6); c.rectangle(832, 595, 116, 30); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1540, "#060B16", "#0D1830")
+        for row in range(4):
+            y = 1600 + row * 70; n = 12 + row * 3
+            for i in range(n):
+                x = -200 + i * (W + 400) / n + (row * 30)
+                on = 0.5 + 0.5 * math.sin(t * 4 - i * 0.6)
+                glow(c, x, y, 16 + row * 4, C["warm"] if row % 2 else C["cool"], 0.5 * on + 0.25)
+        if sc.get("plane", True):
+            plane_side(c, 560 + 30 * math.sin(t * 0.2), 1480, 1.25, t)
+
+
+def bg_sky(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#050C1E", "#1C2F55"); stars(c, t, 110, 1400); moon(c, 260, 420, 80)
+    with Layer(ctx, cam, 0.3) as c:
+        for i in range(6):
+            x = ((i * 300 - t * 60) % (W + 800)) - 400; y = 1100 + (i % 3) * 180
+            src(c, "#24395F", 0.85)
+            for dx, dy, r in ((0, 0, 90), (80, -30, 80), (160, 0, 95), (240, 10, 70), (-70, 15, 70)):
+                c.arc(x + dx, y + dy, r, 0, 2 * math.pi); c.fill()
+    with Layer(ctx, cam, 0.6) as c:
+        if sc.get("plane", True):
+            plane_side(c, 520 + 40 * math.sin(t * 0.3), 820 + 12 * math.sin(t * 1.1), 1.35, t)
+    with Layer(ctx, cam, 0.9) as c:
+        for i in range(4):
+            x = ((i * 420 - t * 220) % (W + 1000)) - 500; y = 1600 + (i % 2) * 160
+            src(c, "#2C4472", 0.9)
+            for dx, dy, r in ((0, 0, 130), (120, -40, 120), (240, 0, 140), (-110, 20, 100)):
+                c.arc(x + dx, y + dy, r, 0, 2 * math.pi); c.fill()
+
+
+def seat(ctx, x, gy, s=1.0, col=None):
+    col = col or "#0A1222"
+    ctx.save(); ctx.translate(x, gy); ctx.scale(s, s); src(ctx, col)
+    rrect(ctx, -10, -520, 70, 400, 26); ctx.fill()           # back
+    rrect(ctx, -10, -150, 230, 60, 20); ctx.fill()           # cushion
+    ctx.rectangle(80, -100, 22, 100); ctx.fill()             # leg
+    rrect(ctx, -20, -560, 90, 70, 20); ctx.fill()            # headrest
+    ctx.restore()
+
+
+def bg_cabin(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.15) as c:
+        g = cairo.LinearGradient(0, 300, 0, 1700)
+        g.add_color_stop_rgb(0, *hexc("#16264A")[:3]); g.add_color_stop_rgb(1, *hexc("#0D182E")[:3])
+        c.set_source(g); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        # overhead bins and light strip
+        src(c, "#0A1326"); c.rectangle(-400, 420, W + 800, 220); c.fill()
+        src(c, C["warm"], 0.55); c.rectangle(-400, 640, W + 800, 8); c.fill()
+        g = cairo.LinearGradient(0, 648, 0, 900); g.add_color_stop_rgba(0, *rgb(C["warm"], 0.18)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0))
+        c.set_source(g); c.rectangle(-400, 648, W + 800, 260); c.fill()
+        # windows with night outside
+        for i in range(-2, 7):
+            x = i * 230 + 60
+            c.save(); c.translate(x + 50, 900); c.scale(1, 1.45); c.arc(0, 0, 50, 0, 2 * math.pi); c.restore()
+            src(c, "#050A16"); c.fill_preserve() if False else c.fill()
+            c.save(); c.translate(x + 50, 900); c.scale(1, 1.45); c.arc(0, 0, 42, 0, 2 * math.pi); c.restore()
+            g = cairo.LinearGradient(0, 840, 0, 960); g.add_color_stop_rgb(0, *hexc("#0B1A3A")[:3]); g.add_color_stop_rgb(1, *hexc("#1F3766")[:3])
+            c.set_source(g); c.fill()
+            if sc.get("rain_win") or "rain" in sc.get("fx", []):
+                for k in range(6):
+                    yy = 850 + ((t * 120 + k * 23 + i * 11) % 110)
+                    src(c, "#9FB6DA", 0.5); c.rectangle(x + 30 + k * 7, yy, 2, 10); c.fill()
+    with Layer(ctx, cam, 0.6) as c:
+        src(c, "#08101F"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        for i in range(-1, 5):
+            seat(c, i * 300 - 40, 1660, 1.0, "#0A1427")
+    with Layer(ctx, cam, 0.95) as c:
+        pass
+
+
+def bg_forest(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#060E22", "#1A2D52"); stars(c, t, 90, 800); moon(c, 780, 380, 70)
+    with Layer(ctx, cam, 0.2) as c:
+        treeline(c, 7, 1250, 200, 340, "#1B2E52", (30, 60))
+        fog_band(c, t, 1240, 240, 0.16)
+    with Layer(ctx, cam, 0.5) as c:
+        treeline(c, 9, 1450, 380, 620, "#0F1C36", (60, 120))
+        fog_band(c, t * 1.4, 1450, 260, 0.14)
+    with Layer(ctx, cam, 0.9) as c:
+        treeline(c, 13, 1700, 900, 1300, "#04070F", (260, 420))
+        ground(c, 1690, "#04070F")
+
+
+def bg_river(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1430", "#2A3F66"); stars(c, t, 60, 700); moon(c, 540, 520, 66)
+    with Layer(ctx, cam, 0.3) as c:
+        treeline(c, 17, 1150, 90, 170, "#101D38", (24, 46))
+        g = cairo.LinearGradient(0, 1148, 0, 1620)
+        g.add_color_stop_rgb(0, *hexc("#21365E")[:3]); g.add_color_stop_rgb(1, *hexc("#0B1528")[:3])
+        c.set_source(g); c.rectangle(-400, 1148, W + 800, 520); c.fill()
+        for i in range(26):
+            y = 1170 + i * 17; ww = 30 + i * 6 + 20 * math.sin(t * 2 + i)
+            src(c, C["moon"], max(0, 0.55 - i * 0.018)); c.rectangle(540 - ww / 2 + 10 * math.sin(t * 1.5 + i * 0.7), y, ww, 4); c.fill()
+        for i in range(30):
+            x = (i * 97 + t * 30) % (W + 400) - 200; y = 1200 + (i * 53) % 400
+            src(c, "#6F8FC4", 0.18); c.rectangle(x, y, 40, 2); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        c.move_to(-400, 1640)
+        for x in range(-400, W + 450, 60):
+            c.line_to(x, 1630 + 14 * math.sin(x * 0.01))
+        c.line_to(W + 400, H + 300); c.line_to(-400, H + 300); c.close_path()
+        g = cairo.LinearGradient(0, 1620, 0, H); g.add_color_stop_rgb(0, *hexc("#2A2B33")[:3]); g.add_color_stop_rgb(1, *hexc("#0B0C12")[:3])
+        c.set_source(g); c.fill()
+
+
+def bg_office(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#14223F"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        # window with blinds and moonlight
+        src(c, "#0A1328"); c.rectangle(560, 380, 420, 560); c.fill()
+        for i in range(14):
+            src(c, "#2B4677", 0.9); c.rectangle(570, 395 + i * 39, 400, 22); c.fill()
+        g = cairo.LinearGradient(560, 500, 300, 1500)
+        g.add_color_stop_rgba(0, *rgb(C["cool"], 0.13)); g.add_color_stop_rgba(1, *rgb(C["cool"], 0))
+        c.move_to(560, 380); c.line_to(980, 380); c.line_to(700, 1660); c.line_to(80, 1660); c.close_path(); c.set_source(g); c.fill()
+        # filing cabinet
+        src(c, "#0B1428"); c.rectangle(60, 980, 260, 680); c.fill()
+        for i in range(4):
+            src(c, "#1B2C4E"); c.rectangle(80, 1000 + i * 165, 220, 140); c.fill()
+            src(c, "#0B1428"); rrect(c, 160, 1060 + i * 165, 60, 14, 6); c.fill()
+    with Layer(ctx, cam, 0.7) as c:
+        src(c, "#0B1428"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, C["wood"]); c.rectangle(380, 1380, 760, 34); c.fill()
+        src(c, "#21170F"); c.rectangle(420, 1414, 40, 250); c.fill(); c.rectangle(1040, 1414, 40, 250); c.fill()
+        # desk lamp with warm cone
+        src(c, C["sil"]); c.rectangle(860, 1360, 90, 20); c.fill()
+        c.set_line_width(12); c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(905, 1365); c.line_to(860, 1200); c.line_to(760, 1150); c.stroke()
+        c.move_to(700, 1120); c.line_to(800, 1110); c.line_to(790, 1170); c.close_path(); c.fill()
+        g = cairo.LinearGradient(750, 1150, 700, 1380)
+        g.add_color_stop_rgba(0, *rgb(C["warm"], 0.5)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.05))
+        c.move_to(705, 1150); c.line_to(790, 1160); c.line_to(900, 1380); c.line_to(520, 1380); c.close_path(); c.set_source(g); c.fill()
+        c.save(); c.translate(710, 1382); c.scale(1, 0.12); glow(c, 0, 0, 260, C["warm"], 0.5); c.restore()
+        for i, (x, r) in enumerate(((600, -6), (660, 4))):
+            c.save(); c.translate(x, 1370); c.rotate(math.radians(r)); src(c, C["paper"], 0.9); c.rectangle(-60, -8, 120, 10); c.fill(); c.restore()
+
+
+def bg_board(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.3) as c:
+        src(c, "#2A2219"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        rnd = random.Random(9)
+        for _ in range(900):
+            src(c, "#3B3024", 0.6); c.arc(rnd.uniform(-300, W + 300), rnd.uniform(-300, H + 300), rnd.uniform(1, 3), 0, 6.3); c.fill()
+        pins = []
+        rnd = random.Random(sc.get("seed", 4))
+        spots = [(200, 420), (760, 380), (480, 760), (180, 1120), (820, 1040), (500, 1420), (860, 1560), (170, 1600)]
+        for i, (x, y) in enumerate(spots):
+            r = rnd.uniform(-8, 8); kind = i % 3
+            c.save(); c.translate(x, y); c.rotate(math.radians(r))
+            if kind == 0:   # photo of a faceless figure
+                src(c, "#E9E4D8"); c.rectangle(-110, -130, 220, 260); c.fill()
+                src(c, "#2B3448"); c.rectangle(-95, -115, 190, 190); c.fill()
+                src(c, C["sil"]); c.arc(0, -45, 38, 0, 6.3); c.fill(); rrect(c, -70, 0, 140, 90, 40); c.fill()
+                label(c, "?", 0, -25, 70, C["yel"], HEADF, shadow=False)
+            elif kind == 1:   # note
+                src(c, C["paper"]); c.rectangle(-120, -90, 240, 180); c.fill()
+                for k in range(5):
+                    src(c, "#59606E", 0.8); c.rectangle(-95, -60 + k * 28, rnd.uniform(110, 190), 7); c.fill()
+            else:   # map scrap
+                src(c, "#CFD9C4"); c.rectangle(-120, -100, 240, 200); c.fill()
+                src(c, "#8FB0C9"); c.move_to(-120, 30); c.curve_to(-40, 0, 40, 80, 120, 40); c.line_to(120, 100); c.line_to(-120, 100); c.close_path(); c.fill()
+                src(c, C["red"]); c.arc(20, -20, 10, 0, 6.3); c.fill()
+            c.restore()
+            pins.append((x, y - 110))
+        k = sm(p(t, 0.1, 1.2))
+        c.set_line_width(4); src(c, C["red"], 0.9)
+        for a_, b_ in ((0, 2), (2, 1), (2, 3), (2, 4), (4, 5), (3, 5), (5, 6), (5, 7)):
+            (x0, y0), (x1, y1) = pins[a_], pins[b_]
+            c.move_to(x0, y0); c.line_to(x0 + (x1 - x0) * k, y0 + (y1 - y0) * k); c.stroke()
+        for x, y in pins:
+            src(c, C["red"]); c.arc(x, y, 11, 0, 6.3); c.fill(); src(c, "#FFFFFF", 0.6); c.arc(x - 3, y - 3, 3, 0, 6.3); c.fill()
+
+
+def bg_vault(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#121E36"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        for i in range(-3, 14):
+            src(c, "#0E1830"); c.rectangle(-400, i * 160, W + 800, 6); c.fill()
+    with Layer(ctx, cam, 0.6) as c:
+        cx, cy, R = 540, 1000, 400
+        glow(c, cx, cy, 700, C["cool"], 0.12)
+        src(c, "#0A1222"); c.arc(cx, cy, R + 40, 0, 6.3); c.fill()
+        g = cairo.RadialGradient(cx - 120, cy - 120, 40, cx, cy, R)
+        g.add_color_stop_rgb(0, *hexc("#3A5380")[:3]); g.add_color_stop_rgb(1, *hexc("#16233F")[:3])
+        c.set_source(g); c.arc(cx, cy, R, 0, 6.3); c.fill()
+        for r in (R * 0.82, R * 0.5):
+            c.set_line_width(10); src(c, "#0E1830"); c.arc(cx, cy, r, 0, 6.3); c.stroke()
+        for i in range(16):
+            a = i * math.pi / 8
+            src(c, "#7D93BC"); c.arc(cx + math.cos(a) * R * 0.91, cy + math.sin(a) * R * 0.91, 14, 0, 6.3); c.fill()
+        rot = t * 0.6 * (sc.get("spin", 1))
+        c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND); src(c, "#9CB0D6")
+        for i in range(3):
+            a = rot + i * 2 * math.pi / 3
+            c.move_to(cx, cy); c.line_to(cx + math.cos(a) * 170, cy + math.sin(a) * 170); c.stroke()
+        src(c, "#C7D4EE"); c.arc(cx, cy, 50, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#070D1A"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+
+
+def bg_prison(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#070E22", "#1A2D52"); stars(c, t, 70, 900)
+    with Layer(ctx, cam, 0.35) as c:
+        # watch tower + searchlight
+        src(c, C["mid"]); c.rectangle(760, 560, 60, 900); c.fill(); rrect(c, 700, 470, 180, 120, 10); c.fill()
+        c.move_to(690, 470); c.line_to(790, 410); c.line_to(890, 470); c.close_path(); c.fill()
+        a = math.radians(115 + 35 * math.sin(t * 0.9))
+        x0, y0 = 760, 540
+        g = cairo.LinearGradient(x0, y0, x0 + math.cos(a) * 1400, y0 + math.sin(a) * 1400)
+        g.add_color_stop_rgba(0, 1, 1, 0.9, 0.42); g.add_color_stop_rgba(1, 1, 1, 0.9, 0)
+        c.move_to(x0, y0)
+        c.line_to(x0 + math.cos(a - 0.12) * 1600, y0 + math.sin(a - 0.12) * 1600)
+        c.line_to(x0 + math.cos(a + 0.12) * 1600, y0 + math.sin(a + 0.12) * 1600); c.close_path(); c.set_source(g); c.fill()
+        glow(c, x0, y0, 60, "#FFFFFF", 0.9)
+    with Layer(ctx, cam, 0.6) as c:
+        src(c, "#0E1A30"); c.rectangle(-400, 1080, W + 800, 700); c.fill()
+        for i in range(-3, 14):
+            src(c, "#0B1527"); c.rectangle(i * 120, 1080, 4, 700); c.fill()
+        c.set_line_width(3); src(c, "#5C6E92")
+        for i in range(-6, 20):
+            x = i * 70
+            c.arc(x, 1050, 30, 0, 6.3); c.stroke()
+        src(c, "#2A3A5C"); c.rectangle(-400, 1076, W + 800, 8); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        ground(c, 1700, "#05090F")
+
+
+def bg_road(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081128", "#22385F"); stars(c, t, 70, 800); moon(c, 820, 420, 54)
+    with Layer(ctx, cam, 0.3) as c:
+        c.move_to(-400, 1250)
+        for x in range(-400, W + 450, 50):
+            c.line_to(x, 1180 - 90 * math.sin(x * 0.004 + 1) - 40 * math.sin(x * 0.013))
+        c.line_to(W + 400, 1300); c.line_to(-400, 1300); c.close_path(); src(c, "#14244A"); c.fill()
+        treeline(c, 31, 1300, 70, 140, "#0D1A33", (30, 60))
+    with Layer(ctx, cam, 0.8) as c:
+        src(c, "#060B16"); c.rectangle(-400, 1290, W + 800, 1000); c.fill()
+        src(c, "#151E30"); c.move_to(500, 1290); c.line_to(580, 1290); c.line_to(1300, H + 100); c.line_to(-200, H + 100); c.close_path(); c.fill()
+        off = (t * 2.2) % 1
+        for i in range(8):
+            k = (i + off) / 8; kk = k * k
+            y = 1290 + kk * 700; w = 4 + 40 * kk; h = 10 + 120 * kk
+            src(c, C["yel"], 0.8); c.rectangle(540 - w / 2, y, w, h); c.fill()
+
+
+def bg_museum(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#1E1A2A"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        src(c, "#151221"); c.rectangle(-400, 1500, W + 800, 30); c.fill()
+        frames = [(-60, 620, 300, 380), (380, 560, 320, 420), (820, 640, 280, 340)]
+        empty = sc.get("empty", 1)
+        for i, (x, y, w, h) in enumerate(frames):
+            g = cairo.LinearGradient(x, 0, x + w, 0)
+            g.add_color_stop_rgb(0, *hexc("#B8862B")[:3]); g.add_color_stop_rgb(0.5, *hexc("#F2C45C")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+            c.set_source(g); c.rectangle(x - 24, y - 24, w + 48, h + 48); c.fill()
+            if i == empty:
+                src(c, "#2A2438"); c.rectangle(x, y, w, h); c.fill()
+                src(c, "#3A3350"); c.rectangle(x + 10, y + 10, w - 20, h - 20); c.fill()
+            else:   # abstract landscape, not a real artwork
+                src(c, "#2D4B6B"); c.rectangle(x, y, w, h); c.fill()
+                src(c, "#C98B3A"); c.arc(x + w * 0.7, y + h * 0.35, w * 0.12, 0, 6.3); c.fill()
+                src(c, "#1B3048"); c.move_to(x, y + h); c.line_to(x + w * 0.35, y + h * 0.5); c.line_to(x + w * 0.6, y + h * 0.75)
+                c.line_to(x + w * 0.85, y + h * 0.45); c.line_to(x + w, y + h * 0.6); c.line_to(x + w, y + h); c.close_path(); c.fill()
+            cx = x + w / 2
+            g = cairo.LinearGradient(cx, 0, cx, y + h + 300)
+            g.add_color_stop_rgba(0, *rgb(C["warm"], 0.32)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0))
+            c.move_to(cx - 20, -100); c.line_to(cx + 20, -100); c.line_to(cx + w * 0.8, y + h + 300); c.line_to(cx - w * 0.8, y + h + 300); c.close_path()
+            c.set_source(g); c.fill()
+    with Layer(ctx, cam, 0.8) as c:
+        src(c, "#0C0A14"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        for x in (180, 540, 900):
+            src(c, "#B8862B"); c.rectangle(x - 8, 1430, 16, 230); c.fill(); c.arc(x, 1430, 18, 0, 6.3); c.fill()
+        c.set_line_width(14); src(c, "#7A1420"); c.move_to(180, 1450); c.curve_to(300, 1540, 420, 1540, 540, 1450)
+        c.curve_to(660, 1540, 780, 1540, 900, 1450); c.stroke()
+
+
+def bg_black(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.3) as c:
+        g = cairo.RadialGradient(540, 900, 50, 540, 900, 1300)
+        g.add_color_stop_rgb(0, *hexc("#17284A")[:3]); g.add_color_stop_rgb(1, *hexc("#03060D")[:3])
+        c.set_source(g); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        rnd = random.Random(2)
+        for _ in range(60):
+            x, y = rnd.uniform(0, W), (rnd.uniform(0, H) - t * rnd.uniform(10, 40)) % H
+            src(c, "#9FB6DA", rnd.uniform(0.1, 0.35)); c.arc(x, y, rnd.uniform(1, 3), 0, 6.3); c.fill()
+
+
+def _land(seed):
+    rnd = random.Random(seed); pts = []
+    for i in range(40):
+        a = i / 40 * 2 * math.pi
+        r = 1 + 0.25 * math.sin(3 * a + rnd.uniform(0, 1)) + rnd.uniform(-0.08, 0.08)
+        pts.append((math.cos(a) * r, math.sin(a) * r))
+    return pts
+
+
+def bg_map(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.3) as c:
+        src(c, "#0C1B36"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        c.set_line_width(1.5); src(c, "#1B3260", 0.8)
+        for i in range(-4, 30):
+            c.move_to(-400, i * 90); c.line_to(W + 400, i * 90); c.stroke(); c.move_to(i * 90 - 400, -400); c.line_to(i * 90 - 400, H + 400); c.stroke()
+        for (cx, cy, s, seed) in ((360, 760, 520, 3), (860, 1380, 380, 8), (120, 1500, 300, 12)):
+            pts = _land(seed)
+            c.move_to(cx + pts[0][0] * s, cy + pts[0][1] * s * 1.2)
+            for x, y in pts[1:]:
+                c.line_to(cx + x * s, cy + y * s * 1.2)
+            c.close_path(); src(c, "#1E3A63"); c.fill_preserve(); c.set_line_width(4); src(c, "#4E78B5", 0.8); c.stroke()
+
+
+def bg_rail(ctx, t, cam, sc):
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081128", "#1E3358"); stars(c, t, 70, 900); moon(c, 260, 400, 56)
+    with Layer(ctx, cam, 0.3) as c:
+        treeline(c, 51, 1250, 80, 160, "#12213F", (30, 60))
+    with Layer(ctx, cam, 0.6) as c:
+        x0 = 1300 - (t * 160) % 900 - 500
+        for i in range(5):
+            x = x0 + i * 330 - 600
+            src(c, "#0A1325"); rrect(c, x, 1180, 310, 300, 14); c.fill()
+            for k in range(4):
+                src(c, C["win"], 0.75); c.rectangle(x + 22 + k * 72, 1230, 50, 70); c.fill()
+            src(c, "#04070F"); c.arc(x + 60, 1490, 32, 0, 6.3); c.fill(); c.arc(x + 250, 1490, 32, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1520, "#05090F"); src(c, "#3A4766"); c.rectangle(-400, 1520, W + 800, 8); c.fill()
+
+
+BGS = dict(city=bg_city, street=bg_street, airport=bg_airport, sky=bg_sky, cabin=bg_cabin, forest=bg_forest,
+           river=bg_river, office=bg_office, board=bg_board, vault=bg_vault, prison=bg_prison, road=bg_road,
+           museum=bg_museum, black=bg_black, map=bg_map, rail=bg_rail)
+GROUND = dict(city=1660, street=1660, airport=1560, sky=1500, cabin=1660, forest=1700, river=1640, office=1660,
+              board=1700, vault=1670, prison=1710, road=1700, museum=1670, black=1650, map=1650, rail=1520)
+
+
+# ============================================================ figures (faceless silhouettes)
+
+def pose_angles(pose, t, ph=0.0):
+    """Absolute angles (deg, 0 = straight down, + = forward) for upper arm, forearm, thigh, shin of both sides."""
+    A = dict(lean=0, ua=(6, -6), fa=(10, -2), th=(3, -3), sh=(0, 0), rot=0)
+    s = math.sin(t * 6 + ph)
+    if pose == "walk":
+        A.update(ua=(-22 * s, 22 * s), fa=(-10 * s + 15, 22 * s + 15), th=(24 * s, -24 * s), sh=(24 * s - 12 * max(0, s), -24 * s - 12 * max(0, -s)), lean=4)
+    elif pose == "run":
+        s = math.sin(t * 10 + ph)
+        A.update(ua=(-50 * s, 50 * s), fa=(-50 * s + 70, 50 * s + 70), th=(42 * s, -42 * s), sh=(42 * s - 50, -42 * s - 50), lean=14)
+    elif pose == "sit":
+        A.update(ua=(25, 18), fa=(80, 75), th=(90, 88), sh=(0, -4), lean=-6)
+    elif pose == "point":
+        A.update(ua=(85, -8), fa=(88, 0))
+    elif pose == "hold":
+        A.update(ua=(45, -6), fa=(95, 4))
+    elif pose == "hands_up":
+        A.update(ua=(165, -165), fa=(178, -178))
+    elif pose == "jump":
+        A.update(ua=(158, -158), fa=(172, -172), th=(12 + 6 * s, -8 - 6 * s), sh=(2, -14))
+    elif pose == "fall":
+        A.update(ua=(120 + 10 * s, -110), fa=(150, -140), th=(40, -30), sh=(10, -50), rot=t * 70)
+    elif pose == "think":
+        A.update(ua=(28, -6), fa=(165, 0))
+    elif pose == "crouch":
+        A.update(ua=(70, 55), fa=(80, 60), th=(100, 95), sh=(-40, -45), lean=40)
+    elif pose == "kneel":
+        A.update(ua=(50, 20), fa=(80, 40), th=(90, 5), sh=(0, -95), lean=10)
+    return A
+
+
+def draw_person(ctx, x, gy, h, pose="stand", t=0.0, dir=1, acc=(), kind="man", col=None, rim="cool", ph=0.0, a=1.0):
+    col = col or C["sil"]
+    A = pose_angles(pose, t, ph)
+    hr = h * 0.068
+    ua, fa, th, shn = h * 0.17, h * 0.16, h * 0.25, h * 0.245
+    lw_arm, lw_leg = h * 0.062, h * 0.082
+
+    def seg(px, py, ang, L):
+        r = math.radians(ang)
+        return px + math.sin(r) * L * dir, py + math.cos(r) * L
+
+    # leg extent decides hip height (sit/crouch automatically lower)
+    ext = max(th * math.cos(math.radians(A["th"][i])) + shn * math.cos(math.radians(A["sh"][i])) for i in (0, 1))
+    hip = (x, gy - ext - lw_leg * 0.3)
+    if pose == "jump":
+        hip = (x, gy - th - shn)
+    lean = math.radians(A["lean"])
+    torso = h * 0.33
+    sh_pt = (hip[0] + math.sin(lean) * torso * dir, hip[1] - math.cos(lean) * torso)
+    head = (sh_pt[0] + math.sin(lean) * h * 0.1 * dir, sh_pt[1] - h * 0.1 - hr * 0.6)
+
+    def body(c, colr):
+        c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+        src(c, colr, a)
+        # legs
+        for i in (1, 0):
+            k = seg(*hip, A["th"][i], th); f = seg(*k, A["sh"][i], shn)
+            c.set_line_width(lw_leg); c.move_to(*hip); c.line_to(*k); c.line_to(*f); c.stroke()
+            c.move_to(f[0] - lw_leg * 0.2 * dir, f[1]); c.line_to(f[0] + lw_leg * 0.9 * dir, f[1]); c.set_line_width(lw_leg * 0.7); c.stroke()
+        # torso / coat
+        wsh, whip = h * 0.105, h * 0.085
+        nx, ny = math.cos(lean), math.sin(lean)
+        c.move_to(sh_pt[0] - wsh * nx, sh_pt[1] - wsh * ny * dir); c.line_to(sh_pt[0] + wsh * nx, sh_pt[1] + wsh * ny * dir)
+        coat = ("coat" in acc or kind in ("man", "cop")) and pose not in ("sit", "crouch", "kneel", "jump", "fall")
+        bot = h * (0.14 if coat else 0.02)
+        c.line_to(hip[0] + whip * 1.15 * nx + math.sin(lean) * bot * -dir, hip[1] + bot)
+        c.line_to(hip[0] - whip * 1.15 * nx + math.sin(lean) * bot * -dir, hip[1] + bot)
+        c.close_path(); c.fill()
+        if kind == "woman":
+            c.move_to(hip[0] - whip, hip[1] - 10); c.line_to(hip[0] + whip, hip[1] - 10)
+            c.line_to(hip[0] + whip * 1.9, hip[1] + h * 0.22); c.line_to(hip[0] - whip * 1.9, hip[1] + h * 0.22); c.close_path(); c.fill()
+        c.arc(sh_pt[0], sh_pt[1], wsh * 0.9, 0, 6.3); c.fill()
+        # neck + head
+        c.set_line_width(h * 0.05); c.move_to(*sh_pt); c.line_to(*head); c.stroke()
+        c.arc(head[0], head[1], hr, 0, 6.3); c.fill()
+        if kind == "woman":
+            c.arc(head[0] - hr * 0.9 * dir, head[1] - hr * 0.2, hr * 0.62, 0, 6.3); c.fill()
+        if "hat" in acc:
+            c.save(); c.translate(head[0], head[1] - hr * 0.55); c.scale(1, 0.22); c.arc(0, 0, hr * 1.75, 0, 6.3); c.restore(); c.fill()
+            rrect(c, head[0] - hr * 1.0, head[1] - hr * 1.65, hr * 2.0, hr * 1.15, hr * 0.35); c.fill()
+        if "cap" in acc or kind == "cop":
+            rrect(c, head[0] - hr * 1.05, head[1] - hr * 1.35, hr * 2.1, hr * 0.85, hr * 0.3); c.fill()
+            c.move_to(head[0], head[1] - hr * 0.55); c.line_to(head[0] + hr * 1.7 * dir, head[1] - hr * 0.45); c.line_to(head[0], head[1] - hr * 0.3)
+            c.close_path(); c.fill()
+        # arms (far arm first, near arm last)
+        hands = []
+        for i in (1, 0):
+            e = seg(*sh_pt, A["ua"][i], ua); hd = seg(*e, A["fa"][i], fa)
+            c.set_line_width(lw_arm); c.move_to(*sh_pt); c.line_to(*e); c.line_to(*hd); c.stroke()
+            c.arc(hd[0], hd[1], lw_arm * 0.62, 0, 6.3); c.fill()
+            hands.append(hd)
+        return hands
+
+    rimc = {"cool": C["cool"], "warm": C["warm"], "red": C["red"]}.get(rim, rim)
+    ctx.save()
+    if A["rot"]:
+        ctx.translate(hip[0], hip[1] - h * 0.2); ctx.rotate(math.radians(A["rot"])); ctx.translate(-hip[0], -(hip[1] - h * 0.2))
+    if pose == "sit" and kind != "crowd":   # seat behind the sitter
+        ctx.save(); ctx.translate(hip[0] - 0.13 * h * dir, gy); ctx.scale(dir * h / 560, h / 560)
+        src(ctx, "#0C1730"); rrect(ctx, -40, -560, 90, 470, 30); ctx.fill(); rrect(ctx, -40, -150, 280, 70, 22); ctx.fill()
+        ctx.rectangle(80, -90, 26, 90); ctx.fill(); rrect(ctx, -52, -600, 112, 80, 24); ctx.fill()
+        ctx.restore()
+    if rim and rim != "none":
+        ctx.save(); ctx.translate(-7 * dir, -4); body(ctx, rimc); ctx.restore()
+    hands = body(ctx, col)
+    near = hands[-1]
+    if "briefcase" in acc:
+        PROPS["briefcase"](ctx, near[0] + 4 * dir, near[1] + h * 0.07, h / 900, t, {})
+    if "bag" in acc:
+        PROPS["bag"](ctx, near[0], near[1] + h * 0.09, h / 1000, t, {})
+    if "note" in acc:
+        PROPS["note"](ctx, near[0] + 30 * dir, near[1] - 10, h / 1100, t, {})
+    if "tie" in acc:
+        src(ctx, "#000000", a); ctx.move_to(sh_pt[0], sh_pt[1] + 8); ctx.line_to(sh_pt[0] + 10, sh_pt[1] + h * 0.14); ctx.line_to(sh_pt[0] - 10, sh_pt[1] + h * 0.14); ctx.close_path(); ctx.fill()
+    if pose == "jump":
+        PROPS["parachute"](ctx, head[0], head[1] - h * 1.05, h / 520, t, {})
+        ctx.set_line_width(2.5); src(ctx, "#C9D3E6", 0.8)
+        for dx in (-1, -0.4, 0.4, 1):
+            ctx.move_to(head[0] + dx * h * 0.55, head[1] - h * 0.85); ctx.line_to(near[0], near[1]); ctx.stroke()
+    ctx.restore()
+    return near
+
+
+def draw_figs(ctx, figs, t, gy0):
+    for i, f in enumerate(figs):
+        k = f.get("k", "man")
+        x = f.get("x", 0.5) * W + f.get("move", 0) * t
+        gy = f["y"] * H if "y" in f else gy0
+        h = 600 * f.get("s", 1.0)
+        if k == "crowd":
+            rnd = random.Random(i + 7)
+            for j in range(int(f.get("n", 7))):
+                xx = x + (j - f.get("n", 7) / 2) * h * 0.24 + rnd.uniform(-10, 10)
+                draw_person(ctx, xx, gy + rnd.uniform(-8, 8), h * rnd.uniform(0.85, 1.05), "stand", t, rnd.choice((1, -1)),
+                            ("hat",) if rnd.random() < 0.4 else (), "woman" if rnd.random() < 0.35 else "man", rim=f.get("rim", "cool"))
+            continue
+        draw_person(ctx, x, gy, h, f.get("pose", "stand"), t, f.get("dir", 1), tuple(f.get("acc", ())),
+                    "woman" if k == "woman" else ("cop" if k == "cop" else "man"), rim=f.get("rim", "cool"), ph=i * 1.7)
+
+
+# ============================================================ props
+
+def pr_briefcase(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("open"):
+        src(c, "#1B140E"); rrect(c, -95, -150, 190, 120, 10); c.fill()            # lid
+        src(c, "#2A1F15"); rrect(c, -95, -30, 190, 100, 10); c.fill()
+        for i in range(4):
+            src(c, C["red"]); rrect(c, -78 + i * 40, -22, 30, 80, 6); c.fill()
+        c.set_line_width(4)
+        for col, dy in ((C["yel"], 0), ("#5BA7FF", 14)):
+            src(c, col); c.move_to(-80, 10 + dy); c.curve_to(-20, -40 + dy, 20, 60 + dy, 85, 0 + dy); c.stroke()
+        glow(c, 0, 10, 160, C["red"], 0.18 + 0.1 * math.sin(t * 6))
+    else:
+        src(c, "#20170F"); rrect(c, -95, -60, 190, 125, 12); c.fill()
+        c.set_line_width(10); c.arc(0, -66, 26, math.pi, 2 * math.pi); c.stroke()
+        src(c, "#B99657"); c.rectangle(-60, -46, 16, 12); c.fill(); c.rectangle(44, -46, 16, 12); c.fill()
+    c.restore()
+
+
+def pr_money(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 5))
+    for i in range(n):
+        dx, dy = (i % 3) * 70 - 70, -(i // 3) * 42
+        for k in range(6):
+            src(c, mix(C["money"], "#6E8A4E", k / 8) if k < 5 else C["money"]); rrect(c, dx - 60, dy - k * 6, 120, 52, 4); c.fill()
+        src(c, C["yel"]); c.rectangle(dx - 12, dy - 30, 24, 52); c.fill()
+        label(c, "$", dx + 34, dy + 8, 26, "#4E6A36", HEADF, shadow=False)
+    glow(c, 0, -20, 220, C["yel"], 0.12)
+    c.restore()
+
+
+def pr_bag(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#4C4231"); c.move_to(-40, -110); c.curve_to(-120, -40, -120, 90, 0, 90); c.curve_to(120, 90, 120, -40, 40, -110); c.close_path(); c.fill()
+    src(c, "#2F2A20"); c.rectangle(-46, -122, 92, 18); c.fill()
+    label(c, "$", 0, 40, 90, C["yel"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_note(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -6))); c.scale(s, s)
+    src(c, C["paper"]); c.rectangle(-110, -75, 220, 150); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 10, 34, C["red"], HEADF, shadow=False)
+    else:
+        for k in range(4):
+            src(c, "#4B5263", 0.85); c.rectangle(-85, -45 + k * 30, 150 - k * 22, 8); c.fill()
+    c.restore()
+
+
+def pr_parachute(c, x, y, s, t, o):
+    c.save(); c.translate(x, y + 6 * math.sin(t * 2)); c.scale(s, s)
+    for i in range(6):
+        a0, a1 = math.pi + i * math.pi / 6, math.pi + (i + 1) * math.pi / 6
+        src(c, "#E9E4D8" if i % 2 else C["ora"]); c.move_to(0, 40); c.arc(0, 40, 230, a0, a1); c.close_path(); c.fill()
+    src(c, "#0A1222", 0.35); c.save(); c.scale(1, 0.25); c.arc(0, 160, 230, 0, math.pi); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_plane(c, x, y, s, t, o):
+    plane_side(c, x, y, s, t, dir=o.get("dir", 1))
+
+
+def pr_car(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#05080F")
+    c.move_to(-260, -30); c.line_to(-250, -100); c.line_to(-140, -110); c.line_to(-80, -180); c.line_to(90, -180); c.line_to(160, -110)
+    c.line_to(250, -100); c.line_to(265, -30); c.close_path(); c.fill()
+    src(c, "#1F3159"); c.move_to(-60, -165); c.line_to(0, -165); c.line_to(0, -115); c.line_to(-110, -115); c.close_path(); c.fill()
+    c.move_to(20, -165); c.line_to(80, -165); c.line_to(130, -115); c.line_to(20, -115); c.close_path(); c.fill()
+    for wx in (-160, 160):
+        src(c, "#000000"); c.arc(wx, -30, 52, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -30, 20, 0, 6.3); c.fill()
+    g = cairo.LinearGradient(260, -70, 900, -70)
+    g.add_color_stop_rgba(0, *rgb("#FFF3C4", 0.55)); g.add_color_stop_rgba(1, *rgb("#FFF3C4", 0))
+    c.move_to(262, -80); c.line_to(900, -190); c.line_to(900, 60); c.line_to(262, -55); c.close_path(); c.set_source(g); c.fill()
+    glow(c, 262, -70, 40, "#FFF3C4", 0.9); glow(c, -258, -75, 30, C["red"], 0.9)
+    if o.get("police"):
+        on = (t * 4) % 1 < 0.5
+        rrect(c, -40, -200, 80, 22, 6); src(c, "#111111"); c.fill()
+        glow(c, -20, -192, 120, C["red"] if on else "#2E6BFF", 0.7); glow(c, 20, -192, 120, "#2E6BFF" if on else C["red"], 0.7)
+    c.restore()
+
+
+def pr_door(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#0A1222"); c.rectangle(-150, -620, 300, 620); c.fill()
+    op = o.get("open", 0.25 + 0.05 * math.sin(t * 2))
+    g = cairo.LinearGradient(-120, 0, 120, 0); g.add_color_stop_rgba(0, *rgb(C["warm"], 0.9)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.5))
+    c.set_source(g); c.rectangle(-130, -600, 260 * op, 600); c.fill()
+    src(c, "#1B2A47"); c.move_to(-130 + 260 * op, -600); c.line_to(130, -620); c.line_to(130, 20); c.line_to(-130 + 260 * op, 0); c.close_path(); c.fill()
+    c.move_to(-130, 0); c.line_to(-130 + 260 * op, 0); c.line_to(-130 + 900 * op, 300); c.line_to(-130, 300); c.close_path()
+    src(c, C["warm"], 0.18); c.fill()
+    c.restore()
+
+
+def pr_safe(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#1E2E50"); rrect(c, -170, -340, 340, 340, 18); c.fill()
+    src(c, "#2C416B"); rrect(c, -140, -310, 280, 280, 12); c.fill()
+    src(c, "#9CB0D6"); c.arc(0, -170, 60, 0, 6.3); c.fill(); src(c, "#2C416B"); c.arc(0, -170, 44, 0, 6.3); c.fill()
+    a = t * 3; c.set_line_width(8); src(c, "#C7D4EE"); c.move_to(0, -170); c.line_to(math.cos(a) * 40, -170 + math.sin(a) * 40); c.stroke()
+    c.restore()
+
+
+def pr_phone(c, x, y, s, t, o):
+    c.save(); c.translate(x, y + (3 * math.sin(t * 40) if o.get("ring") else 0)); c.scale(s, s)
+    src(c, "#0A0F1C"); c.move_to(-120, 0); c.line_to(-90, -110); c.line_to(90, -110); c.line_to(120, 0); c.close_path(); c.fill()
+    rrect(c, -130, -170, 260, 50, 24); c.fill()
+    src(c, "#2C416B"); c.arc(0, -55, 42, 0, 6.3); c.fill()
+    if o.get("ring"):
+        c.set_line_width(5); src(c, C["yel"])
+        for r in (170, 210):
+            c.arc(0, -90, r, -2.4, -0.7); c.stroke()
+    c.restore()
+
+
+def pr_clock(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#E9E4D8"); c.arc(0, 0, 120, 0, 6.3); c.fill(); src(c, "#0A1222"); c.set_line_width(12); c.arc(0, 0, 120, 0, 6.3); c.stroke()
+    for i in range(12):
+        a = i * math.pi / 6; c.set_line_width(5); c.move_to(math.sin(a) * 96, -math.cos(a) * 96); c.line_to(math.sin(a) * 108, -math.cos(a) * 108); c.stroke()
+    a1, a2 = t * 0.5 + 1, t * 6
+    c.set_line_width(9); c.move_to(0, 0); c.line_to(math.sin(a1) * 60, -math.cos(a1) * 60); c.stroke()
+    src(c, C["red"]); c.set_line_width(5); c.move_to(0, 0); c.line_to(math.sin(a2) * 95, -math.cos(a2) * 95); c.stroke()
+    c.restore()
+
+
+def pr_magnifier(c, x, y, s, t, o):
+    c.save(); c.translate(x + 20 * math.sin(t * 1.5), y + 10 * math.cos(t * 1.3)); c.scale(s, s)
+    c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND); src(c, "#1B1510"); c.move_to(90, 90); c.line_to(200, 200); c.stroke()
+    glow(c, 0, 0, 130, C["cool"], 0.25)
+    c.set_line_width(16); src(c, "#B99657"); c.arc(0, 0, 120, 0, 6.3); c.stroke()
+    src(c, "#FFFFFF", 0.35); c.arc(-40, -40, 30, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_fingerprint(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 260, C["cool"], 0.25)
+    c.set_line_width(7); src(c, C["cool"], 0.9)
+    k = sm(p(t, 0, 0.8))
+    for i in range(1, 10):
+        c.save(); c.scale(0.8, 1); c.arc(0, 0, i * 18, math.pi * (0.1 + 0.05 * (i % 3)), math.pi * (0.1 + 1.85 * k)); c.restore(); c.stroke()
+    c.restore()
+
+
+def pr_footprints(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(8):
+        if t < i * 0.18:
+            break
+        dx, dy = i * 110, (-1) ** i * 30
+        src(c, "#9FB6DA", 0.6); c.save(); c.translate(dx, dy); c.scale(1.6, 0.8); c.arc(0, 0, 22, 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_handcuffs(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(0.2 * math.sin(t * 2)); c.scale(s, s)
+    c.set_line_width(22); src(c, "#AAB6CC")
+    c.arc(-90, 0, 70, 0, 6.3); c.stroke(); c.arc(90, 0, 70, 0, 6.3); c.stroke()
+    c.set_line_width(10); c.move_to(-20, 0); c.line_to(20, 0); c.stroke()
+    c.restore()
+
+
+def pr_newspaper(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -4) + 360 * (1 - sm(p(t, 0, 0.5))))); c.scale(s * (0.2 + 0.8 * sm(p(t, 0, 0.5))), s * (0.2 + 0.8 * sm(p(t, 0, 0.5))))
+    src(c, "#E7E2D5"); c.rectangle(-260, -330, 520, 660); c.fill()
+    head = o.get("text", "СЕНСАЦИЯ")
+    sz = 64
+    while sz > 26 and tw(c, head, HEADF, sz) > 470:
+        sz -= 4
+    label(c, head, 0, -230, sz, C["ink"], HEADF, shadow=False)
+    src(c, C["ink"]); c.rectangle(-230, -205, 460, 6); c.fill()
+    src(c, "#3A4766"); c.rectangle(-230, -180, 220, 240); c.fill()
+    src(c, C["sil"]); c.arc(-120, -100, 40, 0, 6.3); c.fill(); rrect(c, -190, -55, 140, 110, 40); c.fill()
+    label(c, "?", -120, -78, 60, C["yel"], HEADF, shadow=False)
+    for k in range(10):
+        src(c, "#6B6F7A"); c.rectangle(10 if k < 6 else -230, -170 + k * 34 if k < 6 else 90 + (k - 6) * 34, 220 if k < 6 else 460, 10); c.fill()
+    c.restore()
+
+
+def pr_ticket(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(math.radians(-8)); c.scale(s, s)
+    src(c, C["paper"]); rrect(c, -230, -95, 460, 190, 14); c.fill()
+    src(c, C["ora"]); c.rectangle(-230, -95, 110, 190); c.fill()
+    c.set_line_width(4); c.set_dash([10, 8]); src(c, "#7A7368"); c.move_to(-120, -95); c.line_to(-120, 95); c.stroke(); c.set_dash([])
+    label(c, o.get("text", "БИЛЕТ"), 50, -10, 44, C["ink"], HEADF, shadow=False)
+    label(c, o.get("sub", ""), 50, 46, 30, "#59606E", LABF, shadow=False)
+    c.restore()
+
+
+def pr_frame(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    g = cairo.LinearGradient(-200, 0, 200, 0)
+    g.add_color_stop_rgb(0, *hexc("#B8862B")[:3]); g.add_color_stop_rgb(0.5, *hexc("#F2C45C")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+    c.set_source(g); c.rectangle(-200, -250, 400, 500); c.fill()
+    src(c, "#2A2438" if o.get("empty", True) else "#2D4B6B"); c.rectangle(-165, -215, 330, 430); c.fill()
+    c.restore()
+
+
+def pr_question(c, x, y, s, t, o):
+    c.save(); c.translate(x, y + 10 * math.sin(t * 2)); c.scale(s, s)
+    glow(c, 0, -60, 260, C["yel"], 0.25)
+    label(c, "?", 0, 60, 300, C["yel"], HEADF, stroke=10)
+    c.restore()
+
+
+def pr_key(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(0.3 * math.sin(t * 2)); c.scale(s, s)
+    c.set_line_width(26); src(c, C["yel"]); c.arc(-90, 0, 55, 0, 6.3); c.stroke()
+    c.rectangle(-35, -13, 200, 26); c.fill(); c.rectangle(120, 13, 22, 40); c.fill(); c.rectangle(80, 13, 22, 30); c.fill()
+    c.restore()
+
+
+def pr_lamp(c, x, y, s, t, o):
+    lamp_post(c, x, y, t, 700 * s)
+
+
+def pr_tie(c, x, y, s, t, o):
+    c.save(); c.translate(x, y); c.rotate(0.15 * math.sin(t)); c.scale(s, s)
+    glow(c, 0, 80, 240, C["cool"], 0.2)
+    src(c, "#05070D"); c.move_to(-40, -110); c.line_to(40, -110); c.line_to(25, -60); c.line_to(-25, -60); c.close_path(); c.fill()
+    c.move_to(-25, -60); c.line_to(25, -60); c.line_to(55, 200); c.line_to(0, 260); c.line_to(-55, 200); c.close_path(); c.fill()
+    src(c, "#B99657"); c.rectangle(-60, -10, 120, 14); c.fill()
+    c.restore()
+
+
+def pr_police(c, x, y, s, t, o):
+    pr_car(c, x, y, s, t, dict(o, police=True))
+
+
+PROPS = dict(briefcase=pr_briefcase, bomb=lambda c, x, y, s, t, o: pr_briefcase(c, x, y, s, t, dict(o, open=True)),
+             money=pr_money, bag=pr_bag, note=pr_note, parachute=pr_parachute, plane=pr_plane, car=pr_car, police=pr_police,
+             door=pr_door, safe=pr_safe, phone=pr_phone, clock=pr_clock, magnifier=pr_magnifier, fingerprint=pr_fingerprint,
+             footprints=pr_footprints, handcuffs=pr_handcuffs, newspaper=pr_newspaper, ticket=pr_ticket, frame=pr_frame,
+             question=pr_question, key=pr_key, lamp=pr_lamp, tie=pr_tie)
+
+
+def draw_props(ctx, props, t):
+    for o in props:
+        f = PROPS.get(o.get("k"))
+        if not f:
+            continue
+        k = o.get("in", 0)
+        sc_ = pop(t, k) if k is not None else 1
+        if sc_ < 0.01:
+            continue
+        x, y, s = o.get("x", 0.5) * W, o.get("y", 0.8) * H, o.get("s", 1.0)
+        ctx.save(); ctx.translate(x, y); ctx.scale(sc_, sc_); ctx.translate(-x, -y)
+        f(ctx, x + o.get("move", 0) * t, y, s, t, o)
+        ctx.restore()
+
+
+# ============================================================ fx
+
+def fx_rain(ctx, t, a=0.5):
+    rnd = random.Random(1)
+    ctx.set_line_width(2.2)
+    for _ in range(170):
+        x0, y0, sp = rnd.uniform(-200, W + 200), rnd.uniform(0, H), rnd.uniform(1400, 2200)
+        y = (y0 + t * sp) % (H + 200) - 100; x = x0 - (y - y0) * 0.12
+        src(ctx, "#A9C1E8", a * rnd.uniform(0.3, 0.8)); ctx.move_to(x, y); ctx.line_to(x - 6, y + 46); ctx.stroke()
+
+
+def fx_snow(ctx, t):
+    rnd = random.Random(2)
+    for _ in range(140):
+        x0, y0, sp, r = rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(60, 180), rnd.uniform(2, 6)
+        y = (y0 + t * sp) % H; x = x0 + 30 * math.sin(t + y0)
+        src(ctx, "#FFFFFF", 0.7); ctx.arc(x, y, r, 0, 6.3); ctx.fill()
+
+
+def fx_dust(ctx, t):
+    rnd = random.Random(3)
+    for _ in range(50):
+        x, y = rnd.uniform(0, W), (rnd.uniform(0, H) - t * rnd.uniform(8, 30)) % H
+        src(ctx, C["warm"], rnd.uniform(0.1, 0.3)); ctx.arc(x, y, rnd.uniform(1.5, 3.5), 0, 6.3); ctx.fill()
+
+
+def fx_lightning(ctx, t, T):
+    for tt in (0.25 * T, 0.32 * T):
+        if tt <= t < tt + 0.08:
+            ctx.set_source_rgba(0.85, 0.9, 1, 0.55); ctx.paint()
+
+
+def fx_siren(ctx, t):
+    on = (t * 3) % 1 < 0.5
+    g = cairo.RadialGradient(0 if on else W, 300, 0, 0 if on else W, 300, 1100)
+    g.add_color_stop_rgba(0, *rgb(C["red"] if on else "#2E6BFF", 0.35)); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.paint()
+
+
+def overlay(ctx, t, mood):
+    vg = cairo.RadialGradient(540, 900, 380, 540, 960, 1250)
+    vg.add_color_stop_rgba(0, 0, 0, 0, 0); vg.add_color_stop_rgba(1, 0, 0, 0, 0.78)
+    ctx.set_source(vg); ctx.paint()
+    if mood == "danger":
+        k = 0.5 + 0.5 * math.sin(t * 5)
+        vg = cairo.RadialGradient(540, 960, 500, 540, 960, 1200)
+        vg.add_color_stop_rgba(0, *rgb(C["red"], 0)); vg.add_color_stop_rgba(1, *rgb(C["red"], 0.25 + 0.15 * k))
+        ctx.set_source(vg); ctx.paint()
+    elif mood == "warm":
+        ctx.set_source_rgba(*rgb(C["ora"], 0.07)); ctx.paint()
+    # top shade so stickers/infographics read
+    g = cairo.LinearGradient(0, 0, 0, 520); g.add_color_stop_rgba(0, 0, 0, 0, 0.45); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.rectangle(0, 0, W, 520); ctx.fill()
+
+
+# ============================================================ infographics
+
+def fmt_num(v):
+    s = f"{abs(int(round(v))):,}".replace(",", " ")
+    return ("−" if v < 0 else "") + s
+
+
+def card(ctx, x, y, w, h, a=1.0, col="#0B1428"):
+    ctx.save()
+    rrect(ctx, x + 6, y + 10, w, h, 26); ctx.set_source_rgba(0, 0, 0, 0.35 * a); ctx.fill()
+    rrect(ctx, x, y, w, h, 26); src(ctx, col, 0.88 * a); ctx.fill_preserve()
+    ctx.set_line_width(3); src(ctx, "#FFFFFF", 0.12 * a); ctx.stroke()
+    ctx.restore()
+
+
+def draw_info(ctx, info, t, T, sc):
+    if not info:
+        return
+    k = info.get("k"); a = eo(p(t, 0.05, 0.2)); cy = info.get("y", 0.24) * H
+    s_ = pop(t, 0.05, 0.3)
+    if s_ < 0.01:
+        return
+    ctx.save(); ctx.translate(540, cy); ctx.scale(s_, s_); ctx.translate(-540, -cy)
+    colk = info.get("color", "yel")
+    col = C.get(colk, colk)
+    if k == "counter":
+        v0, v1 = float(info.get("from", 0)), float(info["to"])
+        v = v0 + (v1 - v0) * eo(p(t, 0.1, info.get("dur", 0.9)))
+        txt = info.get("pre", "") + fmt_num(v) + info.get("suf", "")
+        size = 150
+        while size > 60 and tw(ctx, txt, HEADF, size) > 960:
+            size -= 6
+        label(ctx, txt, 540, cy + size * 0.35, size, col, HEADF, a, stroke=10)
+        if info.get("label"):
+            label(ctx, info["label"], 540, cy + size * 0.35 + 70, 44, "#FFFFFF", LABF, a, stroke=6, spacing=3)
+    elif k == "big":
+        txt = info.get("text", "")
+        size = info.get("size", 170)
+        while size > 60 and tw(ctx, txt, HEADF, size) > 980:
+            size -= 6
+        label(ctx, txt, 540, cy + size * 0.35, size, col, HEADF, a, stroke=10)
+        if info.get("label"):
+            label(ctx, info["label"], 540, cy + size * 0.35 + 70, 44, "#FFFFFF", LABF, a, stroke=6, spacing=3)
+    elif k == "timer":
+        def secs(s):
+            m_, s2 = s.split(":"); return int(m_) * 60 + int(s2)
+        v0, v1 = secs(info.get("from", "03:00")), secs(info.get("to", "02:50"))
+        v = v0 + (v1 - v0) * p(t, 0.1, max(0.2, T - 0.3))
+        v = int(math.floor(v)) if v1 < v0 else int(math.ceil(v))
+        txt = f"{v // 60:02d}:{v % 60:02d}"
+        card(ctx, 250, cy - 120, 580, 220, a, "#06080F")
+        label(ctx, txt, 540, cy + 50, 160, C.get(info.get("color", "red"), C["red"]), "Oswald", a, shadow=False)
+        glow(ctx, 540, cy, 260, C["red"], 0.12 * a)
+        if info.get("label"):
+            label(ctx, info["label"], 540, cy + 160, 40, "#FFFFFF", LABF, a, stroke=6, spacing=3)
+    elif k == "thermo":
+        val = float(info.get("value", -20)); kk = eo(p(t, 0.1, 0.9))
+        x0 = 300
+        card(ctx, 190, cy - 190, 700, 380, a)
+        src(ctx, "#E9E4D8", a); rrect(ctx, x0 - 26, cy - 160, 52, 260, 26); ctx.fill(); ctx.arc(x0, cy + 120, 50, 0, 6.3); ctx.fill()
+        fillc = "#4FA3FF" if val < 0 else C["red"]
+        lvl = (0.15 + 0.7 * (1 - min(1, abs(val) / 60))) if val < 0 else min(0.95, 0.3 + val / 60)
+        hh = 240 * lvl * kk
+        src(ctx, fillc, a); ctx.rectangle(x0 - 14, cy + 100 - hh, 28, hh + 20); ctx.fill(); ctx.arc(x0, cy + 120, 36, 0, 6.3); ctx.fill()
+        txt = ("−" if val < 0 else "+") + f"{abs(val * kk):.0f}" + info.get("unit", "°C")
+        label(ctx, txt, 620, cy + 45, 130, fillc if val < 0 else C["red"], HEADF, a, stroke=8)
+        if info.get("label"):
+            label(ctx, info["label"], 620, cy + 120, 38, "#FFFFFF", LABF, a, stroke=5)
+    elif k == "date":
+        card(ctx, 290, cy - 190, 500, 400, a, C["paper"])
+        src(ctx, C["red"], a); rrect(ctx, 290, cy - 190, 500, 100, 26); ctx.fill(); ctx.rectangle(290, cy - 120, 500, 30); ctx.fill()
+        label(ctx, info.get("m", ""), 540, cy - 122, 46, "#FFFFFF", HEADF, a, shadow=False)
+        label(ctx, str(info.get("d", "")), 540, cy + 80, 170, C["ink"], HEADF, a, shadow=False)
+        label(ctx, str(info.get("y_", info.get("year", ""))), 540, cy + 165, 52, "#59606E", HEADF, a, shadow=False)
+    elif k == "clock":
+        hh, mm = [int(v) for v in info.get("time", "20:00").split(":")]
+        kk = eo(p(t, 0.1, 0.9))
+        tot = (hh % 12) * 60 + mm; cur = tot * kk + (1 - kk) * (tot - 180)
+        ctx.save(); ctx.translate(540, cy)
+        src(ctx, C["paper"], a); ctx.arc(0, 0, 170, 0, 6.3); ctx.fill(); ctx.set_line_width(14); src(ctx, C["ink"], a); ctx.arc(0, 0, 170, 0, 6.3); ctx.stroke()
+        for i in range(12):
+            an = i * math.pi / 6; ctx.set_line_width(6); ctx.move_to(math.sin(an) * 140, -math.cos(an) * 140); ctx.line_to(math.sin(an) * 155, -math.cos(an) * 155); ctx.stroke()
+        ah, am = cur / 720 * 2 * math.pi, (cur % 60) / 60 * 2 * math.pi
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_width(14); ctx.move_to(0, 0); ctx.line_to(math.sin(ah) * 85, -math.cos(ah) * 85); ctx.stroke()
+        ctx.set_line_width(9); src(ctx, C["red"], a); ctx.move_to(0, 0); ctx.line_to(math.sin(am) * 130, -math.cos(am) * 130); ctx.stroke()
+        ctx.restore()
+    elif k == "route":
+        pts = info.get("pts", [])
+        x0, y0, w, h = 110, cy - 300, 860, 600
+        full = sc.get("bg") == "map"
+        if not full:
+            card(ctx, x0, y0, w, h, a, "#0C1B36")
+            ctx.save(); rrect(ctx, x0, y0, w, h, 26); ctx.clip()
+            for (cx_, cy_, s__, seed) in ((x0 + 250, y0 + 220, 200, 3), (x0 + 650, y0 + 450, 160, 8)):
+                pl = _land(seed); ctx.move_to(cx_ + pl[0][0] * s__, cy_ + pl[0][1] * s__)
+                for xx, yy in pl[1:]:
+                    ctx.line_to(cx_ + xx * s__, cy_ + yy * s__)
+                ctx.close_path(); src(ctx, "#1E3A63", a); ctx.fill()
+            ctx.restore()
+            P = [(x0 + px * w, y0 + py * h, lab) for px, py, *lab in pts]
+        else:
+            P = [(px * W, py * H, lab) for px, py, *lab in pts]
+        kk = sm(p(t, 0.15, max(0.4, T * 0.7)))
+        if len(P) >= 2:
+            segs = [(P[i], P[i + 1]) for i in range(len(P) - 1)]
+            L = [math.hypot(b[0] - a_[0], b[1] - a_[1]) for a_, b in segs]; tot = sum(L) or 1; done = kk * tot
+            ctx.set_line_width(9); ctx.set_dash([26, 16], -t * 60); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            src(ctx, C["yel"] if info.get("color") != "red" else C["red"], a)
+            head = P[0][:2]
+            for (a_, b), l in zip(segs, L):
+                if done <= 0:
+                    break
+                f = min(1, done / l); ex, ey = a_[0] + (b[0] - a_[0]) * f, a_[1] + (b[1] - a_[1]) * f
+                ctx.move_to(a_[0], a_[1]); ctx.line_to(ex, ey); ctx.stroke(); head = (ex, ey); done -= l
+            ctx.set_dash([])
+            if info.get("icon", "plane") == "plane":
+                ctx.save(); ctx.translate(*head); src(ctx, "#FFFFFF", a)
+                ctx.move_to(-22, 0); ctx.line_to(22, -6); ctx.line_to(22, 6); ctx.close_path(); ctx.fill(); ctx.restore()
+            glow(ctx, head[0], head[1], 50, C["yel"], 0.5 * a)
+        for (px, py, lab) in P:
+            src(ctx, C["red"], a); ctx.arc(px, py, 16, 0, 6.3); ctx.fill(); src(ctx, "#FFFFFF", a); ctx.arc(px, py, 6, 0, 6.3); ctx.fill()
+            if lab:
+                label(ctx, lab[0], px, py - 34, 40, "#FFFFFF", LABF, a, stroke=6)
+        if info.get("label"):
+            label(ctx, info["label"], 540, (y0 + h + 70) if not full else cy + 360, 56, C["yel"], HEADF, a, stroke=8)
+    elif k == "radius":
+        x, y = info.get("x", 0.5) * W, info.get("yy", 0.5) * H
+        kk = eo(p(t, 0.1, 0.9))
+        for i in range(3):
+            r = 330 * kk * (0.5 + 0.5 * ((t * 0.6 + i / 3) % 1))
+            ctx.set_line_width(5); src(ctx, C["red"], a * (1 - (t * 0.6 + i / 3) % 1) * 0.8); ctx.arc(x, y, r, 0, 6.3); ctx.stroke()
+        ctx.set_line_width(8); src(ctx, C["yel"], a); ctx.arc(x, y, 330 * kk, 0, 6.3); ctx.stroke()
+        src(ctx, C["yel"], 0.12 * a); ctx.arc(x, y, 330 * kk, 0, 6.3); ctx.fill()
+        ctx.set_dash([16, 10]); ctx.set_line_width(5); ctx.move_to(x, y); ctx.line_to(x + 330 * kk, y); ctx.stroke(); ctx.set_dash([])
+        src(ctx, C["red"], a); ctx.arc(x, y, 16, 0, 6.3); ctx.fill()
+        if info.get("label"):
+            label(ctx, info["label"], x + 165 * kk, y - 26, 54, C["yel"], HEADF, a, stroke=8)
+    elif k == "people":
+        n = int(info.get("n", 20)); cols = 10 if n > 40 else (9 if n > 16 else 6)
+        size = 58 if n <= 40 else 44
+        rows = math.ceil(n / cols)
+        x0 = 540 - (cols - 1) * size * 0.6; y0 = cy - (rows - 1) * size * 0.75
+        shown = int(n * eo(p(t, 0.05, 0.8)) + 0.999)
+        hl = set(info.get("hl", []) if isinstance(info.get("hl", []), list) else [info.get("hl")])
+        for i in range(shown):
+            r_, c_ = divmod(i, cols); x, y = x0 + c_ * size * 1.2, y0 + r_ * size * 1.5
+            col_ = C["red"] if (i + 1) in hl or (info.get("missing") and i == n - 1) else "#DDE6F7"
+            aa = a * (0.35 if (info.get("missing") and i == n - 1 and (t * 2) % 1 < 0.5) else 1)
+            src(ctx, col_, aa); ctx.arc(x, y - size * 0.32, size * 0.2, 0, 6.3); ctx.fill(); rrect(ctx, x - size * 0.28, y - size * 0.08, size * 0.56, size * 0.55, size * 0.2); ctx.fill()
+        if info.get("label"):
+            label(ctx, info["label"], 540, y0 + rows * size * 1.5 + 30, 50, C["yel"], HEADF, a, stroke=8)
+    elif k == "list":
+        items = info.get("items", []); done = int(info.get("done", 0)); act = int(info.get("active", done + 1))
+        h_ = 104; y0 = cy - (len(items) - 1) * h_ / 2
+        for i, it in enumerate(items):
+            y = y0 + i * h_; aa = a * eo(p(t, 0.05 + i * 0.1, 0.2))
+            col_ = "#FFFFFF" if i + 1 == act else ("#7F8BA6" if i + 1 <= done else "#B7C2D9")
+            card(ctx, 110, y - 44, 860, 88, aa * (1 if i + 1 == act else 0.6), "#0B1428" if i + 1 != act else "#2A1E05")
+            label(ctx, f"{i + 1}.", 160, y + 20, 54, C["yel"], HEADF, aa, align="l", shadow=False)
+            label(ctx, it, 240, y + 19, 50, col_, LABF, aa, align="l", shadow=False)
+            if i + 1 <= done:
+                src(ctx, C["red"], aa); ctx.set_line_width(6); ctx.move_to(235, y + 2); ctx.line_to(235 + tw(ctx, it, LABF, 50), y + 2); ctx.stroke()
+    ctx.restore()
+
+
+# ============================================================ sticker, stamp
+
+def sticker(ctx, text, t, x=None, y=None, size=56, rot=-3.0, t0=0.0):
+    s_ = pop(t, t0, 0.3)
+    if s_ < 0.01 or not text:
+        return
+    w = tw(ctx, text, HEADF, size) + 70; h = size * 1.7
+    x = x if x is not None else 540; y = y if y is not None else 250
+    ctx.save(); ctx.translate(x, y); ctx.rotate(math.radians(rot + 2 * math.sin(t * 1.5))); ctx.scale(s_, s_)
+    ctx.set_source_rgba(0, 0, 0, 0.35); ctx.rectangle(-w / 2 + 8, -h / 2 + 12, w, h); ctx.fill()
+    src(ctx, C["paper"]); ctx.move_to(-w / 2, -h / 2)
+    for i in range(9):
+        ctx.line_to(-w / 2 + w * (i + 1) / 9, -h / 2 + (3 if i % 2 else -2))
+    ctx.line_to(w / 2, h / 2); ctx.line_to(-w / 2, h / 2 + 2); ctx.close_path(); ctx.fill()
+    src(ctx, "#E8E2BF", 0.75); ctx.save(); ctx.rotate(math.radians(4)); ctx.rectangle(-70, -h / 2 - 18, 140, 36); ctx.fill(); ctx.restore()
+    label(ctx, text, 0, size * 0.36, size, C["ink"], HEADF, shadow=False)
+    ctx.restore()
+
+
+def stamp(ctx, text, t, t0, x=540, y=640, size=110, rot=-11, col=None):
+    if t < t0 or not text:
+        return
+    k = eo(p(t, t0, 0.16))
+    s_ = 2.4 - 1.4 * k
+    col = col or C["red"]
+    ctx.save(); ctx.translate(x, y); ctx.rotate(math.radians(rot)); ctx.scale(s_, s_)
+    w = tw(ctx, text, HEADF, size) + 80; h = size * 1.55
+    a = k * 0.92
+    ctx.set_line_width(12); src(ctx, col, a); rrect(ctx, -w / 2, -h / 2, w, h, 18); ctx.stroke()
+    ctx.set_line_width(4); rrect(ctx, -w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 10); ctx.stroke()
+    label(ctx, text, 0, size * 0.36, size, col, HEADF, a, shadow=False)
+    # worn ink: knock out speckles
+    rnd = random.Random(len(text))
+    ctx.set_operator(cairo.OPERATOR_DEST_OUT)
+    for _ in range(160):
+        ctx.arc(rnd.uniform(-w / 2, w / 2), rnd.uniform(-h / 2, h / 2), rnd.uniform(1.5, 5), 0, 6.3)
+        ctx.set_source_rgba(0, 0, 0, rnd.uniform(0.3, 0.8)); ctx.fill()
+    ctx.set_operator(cairo.OPERATOR_OVER)
+    ctx.restore()
+
+
+# ============================================================ scenes
+
+def draw_world(ctx, t, T, sc):
+    cam = Cam(sc, t, T)
+    bg = sc.get("bg", "city")
+    BGS.get(bg, bg_black)(ctx, t, cam, sc)
+    gy = GROUND.get(bg, 1650)
+    with Layer(ctx, cam, 0.85) as c:
+        draw_props(c, [o for o in sc.get("props", []) if not o.get("front")], t)
+        draw_figs(c, sc.get("figs", []), t, gy)
+        draw_props(c, [o for o in sc.get("props", []) if o.get("front")], t)
+    fx = sc.get("fx", [])
+    if "rain" in fx:
+        fx_rain(ctx, t)
+    if "snow" in fx:
+        fx_snow(ctx, t)
+    if "dust" in fx:
+        fx_dust(ctx, t)
+    if "lightning" in fx:
+        fx_lightning(ctx, t, T)
+    if "siren" in fx:
+        fx_siren(ctx, t)
+    if "fog" in fx:
+        fog_band(ctx, t, 1500, 380, 0.22)
+    overlay(ctx, t, sc.get("mood", "night"))
+
+
+def s_shot(ctx, t, c):
+    sc = c.sc; T = c.T
+    draw_world(ctx, t, T, sc)
+    draw_info(ctx, sc.get("info"), t, T, sc)
+    if sc.get("sticker"):
+        sticker(ctx, sc["sticker"], t, y=sc.get("sticker_y", 0.12) * H)
+    if sc.get("stamp"):
+        stamp(ctx, sc["stamp"], t, sc.get("_stamp_t", 0.35), y=sc.get("stamp_y", 0.33) * H)
+    # short white flash on cuts that open a new chapter
+    if sc.get("sticker") and t < 0.08:
+        ctx.set_source_rgba(1, 1, 1, 0.25 * (1 - t / 0.08)); ctx.paint()
+
+
+def s_cover(ctx, t, c):
+    sc = c.sc; T = c.T; ep = E.CURRENT_EP
+    draw_world(ctx, t, T, sc)
+    g = cairo.LinearGradient(0, 0, 0, 900); g.add_color_stop_rgba(0, 0, 0, 0, 0.8); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.rectangle(0, 0, W, 900); ctx.fill()
+    q = lambda d: eo(p(t, d, 0.2))
+    label(ctx, "ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ", 540, 150, 28, "#DDE3EE", LABF, q(0), spacing=5)
+    src(ctx, C["red"], q(0)); ctx.rectangle(470, 182, 140, 6); ctx.fill()
+    hook = sc.get("hook", ep.get("title", "")).upper()
+    lines = [l.strip() for l in hook.split("|")]
+    size = 150
+    while size > 70 and max(tw(ctx, l, HEADF, size) for l in lines) > 980:
+        size -= 4
+    y = 260 + size * 0.8
+    for i, l in enumerate(lines[:3]):
+        s_ = pop(t, 0.04 + 0.06 * i, 0.28)
+        if s_ < 0.01:
+            y += size * 1.02
+            continue
+        ctx.save(); ctx.translate(540, y - size * 0.35); ctx.scale(s_, s_); ctx.translate(-540, -(y - size * 0.35))
+        label(ctx, l, 540, y, size, "#FFFFFF" if (i == 0 and len(lines) > 1) else C["yel"], HEADF, min(1, s_ * 2), stroke=10)
+        ctx.restore()
+        y += size * 1.02
+    title = ep.get("title", "").upper()
+    ts = 54
+    while ts > 30 and tw(ctx, title, HEADF, ts) > 940:
+        ts -= 2
+    label(ctx, title, 540, y + 30, ts, C["ora"], HEADF, q(0.15), stroke=7)
+    if sc.get("subtitle"):
+        label(ctx, sc["subtitle"], 540, y + 90, 32, "#DDE3EE", LABF, q(0.2), stroke=5)
+
+
+def s_next(ctx, t, c):
+    sc = c.sc
+    bg_black(ctx, t, Cam({"cam": "push"}, t, c.T), sc)
+    overlay(ctx, t, "night")
+    sticker(ctx, sc.get("text", "ЧАСТЬ 2 →"), t, y=900, size=92, rot=-4, t0=0.05)
+
+
+E.SCENES.update(shot=s_shot, cover=s_cover, next=s_next)
+
+
+# ============================================================ subtitles (word by word)
+
+def parse_sub(s):
+    """«[yellow words] normal {red words}» -> [(word, colour)]; digits are yellow by default."""
+    s = s.replace("\u2011", "-").replace("\u00a0", " ")
+    out, mode, cur = [], None, ""
+    for ch in s:
+        if ch in "[{":
+            if cur.strip():
+                out += [(w, mode) for w in cur.split()]
+            cur = ""; mode = "yel" if ch == "[" else "red"
+        elif ch in "]}":
+            out += [(w, mode) for w in cur.split()]; cur = ""; mode = None
+        else:
+            cur += ch
+    out += [(w, mode) for w in cur.split()]
+    res = []
+    for w, m in out:
+        if res and all(not ch.isalnum() for ch in w) and w[0] not in "«—–($€₽№%":
+            res[-1] = (res[-1][0] + w, res[-1][1])   # punctuation sticks to the previous word
+            continue
+        if m is None and (any(ch.isdigit() for ch in w) or w.strip(",.!?:;") in ("$", "€", "₽")):
+            m = "yel"
+        res.append((w, m))
+    return res
+
+
+def subtitle(ctx, tm, t):
+    sc = None
+    ta = t - E.LEAD
+    for (s, e, sub) in tm["parts"]:
+        if not sub or s - 0.05 > ta:
+            continue
+        words = parse_sub(sub)
+        if not words:
+            continue
+        # per-word times by character share
+        L = [len(w) + 1.5 for w, _ in words]; tot = sum(L); span = max(0.3, (e - s) * 0.92)
+        starts, acc = [], s
+        for l in L:
+            starts.append(acc); acc += span * l / tot
+        if ta > e + 0.6:
+            continue
+        size = 78
+        maxw = 940
+
+        def lay(sz):
+            face(ctx, SUBF, sz); sp = ctx.text_extents(" ").x_advance
+            lines, cur, cw = [], [], 0
+            for i, (w, m) in enumerate(words):
+                ww = tw(ctx, w, SUBF, sz)
+                if cur and cw + sp + ww > maxw:
+                    lines.append(cur); cur, cw = [], 0
+                cur.append((i, w, m, ww)); cw += (sp if cw else 0) + ww
+            if cur:
+                lines.append(cur)
+            return lines, sp
+        lines, sp = lay(size)
+        if len(lines) > 3:
+            size = 64; lines, sp = lay(size)
+        lh = size * 1.18
+        yc = 960 if not E.CURRENT_EP else E.CURRENT_EP.get("sub_y", 0.5) * H
+        y0 = yc - (len(lines) - 1) * lh / 2
+        for pass_ in (0, 1):
+            for li, ln in enumerate(lines):
+                tot_w = sum(x[3] for x in ln) + sp * (len(ln) - 1)
+                x = 540 - tot_w / 2; y = y0 + li * lh
+                for (i, w, m, ww) in ln:
+                    if ta >= starts[i] - 0.02:
+                        k = p(ta, starts[i] - 0.02, 0.14); s_ = 1.25 - 0.25 * eo(k)
+                        ctx.save(); ctx.translate(x + ww / 2, y - size * 0.35); ctx.scale(s_, s_); ctx.translate(-(x + ww / 2), -(y - size * 0.35))
+                        face(ctx, SUBF, size); ctx.move_to(x, y); ctx.text_path(w)
+                        if pass_ == 0:
+                            ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(13); ctx.set_source_rgba(0, 0, 0, 0.95); ctx.stroke()
+                        else:
+                            src(ctx, {"yel": C["yel"], "red": "#FF3B3B"}.get(m, "#FFFFFF")); ctx.fill()
+                        ctx.restore()
+                    x += ww + sp
+        return
+
+
+E.SUB_HOOKS["toon"] = subtitle
+
+
+# ============================================================ prepare (inheritance, auto camera)
+
+INHERIT = ("bg", "figs", "props", "fx", "mood", "focus")
+
+
+def prepare(ep):
+    """Fill inherited fields and vary the camera so consecutive shots never look the same."""
+    prev = {}
+    n = 0
+    for sc in ep["scenes"]:
+        if sc["type"] not in ("shot", "cover"):
+            continue
+        for k in INHERIT:
+            if k not in sc and k in prev:
+                sc[k] = prev[k]
+        if "cam" not in sc:
+            sc["cam"] = CAMS[n % len(CAMS)]
+        if "frame" not in sc:
+            sc["frame"] = "close" if (n % 3 == 2 and sc.get("figs")) else "wide"
+        if sc.get("frame") == "close" and "focus" not in sc and sc.get("figs"):
+            f = sc["figs"][0]; gy = GROUND.get(sc.get("bg", "city"), 1650) / H
+            sc["focus"] = [f.get("x", 0.5), min(0.9, f.get("y", gy) - 0.14 * f.get("s", 1.0))]
+        if sc.get("stamp") and "_stamp_t" not in sc:
+            sc["_stamp_t"] = float(sc.get("stamp_at", 0.35))
+        prev = {k: sc[k] for k in INHERIT if k in sc}
+        n += 1
+    return ep
+
+
+# ============================================================ sound: dark ambient music + effects
+
+def _noise(n, sr, fc, rnd):
+    x = rnd.standard_normal(n); X = np.fft.rfft(x); f = np.fft.rfftfreq(n, 1 / sr)
+    X *= 1 / (1 + (f / fc) ** 4); y = np.fft.irfft(X, n)
+    return y / (np.abs(y).max() + 1e-9)
+
+
+def _tone(freq, t, harm=6):
+    y = np.zeros_like(t)
+    for h in range(1, harm + 1):
+        y += np.sin(2 * np.pi * freq * h * t + h) / h ** 1.3
+    return y
+
+
+def sfx(kind, sr, rnd):
+    if kind == "boom":
+        L = int(2.4 * sr); tt = np.arange(L) / sr
+        return (np.sin(2 * np.pi * (52 - 14 * tt) * tt) * np.exp(-tt * 2.0) * 0.9 + _noise(L, sr, 180, rnd) * np.exp(-tt * 4) * 0.4)
+    if kind == "whoosh":
+        L = int(0.7 * sr); tt = np.arange(L) / sr; env = np.sin(np.pi * tt / tt[-1]) ** 2
+        return _noise(L, sr, 1400, rnd) * env * 0.35
+    if kind == "tick":
+        L = int(0.06 * sr); tt = np.arange(L) / sr
+        return np.sin(2 * np.pi * 2400 * tt) * np.exp(-tt * 90) * 0.35 + _noise(L, sr, 5000, rnd) * np.exp(-tt * 120) * 0.15
+    if kind == "stamp":
+        L = int(0.6 * sr); tt = np.arange(L) / sr
+        return np.sin(2 * np.pi * 70 * tt) * np.exp(-tt * 14) * 0.9 + _noise(L, sr, 900, rnd) * np.exp(-tt * 30) * 0.5
+    if kind == "riser":
+        L = int(1.6 * sr); tt = np.arange(L) / sr
+        return _noise(L, sr, 2200, rnd) * (tt / tt[-1]) ** 2 * 0.3 + np.sin(2 * np.pi * (200 + 300 * tt) * tt) * (tt / tt[-1]) ** 2 * 0.12
+    if kind == "thunder":
+        L = int(3.0 * sr); tt = np.arange(L) / sr
+        return _noise(L, sr, 300, rnd) * np.exp(-tt * 1.2) * 0.8
+    if kind == "siren":
+        L = int(2.5 * sr); tt = np.arange(L) / sr; f = 700 + 250 * np.sin(2 * np.pi * 1.2 * tt)
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * 0.14 * np.minimum(1, tt * 3) * np.minimum(1, (tt[-1] - tt) * 3)
+    if kind == "heart":
+        L = int(1.9 * sr); y = np.zeros(L)
+        for off in (0.0, 0.28, 0.95, 1.23):
+            i0 = int(off * sr); tt = np.arange(int(0.25 * sr)) / sr
+            seg_ = np.sin(2 * np.pi * 55 * tt) * np.exp(-tt * 20) * 0.8
+            y[i0:i0 + len(seg_)] += seg_[:max(0, L - i0)]
+        return y
+    if kind == "pop":
+        L = int(0.12 * sr); tt = np.arange(L) / sr
+        return np.sin(2 * np.pi * (600 - 2500 * tt) * tt) * np.exp(-tt * 40) * 0.3
+    return np.zeros(1)
+
+
+def make_bed(path, dur, events, sr=48000, seed=1):
+    """Continuous slow dark-ambient music (minor pad + sub + soft pulse) and the sound effects at their times."""
+    rnd = np.random.default_rng(seed)
+    n = int(dur * sr); t = np.arange(n) / sr
+    roots = [110.0, 87.31, 73.42, 82.41]      # A, F, D, E  (Am - F - Dm - E)
+    chords = [(1, 1.189, 1.498), (1, 1.26, 1.498), (1, 1.189, 1.498), (1, 1.26, 1.498)]
+    pad = np.zeros(n); seg = 8.0
+    for i in range(int(dur / seg) + 2):
+        r = roots[i % 4]; ch = chords[i % 4]
+        a0 = i * seg - 1.5; m = (t >= a0) & (t < a0 + seg + 3)
+        if not m.any():
+            continue
+        tt = t[m] - a0; env = np.minimum(1, tt / 2.0) * np.minimum(1, np.maximum(0, (seg + 3 - tt) / 2.5))
+        y = sum(_tone(r * k, t[m], 5) for k in ch) + 0.5 * _tone(r * 2, t[m] * 1.003, 3)
+        pad[m] += y * env
+    sub = np.sin(2 * np.pi * 55 * t) * 0.5
+    pulse = np.zeros(n)
+    for i in range(int(dur / 1.0)):
+        i0 = int(i * 1.0 * sr); L = min(n - i0, int(0.3 * sr)); tt = np.arange(L) / sr
+        pulse[i0:i0 + L] += np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 16) * (0.7 if i % 2 == 0 else 0.4)
+    air = _noise(n, sr, 2500, rnd) * 0.05 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * t))
+    # soft low-pass for the pad (moving average)
+    k = 24; pad = np.convolve(pad, np.ones(k) / k, mode="same")
+    y = 0.16 * pad / (np.abs(pad).max() + 1e-9) + 0.10 * sub + 0.22 * pulse + air
+    for (at, kind) in events:
+        s_ = sfx(kind, sr, rnd); i0 = int(max(0, at) * sr); L = min(len(s_), n - i0)
+        if L > 0:
+            y[i0:i0 + L] += s_[:L] * 0.9
+    fade = np.minimum(1, np.minimum(t / 0.6, (dur - t) / 1.0))
+    y *= np.clip(fade, 0, 1)
+    y = y / (np.abs(y).max() + 1e-9) * 0.7
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((y * 32767).astype(np.int16).tobytes())
+
+
+def events_for(ep, offs, timing):
+    ev = []
+    for sc, o, tm in zip(ep["scenes"], offs, timing):
+        T = E.scene_dur(sc, tm)
+        if sc["type"] == "cover":
+            ev.append((o + 0.02, "boom"))
+        if sc["type"] == "next":
+            ev.append((o, "whoosh"))
+        kinds = sc.get("sfx", [])
+        kinds = [kinds] if isinstance(kinds, str) else kinds
+        for k in kinds:
+            ev.append((o + (0.0 if k != "riser" else max(0, T - 1.6)), k))
+        if sc.get("stamp"):
+            ev.append((o + sc.get("_stamp_t", 0.35), "stamp"))
+        if sc.get("sticker"):
+            ev.append((o, "pop"))
+        info = sc.get("info") or {}
+        if info.get("k") == "timer":
+            for i in range(int(T)):
+                ev.append((o + 0.1 + i, "tick"))
+        if info.get("k") in ("counter", "people"):
+            for i in range(9):
+                ev.append((o + 0.1 + i * 0.1, "tick"))
+    return ev

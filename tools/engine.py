@@ -175,8 +175,12 @@ DECO_HOOKS = {}  # theme -> fn(ctx, ep, idx, t, T): drawn after background, befo
 CURRENT_EP = {}
 
 
+TYPE_TAIL = {}   # scene type -> tail after narration (s); themes may register
+NO_FADE = set()  # themes that cut hard between scenes (no fade-in from background)
+
+
 def apply_theme(ep):
-    global THEME, BG1, BG2, CARD, GOLD, DARK, MUTED, CURRENT_EP, WHITE
+    global THEME, BG1, BG2, CARD, GOLD, DARK, MUTED, CURRENT_EP, WHITE, LEAD
     CURRENT_EP = ep
     th = ep.get("theme", "classic")
     d = THEMES.get(th, CLASSIC)
@@ -184,6 +188,7 @@ def apply_theme(ep):
     BG1, BG2, CARD, GOLD, DARK, MUTED = d["BG1"], d["BG2"], d["CARD"], d["GOLD"], d["DARK"], d["MUTED"]
     WHITE = d.get("TEXT", "#F4F6FA")
     PAL.clear(); PAL.update(d["PAL"])
+    LEAD = d.get("LEAD", 0.30)
 
 
 def background_tech(ctx, tg):
@@ -662,6 +667,8 @@ NO_HEADER = {"title", "outro", "hook", "cta", "fruit", "finale"}
 
 
 def scene_dur(sc, tm):
+    if sc["type"] in TYPE_TAIL:
+        return round((LEAD + tm["dur"] + TYPE_TAIL[sc["type"]]) * FPS) / FPS
     tail = OUTRO_TAIL if sc["type"] in ("outro", "cta", "finale") else (0.15 if sc["type"] == "hook" else (1.8 if sc["type"] == "hend" else (0.3 if sc["type"] == "hsource" else TAIL)))
     return round((LEAD + tm["dur"] + tail) * FPS) / FPS
 
@@ -691,7 +698,7 @@ def draw(ep, idx, t, timing, offs):
         lg.add_color_stop_rgba(1, *sw, 0)
         ctx.set_source(lg); ctx.paint()
     subtitle(ctx, tm, t)
-    a_in = eo(p(t, 0, 0.2))
+    a_in = 1.0 if THEME in NO_FADE else eo(p(t, 0, 0.2))
     if a_in < 1:
         ctx.set_source_rgba(*hexc(BG2)[:3], 1 - a_in); ctx.paint()
     return surf

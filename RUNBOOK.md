@@ -1,8 +1,9 @@
 # Daily true-crime stories — runbook (night.mare.share)
 
-**Two real, documented criminal cases per day**, each told in **3 Reels of about 1 minute** (parts 1, 2, 3), Russian
-clear voice-over (Ruslan, natural pitch, no echo; quiet ambient bed that ducks under the voice) over cinematic photos, for
-Instagram account **night.mare.share** (Windsor.ai connector `instagram`, account id `17841455308124550`).
+**Two real, documented criminal cases per day**, each told in **3 Reels of 60–105 s** (parts 1, 2, 3) as **2D animation**
+(flat night illustration, faceless silhouettes, infographics, stickers, stamps — theme `toon`, tools/toon.py), with a
+slow, weighty Russian narrator (Ruslan) over continuous dark-ambient music and sound effects, for Instagram account
+**night.mare.share** (Windsor.ai connector `instagram`, account id `17841455308124550`).
 
 | slot | publish time (Asia/Bishkek) | episode folder | video files |
 |------|-----------------------------|----------------|-------------|
@@ -13,113 +14,135 @@ Each scheduled run makes ONE slot. The three parts of a case are published one r
 **part 3 → part 2 → part 1**, so part 1 ends up on top of the profile grid.
 
 The user's wishes (keep them):
-- The narrator never says the part number, and the video never shows «Часть N» / «N из 3» / «продолжение».
-  The part number is only in the description.
-- The description is only about the video (what happens in this part) + hashtags. **No sources and no photo credits
-  in the description.**
-- The video is only the story. Part 3 gets a short silent «ФОТО» card at the very end automatically, only when a picture
-  of the case is CC BY (that licence requires naming the author); with only CC0 / Public domain pictures there is no card.
+- The narrator never says the part number. On screen the part number appears ONLY as the silent paper sticker
+  «ЧАСТЬ 2 →» / «ЧАСТЬ 3 →» at the very end of parts 1 and 2 (scene type `next`). No «продолжение» in the voice.
+- The description is only about the video (what happens in this part) + hashtags: «<Title> — часть N из 3» in the first
+  line. **No sources and no credits in the description.** No sources card in the video either.
+- Everything is drawn (no photos), so no picture credits are needed.
 
-(Archived workflows: `RUNBOOK-fruits.md`, `RUNBOOK-horror-fiction.md` — don't use them.)
+(Archived workflows: `RUNBOOK-fruits.md`, `RUNBOOK-horror-fiction.md`; the photo look `theme: horror` is kept only as a fallback.)
 
 Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/videos/<file>.mp4`.
-
-## Backlog first
-
-If `episodes/backlog/crime-*/part1..3/episode.json` exists, use the oldest case instead of researching a new one: re-check
-its facts quickly, `git mv` the folder to `episodes/YYYY-MM-DD-crime<slot>/`, then continue from step 3.
 
 ## Choosing a case (strict)
 
 - Before choosing, `git pull --rebase` and read `episodes.md` AND the folder names in `episodes/` (the other slot of the
-  same day may already have taken a case). Never repeat a case. Make the two cases of a day different in kind and
-  country (e.g. a heist at 17:00, a mystery or escape at 21:00).
+  same day may already have taken a case). Never repeat a case (backlog `episodes/backlog/crime-*` first, if any).
+  Make the two cases of a day different in kind and country.
 - **Real and well documented**: at least 15 years old, and either decided in court or officially documented by police/FBI/
   archives (famous unsolved cases are fine when described only through official facts).
 - Prefer cases without graphic violence: heists and robberies, art and museum thefts, hijackings, prison escapes, cons and
   frauds, forgeries, smuggling, famous unsolved mysteries. If a case involves deaths, mention them briefly and neutrally.
 - **Never**: cases with child victims, sexual crimes, terrorism or mass shootings, suicides, torture; recent cases; cases
-  still in court; anything that could glorify the criminal or teach how to commit a crime (no method details beyond what
-  the story needs).
-- **People**: never name or hint at suspects who were not convicted. Don't name private victims; use names only of
-  convicted perpetrators or of the alias/case name everyone uses (e.g. «Дэн Купер»). No speculation presented as fact.
+  still in court; anything that could glorify the criminal or teach how to commit a crime.
+- **People**: never name or hint at suspects who were not convicted. Don't name private victims (use roles: «стюардесса»,
+  «охранник»); names only of convicted perpetrators or of the alias/case name everyone uses («Дэн Купер»).
+  No speculation presented as fact. All characters are drawn as faceless silhouettes — never try to portray a real face.
+- Every fact (dates, places, sums, numbers, quotes, outcomes) must come from at least **two reliable sources** found today
+  (official/FBI/police/courts/archives, Britannica, major media, serious history sites). If it can't be confirmed, leave it
+  out. Keep the sources in `package.source` (internal, never published).
 
-## Research and script
+## Script rules (the user's 20 rules, adapted to true crime)
 
-- Every fact (dates, places, sums, numbers, outcomes) must come from at least **two reliable sources** found today:
-  official (FBI, police, courts, national archives), encyclopedias (Britannica), major media, serious local history sites.
-  If something can't be confirmed, leave it out. Keep the sources in `package.source` (internal only, not published).
-- Russian, calm documentary voice, short sentences, present tense for tension. Part 1 — setting and the crime begins;
-  part 2 — the crime unfolds / the escape; part 3 — investigation, what is known, how it ended or why it is unsolved.
-  Each part **55–65 s** (≈ 130–150 words). Parts 1–2 end on a natural hook line, never «продолжение следует».
-- TTS text: numbers as words in the right case; foreign names spelled for the voice («Нортвест Ориент», «Норджек»).
-  Subtitles (2nd string) use normal spelling and digits in every grammatical case («Боинга‑727»), ≤ 45 characters each.
+1. **Hook in the first 3 seconds** (the `cover` shot): drop the viewer into a frightening or intriguing situation —
+   «Рядом с тобой сидит человек с бомбой.», «Представь: ты охранник, и сейф уже пуст.» No greeting, no intro.
+   Parts 2 and 3 also open with their own hook (a tense moment of that part), never with a recap or a part number.
+2. **A promise that holds them to the end** (early in part 1, and once in parts 2–3): «Досмотри до конца. Там улика,
+   которую не разгадали до сих пор.», «Он сделал всего одну ошибку.» The promise must be paid off later in the case.
+3. **Exact numbers** instead of vague words: «200 000 долларов», «36 пассажиров», «за 4 минуты», «−20°C», «3 метра».
+   Only verified numbers.
+4. **Numbered chapters**: «Первое… Второе… Третье…» for demands, mistakes, clues, steps of the plan — shown with chapter
+   stickers («1. БИЛЕТ», «2. ЗАПИСКА», «3. ТРЕБОВАНИЯ») and/or the `list` infographic.
+5. **A hero**: tell it through one person (the perpetrator by alias, a guard, an investigator, a stewardess — by role),
+   so it's a story, not a lecture.
+6. **Riddles inside the facts**: unexpected turns («Платит наличными. Имя в билете — Дэн Купер. Но такого человека
+   не существует.»).
+7. **Open ending of parts 1–2**: the last spoken line is a cliffhanger (danger, a question), then the silent sticker
+   «ЧАСТЬ 2 →». Part 3 ends with the outcome / the unanswered question, often with a stamp («НЕ РАСКРЫТО», «ПОЙМАН»).
+8. **Short sentences: 3–7 words, one sentence = one shot.** 30–45 shots per part.
 
-## Episode format (one `episode.json` per part)
+## Visual rules
+
+9. **Each shot 1–2 s** (one short sentence). No still frames: every shot has a camera move (auto), shots longer than
+   2.6 s get an automatic punch-in cut. Change background, framing (`frame: close`) or the infographic often.
+10. **Colour = emotion**: dark blue/black night by default; warm yellow/orange for safety, money, light; red (`mood: danger`)
+    for threat. Rim light `warm` for the hero, `cool` for others, `red` for danger.
+11. **Infographics** on every 3–5th shot: `timer` (02:59), `thermo`, `route` on a map, `radius`, `counter`, `people`, `date`,
+    `clock`, `big` number, `list`. Numbers move on screen.
+12. **Chapter stickers**: white paper stickers («1. БИЛЕТ», «НОЧЬ 1», «ДЕНЬ 2») open each chapter.
+13. **Stamps**: a red stamp for the key moment / rule («УГОН», «ПУСТО», «ПОЙМАН», «НЕ РАСКРЫТО»).
+14. **Faceless characters**: simple silhouettes, so the viewer can put themselves in their place.
+
+## Subtitles and sound
+
+15. Word-by-word subtitles, big Montserrat Black in the middle of the screen (automatic).
+16. Colour key words in the subtitle (2nd) string: `[yellow]` = good/money/important, `{red}` = danger. Digits are yellow
+    automatically. Write numbers as digits in subtitles, as words in the TTS text.
+17. Continuous slow dark-ambient music (automatic) + a sound effect on every turn: `"sfx": "boom|whoosh|tick|riser|thunder|
+    siren|heart"`. Stamps, stickers, timers and counters get their sounds automatically.
+18. Narrator slow and weighty: `"speed": 1.06` (this is Piper length_scale: bigger = slower; keep 1.02–1.10).
+
+## Format
+
+19. 9:16, **60–105 s per part** (aim 70–90 s). Instagram text: «<Title> — часть N из 3» (description only).
+20. Every part ends with a hook into the next one (rule 7).
+
+## Episode format (one `episode.json` per part) — see `tools/examples/toon_cooper_part1.json`
 
 ```
-{"theme": "horror", "audio": "horror", "title": "<Дело …>", "part": 1, "parts_total": 3, "speed": 1.0,
+{"theme": "toon", "audio": "toon", "title": "<Дело …>", "part": 1, "parts_total": 3, "speed": 1.06,
  "caption": "...", "package": {"title": "...", "source": "<sources, internal>"},
  "scenes": [
-   {"type": "htitle", "image": "horror/<key>", "hook": "<2–5 word headline, «|» = line break>", "subtitle": "<place · date>",
-    "parts": [["<spoken hook>", ""]]},
-   {"type": "hstory", "image": "horror/<key>", "pan": "in|out|left|right|up|down", "focus": 0.5,
-    "parts": [["tts", "subtitle"], ...], "prompt": "..."},
-   ...  (6–9 hstory scenes; change picture every 5–8 s)
-   part 3 only, last: {"type": "hsource", "hold": 3.0, "parts": [["", ""]]}
+   {"type": "cover", "hook": "<2–4 words, «|» = line break>", "subtitle": "<place · date>", "bg": "...", "figs": [...],
+    "parts": [["<spoken hook sentence>", ""]]},
+   {"type": "shot", "bg": "...", "figs": [...], "props": [...], "fx": [...], "mood": "...", "info": {...},
+    "sticker": "...", "stamp": "...", "sfx": "...", "frame": "close", "focus": [x, y],
+    "parts": [["<TTS: one sentence, 3–7 words>", "<subtitle with [yellow] / {red} words, digits>"]]},
+   ...  (30–45 shots)
+   parts 1–2 only, last: {"type": "next", "text": "ЧАСТЬ 2 →", "hold": 1.6, "parts": [["", ""]]}
  ]}
 ```
-- Title scene speech = the hook said aloud, **never the part number**. Part 1: «<Title>. <hook>.»
-  (e.g. «Дело Дэна Купера. Двести тысяч долларов и парашют.»); parts 2 and 3: only the hook
-  (e.g. «Прыжок в темноту.», «Восемьсот подозреваемых. И ни одного ответа.»).
-- `prompt` per scene: English AI-video prompt ending with:
-  `Cinematic true-crime reconstruction, period-accurate look, teal-and-orange cinematic grade, warm practical light, night, light film grain, low-key lighting, slow camera, no real faces, vertical 9:16, no text, no logos, no watermarks, no gore.`
-- `caption` (published as is via caption.txt):
+- `bg`, `figs`, `props`, `fx`, `mood`, `focus` carry over to the next shots until changed (set `"figs": []`, `"props": []`
+  to clear). Camera (`cam`) and framing vary automatically; set `"cam": "shake"` for impacts.
+- Backgrounds `bg`: city, street, airport, sky (plane flying), cabin (airliner interior), forest, river, office (desk lamp),
+  board (investigation board with red strings), vault, prison (searchlight), road, museum (frames), black (for infographics
+  and props), map, rail (train). Ground line is automatic.
+- Figures `figs`: `{"k": "man|woman|cop|crowd", "pose": "stand|walk|run|sit|point|hold|hands_up|jump|fall|think|crouch|kneel",
+  "x": 0..1, "s": scale (1 = 600 px tall), "dir": 1|-1, "acc": ["hat","cap","briefcase","bag","note","tie","coat"],
+  "move": px/s (walking), "rim": "warm|cool|red"}`. `jump` draws a parachute. `crowd` has `"n"`.
+- Props `props`: `{"k": ..., "x": 0..1, "y": 0..1, "s": scale}` — briefcase, bomb (open briefcase with wires), money (`n`
+  stacks), bag ($ sack), note (`text`), parachute, plane, car, police (car with flashing lights), door, safe, phone (`ring`),
+  clock, magnifier, fingerprint, footprints, handcuffs, newspaper (`text` headline), ticket (`text`, `sub`), frame (empty
+  picture frame), question, key, lamp, tie. Add `"in": 0.3` to pop a prop in after 0.3 s.
+- FX `fx`: rain, snow, dust, fog, lightning, siren.
+- Info `info` (drawn in the upper part, `y` = centre 0..1, default 0.24; keep it above 0.40 so it doesn't hit the subtitles):
+  `counter {to, from, pre, suf, label}`, `big {text, label}`, `timer {from: "02:59", to: "02:40", label}`,
+  `thermo {value, unit, label}`, `date {d, m, year}`, `clock {time}`, `route {pts: [[x, y, "label"], ...], label}`
+  (with `bg: "map"` the points are screen positions — keep them between y 0.1 and 0.42), `radius {x, yy, label}`,
+  `people {n, label, hl: [i], missing: true}`, `list {items, done, active}`.
+- Stickers: `"sticker": "1. БИЛЕТ"` (top). Stamps: `"stamp": "УГОН", "stamp_at": 0.25` (+ automatic shake and thud).
+  Don't put a stamp and an `info` in the same shot (they overlap); a sticker + info is fine.
+- `caption`:
   ```
   <Title> — часть N из 3
-  <2–4 sentences about what happens in THIS part: who, where, when, what is at stake; tease, don't spoil later parts; no gore>
-  <part 1: «Смотрите все 3 части 👆» / part 2–3: «Начало — в части 1.» (or similar)>
+  <2–4 sentences about what happens in THIS part; tease, don't spoil later parts; no gore>
+  <part 1: «Смотрите все 3 части 👆» / parts 2–3: «Начало — в части 1.»>
 
   #реальныеистории #truecrime #загадки #историипреступлений … (5–8 hashtags)
   ```
-  No «Источники», no «Фото:», no links.
-- Reference: the latest `episodes/*-crime*/`.
-
-## Look (like late.night.stories__ covers)
-
-- Cover (`htitle`): picture, small «ОСНОВАНО НА РЕАЛЬНЫХ СОБЫТИЯХ», short red line, a big **hook** headline in Oswald
-  (line 1 white, the rest yellow→orange), the case title in yellow at the bottom and «place · date» under it. Every part
-  gets its OWN hook that teases that part, e.g. Cooper: «200 000 $|и парашют», «Прыжок|в темноту», «800 подозреваемых|0 ответов».
-  Pick the most striking picture of the part for the cover (it becomes the Instagram thumbnail).
-- Story scenes: teal/orange grade, round lens vignette, yellow case title at the top, bold white outlined captions
-  (numbers in yellow). No part number anywhere.
-- Fonts: tools/fonts/Oswald-*.ttf (installed by setup.sh), Inter.
-
-## Pictures (Wikimedia Commons, free licences only)
-
-- Library: `assets/photos/horror/<key>/full.jpg` (+ meta.json). `python3 tools/photos.py list`. Generic atmospheric
-  shots work (airport, plane, money, river, corridor, forest, fog, rain, street, station, door, window, stairs, room…).
-  Reuse freely. Prefer CC0 / Public domain pictures (no credit card needed).
-- New one: `python3 tools/photos.py search horror/<key> "<english query>" --n 6`, LOOK at `cand/sheet.png`, then
-  `python3 tools/photos.py pick horror/<key> <n> --full`. Only CC0 / Public domain / CC BY are offered.
-- **Never** use photos of real people (perpetrators, victims, investigators, mugshots, composite sketches), real crime
-  scenes, bodies, weapons pointed at people, nudity, famous artworks, text/logos/watermarks.
-- Wikimedia rate-limits this network hard (429). The tool waits and skips; don't loop. Reuse library pictures rather than
-  block the publication.
 
 ## Steps (S = your slot, 17 or 21)
 
 1. `bash tools/setup.sh`
 2. Pull, choose and research the case; write `episodes/YYYY-MM-DD-crimeS/part1|part2|part3/episode.json`.
-3. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crimeS/partN --stills` → LOOK at `stills/sheet.png` and fix;
-   each part 55–65 s (adjust text, not speed beyond 0.95–1.05).
+3. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crimeS/partN --stills` → LOOK at `stills/sheet.png`: text
+   readable, infographics not hitting the subtitles, figures visible, nothing cut off; fix. Each part 60–105 s.
 4. For each part: `python3 tools/make.py episodes/YYYY-MM-DD-crimeS/partN --reuse-audio` → `video.mp4`, `caption.txt`,
-   `package.md`, `subtitles.srt`. Spot-check 3 frames per part (no «часть» on screen, nothing cut off).
+   `package.md`, `subtitles.srt` (~2 min per part). Spot-check 3 frames per part.
    `--reuse-audio` takes subtitle text from `build/timing.json`: after changing any text, run `--stills` again (no reuse) first.
-5. Copy to `videos/YYYY-MM-DD-crimeS-p1.mp4`, `-p2.mp4`, `-p3.mp4`. Delete files in `videos/` older than 2 days
-   (they are already published; Pages sites are limited to 1 GB). Commit the episode folders (episode.json, caption.txt,
-   package.md, subtitles.srt), new pictures and the videos; `git pull --rebase origin main`; push (on a push conflict pull
-   and push again).
+5. Copy to `videos/YYYY-MM-DD-crimeS-p1.mp4`, `-p2.mp4`, `-p3.mp4`. Delete files in `videos/` older than 2 days.
+   Commit the episode folders (episode.json, caption.txt, package.md, subtitles.srt) and the videos;
+   `git pull --rebase origin main`; push (on a push conflict pull and push again).
 6. Wait for GitHub Pages: poll `https://api.github.com/repos/Talantbey/kg-v-cifrah/deployments` until the deployment for your
    pushed sha (or newer) has status `success`.
 7. At the slot time (17:00 or 21:00 Asia/Bishkek; if already past, go on) publish with Windsor `execute_action`: connector
