@@ -1075,6 +1075,68 @@ PROPS = dict(briefcase=pr_briefcase, bomb=lambda c, x, y, s, t, o: pr_briefcase(
              question=pr_question, key=pr_key, lamp=pr_lamp, tie=pr_tie)
 
 
+def pr_laptop(c, x, y, s, t, o):
+    """Laptop seen from the front; o: {"mode": "code|alert|ok", "text": "..."}."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    mode = o.get("mode", "code")
+    glowc = {"code": C["cool"], "alert": C["red"], "ok": "#38E07B"}.get(mode, C["cool"])
+    glow(c, 0, -150, 420, glowc, 0.22 + (0.1 * (math.sin(t * 8) > 0) if mode == "alert" else 0))
+    src(c, "#0B1220"); rrect(c, -230, -320, 460, 300, 16); c.fill()                  # lid
+    scr = "#081A2E" if mode != "alert" else "#2A0608"
+    src(c, scr); rrect(c, -210, -300, 420, 260, 8); c.fill()                         # screen
+    if mode == "alert":
+        on = (t * 2.5) % 1 < 0.6
+        c.move_to(0, -270); c.line_to(70, -150); c.line_to(-70, -150); c.close_path(); src(c, C["red"], 1 if on else 0.5); c.fill()
+        label(c, "!", 0, -168, 80, "#FFFFFF", HEADF, shadow=False)
+        label(c, o.get("text", "ДОСТУП"), 0, -90, 34, C["red"], HEADF, shadow=False)
+    else:
+        rnd = random.Random(7); n = int((t * 9) % 9) + 1
+        for i in range(9):
+            if i >= n and mode == "code":
+                break
+            w_ = rnd.uniform(90, 330); col = rnd.choice([C["cool"], "#38E07B", C["yel"], "#9AA7C0"])
+            src(c, col, 0.85); c.rectangle(-190 + (i % 3) * 16, -285 + i * 26, w_, 10); c.fill()
+        if o.get("text"):
+            label(c, o["text"], 0, -60, 30, C["yel"], HEADF, shadow=False)
+    src(c, "#111A2C"); c.move_to(-280, -20); c.line_to(280, -20); c.line_to(300, 10); c.line_to(-300, 10); c.close_path(); c.fill()  # base
+    src(c, "#1E2A44"); c.rectangle(-60, -16, 120, 8); c.fill()
+    c.restore()
+
+
+def pr_coin(c, x, y, s, t, o):
+    """Spinning gold crypto coin with a ₿ mark; o: {"n": stack count}."""
+    c.save(); c.translate(x, y + 8 * math.sin(t * 2)); c.scale(s, s)
+    glow(c, 0, 0, 260, C["yel"], 0.25)
+    sx = max(0.15, abs(math.cos(t * 2.2)))
+    c.save(); c.scale(sx, 1)
+    src(c, "#B8862B"); c.arc(0, 8, 120, 0, 2 * math.pi); c.fill()
+    g = cairo.RadialGradient(-40, -40, 10, 0, 0, 125)
+    g.add_color_stop_rgb(0, *hexc("#FFE28A")[:3]); g.add_color_stop_rgb(1, *hexc("#E0A21E")[:3])
+    c.set_source(g); c.arc(0, 0, 120, 0, 2 * math.pi); c.fill()
+    c.set_line_width(8); src(c, "#B8862B"); c.arc(0, 0, 96, 0, 2 * math.pi); c.stroke()
+    if sx > 0.45:
+        label(c, "₿", 0, 46, 130, "#8A5A10", HEADF, shadow=False)
+    c.restore(); c.restore()
+
+
+def pr_server(c, x, y, s, t, o):
+    """Server rack with blinking lights (red when o.alert)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#0A1222"); rrect(c, -150, -620, 300, 620, 12); c.fill()
+    for i in range(8):
+        yy = -600 + i * 74
+        src(c, "#16233F"); rrect(c, -130, yy, 260, 60, 6); c.fill()
+        for k in range(4):
+            on = math.sin(t * (5 + k) + i * 1.7 + k) > 0
+            col = C["red"] if o.get("alert") else ("#38E07B" if k % 2 else C["cool"])
+            glow(c, 70 + k * 14, yy + 30, 10, col, 0.9 if on else 0.2)
+        src(c, "#0A1222"); c.rectangle(-115, yy + 22, 120, 14); c.fill()
+    c.restore()
+
+
+PROPS.update(laptop=pr_laptop, coin=pr_coin, server=pr_server)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))
@@ -1441,11 +1503,16 @@ def parse_sub(s):
     out, mode, cur = [], None, ""
     for ch in s:
         if ch in "[{":
+            carry = ""
+            if cur and not cur[-1].isspace():          # «[word] -> keep « glued to the coloured word
+                parts_ = cur.split(); carry = parts_.pop() if parts_ else ""
+                cur = " ".join(parts_)
             if cur.strip():
                 out += [(w, mode) for w in cur.split()]
-            cur = ""; mode = "yel" if ch == "[" else "red"
+            cur = carry; mode = "yel" if ch == "[" else "red"
         elif ch in "]}":
             out += [(w, mode) for w in cur.split()]; cur = ""; mode = None
+            continue
         else:
             cur += ch
     out += [(w, mode) for w in cur.split()]
