@@ -1137,6 +1137,120 @@ def pr_server(c, x, y, s, t, o):
 PROPS.update(laptop=pr_laptop, coin=pr_coin, server=pr_server)
 
 
+# ---- sewer tunnel / safe-deposit wall backgrounds + moto, wine, torch props (crime17 2026-12-04)
+
+def bg_sewer(ctx, t, cam, sc):
+    """Brick sewer tunnel with an arch, a water channel and a lamp glow."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#0B1324"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        # far arch (vanishing tunnel)
+        glow(c, 540, 1180, 420, C["warm"], 0.10)
+        src(c, "#04070E"); c.arc(540, 1150, 170, math.pi, 0); c.line_to(710, 1420); c.line_to(370, 1420); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.45) as c:
+        # brick arch walls
+        for ring in range(10):
+            r0 = 300 + ring * 70
+            c.set_line_width(64); src(c, "#1C2B49" if ring % 2 else "#16243F")
+            c.arc(540, 1150, r0, math.pi, 2 * math.pi); c.stroke()
+            for k in range(14):
+                a = math.pi + k * math.pi / 13 + (ring % 2) * 0.12
+                c.set_line_width(4); src(c, "#0B1324")
+                c.move_to(540 + math.cos(a) * (r0 - 32), 1150 + math.sin(a) * (r0 - 32))
+                c.line_to(540 + math.cos(a) * (r0 + 32), 1150 + math.sin(a) * (r0 + 32)); c.stroke()
+        src(c, "#16243F"); c.rectangle(-400, 1150, 640, 560); c.fill(); c.rectangle(840, 1150, 640, 560); c.fill()
+        for i in range(9):
+            src(c, "#0B1324"); c.rectangle(-400, 1180 + i * 60, 640, 4); c.fill(); c.rectangle(840, 1180 + i * 60, 640, 4); c.fill()
+        # pipe + lamp
+        src(c, "#2B3B5C"); c.rectangle(-400, 1000, 560, 34); c.fill()
+        glow(c, 900, 760, 260, C["warm"], 0.35); src(c, C["warm"]); c.arc(900, 760, 18, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        g = cairo.LinearGradient(0, 1600, 0, H)
+        g.add_color_stop_rgb(0, *hexc("#1E3A4A")[:3]); g.add_color_stop_rgb(1, *hexc("#0A161E")[:3])
+        c.set_source(g); c.move_to(240, 1420); c.line_to(840, 1420); c.line_to(W + 400, H + 300); c.line_to(-400, H + 300); c.close_path(); c.fill()
+        for i in range(22):
+            x = 540 + ((i * 131 + t * 60) % 900 - 450) * (1 + i * 0.05); y = 1450 + i * 22
+            src(c, "#7FB3C9", 0.22); c.rectangle(x, y, 50 + i * 3, 3); c.fill()
+        src(c, "#0E1626"); c.rectangle(-400, 1660, 420, 600); c.fill(); c.rectangle(1060, 1660, 420, 600); c.fill()
+
+
+def bg_boxes(ctx, t, cam, sc):
+    """Wall of safe-deposit boxes; o.get('open') of them hang open and glow gold."""
+    rnd = random.Random(sc.get("seed", 11))
+    with Layer(ctx, cam, 0.35) as c:
+        src(c, "#0D1729"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        glow(c, 540, 900, 900, C["cool"], 0.10)
+        bw, bh = 150, 110
+        n_open = sc.get("open_boxes", 0.35)
+        for row in range(-2, 15):
+            for col in range(-3, 10):
+                x, y = col * (bw + 14) + 30, row * (bh + 14) + 120
+                op = rnd.random() < n_open
+                src(c, "#2A3B5E" if not op else "#06090F"); rrect(c, x, y, bw, bh, 6); c.fill()
+                if op:
+                    glow(c, x + bw / 2, y + bh / 2, 70, C["yel"], 0.35)
+                    src(c, "#3C4F78"); c.move_to(x, y); c.line_to(x - 40, y + 14); c.line_to(x - 40, y + bh + 14); c.line_to(x, y + bh); c.close_path(); c.fill()
+                else:
+                    src(c, "#7D93BC"); c.arc(x + bw - 26, y + bh / 2, 9, 0, 6.3); c.fill()
+                    src(c, "#1B2A47"); c.rectangle(x + 16, y + 16, 50, 12); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#070D1A"); c.rectangle(-400, 1670, W + 800, 600); c.fill()
+
+
+def pr_moto(c, x, y, s, t, o):
+    """Motorbike silhouette with a headlight; y = ground."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    for wx in (-150, 150):
+        src(c, "#000000"); c.arc(wx, -70, 70, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -70, 26, 0, 6.3); c.fill()
+        c.save(); c.translate(wx, -70); c.rotate(t * 12)
+        src(c, "#5A6A8E"); c.rectangle(-60, -3, 120, 6); c.fill(); c.restore()
+    src(c, "#05080F")
+    c.move_to(-150, -80); c.line_to(-60, -170); c.line_to(60, -170); c.line_to(150, -70); c.line_to(100, -60); c.line_to(-40, -90); c.close_path(); c.fill()
+    rrect(c, -110, -200, 130, 36, 14); c.fill()
+    c.set_line_width(14); c.move_to(80, -170); c.line_to(120, -250); c.line_to(80, -270); c.stroke()
+    g = cairo.LinearGradient(140, -220, 800, -220)
+    g.add_color_stop_rgba(0, *rgb("#FFF3C4", 0.55)); g.add_color_stop_rgba(1, *rgb("#FFF3C4", 0))
+    c.move_to(140, -230); c.line_to(800, -330); c.line_to(800, -90); c.line_to(140, -205); c.close_path(); c.set_source(g); c.fill()
+    glow(c, 140, -218, 36, "#FFF3C4", 0.9)
+    c.restore()
+
+
+def pr_wine(c, x, y, s, t, o):
+    """Wine bottle and a glass."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -120, 200, C["warm"], 0.18)
+    src(c, "#3B0F1A"); rrect(c, -50, -260, 100, 260, 18); c.fill(); c.rectangle(-16, -360, 32, 110); c.fill()
+    src(c, C["paper"], 0.9); c.rectangle(-40, -170, 80, 70); c.fill()
+    src(c, "#B99657"); c.rectangle(-18, -370, 36, 20); c.fill()
+    src(c, "#9AB3D9", 0.5); c.move_to(90, -180); c.line_to(170, -180); c.curve_to(170, -110, 140, -90, 130, -90)
+    c.line_to(130, -10); c.line_to(160, 0); c.line_to(100, 0); c.line_to(130, -10); c.line_to(130, -90)
+    c.curve_to(120, -90, 90, -110, 90, -180); c.close_path(); c.fill()
+    src(c, "#8A1628"); c.move_to(95, -150); c.line_to(165, -150); c.curve_to(160, -110, 140, -100, 130, -100); c.curve_to(120, -100, 100, -110, 95, -150); c.fill()
+    c.restore()
+
+
+def pr_torch(c, x, y, s, t, o):
+    """Gas cylinder with a cutting torch flame and sparks; o.n = cylinders."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 1))
+    for i in range(n):
+        cx = -90 * (n - 1) / 2 + i * 90
+        src(c, "#2E4A7A" if i % 2 else "#7A2E2E"); rrect(c, cx - 36, -330, 72, 330, 30); c.fill()
+        src(c, "#B9C5DB"); c.rectangle(cx - 10, -360, 20, 34); c.fill()
+    c.set_line_width(8); src(c, "#111827"); c.move_to(0, -360); c.curve_to(120, -460, 220, -320, 260, -300); c.stroke()
+    fl = 1 + 0.15 * math.sin(t * 40)
+    glow(c, 300, -300, 160 * fl, C["ora"], 0.6); glow(c, 300, -300, 60 * fl, "#CFE6FF", 0.9)
+    rnd = random.Random(int(t * 20))
+    for _ in range(14):
+        a = rnd.uniform(-0.6, 1.2); d = rnd.uniform(40, 220)
+        src(c, C["yel"], 0.9); c.arc(300 + math.cos(a) * d, -300 + math.sin(a) * d, 4, 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(moto=pr_moto, wine=pr_wine, torch=pr_torch)
+BGS.update(sewer=bg_sewer, boxes=bg_boxes)
+GROUND.update(sewer=1660, boxes=1670)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))
