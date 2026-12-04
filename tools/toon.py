@@ -1251,6 +1251,209 @@ BGS.update(sewer=bg_sewer, boxes=bg_boxes)
 GROUND.update(sewer=1660, boxes=1670)
 
 
+# ---- Tower / jewel cellar / palace backgrounds + crown, orb, sceptre, mallet, pistol, throne props (crime21 2026-12-04)
+
+def _battlements(c, x0, x1, y, h, col, step=60):
+    src(c, col); c.rectangle(x0, y, x1 - x0, h); c.fill()
+    x = x0
+    while x < x1:
+        c.rectangle(x, y - 36, step * 0.55, 38); c.fill(); x += step
+
+
+def bg_tower(ctx, t, cam, sc):
+    """Night fortress: square keep with four turrets behind a crenellated wall, river in front."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#060C1E", "#1A2B4E"); stars(c, t, 80, 800); moon(c, 820, 330, 60)
+    with Layer(ctx, cam, 0.3) as c:
+        kx, ky, kw, kh = 250, 760, 580, 620
+        glow(c, 540, 1000, 600, C["cool"], 0.10)
+        src(c, "#1C2C4D"); c.rectangle(kx, ky, kw, kh); c.fill()
+        _battlements(c, kx, kx + kw, ky, 10, "#1C2C4D", 58)
+        for tx in (kx - 30, kx + kw - 60):
+            src(c, "#22355B"); c.rectangle(tx, ky - 160, 90, kh + 160); c.fill()
+            src(c, "#2A4170"); c.move_to(tx - 10, ky - 160); c.curve_to(tx + 10, ky - 250, tx + 80, ky - 250, tx + 100, ky - 160); c.close_path(); c.fill()
+            src(c, "#3A4F7A"); c.rectangle(tx + 42, ky - 300, 6, 60); c.fill()
+            src(c, C["red"]); c.move_to(tx + 48, ky - 300); c.line_to(tx + 48 + 40 + 6 * math.sin(t * 3), ky - 286); c.line_to(tx + 48, ky - 272); c.close_path(); c.fill()
+        for r in range(3):
+            for k in range(4):
+                wx = kx + 70 + k * 130; wy = ky + 90 + r * 170
+                on = (r * 4 + k) in (2, 5, 9)
+                src(c, C["win"] if on else "#0B1428", 0.85 if on else 1); c.move_to(wx, wy + 90); c.line_to(wx, wy + 20)
+                c.curve_to(wx, wy - 8, wx + 40, wy - 8, wx + 40, wy + 20); c.line_to(wx + 40, wy + 90); c.close_path(); c.fill()
+                if on:
+                    glow(c, wx + 20, wy + 50, 80, C["warm"], 0.25)
+    with Layer(ctx, cam, 0.6) as c:
+        _battlements(c, -400, W + 400, 1300, 300, "#111C33", 70)
+        src(c, "#0A1222"); c.move_to(440, 1600); c.line_to(440, 1440); c.curve_to(440, 1360, 640, 1360, 640, 1440); c.line_to(640, 1600); c.close_path(); c.fill()
+        c.set_line_width(6); src(c, "#2A3B5E")
+        for i in range(5):
+            c.move_to(460 + i * 40, 1400); c.line_to(460 + i * 40, 1600); c.stroke()
+        glow(c, 380, 1420, 70, C["warm"], 0.6); src(c, C["warm"]); c.arc(380, 1420, 10, 0, 6.3); c.fill()
+        glow(c, 700, 1420, 70, C["warm"], 0.6); src(c, C["warm"]); c.arc(700, 1420, 10, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1600, "#060B16", "#0E1830")
+        for i in range(18):
+            x = (i * 151 + t * 40) % (W + 400) - 200; y = 1700 + (i % 6) * 40
+            src(c, "#86B6FF", 0.12); c.rectangle(x, y, 90, 3); c.fill()
+
+
+def _regalia(c, cx, cy, s, t, alpha=1.0):
+    pr_crown(c, cx, cy, s, t, {})
+    pr_orb(c, cx - 230 * s, cy, s * 0.8, t, {})
+    pr_sceptre(c, cx + 230 * s, cy + 10, s * 0.8, t, {})
+
+
+def bg_jewels(ctx, t, cam, sc):
+    """Stone cellar: arched niche, regalia glowing behind an iron grille (sc.empty -> no regalia, sc.open -> grille open)."""
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#121A2C"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        rnd = random.Random(5)
+        for row in range(-3, 22):
+            off = (row % 2) * 70
+            for col in range(-3, 10):
+                src(c, "#18223A" if rnd.random() < 0.5 else "#151E33"); c.rectangle(col * 140 + off, row * 90, 134, 84); c.fill()
+    with Layer(ctx, cam, 0.5) as c:
+        src(c, "#070B15"); c.move_to(180, 1600); c.line_to(180, 900); c.curve_to(180, 620, 900, 620, 900, 900); c.line_to(900, 1600); c.close_path(); c.fill()
+        if not sc.get("empty"):
+            glow(c, 540, 1150, 420, C["yel"], 0.30)
+            src(c, "#3A1020"); c.rectangle(250, 1300, 580, 40); c.fill()
+            _regalia(c, 540, 1290, 1.0, t)
+        if not sc.get("open"):
+            c.set_line_width(14); src(c, "#4A5878")
+            for i in range(8):
+                x = 200 + i * 97
+                c.move_to(x, 1600); c.line_to(x, 700 if 300 < x < 800 else 820); c.stroke()
+            for yy in (900, 1250):
+                c.move_to(180, yy); c.line_to(900, yy); c.stroke()
+        glow(c, 110, 860, 120, C["ora"], 0.5 + 0.1 * math.sin(t * 9)); src(c, C["ora"]); c.arc(110, 860, 14, 0, 6.3); c.fill()
+        src(c, "#3A2A1C"); c.rectangle(100, 870, 20, 80); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#070D1A"); c.rectangle(-400, 1670, W + 800, 600); c.fill()
+
+
+def bg_palace(ctx, t, cam, sc):
+    """Royal hall: red curtains, columns, a throne under a canopy, candles."""
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#1A1226"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        glow(c, 540, 900, 700, C["warm"], 0.12)
+        for x in (60, 1020):
+            src(c, "#5A0F1E"); c.move_to(x - 200, -100); c.line_to(x + 200, -100); c.curve_to(x + 120, 700, x + 60, 1300, x + 120, 1700)
+            c.line_to(x - 120, 1700); c.curve_to(x - 60, 1300, x - 120, 700, x - 200, -100); c.close_path(); c.fill()
+        for x in (250, 830):
+            src(c, "#2A2140"); c.rectangle(x - 40, 300, 80, 1400); c.fill(); src(c, "#B8862B"); c.rectangle(x - 55, 290, 110, 30); c.fill()
+        src(c, "#7A1420"); c.move_to(360, 380); c.line_to(720, 380); c.line_to(680, 520); c.line_to(400, 520); c.close_path(); c.fill()
+        src(c, "#B8862B"); c.rectangle(360, 370, 360, 18); c.fill()
+        if sc.get("throne", 1):
+            pr_throne(c, 540, 1660, 1.0, t, {})
+        for x in (150, 930):
+            src(c, C["paper"]); c.rectangle(x - 10, 1100, 20, 90); c.fill()
+            fl = 1 + 0.12 * math.sin(t * 11 + x)
+            glow(c, x, 1085, 90 * fl, C["warm"], 0.6); src(c, C["yel"]); c.arc(x, 1088, 9 * fl, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#0E0A16"); c.rectangle(-400, 1670, W + 800, 600); c.fill()
+        src(c, "#5A0F1E"); c.move_to(300, 1670); c.line_to(780, 1670); c.line_to(1000, H + 200); c.line_to(80, H + 200); c.close_path(); c.fill()
+
+
+def pr_crown(c, x, y, s, t, o):
+    """Royal crown; y = bottom. o.flat -> squashed by a mallet."""
+    c.save(); c.translate(x, y); c.scale(s, s * (0.45 if o.get("flat") else 1))
+    if o.get("flat"):
+        c.rotate(math.radians(-4))
+    glow(c, 0, -110, 230, C["yel"], 0.35)
+    src(c, "#5A0F1E"); c.move_to(-110, -30); c.curve_to(-120, -200, 120, -200, 110, -30); c.close_path(); c.fill()
+    g = cairo.LinearGradient(-140, 0, 140, 0)
+    g.add_color_stop_rgb(0, *hexc("#B8862B")[:3]); g.add_color_stop_rgb(0.5, *hexc("#FFE28A")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+    c.set_source(g)
+    rrect(c, -140, -60, 280, 60, 10); c.fill()
+    for i, xx in enumerate((-130, -65, 0, 65, 130)):
+        c.set_source(g); c.move_to(xx - 26, -50); c.line_to(xx, -150 - (40 if i == 2 else 0)); c.line_to(xx + 26, -50); c.close_path(); c.fill()
+        c.arc(xx, -158 - (40 if i == 2 else 0), 14, 0, 6.3); c.fill()
+    c.set_source(g); c.rectangle(-6, -250, 12, 60); c.fill(); c.rectangle(-26, -232, 52, 12); c.fill()
+    for xx, col in ((-90, C["red"]), (-30, "#2E8BFF"), (30, "#38E07B"), (90, C["red"])):
+        tw_ = 0.7 + 0.3 * math.sin(t * 5 + xx)
+        src(c, col); c.arc(xx, -30, 13, 0, 6.3); c.fill(); src(c, "#FFFFFF", 0.6 * tw_); c.arc(xx - 4, -34, 4, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_orb(c, x, y, s, t, o):
+    """Royal orb with a cross; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -90, 170, C["yel"], 0.3)
+    g = cairo.RadialGradient(-30, -120, 10, 0, -90, 95)
+    g.add_color_stop_rgb(0, *hexc("#FFE28A")[:3]); g.add_color_stop_rgb(1, *hexc("#B8862B")[:3])
+    c.set_source(g); c.arc(0, -90, 90, 0, 6.3); c.fill()
+    src(c, "#8A6420"); c.rectangle(-90, -98, 180, 16); c.fill(); c.rectangle(-8, -180, 16, 90); c.fill()
+    c.set_source(g); c.rectangle(-7, -260, 14, 80); c.fill(); c.rectangle(-30, -235, 60, 14); c.fill()
+    src(c, C["red"]); c.arc(0, -90, 12, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_sceptre(c, x, y, s, t, o):
+    """Long royal sceptre standing upright; y = bottom. o.cut -> sawn in two halves."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -300, 160, C["yel"], 0.25)
+    g = cairo.LinearGradient(-14, 0, 14, 0)
+    g.add_color_stop_rgb(0, *hexc("#8A6420")[:3]); g.add_color_stop_rgb(0.5, *hexc("#FFE28A")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+    gap = 50 if o.get("cut") else 0
+    c.save()
+    if gap:
+        c.translate(-40, 0); c.rotate(math.radians(-8))
+    c.set_source(g); c.rectangle(-12, -290, 24, 290); c.fill()
+    c.restore()
+    c.save()
+    if gap:
+        c.translate(40, -gap); c.rotate(math.radians(8))
+    c.set_source(g); c.rectangle(-12, -580, 24, 290); c.fill()
+    src(c, "#B8862B"); c.arc(0, -600, 34, 0, 6.3); c.fill()
+    src(c, "#B44CFF"); c.arc(0, -600, 20, 0, 6.3); c.fill()
+    c.set_source(g); c.rectangle(-5, -680, 10, 50); c.fill(); c.rectangle(-22, -665, 44, 10); c.fill()
+    c.restore()
+    if gap:
+        rnd = random.Random(int(t * 20))
+        for _ in range(10):
+            src(c, C["yel"], 0.9); c.arc(rnd.uniform(-60, 60), -300 + rnd.uniform(-40, 40), 4, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_mallet(c, x, y, s, t, o):
+    """Wooden mallet; o.swing -> swings down repeatedly; y = point of the head."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    a = -50 + 60 * abs(math.sin(t * 5)) if o.get("swing") else o.get("r", -30)
+    c.rotate(math.radians(a))
+    src(c, "#5A3A22"); rrect(c, -14, -20, 28, 420, 10); c.fill()
+    src(c, "#7A5232"); rrect(c, -110, -90, 220, 110, 18); c.fill()
+    src(c, "#4A2F1A"); c.rectangle(-110, -50, 220, 12); c.fill()
+    c.restore()
+
+
+def pr_pistol(c, x, y, s, t, o):
+    """Old flintlock pistol pointing right; o.fire -> muzzle flash blinking."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#3A2A1C"); c.move_to(-160, 40); c.curve_to(-200, 120, -150, 160, -110, 150); c.line_to(-60, 20); c.close_path(); c.fill()
+    src(c, "#6E7A92"); rrect(c, -80, -10, 260, 34, 10); c.fill()
+    src(c, "#3A2A1C"); c.rectangle(-90, 14, 140, 26); c.fill()
+    if o.get("fire") and (t * 3) % 1 < 0.35:
+        glow(c, 220, 6, 150, C["ora"], 0.9); glow(c, 220, 6, 60, "#FFF3C4", 1)
+    c.restore()
+
+
+def pr_throne(c, x, y, s, t, o):
+    """Throne silhouette with gold trim; y = floor."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -400, 380, C["warm"], 0.15)
+    src(c, "#B8862B"); rrect(c, -170, -760, 340, 760, 30); c.fill()
+    src(c, "#7A1420"); rrect(c, -140, -730, 280, 470, 24); c.fill()
+    src(c, "#B8862B"); c.arc(0, -770, 40, 0, 6.3); c.fill()
+    src(c, "#5A0F1E"); c.rectangle(-200, -300, 400, 80); c.fill()
+    src(c, "#B8862B"); c.rectangle(-210, -310, 420, 16); c.fill(); c.rectangle(-200, -220, 30, 220); c.fill(); c.rectangle(170, -220, 30, 220); c.fill()
+    c.restore()
+
+
+PROPS.update(crown=pr_crown, orb=pr_orb, sceptre=pr_sceptre, mallet=pr_mallet, pistol=pr_pistol, throne=pr_throne)
+BGS.update(tower=bg_tower, jewels=bg_jewels, palace=bg_palace)
+GROUND.update(tower=1650, jewels=1670, palace=1670)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))
