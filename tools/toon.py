@@ -1454,6 +1454,91 @@ BGS.update(tower=bg_tower, jewels=bg_jewels, palace=bg_palace)
 GROUND.update(tower=1650, jewels=1670, palace=1670)
 
 
+# ---- bank hall background + smg, drill, gasmask props (crime17 2026-12-05)
+
+def bg_bank(ctx, t, cam, sc):
+    """1970s bank hall: tall windows, columns, wall clock, teller counter with glass windows and lamps."""
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#16233F"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        glow(c, 540, 700, 700, C["warm"], 0.08)
+        for wx in (130, 470, 810):
+            src(c, "#0B1530"); c.rectangle(wx - 10, 300, 160, 560); c.fill()
+            src(c, "#1F3561"); c.rectangle(wx, 310, 140, 540); c.fill()
+            src(c, "#0B1530"); c.rectangle(wx + 66, 310, 8, 540); c.fill(); c.rectangle(wx, 570, 140, 8); c.fill()
+        for cx in (60, 380, 720, 1040):
+            src(c, "#22345A"); c.rectangle(cx - 34, 220, 68, 1300); c.fill()
+            src(c, "#2C4170"); c.rectangle(cx - 46, 220, 92, 30); c.fill(); c.rectangle(cx - 46, 1490, 92, 30); c.fill()
+        # wall clock
+        src(c, C["paper"]); c.arc(540, 180, 70, 0, 6.3); c.fill()
+        c.set_line_width(8); src(c, C["ink"])
+        c.move_to(540, 180); c.line_to(540, 130); c.stroke()
+        a = t * 0.8
+        c.set_line_width(5); c.move_to(540, 180); c.line_to(540 + math.sin(a) * 55, 180 - math.cos(a) * 55); c.stroke()
+    with Layer(ctx, cam, 0.55) as c:
+        # teller counter with glass windows
+        src(c, C["wood"]); c.rectangle(-400, 1250, W + 800, 60); c.fill()
+        src(c, "#2A1E14"); c.rectangle(-400, 1310, W + 800, 360); c.fill()
+        for i in range(5):
+            x = -60 + i * 260
+            src(c, "#9AB3D9", 0.14); c.rectangle(x, 950, 220, 300); c.fill()
+            c.set_line_width(6); src(c, "#3A4F7A"); c.rectangle(x, 950, 220, 300); c.stroke()
+            src(c, "#0A1222"); c.rectangle(x + 70, 1210, 80, 40); c.fill()
+            glow(c, x + 110, 930, 90, C["warm"], 0.35); src(c, C["warm"]); c.arc(x + 110, 930, 10, 0, 6.3); c.fill()
+            src(c, "#3A2A1C", 0.8); c.rectangle(x + 30, 1360, 160, 220); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#070D1A"); c.rectangle(-400, 1670, W + 800, 600); c.fill()
+        for i in range(-3, 12):
+            src(c, "#0E1830"); c.rectangle(i * 140, 1670, 6, 600); c.fill()
+
+
+def pr_smg(c, x, y, s, t, o):
+    """Submachine gun silhouette pointing right; o.fire -> muzzle flash blinking."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s); c.rotate(math.radians(o.get("r", 0)))
+    glow(c, 0, 0, 380, C["cool"], 0.18)
+    src(c, "#3A4A6E"); rrect(c, -200, -40, 380, 70, 14); c.fill()          # body
+    src(c, "#4A5A80"); c.rectangle(180, -22, 130, 30); c.fill()           # barrel
+    src(c, "#0D111C"); c.rectangle(-40, 30, 50, 150); c.fill()            # magazine
+    src(c, "#0D111C"); c.move_to(-150, 30); c.line_to(-110, 30); c.line_to(-130, 140); c.line_to(-175, 140); c.close_path(); c.fill()
+    src(c, "#0D111C"); c.move_to(-200, -30); c.line_to(-360, -10); c.line_to(-360, 50); c.line_to(-200, 20); c.close_path(); c.fill()
+    src(c, "#8FA6CF"); c.rectangle(-180, -36, 340, 8); c.fill()
+    if o.get("fire") and (t * 6) % 1 < 0.4:
+        glow(c, 330, -8, 160, C["ora"], 0.9); glow(c, 330, -8, 60, "#FFF3C4", 1)
+    c.restore()
+
+
+def pr_drill(c, x, y, s, t, o):
+    """A drill bit coming down through the ceiling (y = ceiling line), spinning, with falling dust; o.hole -> hole + gas."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#0A1222"); c.rectangle(-600, -400, 1200, 400); c.fill()                     # slab above
+    src(c, "#2A3B5E"); c.rectangle(-600, -20, 1200, 20); c.fill()
+    k = sm(p(t, 0.0, 1.2))
+    if o.get("hole"):
+        src(c, "#000000"); c.save(); c.scale(1, 0.4); c.arc(0, 0, 50, 0, 6.3); c.restore(); c.fill()
+        for i in range(10):
+            ph = (t * 0.5 + i / 10) % 1
+            glow(c, math.sin(i * 2.1 + t) * 160 * ph, 60 + ph * 650, 90 + ph * 220, "#C9E7A8", 0.45 * (1 - ph))
+        glow(c, 0, 20, 90, "#C9E7A8", 0.6)
+    else:
+        L = 60 + 220 * k
+        src(c, "#9AA7C0"); c.rectangle(-14, -20, 28, L); c.fill()
+        c.set_line_width(5); src(c, "#4A5878")
+        off = (t * 120) % 30
+        yy = -20 + off
+        while yy < L - 20:
+            c.move_to(-14, yy); c.line_to(14, yy + 14); c.stroke(); yy += 30
+        c.move_to(-14, L - 20); c.line_to(0, L + 20); c.line_to(14, L - 20); c.close_path(); src(c, "#9AA7C0"); c.fill()
+        rnd = random.Random(int(t * 15))
+        for _ in range(16):
+            dx = rnd.uniform(-60, 60); dy = rnd.uniform(10, 600)
+            src(c, "#B9C5DB", 0.6); c.arc(dx, dy, rnd.uniform(2, 5), 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(smg=pr_smg, drill=pr_drill)
+BGS.update(bank=bg_bank)
+GROUND.update(bank=1670)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))

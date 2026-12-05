@@ -1,0 +1,555 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шесть дней в хранилище",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шесть дней в хранилище — часть 2 из 3\nЗаложница звонит премьер-министру Швеции — и боится не грабителей, а полиции. В тесном хранилище грабитель отдаёт пленнице куртку, а наверху полиция сверлит потолок, чтобы пустить газ.\nВаша версия — что сделают грабители, когда пойдёт газ? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит реальные истории.\n\n#реальныеистории #truecrime #загадки #историипреступлений #стокгольм #ограбление #заложники #швеция",
+ "package": {
+  "title": "Шесть дней в хранилище — часть 2",
+  "source": "History.com 'Stockholm Syndrome' (C. Klein); TIME 'The Bank Robbery that gave Stockholm Syndrome its name'; Smithsonian Magazine 'The Six-Day Hostage Standoff That Gave Rise to Stockholm Syndrome' (2017); Wikipedia 'Norrmalmstorg robbery', 'Jan-Erik Olsson'; AP via NBC New York (2023) 'What is Stockholm syndrome? It all started with a bank robbery 50 years ago'; Nordstjernan 'Stockholm Syndrome turns 40'; Fox News 'On this day August 23, 1973'; Mental Floss 'The story behind Stockholm syndrome'; Inside Edition (2023)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6 ДНЕЙ|В ХРАНИЛИЩЕ",
+   "subtitle": "Стокгольм · август 1973",
+   "bg": "bank",
+   "mood": "night",
+   "fx": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.68,
+     "y": 0.78,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Заложница звонит премьер-министру.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И защищает грабителей.",
+     "И {защищает} грабителей."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "sfx": "boom",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Стокгольм, семьдесят третий. Захват банка.",
+     "[Стокгольм], 1973-й. {Захват} банка."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ЗАЛОЖНИКА",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "«Я полностью доверяю им», — говорит она.",
+     "«Я полностью [доверяю] им», — говорит она."
+    ]
+   ],
+   "bg": "bank",
+   "info": null,
+   "sticker": "1. ЗВОНОК",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.68,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "«Я боюсь, что полиция пойдёт на штурм».",
+     "«Я боюсь, что {полиция} пойдёт на штурм»."
+    ]
+   ],
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "«И мы все погибнем».",
+     "«И мы все {погибнем}»."
+    ]
+   ],
+   "cam": "shake",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она просит отпустить её. С грабителями.",
+     "Она просит отпустить её. {С грабителями}."
+    ]
+   ],
+   "bg": "road",
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1,
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ответ — нет.",
+     "Ответ — {нет}."
+    ]
+   ],
+   "figs": [],
+   "props": [],
+   "bg": "office",
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.15
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А в хранилище начинается странное.",
+     "А в хранилище начинается {странное}."
+    ]
+   ],
+   "bg": "vault",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Заложнице холодно.",
+     "Заложнице {холодно}."
+    ]
+   ],
+   "bg": "boxes",
+   "sticker": "2. ХРАНИЛИЩЕ",
+   "fx": [
+    "dust"
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Грабитель отдаёт ей свою куртку.",
+     "Грабитель отдаёт ей свою [куртку]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.65,
+     "s": 1.15,
+     "rim": "warm",
+     "dir": -1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И дарит патрон. На память.",
+     "И дарит {патрон}. [На память]."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Другая заложница боится тесноты.",
+     "Другая заложница боится {тесноты}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.5,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1
+    }
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Её выпускают из хранилища. На верёвке.",
+     "Её выпускают из хранилища. {На верёвке}."
+    ]
+   ],
+   "bg": "bank",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1,
+     "move": 30
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.75,
+     "s": 1.15,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А она называет его добрым.",
+     "А она называет его [добрым]."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но у полиции — свой план.",
+     "Но у полиции — {свой план}."
+    ]
+   ],
+   "bg": "city",
+   "figs": [],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Над банком — квартира.",
+     "Над банком — [квартира]."
+    ]
+   ],
+   "sticker": "3. ПЛАН",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 1.15,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "cap"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Оттуда сверлят пол. Прямо в хранилище.",
+     "Оттуда сверлят пол. Прямо в {хранилище}."
+    ]
+   ],
+   "bg": "boxes",
+   "figs": [],
+   "props": [
+    {
+     "k": "drill",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 1.5
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В потолке хранилища — дыра.",
+     "В потолке хранилища — {дыра}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "drill",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 1.5,
+     "hole": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через неё пойдёт газ.",
+     "Через неё пойдёт {газ}."
+    ]
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать восьмое августа. Шестой день.",
+     "[28 августа]. {6-й} день."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "fx": [],
+   "info": {
+    "k": "date",
+    "d": 28,
+    "m": "АВГУСТА",
+    "year": 1973,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Газ идёт вниз.",
+     "{Газ} идёт вниз."
+    ]
+   ],
+   "bg": "boxes",
+   "info": null,
+   "fx": [
+    "fog"
+   ],
+   "props": [
+    {
+     "k": "drill",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 1.5,
+     "hole": true
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А внизу — заложники.",
+     "А внизу — {заложники}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.3,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1
+    },
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.55,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.8,
+     "s": 1.15,
+     "rim": "cool",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И двое с оружием…",
+     "И двое {с оружием}…"
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.35,
+     "s": 1.15,
+     "rim": "red",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.65,
+     "s": 1.15,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

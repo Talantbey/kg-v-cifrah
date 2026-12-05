@@ -1,0 +1,534 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шесть дней в хранилище",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шесть дней в хранилище — часть 3 из 3\nШестой день, газ в хранилище — и финал, которого полиция не ждала: заложники отказываются выходить первыми и обнимают тех, кто их захватил. Чем закончилось дело и какое слово с тех пор знает весь мир.\nСтрах или настоящая дружба? Пиши: страх или дружба 👇 Начало — в части 1.\nОтправь тому, кто любит загадки.\n\n#реальныеистории #truecrime #загадки #историипреступлений #стокгольм #ограбление #заложники #швеция",
+ "package": {
+  "title": "Шесть дней в хранилище — часть 3",
+  "source": "History.com 'Stockholm Syndrome' (C. Klein); TIME 'The Bank Robbery that gave Stockholm Syndrome its name'; Smithsonian Magazine 'The Six-Day Hostage Standoff That Gave Rise to Stockholm Syndrome' (2017); Wikipedia 'Norrmalmstorg robbery', 'Jan-Erik Olsson'; AP via NBC New York (2023) 'What is Stockholm syndrome? It all started with a bank robbery 50 years ago'; Nordstjernan 'Stockholm Syndrome turns 40'; Fox News 'On this day August 23, 1973'; Mental Floss 'The story behind Stockholm syndrome'; Inside Edition (2023)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6 ДНЕЙ|В ХРАНИЛИЩЕ",
+   "subtitle": "Стокгольм · август 1973",
+   "bg": "boxes",
+   "mood": "danger",
+   "fx": [
+    "fog"
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "drill",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 1.5,
+     "hole": true
+    }
+   ],
+   "parts": [
+    [
+     "Сквозь дыру в потолке льётся газ.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Внизу — заложники и двое с оружием.",
+     "Внизу — {заложники} и двое {с оружием}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.2,
+     "s": 0.95,
+     "rim": "cool",
+     "dir": 1
+    },
+    {
+     "k": "woman",
+     "pose": "crouch",
+     "x": 0.4,
+     "s": 0.95,
+     "rim": "cool",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.62,
+     "s": 1.15,
+     "rim": "red",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.84,
+     "s": 1.15,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "cap"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Стокгольм, семьдесят третий. Шестой день захвата.",
+     "[Стокгольм], 1973-й. {6-й} день захвата."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "fx": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "6",
+    "label": "ДНЕЙ В ХРАНИЛИЩЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И вскоре грабители сдаются.",
+     "И вскоре грабители {сдаются}."
+    ]
+   ],
+   "bg": "vault",
+   "info": null,
+   "stamp": "СДАЛИСЬ",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция: «Заложники, выходите первыми!»",
+     "Полиция: «Заложники, [выходите первыми]!»"
+    ]
+   ],
+   "bg": "bank",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 1.1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 1.05,
+     "rim": "cool",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но заложники отказываются.",
+     "Но заложники {отказываются}."
+    ]
+   ],
+   "sfx": "boom",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.95,
+     "rim": "cool",
+     "dir": 1
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 0.95,
+     "rim": "cool",
+     "dir": -1
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 0.95,
+     "rim": "cool",
+     "dir": 1
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "«Нет! Пусть они выйдут первыми!»",
+     "«Нет! Пусть {они} выйдут первыми!»"
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "point",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    }
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "«Иначе вы их застрелите!»",
+     "«Иначе вы их {застрелите}!»"
+    ]
+   ],
+   "cam": "shake",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И тут — самое странное.",
+     "И тут — самое {странное}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Заложницы обнимают грабителей.",
+     "Заложницы {обнимают} грабителей."
+    ]
+   ],
+   "bg": "bank",
+   "props": [],
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.58,
+     "s": 1.15,
+     "rim": "warm",
+     "dir": -1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И прощаются с ними.",
+     "И [прощаются] с ними."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.7,
+     "s": 1.15,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "move": 60
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Грабителю — десять лет тюрьмы.",
+     "Грабителю — [10 лет] тюрьмы."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "sticker": "ИТОГ",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "10",
+    "label": "ЛЕТ ТЮРЬМЫ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Приговор его другу отменяют.",
+     "Приговор его другу {отменяют}."
+    ]
+   ],
+   "bg": "office",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "cap"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А заложники приходят к ним в тюрьму.",
+     "А заложники приходят к ним [в тюрьму]."
+    ]
+   ],
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1,
+     "move": 40
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1,
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Почему? Психиатры ищут ответ.",
+     "{Почему?} Психиатры ищут ответ."
+    ]
+   ],
+   "bg": "board",
+   "figs": [],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шведский криминалист даёт этому имя.",
+     "Шведский криминалист даёт этому [имя]."
+    ]
+   ],
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.4,
+     "s": 1.15,
+     "rim": "warm",
+     "dir": 1,
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.72,
+     "y": 0.75,
+     "s": 0.9,
+     "text": "?"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Синдром Норрмальмсторг.",
+     "Синдром [Норрмальмсторг]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "НОРРМАЛЬМСТОРГ",
+    "label": "СИНДРОМ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А весь мир знает его как…",
+     "А весь мир знает его как…"
+    ]
+   ],
+   "info": null,
+   "sfx": "riser",
+   "bg": "city"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Стокгольмский синдром.",
+     "{Стокгольмский синдром}."
+    ]
+   ],
+   "bg": "black",
+   "stamp": "СИНДРОМ",
+   "stamp_at": 0.2
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Когда заложник защищает захватчика.",
+     "Когда заложник {защищает} захватчика."
+    ]
+   ],
+   "bg": "boxes",
+   "fx": [
+    "dust"
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "warm",
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 1.15,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это был страх или дружба? Пиши: страх или дружба.",
+     "Это был [страх] или [дружба]? Пиши: [страх] или [дружба]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ]
+  }
+ ]
+}
