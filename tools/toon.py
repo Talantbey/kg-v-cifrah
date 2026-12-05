@@ -1539,6 +1539,55 @@ BGS.update(bank=bg_bank)
 GROUND.update(bank=1670)
 
 
+# ---- white police motorbike, flare smoke, wanted poster (crime21 2026-12-05)
+
+def pr_wmoto(c, x, y, s, t, o):
+    """Police-style motorbike: white fairing and tank, windshield, blinking red lamp; y = ground."""
+    pr_moto(c, x, y, s, t, o)
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#E6ECF5"); c.move_to(-70, -168); c.line_to(55, -168); c.line_to(130, -92); c.line_to(-30, -98); c.close_path(); c.fill()
+    src(c, "#E6ECF5"); c.move_to(95, -250); c.line_to(165, -175); c.line_to(150, -120); c.line_to(95, -170); c.close_path(); c.fill()
+    src(c, "#9AB3D9", 0.55); c.move_to(100, -255); c.line_to(130, -330); c.line_to(150, -320); c.line_to(125, -250); c.close_path(); c.fill()
+    on = (t * 3) % 1 < 0.55
+    src(c, "#3A0A0A"); c.arc(60, -290, 16, 0, 6.3); c.fill()
+    if on and o.get("lamp", True):
+        glow(c, 60, -290, 110, C["red"], 0.85)
+    c.restore()
+
+
+def pr_smoke(c, x, y, s, t, o):
+    """Burning flare on the ground with thick white smoke rising; y = ground."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    fl = 1 + 0.25 * math.sin(t * 37) + 0.15 * math.sin(t * 23)
+    k = min(1.0, t / 0.6) if o.get("grow") else 1.0
+    for i in range(18):
+        ph = (t * 0.45 + i / 18) % 1
+        xx = math.sin(i * 1.7 + t * 0.8) * 140 * ph + (i % 5 - 2) * 30
+        glow(c, xx, -40 - ph * 760 * k, (90 + ph * 300) * k, "#D7DCE4", 0.55 * (1 - ph) * k)
+    glow(c, 0, -20, 260 * fl, C["red"], 0.55)
+    glow(c, 0, -20, 70 * fl, "#FFD9C4", 0.95)
+    c.restore()
+
+
+def pr_wanted(c, x, y, s, t, o):
+    """Paper wanted poster with a faceless helmeted silhouette; o.text = bottom line."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -3))); c.scale(s, s)
+    src(c, "#000000", 0.35); c.rectangle(-200, -270, 420, 580); c.fill()
+    src(c, C["paper"]); c.rectangle(-210, -290, 420, 580); c.fill()
+    label(c, "РАЗЫСКИВАЕТСЯ", 0, -225, 44, C["red"], HEADF, shadow=False)
+    src(c, "#C9C2B0"); c.rectangle(-150, -180, 300, 330); c.fill()
+    src(c, "#2A2F3A"); c.move_to(-130, 150); c.curve_to(-120, 40, 120, 40, 130, 150); c.close_path(); c.fill()
+    c.arc(0, -10, 78, 0, 6.3); c.fill()
+    src(c, "#F2F4F8"); c.arc(0, -30, 84, math.pi, 2 * math.pi); c.close_path(); c.fill()
+    c.rectangle(-92, -34, 184, 16); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 215, 38, C["ink"], HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(wmoto=pr_wmoto, smoke=pr_smoke, wanted=pr_wanted)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))
