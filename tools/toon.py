@@ -17,7 +17,7 @@ Scene types
 Backgrounds: city, street, airport, sky, cabin, forest, river, office, board, vault, prison, road, museum, black, map, rail
 Figures: {"k": "man|woman|cop|crowd", "pose": "stand|walk|run|sit|point|hold|hands_up|jump|fall|think|crouch|kneel",
           "x": 0..1, "y": ground 0..1 (default per background), "s": scale, "dir": 1|-1, "acc": ["hat","cap","briefcase","bag",
-          "note","coat","tie"], "move": px/s, "rim": "cool|warm|red"}
+          "note","coat","tie","mask"], "move": px/s, "rim": "cool|warm|red"}
 Props:   {"k": "<name>", "x": 0..1, "y": 0..1, "s": scale, ...}  names in PROPS below.
 Info:    counter, timer, thermo, date, clock, route, radius, people, list, big  (see draw_info)
 """
@@ -796,6 +796,8 @@ def draw_person(ctx, x, gy, h, pose="stand", t=0.0, dir=1, acc=(), kind="man", c
         ctx.save(); ctx.translate(-7 * dir, -4); body(ctx, rimc); ctx.restore()
     hands = body(ctx, col)
     near = hands[-1]
+    if "mask" in acc:   # pale rubber Halloween mask over the faceless head (crime17 2026-12-06)
+        draw_mask(ctx, head[0] + hr * 0.18 * dir, head[1] + hr * 0.05, hr / 100, a)
     if "briefcase" in acc:
         PROPS["briefcase"](ctx, near[0] + 4 * dir, near[1] + h * 0.07, h / 900, t, {})
     if "bag" in acc:
@@ -2192,3 +2194,80 @@ def events_for(ep, offs, timing):
             for i in range(9):
                 ev.append((o + 0.1 + i * 0.1, "tick"))
     return ev
+
+
+# ---- Halloween rubber mask, stake-body truck, lock cylinder (crime17 2026-12-06, Brink's Boston 1950)
+
+def draw_mask(c, x, y, s, a=1.0, t=0.0):
+    """Pale rubber Halloween mask (no real face): oval, black eye holes, stitched grin. s = 1 -> ~100 px radius."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.35 * a); c.save(); c.translate(6, 10); c.scale(1, 1.22); c.arc(0, 0, 100, 0, 6.3); c.restore(); c.fill()
+    g = cairo.RadialGradient(-25, -40, 10, 0, 0, 130)
+    g.add_color_stop_rgba(0, *rgb("#F4EAD2", a)); g.add_color_stop_rgba(1, *rgb("#BFAF8E", a))
+    c.save(); c.scale(1, 1.22); c.arc(0, 0, 100, 0, 6.3); c.restore(); c.set_source(g); c.fill()
+    src(c, "#05070D", a)
+    for ex in (-40, 40):
+        c.save(); c.translate(ex, -22); c.rotate(0.35 if ex < 0 else -0.35); c.scale(1, 0.62); c.arc(0, 0, 24, 0, 6.3); c.restore(); c.fill()
+    c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.move_to(-48, 52); c.curve_to(-20, 74, 20, 74, 48, 52); c.stroke()
+    c.set_line_width(4)
+    for k in range(-3, 4):
+        xx = k * 13; yy = 52 + 20 * (1 - (k / 3.6) ** 2)
+        c.move_to(xx, yy - 9); c.line_to(xx, yy + 9); c.stroke()
+    src(c, "#8C7B5C", a); c.move_to(-6, 0); c.line_to(6, 0); c.line_to(0, 22); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_mask(c, x, y, s, t, o):
+    """Big floating Halloween mask (for close-ups); sways slightly; o.glow = red|warm|cool."""
+    c.save(); c.translate(x, y); c.rotate(0.06 * math.sin(t * 1.6))
+    glow(c, 0, 0, 420 * s, {"red": C["red"], "warm": C["warm"]}.get(o.get("glow"), C["cool"]), 0.28)
+    c.restore()
+    draw_mask(c, x, y + 8 * math.sin(t * 1.3), s * 2.2, 1.0, t)
+
+
+def pr_truck(c, x, y, s, t, o):
+    """1949-style stake-body truck with a canvas top; y = ground; o.dir; o.color."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    body = o.get("color", "#2F5A3A")
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, -20, 330, 0, 6.3); c.restore(); c.fill()
+    src(c, "#05080F"); c.rectangle(-320, -95, 640, 50); c.fill()
+    src(c, mix(body, "#000000", 0.35)); rrect(c, -330, -330, 420, 240, 26); c.fill()            # canvas top
+    src(c, mix(body, "#000000", 0.55), 1)
+    for k in range(5):
+        c.rectangle(-310 + k * 92, -320, 8, 225); c.fill()
+    src(c, body); c.rectangle(-330, -150, 420, 60); c.fill()                                    # stake sides
+    src(c, mix(body, "#000000", 0.4)); c.rectangle(100, -280, 160, 190); c.fill()              # cab
+    c.move_to(260, -230); c.line_to(330, -170); c.line_to(330, -95); c.line_to(260, -95); c.close_path(); c.fill()
+    src(c, "#1F3159"); c.move_to(170, -262); c.line_to(245, -262); c.line_to(245, -200); c.line_to(170, -200); c.close_path(); c.fill()
+    for wx in (-220, 230):
+        src(c, "#000000"); c.arc(wx, -45, 55, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -45, 20, 0, 6.3); c.fill()
+    if o.get("lights", True):
+        glow(c, 328, -120, 46, "#FFF3C4", 0.85); glow(c, -328, -120, 30, C["red"], 0.8)
+    if o.get("cut"):   # cut to pieces: dark seams + sparks
+        src(c, "#000000"); c.set_line_width(14)
+        for xx in (-150, 40, 180):
+            c.move_to(xx, -340); c.line_to(xx + 30, -20); c.stroke()
+        for i in range(10):
+            ph = (t * 1.7 + i / 10) % 1
+            glow(c, 40 + 30 * ph + math.sin(i) * 40, -200 + ph * 120, 22, C["ora"], 0.9 * (1 - ph))
+    c.restore()
+
+
+def pr_lock(c, x, y, s, t, o):
+    """Brass lock cylinder pulled out of a door, with a freshly cut key sliding in."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 300, C["warm"], 0.25)
+    c.save(); c.rotate(0.08 * math.sin(t * 2))
+    src(c, "#7A5A1C"); rrect(c, -150, -80, 300, 160, 40); c.fill()
+    src(c, "#C99A3A"); rrect(c, -140, -70, 280, 140, 34); c.fill()
+    src(c, "#E7C36A"); c.arc(-150, 0, 80, 0, 6.3); c.fill()
+    src(c, "#7A5A1C"); c.arc(-150, 0, 58, 0, 6.3); c.fill()
+    src(c, "#05070D"); c.rectangle(-158, -40, 16, 80); c.fill()
+    c.restore()
+    k = min(1.0, t / 0.8)
+    pr_key(c, -150 - 420 + 260 * eo(k), 0, 0.9, 0, {})
+    c.restore()
+
+
+PROPS.update(mask=pr_mask, truck=pr_truck, lock=pr_lock)

@@ -1,0 +1,661 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Ограбление «Бринкс»",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Ограбление «Бринкс» — часть 2 из 3\nДвадцать минут внутри: связанные сотрудники, мешки денег и неожиданный звонок в дверь. Почти 3 миллиона долларов исчезают, а у полиции — только верёвка, скотч и одна кепка. Банда молчит годами… пока один из них не остаётся без своей доли.\nВаша версия — выживет Очкарик или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит реальные истории.\n\n#реальныеистории #truecrime #загадки #историипреступлений #ограбление #бостон #америка #ограблениевека",
+ "package": {
+  "title": "Ограбление «Бринкс» — часть 2",
+  "source": "FBI.gov 'A Byte Out of History: The Brink's Robbery' (2007); FBI.gov artifact 'Brinks Robbery Cap'; FBI investigative history 'The Brink's Robbery' (govdocs: 165 Prince St, $1,218,211.29 cash + $1,557,183.83 checks, 7:10-7:27 pm, lock cylinders from 5 doors, truck in Stoughton 4.3.1950, attempts on O'Keefe June 1954, talked 6.1.1956 4:20 pm); Smithsonian Magazine 'On This Day in 1950, Thieves Stole Millions...' (2024); History.com 'Brink's armored car depot robbery'; Wikipedia 'Great Brink's Robbery'; EBSCO Research Starters 'Brinks bank robbery'"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "7 РЕЗИНОВЫХ|МАСОК",
+   "subtitle": "Бостон · январь 1950",
+   "parts": [
+    [
+     "Пятеро лежат лицом в пол. Рты заклеены.",
+     ""
+    ]
+   ],
+   "bg": "bank",
+   "mood": "danger",
+   "fx": [
+    "dust"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "kneel",
+     "x": 0.25,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "kneel",
+     "x": 0.45,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.75,
+     "s": 1.15,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бостон, пятидесятый. Ограбление «Бринкс».",
+     "[Бостон], 1950-й. Ограбление [«Бринкс»]."
+    ]
+   ],
+   "bg": "city",
+   "mood": "night",
+   "figs": [],
+   "fx": [
+    "snow"
+   ],
+   "props": [
+    {
+     "k": "mask",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.65,
+     "glow": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Руки связаны за спиной.",
+     "Руки {связаны} за спиной."
+    ]
+   ],
+   "bg": "bank",
+   "fx": [],
+   "props": [],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "kneel",
+     "x": 0.35,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 1.1,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.65
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Деньги летят в мешки.",
+     "Деньги летят в [мешки]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    }
+   ],
+   "mood": "warm",
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.62,
+     "y": 0.8,
+     "s": 1.0
+    },
+    {
+     "k": "money",
+     "x": 0.8,
+     "y": 0.82,
+     "s": 0.7,
+     "n": 4
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Миллион двести тысяч наличными.",
+     "[1 200 000] долларов наличными."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 1218211,
+    "pre": "$",
+    "label": "НАЛИЧНЫМИ",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И ещё полтора миллиона — чеками.",
+     "И ещё [1 500 000] — чеками."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "to": 1557183,
+    "pre": "$",
+    "label": "ЧЕКИ И БУМАГИ",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И тут — звонок в дверь.",
+     "И тут — {звонок в дверь}."
+    ]
+   ],
+   "info": null,
+   "bg": "bank",
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Грабители замирают.",
+     "Грабители {замирают}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.55,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 1.05,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat",
+      "mask"
+     ]
+    }
+   ],
+   "props": [],
+   "frame": "wide"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это служащий гаража. Он просто уходит.",
+     "Это служащий гаража. Он [просто уходит]."
+    ]
+   ],
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 1.0,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "fx": [
+    "snow"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать минут — и банды нет.",
+     "[20] минут — и банды {нет}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "info": {
+    "k": "big",
+    "text": "20 МИН",
+    "label": "И НИКОГО",
+    "y": 0.27
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Крупнейшее ограбление Америки на тот момент.",
+     "{Крупнейшее} ограбление [Америки] на тот момент."
+    ]
+   ],
+   "info": null,
+   "bg": "city",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.85,
+     "text": "ОГРАБЛЕНИЕ ВЕКА"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Что осталось? Верёвка. Скотч.",
+     "Что осталось? [Верёвка]. [Скотч]."
+    ]
+   ],
+   "bg": "office",
+   "sticker": "4. УЛИКИ",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.4,
+     "s": 1.1,
+     "rim": "cool",
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И одна кепка шофёра.",
+     "И одна [кепка шофёра]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Награда — сто тысяч долларов.",
+     "Награда — [$100 000]."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$100 000",
+    "label": "НАГРАДА",
+    "y": 0.27
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В марте находят грузовик. Распиленный.",
+     "В марте находят грузовик. {Распиленный}."
+    ]
+   ],
+   "info": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "cut": true,
+     "lights": false
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А банда молчит. Годами.",
+     "А банда {молчит}. Годами."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "fx": [
+    "snow"
+   ],
+   "sfx": "riser",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "cap",
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Срок давности — шесть лет.",
+     "Срок давности — [6 лет]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "info": {
+    "k": "big",
+    "text": "6 ЛЕТ",
+    "label": "И ИХ НЕ ТРОНУТ",
+    "y": 0.27
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но Очкарик садится за другую кражу.",
+     "Но [Очкарик] садится за другую кражу."
+    ]
+   ],
+   "info": null,
+   "bg": "prison",
+   "sticker": "5. ОЧКАРИК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его доли нет. Он требует деньги.",
+     "Его доли {нет}. Он требует [деньги]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И банда решает от него избавиться.",
+     "И банда решает от него {избавиться}."
+    ]
+   ],
+   "bg": "board",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.35,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 1.0,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Июнь пятьдесят четвёртого.",
+     "Июнь [1954-го]."
+    ]
+   ],
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ],
+   "mood": "night",
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его выследили.",
+     "Его {выследили}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.85,
+     "s": 1.05,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "move": -40
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Наёмный убийца поднимает оружие…",
+     "Наёмный убийца поднимает {оружие}…"
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "pistol",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.3
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
