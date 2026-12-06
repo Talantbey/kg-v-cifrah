@@ -17,7 +17,7 @@ Scene types
 Backgrounds: city, street, airport, sky, cabin, forest, river, office, board, vault, prison, road, museum, black, map, rail
 Figures: {"k": "man|woman|cop|crowd", "pose": "stand|walk|run|sit|point|hold|hands_up|jump|fall|think|crouch|kneel",
           "x": 0..1, "y": ground 0..1 (default per background), "s": scale, "dir": 1|-1, "acc": ["hat","cap","briefcase","bag",
-          "note","coat","tie","mask"], "move": px/s, "rim": "cool|warm|red"}
+          "note","coat","tie","mask","pickel","rifle","peak"], "move": px/s, "rim": "cool|warm|red"}
 Props:   {"k": "<name>", "x": 0..1, "y": 0..1, "s": scale, ...}  names in PROPS below.
 Info:    counter, timer, thermo, date, clock, route, radius, people, list, big  (see draw_info)
 """
@@ -774,6 +774,16 @@ def draw_person(ctx, x, gy, h, pose="stand", t=0.0, dir=1, acc=(), kind="man", c
             rrect(c, head[0] - hr * 1.05, head[1] - hr * 1.35, hr * 2.1, hr * 0.85, hr * 0.3); c.fill()
             c.move_to(head[0], head[1] - hr * 0.55); c.line_to(head[0] + hr * 1.7 * dir, head[1] - hr * 0.45); c.line_to(head[0], head[1] - hr * 0.3)
             c.close_path(); c.fill()
+        if "pickel" in acc:   # Prussian spiked helmet (crime21 2026-12-06)
+            c.arc(head[0], head[1] - hr * 0.25, hr * 1.12, math.pi, 2 * math.pi); c.close_path(); c.fill()
+            rrect(c, head[0] - hr * 1.35, head[1] - hr * 0.35, hr * 2.7, hr * 0.32, hr * 0.12); c.fill()
+            c.move_to(head[0] - hr * 0.22, head[1] - hr * 1.3); c.line_to(head[0], head[1] - hr * 2.25)
+            c.line_to(head[0] + hr * 0.22, head[1] - hr * 1.3); c.close_path(); c.fill()
+        if "peak" in acc:     # officer's peaked cap
+            rrect(c, head[0] - hr * 1.0, head[1] - hr * 1.15, hr * 2.0, hr * 0.62, hr * 0.15); c.fill()
+            c.save(); c.translate(head[0] + hr * 0.12 * dir, head[1] - hr * 1.2); c.scale(1, 0.32); c.arc(0, 0, hr * 1.4, 0, 6.3); c.restore(); c.fill()
+            c.move_to(head[0], head[1] - hr * 0.6); c.line_to(head[0] + hr * 1.6 * dir, head[1] - hr * 0.35); c.line_to(head[0], head[1] - hr * 0.3)
+            c.close_path(); c.fill()
         # arms (far arm first, near arm last)
         hands = []
         for i in (1, 0):
@@ -798,6 +808,26 @@ def draw_person(ctx, x, gy, h, pose="stand", t=0.0, dir=1, acc=(), kind="man", c
     near = hands[-1]
     if "mask" in acc:   # pale rubber Halloween mask over the faceless head (crime17 2026-12-06)
         draw_mask(ctx, head[0] + hr * 0.18 * dir, head[1] + hr * 0.05, hr / 100, a)
+    if "rifle" in acc:    # rifle with bayonet on the shoulder
+        bx, by = sh_pt[0] + h * 0.07 * dir, sh_pt[1] + h * 0.24
+        tx, ty = sh_pt[0] + h * 0.12 * dir, sh_pt[1] - h * 0.30
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.set_line_width(h * 0.03); src(ctx, col, a); ctx.move_to(bx, by); ctx.line_to(tx, ty); ctx.stroke()
+        ctx.set_line_width(h * 0.045); ctx.move_to(bx, by); ctx.line_to(bx + (tx - bx) * 0.22, by + (ty - by) * 0.22); ctx.stroke()
+        ctx.set_line_width(h * 0.009); src(ctx, "#C9D3E6", 0.9 * a)
+        ctx.move_to(tx, ty); ctx.line_to(tx + (tx - bx) * 0.2, ty + (ty - by) * 0.2); ctx.stroke()
+    if "peak" in acc:     # gold epaulettes + cap band + sabre for the captain
+        for sx in (-1, 1):
+            glow(ctx, sh_pt[0] + sx * h * 0.085, sh_pt[1] - h * 0.005, h * 0.05, C["yel"], 0.55 * a)
+            src(ctx, C["yel"], 0.9 * a); ctx.save(); ctx.translate(sh_pt[0] + sx * h * 0.085, sh_pt[1] - h * 0.005); ctx.scale(1, 0.45)
+            ctx.arc(0, 0, h * 0.032, 0, 6.3); ctx.restore(); ctx.fill()
+        src(ctx, C["red"], 0.9 * a); ctx.rectangle(head[0] - hr * 1.0, head[1] - hr * 0.85, hr * 2.0, hr * 0.22); ctx.fill()
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_width(h * 0.012); src(ctx, "#C9D3E6", 0.85 * a)
+        ctx.move_to(hip[0] - h * 0.02 * dir, hip[1] + h * 0.02)
+        ctx.curve_to(hip[0] - h * 0.08 * dir, hip[1] + h * 0.15, hip[0] - h * 0.13 * dir, hip[1] + h * 0.26, hip[0] - h * 0.2 * dir, hip[1] + h * 0.33)
+        ctx.stroke()
+    if "pickel" in acc:   # brass glint on the helmet spike
+        glow(ctx, head[0], head[1] - hr * 1.9, hr * 0.7, C["yel"], 0.35 * a)
     if "briefcase" in acc:
         PROPS["briefcase"](ctx, near[0] + 4 * dir, near[1] + h * 0.07, h / 900, t, {})
     if "bag" in acc:
@@ -2271,3 +2301,69 @@ def pr_lock(c, x, y, s, t, o):
 
 
 PROPS.update(mask=pr_mask, truck=pr_truck, lock=pr_lock)
+
+
+
+# ---- town hall background + uniform prop (crime21 2026-12-06: Hauptmann von Köpenick)
+
+def bg_townhall(ctx, t, cam, sc):
+    """Red-brick neo-gothic town hall at dusk: tower with a lit clock, stepped gables, arched lit windows, big door."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0B1430", "#3A2E52"); stars(c, t, 50, 700)
+    with Layer(ctx, cam, 0.3) as c:
+        brick, dark = "#5A2A26", "#3A1A1A"
+        # tower
+        src(c, dark); c.rectangle(440, 240, 200, 900); c.fill()
+        c.move_to(420, 250); c.line_to(540, 60); c.line_to(660, 250); c.close_path(); c.fill()
+        src(c, C["paper"]); c.arc(540, 360, 62, 0, 6.3); c.fill(); glow(c, 540, 360, 130, C["warm"], 0.25)
+        c.set_line_width(7); src(c, C["ink"]); c.move_to(540, 360); c.line_to(540, 315); c.stroke()
+        c.move_to(540, 360); c.line_to(540 + 40 * math.sin(t * 0.5 + 2), 360 - 40 * math.cos(t * 0.5 + 2)); c.stroke()
+        # main block with stepped gables
+        src(c, brick); c.rectangle(-60, 700, 1200, 980); c.fill()
+        for gx in (60, 860):
+            for k in range(4):
+                c.rectangle(gx + k * 22, 700 - (k + 1) * 60, 160 - k * 44, 62); c.fill()
+        src(c, dark); c.rectangle(-60, 690, 1200, 22); c.fill(); c.rectangle(-60, 1150, 1200, 14); c.fill()
+        for row, wy in enumerate((800, 1200)):
+            for i in range(6):
+                wx = 40 + i * 180
+                if row == 1 and i in (2, 3):
+                    continue
+                lit = (i * 7 + row * 3) % 4 != 0
+                src(c, "#1A1420"); c.rectangle(wx, wy, 90, 220); c.fill(); c.arc(wx + 45, wy, 45, math.pi, 2 * math.pi); c.fill()
+                if lit:
+                    src(c, C["win"], 0.85); c.rectangle(wx + 10, wy + 4, 70, 206); c.fill(); c.arc(wx + 45, wy + 4, 35, math.pi, 2 * math.pi); c.fill()
+                    glow(c, wx + 45, wy + 100, 140, C["warm"], 0.18)
+                    src(c, "#1A1420"); c.rectangle(wx + 42, wy - 30, 6, 240); c.fill()
+        # entrance arch + door
+        src(c, dark); c.rectangle(400, 1260, 280, 420); c.fill(); c.arc(540, 1260, 140, math.pi, 2 * math.pi); c.fill()
+        src(c, C["wood"]); c.rectangle(430, 1290, 220, 390); c.fill(); c.arc(540, 1290, 110, math.pi, 2 * math.pi); c.fill()
+        src(c, "#1E140C"); c.rectangle(537, 1200, 6, 480); c.fill()
+        glow(c, 540, 1240, 90, C["warm"], 0.4)
+    with Layer(ctx, cam, 0.9) as c:
+        ground(c, 1690, "#05090F")
+        for lx in (120, 960):
+            lamp_post(c, lx, 1690, t, 620)
+
+
+def pr_uniform(c, x, y, s, t, o):
+    """Captain's uniform on a hanger: dark coat, two rows of gold buttons, gold epaulettes, peaked cap above; y = hook."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 300, 420, C["warm"], 0.22 + 0.06 * math.sin(t * 3))
+    c.set_line_width(8); src(c, "#9AA7C0"); c.arc(0, -10, 26, math.pi, 2.3 * math.pi); c.stroke()
+    c.move_to(0, 15); c.line_to(-170, 90); c.line_to(170, 90); c.close_path(); c.stroke()
+    src(c, "#1E2C4A"); c.move_to(-175, 85); c.line_to(175, 85); c.line_to(210, 560); c.line_to(-210, 560); c.close_path(); c.fill()
+    src(c, "#16223C"); c.move_to(-175, 85); c.line_to(-260, 140); c.line_to(-250, 470); c.line_to(-195, 470); c.line_to(-180, 200); c.close_path(); c.fill()
+    c.move_to(175, 85); c.line_to(260, 140); c.line_to(250, 470); c.line_to(195, 470); c.line_to(180, 200); c.close_path(); c.fill()
+    src(c, C["red"]); c.rectangle(-60, 85, 120, 40); c.fill()
+    for sx in (-1, 1):
+        src(c, C["yel"]); c.save(); c.translate(sx * 150, 95); c.scale(1, 0.4); c.arc(0, 0, 48, 0, 6.3); c.restore(); c.fill()
+        for i in range(6):
+            src(c, C["yel"]); c.arc(sx * 45, 160 + i * 62, 11, 0, 6.3); c.fill()
+    src(c, "#0E1628"); c.rectangle(-210, 470, 420, 22); c.fill()
+    c.restore()
+
+
+PROPS.update(uniform=pr_uniform)
+BGS.update(townhall=bg_townhall)
+GROUND.update(townhall=1690)

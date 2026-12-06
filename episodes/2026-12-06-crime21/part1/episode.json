@@ -1,0 +1,749 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Капитан из Кёпеника",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Капитан из Кёпеника — часть 1 из 3\nГермания, 1906 год. 57-летний сапожник почти 30 лет провёл за решёткой: без документов нет работы, без работы нет документов. Он покупает у старьёвщика мундир капитана — и на улице ему подчиняются 10 настоящих солдат с винтовками. Отряд окружает ратушу городка Кёпеник.\nКак думаете, что капитан сделает с бургомистром? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит невероятные истории.\n\n#реальныеистории #truecrime #загадки #историипреступлений #самозванец #германия #история #аферист",
+ "package": {
+  "title": "Капитан из Кёпеника — часть 1",
+  "source": "Wikipedia 'Wilhelm Voigt'; History.com 'A shoemaker leads German soldiers in a robbery' (16 Oct 1906); LTO.de 'Historischer Kassenraub: Neues vom Hauptmann von Köpenick' (Urteil LG Berlin II 1.12.1906, 4 Jahre); Bezirksamt Treptow-Köpenick berlin.de: Pressemitteilung '100. Todestag von Friedrich Wilhelm Voigt' (2021) and U. Stahr '100 Jahre Hauptmann von Köpenick' (PDF, 2006: Vorstrafen 1863–1891, 4002,37 M, Quittung 'von Maltzahn', 10 Soldaten, 26.10.1906, Begnadigung 16.08.1908, Passagenpanoptikum 20.08.1908); HistoryNet 'Captain of Köpenick'; AmusingPlanet 'Wilhelm Voigt: The Amiable Scoundrel' (4,002 M 37 Pf, cellmate tip, post office closed 1 h); in-berlin-brandenburg.com 'Hauptmann von Köpenick'; berlin.de museum: Dauerausstellung im Rathaus Köpenick"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|КАПИТАН",
+   "subtitle": "Германия · октябрь 1906",
+   "parts": [
+    [
+     "Десять солдат с винтовками подчиняются бывшему арестанту.",
+     ""
+    ]
+   ],
+   "bg": "street",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.12,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.32,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.52,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.78,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ],
+     "move": 40
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А его мундир куплен у старьёвщика.",
+     "А его мундир куплен у [старьёвщика]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "uniform",
+     "x": 0.5,
+     "y": 0.56,
+     "s": 0.85
+    }
+   ],
+   "mood": "warm",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Его выдаст не мундир.",
+     "Досмотри. Его выдаст {не мундир}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Германия. Тысяча девятьсот шестой.",
+     "[Германия]. 1906-й."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "ОКТЯБРЯ",
+    "year": 1906,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сапожнику Вильгельму Фогту пятьдесят семь.",
+     "Сапожнику [Вильгельму Фогту] — 57."
+    ]
+   ],
+   "bg": "street",
+   "info": null,
+   "fx": [],
+   "sticker": "1. САПОЖНИК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "hat"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Почти тридцать лет — за решёткой.",
+     "Почти 30 лет — {за решёткой}."
+    ]
+   ],
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": []
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈30 ЛЕТ",
+    "label": "В ТЮРЬМАХ",
+    "y": 0.24
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пятнадцать — за одну неудачную кражу.",
+     "[15] — за одну {неудачную кражу}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "figs": [],
+   "stamp": "15 ЛЕТ",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Нет документов — нет работы.",
+     "Нет {документов} — нет работы."
+    ]
+   ],
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "text": "ОТКАЗ"
+    }
+   ],
+   "figs": [],
+   "sticker": "2. ЛОВУШКА"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Нет работы — нет документов.",
+     "Нет {работы} — нет документов."
+    ]
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "text": "ОТКАЗ"
+    }
+   ],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Из Берлина его высылают.",
+     "Из [Берлина] его {высылают}."
+    ]
+   ],
+   "bg": "rail",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 1.0,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "hat",
+      "bag"
+     ]
+    }
+   ],
+   "stamp": "ВЫСЛАН",
+   "stamp_at": 0.35
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И тогда он придумывает невозможное.",
+     "И тогда он придумывает {невозможное}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Лавка старьёвщика. Мундир капитана.",
+     "Лавка старьёвщика. [Мундир капитана]."
+    ]
+   ],
+   "mood": "warm",
+   "sticker": "3. МУНДИР",
+   "props": [
+    {
+     "k": "uniform",
+     "x": 0.5,
+     "y": 0.56,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Навстречу идут солдаты с винтовками.",
+     "Навстречу идут [солдаты] с винтовками."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.15,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 30
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 30
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 1.05,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Капитан приказывает: за мной.",
+     "Капитан приказывает: {за мной}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.75,
+     "s": 1.1,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И они идут. Никто не спрашивает.",
+     "И они {идут}. Никто не спрашивает."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.12,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.32,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.52,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.78,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ],
+     "move": 40
+    }
+   ],
+   "stamp": "ПОДЧИНИЛИСЬ",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Отряд — десять солдат.",
+     "Отряд — [10] солдат."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 10,
+    "label": "СОЛДАТ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но зачем ему солдаты?",
+     "Но {зачем} ему солдаты?"
+    ]
+   ],
+   "bg": "street",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 1.2,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Поезд. Городок Кёпеник под Берлином.",
+     "Поезд. Городок [Кёпеник] под Берлином."
+    ]
+   ],
+   "bg": "rail",
+   "mood": "night",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.2,
+      "БЕРЛИН"
+     ],
+     [
+      0.72,
+      0.34,
+      "КЁПЕНИК"
+     ]
+    ],
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Солдаты окружают ратушу.",
+     "Солдаты {окружают} ратушу."
+    ]
+   ],
+   "bg": "townhall",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.12,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.88,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Капитан идёт к кабинету бургомистра.",
+     "Капитан идёт к кабинету [бургомистра]."
+    ]
+   ],
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ],
+     "move": 60
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дверь открывается…",
+     "Дверь {открывается}…"
+    ]
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "open": 0.6
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бургомистр поднимает глаза…",
+     "Бургомистр {поднимает глаза}…"
+    ]
+   ],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.75,
+     "s": 1.1,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "cam": "shake",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

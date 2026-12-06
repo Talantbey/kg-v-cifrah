@@ -1,0 +1,638 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Капитан из Кёпеника",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Капитан из Кёпеника — часть 2 из 3\nФальшивый капитан и 10 солдат захватывают ратушу. Бургомистр и казначей арестованы, почта закрыта, из кассы — 4 002 марки, а в расписке стоит имя начальника тюрьмы. Но то, ради чего он, как считается, пришёл, в ратуше не выдают. Через 10 дней в его дверь стучит полиция.\nВаша версия — кто его выдал? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит невероятные истории.\n\n#реальныеистории #truecrime #загадки #историипреступлений #самозванец #германия #история #аферист",
+ "package": {
+  "title": "Капитан из Кёпеника — часть 2",
+  "source": "Wikipedia 'Wilhelm Voigt'; History.com 'A shoemaker leads German soldiers in a robbery' (16 Oct 1906); LTO.de 'Historischer Kassenraub: Neues vom Hauptmann von Köpenick' (Urteil LG Berlin II 1.12.1906, 4 Jahre); Bezirksamt Treptow-Köpenick berlin.de: Pressemitteilung '100. Todestag von Friedrich Wilhelm Voigt' (2021) and U. Stahr '100 Jahre Hauptmann von Köpenick' (PDF, 2006: Vorstrafen 1863–1891, 4002,37 M, Quittung 'von Maltzahn', 10 Soldaten, 26.10.1906, Begnadigung 16.08.1908, Passagenpanoptikum 20.08.1908); HistoryNet 'Captain of Köpenick'; AmusingPlanet 'Wilhelm Voigt: The Amiable Scoundrel' (4,002 M 37 Pf, cellmate tip, post office closed 1 h); in-berlin-brandenburg.com 'Hauptmann von Köpenick'; berlin.de museum: Dauerausstellung im Rathaus Köpenick"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|КАПИТАН",
+   "subtitle": "Германия · октябрь 1906",
+   "parts": [
+    [
+     "Солдаты уводят бургомистра. По приказу самозванца.",
+     ""
+    ]
+   ],
+   "bg": "townhall",
+   "mood": "danger",
+   "fx": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 35
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.62,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 35
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.85,
+     "s": 1.05,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сапожник надел мундир капитана.",
+     "[Сапожник] надел мундир капитана."
+    ]
+   ],
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "С ним — десять настоящих солдат.",
+     "С ним — [10] настоящих солдат."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "people",
+    "n": 10,
+    "label": "СОЛДАТ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Главного он так и не найдёт.",
+     "Досмотри. {Главного} он так и не найдёт."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бургомистр арестован. Казначей тоже.",
+     "Бургомистр {арестован}. Казначей тоже."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "sticker": "1. АРЕСТ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": []
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.78,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Почту закрывают на час.",
+     "Почту закрывают на [час]."
+    ]
+   ],
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.25,
+     "y": 0.68,
+     "s": 0.9,
+     "ring": true
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "1:00",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Капитан требует городскую кассу.",
+     "Капитан требует городскую [кассу]."
+    ]
+   ],
+   "bg": "office",
+   "info": null,
+   "mood": "warm",
+   "sticker": "2. КАССА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.72,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четыре тысячи две марки.",
+     "[4 002] марки."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 4002,
+    "suf": " М",
+    "label": "МАРКИ",
+    "y": 0.25
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И он пишет расписку.",
+     "И он пишет [расписку]."
+    ]
+   ],
+   "info": null,
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.3,
+     "text": "РАСПИСКА"
+    }
+   ],
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Подпись — имя начальника его тюрьмы.",
+     "Подпись — имя {начальника его тюрьмы}."
+    ]
+   ],
+   "stamp": "ПОДПИСЬ",
+   "stamp_at": 0.45,
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А ещё ему нужен паспорт.",
+     "А ещё ему нужен [паспорт]."
+    ]
+   ],
+   "sticker": "3. ПАСПОРТ",
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.2,
+     "text": "ПАСПОРТ",
+     "sub": "PASS"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но паспортов в ратуше не выдают.",
+     "Но паспортов в ратуше {не выдают}."
+    ]
+   ],
+   "mood": "danger",
+   "stamp": "НЕТ",
+   "stamp_at": 0.5,
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бургомистра увозят в Берлин.",
+     "Бургомистра увозят в [Берлин]."
+    ]
+   ],
+   "bg": "road",
+   "mood": "night",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "move": 60
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Под конвоем его же солдат.",
+     "Под конвоем {его же солдат}."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.48,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ],
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.7,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "pickel",
+      "rifle"
+     ],
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А капитан отдаёт последний приказ.",
+     "А капитан отдаёт {последний приказ}."
+    ]
+   ],
+   "bg": "townhall",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "peak"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Держать ратушу полчаса.",
+     "Держать ратушу [полчаса]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "timer",
+    "from": "30:00",
+    "to": "29:57",
+    "label": "ДЕРЖАТЬ РАТУШУ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Уходит на вокзал. Снимает мундир. Исчезает.",
+     "Уходит на вокзал. Снимает мундир. {Исчезает}."
+    ]
+   ],
+   "info": null,
+   "bg": "rail",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "move": 60
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ИСЧЕЗ",
+   "stamp_at": 0.45,
+   "fx": [
+    "fog"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "О капитане пишут газеты всего мира.",
+     "О капитане пишут газеты [всего мира]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "mood": "warm",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0,
+     "text": "ФАЛЬШИВЫЙ КАПИТАН"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Десять дней он на свободе.",
+     "[10 дней] он на свободе."
+    ]
+   ],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 1,
+    "to": 10,
+    "label": "ДНЕЙ НА СВОБОДЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать шестое октября. Стук в дверь.",
+     "26 октября. {Стук в дверь}."
+    ]
+   ],
+   "info": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция знает его имя.",
+     "Полиция {знает его имя}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.0,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.55,
+     "s": 1.0,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.82,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Кто-то его выдал. Но кто?",
+     "Кто-то его {выдал}. Но кто?"
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
