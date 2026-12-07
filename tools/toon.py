@@ -2367,3 +2367,198 @@ def pr_uniform(c, x, y, s, t, o):
 PROPS.update(uniform=pr_uniform)
 BGS.update(townhall=bg_townhall)
 GROUND.update(townhall=1690)
+
+
+# ---- street cross-section with a tunnel, rooftop, radio receiver, walkie-talkie, tape recorder
+#      (crime17 2026-12-07: Baker Street robbery, London 1971)
+
+def bg_xsection(ctx, t, cam, sc):
+    """Cut-away street: shop | cafe | bank on the surface, earth below, a tunnel from the shop basement towards the
+    bank vault. sc.dig = tunnel length 0..1 (grows from sc.dig_from during the first 1.5 s); sc.hole -> breach into the
+    vault (glowing); sc.xlabels = False hides the shop signs."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081128", "#14244A"); stars(c, t, 50, 560)
+    with Layer(ctx, cam, 0.35) as c:
+        sy = 700   # street surface
+        # buildings
+        blds = [(40, 340, 170, "#24365C", "МАГАЗИН"), (360, 700, 260, "#2A2F4F", "КАФЕ"), (720, 1050, 110, "#1E2E52", "БАНК")]
+        for (x0, x1, top, col, name) in blds:
+            src(c, col); c.rectangle(x0, top, x1 - x0, sy - top); c.fill()
+            src(c, "#0A1222"); c.rectangle(x0, top, x1 - x0, 14); c.fill()
+            rows = int((sy - 230 - top) / 150)
+            for r in range(rows):
+                for k in range(2):
+                    wx = x0 + 40 + k * ((x1 - x0) - 140); wy = top + 50 + r * 150
+                    lit = (r + k + x0) % 3 == 0
+                    src(c, C["win"] if lit else "#0A1222", 0.85 if lit else 1); c.rectangle(wx, wy, 60, 90); c.fill()
+            # shop front / sign
+            src(c, "#0A1222"); c.rectangle(x0 + 30, sy - 200, (x1 - x0) - 60, 200); c.fill()
+            src(c, C["win"], 0.35 if name != "БАНК" else 0.15); c.rectangle(x0 + 40, sy - 190, (x1 - x0) - 80, 120); c.fill()
+            if sc.get("xlabels", True):
+                src(c, C["paper"]); c.rectangle(x0 + 30, sy - 250, (x1 - x0) - 60, 50); c.fill()
+                label(c, name, (x0 + x1) / 2, sy - 210, 34, C["ink"] if name != "БАНК" else C["red"], HEADF, shadow=False)
+        # bank columns
+        for cx in (770, 1000):
+            src(c, "#2C4170"); c.rectangle(cx - 16, 140, 32, sy - 340); c.fill()
+        src(c, "#05090F"); c.rectangle(-400, sy - 6, W + 800, 12); c.fill()
+        # earth
+        src(c, "#2A1E16"); c.rectangle(-400, sy + 6, W + 800, H); c.fill()
+        rnd = random.Random(7)
+        for _ in range(140):
+            src(c, "#3A2A1E", 0.9); c.arc(rnd.uniform(0, W), rnd.uniform(sy + 30, H), rnd.uniform(3, 10), 0, 6.3); c.fill()
+        for k in range(4):
+            src(c, "#20160F"); c.rectangle(-400, sy + 120 + k * 190, W + 800, 6); c.fill()
+        # shop basement + shaft
+        src(c, "#0B1220"); c.rectangle(40, sy + 10, 290, 150); c.fill()
+        glow(c, 185, sy + 80, 120, C["warm"], 0.35)
+        src(c, "#05080F"); c.rectangle(150, sy + 160, 90, 400); c.fill()
+        # bank vault
+        vx0, vx1, vy0, vy1 = 720, 1050, sy + 70, sy + 320
+        src(c, "#4A556E"); c.rectangle(vx0 - 20, vy0 - 20, vx1 - vx0 + 40, vy1 - vy0 + 40); c.fill()
+        src(c, "#101A2E"); c.rectangle(vx0, vy0, vx1 - vx0, vy1 - vy0); c.fill()
+        hole = sc.get("hole")
+        for r in range(3):
+            for k in range(5):
+                bx, by = vx0 + 16 + k * 62, vy0 + 20 + r * 72
+                src(c, "#2A3B5E"); rrect(c, bx, by, 52, 58, 4); c.fill()
+                src(c, "#7D93BC"); c.arc(bx + 40, by + 29, 5, 0, 6.3); c.fill()
+        if hole:
+            glow(c, (vx0 + vx1) / 2, (vy0 + vy1) / 2, 260, C["yel"], 0.35 + 0.1 * math.sin(t * 6))
+        # tunnel
+        ty0, ty1 = sy + 540, sy + 740
+        x_start, x_end = 150, 880
+        d0 = sc.get("dig_from", sc.get("dig", 1.0)); d1 = sc.get("dig", 1.0)
+        d = d0 + (d1 - d0) * sm(min(1.0, t / 1.5))
+        xe = x_start + (x_end - x_start) * d
+        src(c, "#05080F"); c.rectangle(x_start, ty0, xe - x_start, ty1 - ty0); c.fill()
+        c.set_line_width(6); src(c, "#6B4A2E")
+        for xx in range(int(x_start) + 60, int(xe) - 10, 90):
+            c.move_to(xx, ty0); c.line_to(xx, ty1); c.stroke()            # props of the tunnel
+        src(c, "#6B4A2E"); c.rectangle(x_start, ty0, xe - x_start, 8); c.fill()
+        if d < 0.999:
+            glow(c, xe, (ty0 + ty1) / 2, 70, C["warm"], 0.5)
+        if hole:
+            src(c, "#05080F"); c.rectangle(830, vy1, 60, ty0 - vy1 + 4); c.fill()
+            glow(c, 860, vy1 + 20, 90, C["yel"], 0.6)
+        if sc.get("tlabel"):
+            label(c, sc["tlabel"], (x_start + xe) / 2, ty1 + 80, 54, C["yel"], HEADF, stroke=6)
+
+
+def bg_roof(ctx, t, cam, sc):
+    """London rooftop at night: chimney stacks with pots, TV aerial, parapet; city lights far below."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1330", "#1E2F55"); stars(c, t, 90, 1000); moon(c, 820, 330, 58)
+    with Layer(ctx, cam, 0.25) as c:
+        skyline(c, t, 31, 1480, 220, 560, C["far"], 0.22, 0.55)
+    with Layer(ctx, cam, 0.5) as c:
+        fog_band(c, t, 1420, 220, 0.12)
+    with Layer(ctx, cam, 0.85) as c:
+        src(c, "#0C1526"); c.rectangle(-400, 1560, W + 800, 600); c.fill()
+        src(c, "#1A2740"); c.rectangle(-400, 1540, W + 800, 26); c.fill()
+        for i in range(-2, 14):
+            src(c, "#08101E"); c.rectangle(i * 90, 1590, 4, 400); c.fill()
+        for (cx, h) in ((110, 360), (950, 300)):
+            src(c, "#2A1E1A"); c.rectangle(cx - 70, 1560 - h, 140, h); c.fill()
+            src(c, "#1A1210"); c.rectangle(cx - 80, 1560 - h, 160, 26); c.fill()
+            for k in (-36, 0, 36):
+                src(c, "#3A2A22"); c.rectangle(cx + k - 12, 1560 - h - 60, 24, 60); c.fill()
+            for r in range(h // 40):
+                src(c, "#1A1210"); c.rectangle(cx - 70, 1560 - h + 30 + r * 40, 140, 3); c.fill()
+        c.set_line_width(6); src(c, "#3A4766")
+        c.move_to(950, 1260); c.line_to(950, 1050); c.stroke()
+        for k in range(4):
+            c.move_to(900 - k * 6, 1080 + k * 30); c.line_to(1000 + k * 6, 1080 + k * 30); c.stroke()
+
+
+def _waves(c, x, y, t, col, n=3, r0=60, dr=55, a0=-0.9, a1=0.9):
+    c.set_line_width(9); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for i in range(n):
+        ph = (t * 1.2 + i / n) % 1
+        src(c, col, 0.9 * (1 - ph))
+        c.arc(x, y, r0 + dr * i + 40 * ph, a0, a1); c.stroke()
+        c.arc(x, y, r0 + dr * i + 40 * ph, math.pi + a0, math.pi + a1); c.stroke()
+
+
+def pr_radio(c, x, y, s, t, o):
+    """1970s radio receiver: wooden case, glowing tuning dial with a moving needle, knobs, telescopic aerial, sound
+    waves (o.waves = False to hide); y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -170, 420, C["warm"], 0.22)
+    src(c, "#000000", 0.4); c.rectangle(-300, -10, 610, 20); c.fill()
+    c.set_line_width(7); src(c, "#B9C5DB"); c.move_to(220, -330); c.line_to(330, -640); c.stroke()
+    src(c, C["wood"]); rrect(c, -300, -340, 600, 340, 24); c.fill()
+    src(c, "#2A1E14"); rrect(c, -280, -320, 560, 300, 18); c.fill()
+    src(c, "#14100C")
+    for i in range(7):
+        c.rectangle(-250, -290 + i * 34, 200, 16); c.fill()
+    src(c, "#3B2A10"); rrect(c, -20, -300, 280, 110, 10); c.fill()
+    glow(c, 120, -245, 150, C["yel"], 0.45)
+    src(c, "#FFE7A3"); rrect(c, -8, -288, 256, 86, 8); c.fill()
+    src(c, C["ink"])
+    for i in range(12):
+        c.rectangle(6 + i * 20, -280, 3, 18 if i % 3 else 30); c.fill()
+    nx = 120 + 100 * math.sin(t * 0.9 + o.get("ph", 0))
+    src(c, C["red"]); c.rectangle(nx, -290, 5, 88); c.fill()
+    for kx in (30, 200):
+        src(c, "#0A0F1C"); c.arc(kx, -110, 42, 0, 6.3); c.fill(); src(c, "#5A6A8A"); c.arc(kx, -110, 30, 0, 6.3); c.fill()
+        c.set_line_width(6); src(c, "#0A0F1C"); c.move_to(kx, -110); c.line_to(kx + 22 * math.sin(t + kx), -110 - 22 * math.cos(t + kx)); c.stroke()
+    c.restore()
+    if o.get("waves", True):
+        c.save(); c.translate(x, y); c.scale(s, s)
+        _waves(c, -150, -170, t, C["yel"] if not o.get("red") else C["red"], 3, 330, 60, -0.5, 0.5)
+        c.restore()
+
+
+def pr_walkie(c, x, y, s, t, o):
+    """Handheld walkie-talkie: black body, long aerial, blinking red LED, speaker grille, radio waves; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -8))); c.scale(s, s)
+    glow(c, 0, 0, 360, C["red"] if o.get("red", True) else C["cool"], 0.22)
+    c.set_line_width(14); src(c, "#1A2236"); c.move_to(70, -200); c.line_to(70, -520); c.stroke()
+    src(c, "#2A3550"); c.arc(70, -526, 14, 0, 6.3); c.fill()
+    src(c, "#0E1424"); rrect(c, -110, -220, 220, 440, 30); c.fill()
+    src(c, "#1C2640"); rrect(c, -90, -200, 180, 400, 22); c.fill()
+    src(c, "#0A0F1C")
+    for i in range(6):
+        c.rectangle(-70, -150 + i * 28, 140, 12); c.fill()
+    on = (t * 3) % 1 < 0.55
+    src(c, C["red"] if on else "#4A1416"); c.arc(-50, -180, 12, 0, 6.3); c.fill()
+    if on:
+        glow(c, -50, -180, 40, C["red"], 0.8)
+    src(c, "#2A3550"); rrect(c, -140, -60, 34, 120, 10); c.fill()
+    c.restore()
+    if o.get("waves", True):
+        c.save(); c.translate(x, y); c.scale(s, s)
+        _waves(c, 30, -420, t, "#FFFFFF", 3, 120, 60, -0.7, 0.7)
+        c.restore()
+
+
+def pr_tape(c, x, y, s, t, o):
+    """Reel-to-reel tape recorder with two spinning reels and a red REC light; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -230, 420, C["cool"], 0.18)
+    src(c, "#000000", 0.4); c.rectangle(-330, -10, 670, 20); c.fill()
+    src(c, "#3A4766"); rrect(c, -330, -470, 660, 470, 24); c.fill()
+    src(c, "#1E2740"); rrect(c, -310, -450, 620, 300, 16); c.fill()
+    for rx in (-160, 160):
+        c.save(); c.translate(rx, -300); c.rotate(t * 3.2)
+        src(c, "#0A0F1C"); c.arc(0, 0, 125, 0, 6.3); c.fill()
+        src(c, "#4A3A2A"); c.arc(0, 0, 95 if rx < 0 else 70, 0, 6.3); c.fill()
+        src(c, "#B9C5DB"); c.arc(0, 0, 28, 0, 6.3); c.fill()
+        for k in range(3):
+            a = k * 2.094
+            src(c, "#0A0F1C"); c.arc(math.cos(a) * 55, math.sin(a) * 55, 18, 0, 6.3); c.fill()
+        c.restore()
+    c.set_line_width(4); src(c, "#4A3A2A"); c.move_to(-160, -205); c.line_to(0, -170); c.line_to(160, -230); c.stroke()
+    for i in range(5):
+        src(c, "#0A0F1C"); rrect(c, -250 + i * 80, -120, 60, 60, 8); c.fill()
+    on = (t * 2) % 1 < 0.6
+    src(c, C["red"] if on else "#4A1416"); c.arc(250, -90, 20, 0, 6.3); c.fill()
+    if on:
+        glow(c, 250, -90, 60, C["red"], 0.8)
+    label(c, "REC", 250, -30, 30, "#FFFFFF", HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(radio=pr_radio, walkie=pr_walkie, tape=pr_tape)
+BGS.update(xsection=bg_xsection, roof=bg_roof)
+GROUND.update(xsection=1440, roof=1560)

@@ -1,0 +1,533 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Ограбление на Бейкер-стрит",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Ограбление на Бейкер-стрит — часть 3 из 3\nПустые ячейки, дыра в полу и туннель к магазину сумок. Банда исчезла — но одна подпись в договоре аренды приводит полицию к грабителям. Суд, приговоры, награда радиолюбителю — и добыча, которую так и не нашли.\nЧто их выдало: рация или подпись? 👇 Начало — в части 1.\nОтправь тому, кто любит реальные истории.\n\n#реальныеистории #truecrime #историипреступлений #ограбление #лондон #загадки #ограблениевека",
+ "package": {
+  "title": "Ограбление на Бейкер-стрит — часть 3",
+  "source": "Wikipedia 'Baker Street robbery' (Le Sac 189 Baker St, 2 doors, under Chicken Inn, 40 ft/12 m tunnel, 8 tons, jack/thermic lance/gelignite, lookout on roof w/ walkie-talkie, radio ham in Wimpole St ~11 pm Sat 11.9.1971, called police, recorded, Scotland Yard ~2 am, 750 banks, police at vault Sun 12.9 found it secure (time lock), discovered Mon 13.9, 268 boxes, est. up to £3m, recovered £231k, Wolfe lease in own name, 4 arrested late Oct 1971, trial Jan 1973: 3x12 yrs, Wolfe 8 yrs; Lloyds £2,500 to radio ham; files closed to 2071); History.co.uk 'The Baker Street robbery' (2023: two doors down, jack, lance, roof lookout, ~11 pm call, 2 am Yard, Sunday check, Monday discovery, £500k–£3m, 4 arrested just over a month later, 12/12/12/8, files to 2071); CrimeMagazine 'The Baker Street Bank Heist' (2013: Le Sac two doors, 40 ft under fast food shop, 8 tons, lance+blast, Wimpole St, 750 addresses, >260 boxes, >£3m, Wolfe lease, 12/8 years); Flashbak 'The Extraordinary Baker Street Bank Heist' (2019: Wimpole St, 11.15 pm Saturday, under Chicken Inn, vault locked on police check, >£3m, £2,500 to radio ham)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ОГРАБЛЕНИЕ|В ЭФИРЕ",
+   "subtitle": "Лондон · сентябрь 1971",
+   "bg": "boxes",
+   "open_boxes": 0.6,
+   "mood": "danger",
+   "fx": [
+    "dust"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "В полу хранилища — дыра. Ячейки пусты.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Лондон, семьдесят первый. Банк на Бейкер-стрит.",
+     "[Лондон], 1971-й. Банк на [Бейкер-стрит]."
+    ]
+   ],
+   "bg": "bank",
+   "figs": [],
+   "fx": [],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ночью грабителей слышал радиолюбитель.",
+     "Ночью грабителей слышал [радиолюбитель]."
+    ]
+   ],
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.68,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Их выдаст одна подпись.",
+     "Досмотри. Их выдаст {одна подпись}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3,
+     "text": "ПОДПИСЬ"
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вскрыто больше двухсот шестидесяти ячеек.",
+     "Вскрыто больше [260] ячеек."
+    ]
+   ],
+   "bg": "boxes",
+   "open_boxes": 0.6,
+   "props": [],
+   "mood": "danger",
+   "info": {
+    "k": "counter",
+    "to": 260,
+    "pre": ">",
+    "label": "ЯЧЕЕК",
+    "y": 0.25
+   },
+   "sticker": "1. ПУСТО"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Добыча — до трёх миллионов фунтов.",
+     "Добыча — до [3 миллионов фунтов]."
+    ]
+   ],
+   "bg": "black",
+   "mood": "warm",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 3000000,
+    "pre": "£",
+    "label": "ПО ОЦЕНКАМ",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Под полом — туннель к магазину сумок.",
+     "Под полом — туннель к [магазину сумок]."
+    ]
+   ],
+   "info": null,
+   "props": [],
+   "bg": "xsection",
+   "dig_from": 1,
+   "dig": 1,
+   "hole": true,
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но выдаст их не рация.",
+     "Но выдаст их {не рация}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Помнишь магазин сумок?",
+     "Помнишь [магазин сумок]?"
+    ]
+   ],
+   "bg": "xsection",
+   "dig_from": 1,
+   "dig": 1,
+   "hole": false,
+   "props": [],
+   "mood": "night",
+   "sticker": "2. ОШИБКА",
+   "focus": [
+    0.18,
+    0.5
+   ],
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Аренду подписали настоящим именем.",
+     "Аренду подписали {настоящим именем}."
+    ]
+   ],
+   "bg": "office",
+   "frame": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.68,
+     "y": 0.62,
+     "s": 1.1,
+     "text": "АРЕНДА"
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его зовут Бенджамин Вулф.",
+     "Его зовут [Бенджамин Вулф]."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через несколько недель — аресты.",
+     "Через несколько недель — {аресты}."
+    ]
+   ],
+   "bg": "street",
+   "frame": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    },
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.8,
+     "in": 0.3
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.5,
+   "sfx": "siren"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четверо — в наручниках.",
+     "[Четверо] — в наручниках."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "fx": [],
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ОСУЖДЕНЫ",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Январь семьдесят третьего. Суд.",
+     "Январь 1973-го. [Суд]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "1973",
+    "label": "СУД",
+    "y": 0.25
+   },
+   "sticker": "3. СУД"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Трое получают по двенадцать лет.",
+     "Трое получают по [12 лет]."
+    ]
+   ],
+   "bg": "prison",
+   "info": {
+    "k": "big",
+    "text": "12 ЛЕТ",
+    "label": "ТРОИМ",
+    "y": 0.25
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вулф — восемь лет.",
+     "Вулф — [8 лет]."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "stamp": "ОСУЖДЁН",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но деньги — другая история.",
+     "Но деньги — {другая история}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Большую часть добычи так и не нашли.",
+     "Большую часть добычи {так и не нашли}."
+    ]
+   ],
+   "bg": "boxes",
+   "open_boxes": 0.6,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Радиолюбителю банк прислал чек.",
+     "[Радиолюбителю] банк прислал чек."
+    ]
+   ],
+   "bg": "office",
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.68,
+     "y": 0.72,
+     "s": 0.9,
+     "waves": false
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Две с половиной тысячи фунтов.",
+     "[2 500 фунтов]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 2500,
+    "pre": "£",
+    "label": "ЧЕК ОТ БАНКА",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А часть архива закрыта. До две тысячи семьдесят первого года.",
+     "А часть архива {закрыта}. До [2071] года."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "2071",
+    "label": "АРХИВ ЗАКРЫТ ДО",
+    "y": 0.25
+   },
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Что их выдало: рация или подпись? Пиши в комментариях.",
+     "Что их выдало: [рация] или [подпись]? Пиши в комментариях."
+    ]
+   ],
+   "info": null,
+   "bg": "xsection",
+   "dig_from": 1,
+   "dig": 1,
+   "hole": true,
+   "mood": "night",
+   "props": []
+  }
+ ]
+}

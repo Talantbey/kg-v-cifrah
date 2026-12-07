@@ -1,0 +1,566 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Ограбление на Бейкер-стрит",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Ограбление на Бейкер-стрит — часть 2 из 3\nРадиолюбитель звонит в полицию и записывает голоса грабителей на плёнку. Скотленд-Ярд слышит ограбление, но не знает, какой это банк, — и проверяет 750 банков. В воскресенье полиция стоит прямо у двери нужного хранилища. А в понедельник утром сотрудники открывают дверь…\nВаша версия — что они увидят внутри? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит загадки.\n\n#реальныеистории #truecrime #историипреступлений #ограбление #лондон #загадки #ограблениевека",
+ "package": {
+  "title": "Ограбление на Бейкер-стрит — часть 2",
+  "source": "Wikipedia 'Baker Street robbery' (Le Sac 189 Baker St, 2 doors, under Chicken Inn, 40 ft/12 m tunnel, 8 tons, jack/thermic lance/gelignite, lookout on roof w/ walkie-talkie, radio ham in Wimpole St ~11 pm Sat 11.9.1971, called police, recorded, Scotland Yard ~2 am, 750 banks, police at vault Sun 12.9 found it secure (time lock), discovered Mon 13.9, 268 boxes, est. up to £3m, recovered £231k, Wolfe lease in own name, 4 arrested late Oct 1971, trial Jan 1973: 3x12 yrs, Wolfe 8 yrs; Lloyds £2,500 to radio ham; files closed to 2071); History.co.uk 'The Baker Street robbery' (2023: two doors down, jack, lance, roof lookout, ~11 pm call, 2 am Yard, Sunday check, Monday discovery, £500k–£3m, 4 arrested just over a month later, 12/12/12/8, files to 2071); CrimeMagazine 'The Baker Street Bank Heist' (2013: Le Sac two doors, 40 ft under fast food shop, 8 tons, lance+blast, Wimpole St, 750 addresses, >260 boxes, >£3m, Wolfe lease, 12/8 years); Flashbak 'The Extraordinary Baker Street Bank Heist' (2019: Wimpole St, 11.15 pm Saturday, under Chicken Inn, vault locked on police check, >£3m, £2,500 to radio ham)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ОГРАБЛЕНИЕ|В ЭФИРЕ",
+   "subtitle": "Лондон · сентябрь 1971",
+   "bg": "office",
+   "mood": "danger",
+   "fx": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.68,
+     "y": 0.72,
+     "s": 0.9,
+     "red": true
+    }
+   ],
+   "parts": [
+    [
+     "Радио ловит грабителей. Но где банк?",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Лондон, семьдесят первый. Банда роет туннель в банк.",
+     "[Лондон], 1971-й. Банда роет туннель {в банк}."
+    ]
+   ],
+   "bg": "xsection",
+   "dig_from": 0.6,
+   "dig": 1,
+   "hole": true,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.7,
+     "s": 0.28,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Банда уже сделала ошибку.",
+     "Досмотри. Банда уже сделала {ошибку}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Радиолюбитель звонит в полицию.",
+     "[Радиолюбитель] звонит в полицию."
+    ]
+   ],
+   "bg": "office",
+   "sticker": "1. ЗВОНОК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.68,
+     "y": 0.74,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И включает магнитофон.",
+     "И включает [магнитофон]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    }
+   ],
+   "mood": "night",
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Каждое слово — на плёнку.",
+     "Каждое слово — [на плёнку]."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.68
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Голоса считают деньги.",
+     "Голоса считают [деньги]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "red": true
+    }
+   ],
+   "frame": null,
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Они не знают, что их записывают.",
+     "Они не знают, что их {записывают}."
+    ]
+   ],
+   "bg": "roof",
+   "props": [
+    {
+     "k": "walkie",
+     "x": 0.72,
+     "y": 0.5,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.38,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "coat"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Два часа ночи. Скотленд-Ярд.",
+     "[02:00]. Скотленд-Ярд."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "sticker": "2. СКОТЛЕНД-ЯРД",
+   "info": {
+    "k": "clock",
+    "time": "02:00",
+    "y": 0.25
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Детективы слушают плёнку.",
+     "Детективы слушают [плёнку]."
+    ]
+   ],
+   "info": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.25,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.75,
+     "y": 0.74,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Банк грабят. Но какой?",
+     "Банк грабят. Но {какой}?"
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция проверяет банки. Один за другим.",
+     "Полиция проверяет банки. [Один за другим]."
+    ]
+   ],
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Семьсот пятьдесят банков.",
+     "[750] банков."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "fx": [],
+   "info": {
+    "k": "counter",
+    "to": 750,
+    "label": "БАНКОВ",
+    "y": 0.25
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Воскресенье. Полиция — на Бейкер-стрит.",
+     "Воскресенье. Полиция — на [Бейкер-стрит]."
+    ]
+   ],
+   "info": null,
+   "bg": "bank",
+   "sticker": "3. ВОСКРЕСЕНЬЕ",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полицейские у двери хранилища.",
+     "Полицейские у двери [хранилища]."
+    ]
+   ],
+   "bg": "vault",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дверь заперта. Следов нет.",
+     "Дверь [заперта]. Следов нет."
+    ]
+   ],
+   "stamp": "ЗАПЕРТО",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А за дверью, в полу — дыра.",
+     "А за дверью, в полу — {дыра}."
+    ]
+   ],
+   "bg": "xsection",
+   "dig_from": 1,
+   "dig": 1,
+   "hole": true,
+   "figs": [],
+   "focus": [
+    0.82,
+    0.68
+   ],
+   "frame": "close",
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция уходит. Дальше по списку.",
+     "Полиция {уходит}. Дальше по списку."
+    ]
+   ],
+   "bg": "street",
+   "frame": null,
+   "mood": "night",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": -1,
+     "rim": "cool",
+     "move": -60
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Понедельник. Утро. Банк открывается.",
+     "Понедельник. Утро. Банк [открывается]."
+    ]
+   ],
+   "bg": "bank",
+   "props": [],
+   "figs": [],
+   "sticker": "4. ПОНЕДЕЛЬНИК",
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сотрудники идут к хранилищу.",
+     "Сотрудники идут [к хранилищу]."
+    ]
+   ],
+   "bg": "vault",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ],
+     "move": 40
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Тяжёлая дверь открывается.",
+     "Тяжёлая дверь {открывается}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "open": 0.6
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Они заглядывают внутрь…",
+     "Они {заглядывают} внутрь…"
+    ]
+   ],
+   "bg": "vault",
+   "props": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 1.1,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 1.05,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
