@@ -1684,6 +1684,122 @@ def pr_film(c, x, y, s, t, o):
 PROPS.update(spycam=pr_spycam, spyradio=pr_spyradio, passport=pr_passport, film=pr_film)
 
 
+# --- spy21 2026-12-07 (Operation Pimlico): shopping bag, chocolate bar, border dog, open car boot, barrier, music ---
+def pr_shopbag(c, x, y, s, t, o):
+    """Plastic carrier bag swaying slightly; o.text printed on it, o.col stripe colour."""
+    c.save(); c.translate(x, y); c.rotate(0.04 * math.sin(t * 2.2)); c.scale(s, s)
+    glow(c, 0, -120, 260, C["warm"], 0.12)
+    src(c, "#E9E6DE"); c.move_to(-150, -230); c.line_to(150, -230); c.line_to(175, 0); c.curve_to(60, 18, -60, 18, -175, 0); c.close_path(); c.fill()
+    c.set_line_width(18); src(c, "#E9E6DE")
+    c.arc(-60, -230, 50, math.pi, 2 * math.pi); c.stroke(); c.arc(60, -230, 50, math.pi, 2 * math.pi); c.stroke()
+    src(c, o.get("col", C["red"])); c.rectangle(-158, -150, 316, 54); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, -112, 40, "#FFFFFF", HEADF, shadow=False)
+    src(c, "#B8B3A6", 0.6); c.set_line_width(3)
+    for k in (-90, 20, 110):
+        c.move_to(k, -80); c.curve_to(k + 10, -40, k - 10, -20, k + 5, 0); c.stroke()
+    c.restore()
+
+
+def pr_choco(c, x, y, s, t, o):
+    """Chocolate bar in a dark wrapper, one end bitten."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -12))); c.scale(s, s)
+    glow(c, 0, 0, 240, C["warm"], 0.14)
+    src(c, "#2B1A12"); rrect(c, -170, -46, 250, 92, 10); c.fill()           # wrapper
+    src(c, "#C0392B"); c.rectangle(-170, -46, 26, 92); c.fill()
+    src(c, C["yel"]); c.rectangle(-120, -10, 150, 20); c.fill()
+    src(c, "#5A3420"); rrect(c, 70, -40, 110, 80, 8); c.fill()             # bare chocolate
+    src(c, "#3E2416")
+    for k in range(2):
+        c.rectangle(84 + k * 48, -30, 36, 26); c.fill(); c.rectangle(84 + k * 48, 6, 36, 26); c.fill()
+    src(c, "#000000"); c.arc(186, -20, 22, 0, 6.3); c.fill(); c.arc(186, 18, 20, 0, 6.3); c.fill()   # bite
+    c.restore()
+
+
+def pr_dog(c, x, y, s, t, o):
+    """Border-guard dog silhouette sniffing (head bobs), tail wagging; y = ground."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    sniff = 10 * math.sin(t * 9)
+    glow(c, 0, -160, 340, C["cool"], 0.22)
+    src(c, o.get("col", "#03060C"))
+    c.move_to(-170, -200); c.curve_to(-120, -250, 80, -250, 130, -205); c.line_to(140, -140); c.curve_to(60, -120, -100, -120, -170, -140); c.close_path(); c.fill()
+    for lx, ph in ((-150, 0), (-115, 1.5), (95, 0.8), (125, 2.3)):
+        c.rectangle(lx - 12, -150, 24, 150 + 4 * math.sin(t * 4 + ph)); c.fill()
+    c.save(); c.translate(130, -200); c.rotate(0.55 + sniff * 0.012)                    # neck + head down
+    c.rectangle(-10, -30, 70, 60); c.fill()
+    c.move_to(40, -40); c.line_to(150, -10); c.line_to(150, 25); c.line_to(40, 40); c.close_path(); c.fill()
+    c.move_to(45, -38); c.line_to(60, -95); c.line_to(80, -36); c.close_path(); c.fill()        # ear
+    c.restore()
+    c.save(); c.translate(-170, -190); c.rotate(-0.9 + 0.35 * math.sin(t * 10))               # tail
+    c.move_to(0, 0); c.curve_to(-40, -30, -70, -60, -100, -70); c.set_line_width(18); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
+    c.restore()
+    if o.get("eyes", True):
+        glow(c, 230, -120, 18, C["red"], 0.8)
+    c.restore()
+
+
+def pr_trunk(c, x, y, s, t, o):
+    """Car seen from behind with the boot lid open and a curled-up hidden figure inside; o.closed closes it."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.5); c.save(); c.scale(1, 0.18); c.arc(0, 0, 360, 0, 6.3); c.restore(); c.fill()
+    src(c, "#05080F"); rrect(c, -330, -330, 660, 300, 30); c.fill()                         # body
+    for wx in (-250, 250):
+        src(c, "#000000"); rrect(c, wx - 55, -60, 110, 80, 14); c.fill()
+    glow(c, -280, -230, 50, C["red"], 0.9); glow(c, 280, -230, 50, C["red"], 0.9)
+    src(c, "#0E1830"); rrect(c, -250, -310, 500, 120, 14); c.fill()                         # boot cavity
+    closed = o.get("closed", False)
+    if not closed:
+        g = cairo.LinearGradient(0, -310, 0, -190); g.add_color_stop_rgba(0, *rgb(C["cool"], 0.35)); g.add_color_stop_rgba(1, *rgb(C["cool"], 0.05))
+        c.set_source(g); rrect(c, -250, -310, 500, 120, 14); c.fill()
+        src(c, "#03060C"); c.arc(-150, -250, 42, 0, 6.3); c.fill()                         # head
+        c.move_to(-110, -285); c.curve_to(0, -300, 150, -290, 210, -250); c.curve_to(150, -205, 0, -200, -110, -215); c.close_path(); c.fill()
+        src(c, "#BFC8D8", 0.25 + 0.1 * math.sin(t * 3)); c.move_to(-120, -290); c.curve_to(20, -315, 170, -300, 230, -245)
+        c.line_to(220, -200); c.curve_to(60, -190, -60, -195, -120, -205); c.close_path(); c.fill()    # space blanket sheen
+        src(c, "#0A1222"); c.move_to(-300, -330); c.line_to(300, -330); c.line_to(260, -560); c.line_to(-260, -560); c.close_path(); c.fill()  # lid up
+        src(c, "#1F3159"); c.move_to(-220, -380); c.line_to(220, -380); c.line_to(200, -520); c.line_to(-200, -520); c.close_path(); c.fill()
+    else:
+        src(c, "#0A1222"); rrect(c, -260, -320, 520, 140, 12); c.fill()
+        src(c, "#1F3159"); c.move_to(-220, -330); c.line_to(220, -330); c.line_to(170, -450); c.line_to(-170, -450); c.close_path(); c.fill()
+    src(c, C["paper"]); rrect(c, -80, -150, 160, 44, 6); c.fill()                           # plate
+    label(c, o.get("plate", "D 04"), 0, -118, 30, C["ink"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_barrier(c, x, y, s, t, o):
+    """Red-white striped border barrier on a post; o.up 0..1 (or o.raise = true to lift over the shot); y = ground."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A3346"); c.rectangle(-30, -300, 60, 300); c.fill()
+    up = o.get("up", 0.0)
+    if o.get("raise"):
+        up = sm(p(t, 0.3, 1.4))
+    c.save(); c.translate(0, -260); c.rotate(-up * 1.2)
+    for i in range(8):
+        src(c, C["red"] if i % 2 == 0 else "#F3EEE2"); c.rectangle(10 + i * 80, -18, 80, 36); c.fill()
+    c.restore()
+    glow(c, 0, -320, 40, C["red"], 0.9 if (t * 2) % 1 < 0.5 else 0.3)
+    c.restore()
+
+
+def pr_music(c, x, y, s, t, o):
+    """Floating music notes rising and fading."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(6):
+        k = (t * 0.45 + i / 6) % 1
+        xx = -220 + i * 85 + 30 * math.sin(t * 2 + i); yy = 120 - k * 420
+        a = math.sin(k * math.pi)
+        src(c, C["yel"] if i % 2 else "#FFFFFF", a)
+        c.save(); c.translate(xx, yy); c.rotate(-0.3)
+        c.save(); c.scale(1.3, 1); c.arc(0, 0, 22, 0, 6.3); c.restore(); c.fill()
+        c.rectangle(22, -110, 9, 110); c.fill()
+        if i % 2:
+            c.move_to(31, -110); c.curve_to(70, -90, 60, -60, 50, -40); c.set_line_width(9); c.stroke()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(shopbag=pr_shopbag, choco=pr_choco, dog=pr_dog, trunk=pr_trunk, barrier=pr_barrier, music=pr_music)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))

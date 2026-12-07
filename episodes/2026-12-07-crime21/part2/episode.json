@@ -1,0 +1,663 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Операция «Пимлико»",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Операция «Пимлико» — часть 2 из 3\nПолковника КГБ отпускают после допроса, но за ним следят на каждом шагу. Единственный шанс — тайный сигнал британцам: пакет из супермаркета на Кутузовском проспекте. 19 июля 1985-го он уходит на пробежку — и исчезает.\nВаша версия — проедет он границу или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #кгб #побег #история",
+ "package": {
+  "title": "Операция «Пимлико» — часть 2",
+  "source": "Wikipedia 'Oleg Gordievsky' (MI6 from 1974, Copenhagen; London June 1982; rezident-designate late April 1985; telegram 16 May 1985, arrived 19 May; safe house outside Moscow, drugged, ~5 h interrogation; signal: Safeway bag, MI6 officer with Harrods bag eating a Mars bar, eye contact; 19 July 1985 jog, train to Leningrad, rendezvous south of Vyborg; boot of a Ford Sierra; two diplomats and wives; nappy dropped, dogs; death sentence in absentia; wife detained ~6 years; died 4 March 2025 aged 86); Spyscape 'Escape or Die' (1974–1985, KGB colonel, telegram, drugged and interrogated five hours, Safeway bag + Harrods/Mars bar, two diplomatic cars, diaper to distract dogs, Finlandia); RFE/RL 2015 'Thirty Years Later, Soviet-Era MI6 Double Agent Describes Escape' (recruited 1974 Copenhagen, cognac + KGB general 4 h, 19 July 1985 Friday, Leningrad station, Zelenogorsk, Vyborg, two cars, Finlandia, Ames); Irish News / PA 22.03.2025 obituary (Kutuzovsky Prospekt, Safeway bag, Harrods bag + Mars bar, two cars, Ford Sierra boot, nappy, Finlandia, death sentence in absentia, wife and two daughters reunited 1991, Ames); Euronews / CBC 2025 obituaries (died at 86); FBI 'Aldrich Ames' (arrested 21.02.1994, life sentence)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КРОТ|В КГБ",
+   "subtitle": "Москва · 1985",
+   "bg": "city",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.63,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Обычный пакет из магазина. А это крик о помощи.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Москва, восемьдесят пятый. Полковник кагэбэ под подозрением.",
+     "[Москва], 1985-й. Полковник КГБ — {под подозрением}."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "fx": [
+    "fog"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Одиннадцать лет он работал на британцев.",
+     "[11 лет] он работал на британцев."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.2
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его допрашивают около пяти часов.",
+     "Его допрашивают около [5 часов]."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "sticker": "1. ДОПРОС",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.72,
+     "s": 1.1,
+     "dir": -1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "red"
+    }
+   ],
+   "info": {
+    "k": "timer",
+    "from": "05:00",
+    "to": "04:40",
+    "label": "ДОПРОС",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но он ни в чём не признаётся.",
+     "Но он ни в чём {не признаётся}."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 1.2,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его отпускают. Но за границу — никогда.",
+     "Его [отпускают]. Но за границу — {никогда}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.2,
+     "text": "СССР"
+    }
+   ],
+   "stamp": "НЕВЫЕЗДНОЙ",
+   "stamp_at": 0.35
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "За ним следят на каждом шагу.",
+     "За ним {следят} на каждом шагу."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.9,
+     "dir": 1,
+     "move": 60,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Кто его выдал — узнаешь в финале.",
+     "Кто его {выдал} — узнаешь в финале."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "У британцев есть план побега.",
+     "У британцев есть [план побега]."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "mood": "night",
+   "sticker": "2. СИГНАЛ",
+   "info": {
+    "k": "big",
+    "text": "«ПИМЛИКО»",
+    "label": "ПЛАН ПОБЕГА",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вечер. Кутузовский проспект.",
+     "Вечер. [Кутузовский проспект]."
+    ]
+   ],
+   "bg": "city",
+   "info": null,
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 1.05,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.62,
+     "y": 0.84,
+     "s": 0.55
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он стоит с пакетом британского супермаркета.",
+     "Он стоит с [пакетом] британского супермаркета."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.4
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это сигнал: спасите меня.",
+     "Это сигнал: {спасите меня}."
+    ]
+   ],
+   "stamp": "SOS",
+   "stamp_at": 0.35,
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Мимо идёт незнакомец.",
+     "Мимо идёт [незнакомец]."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.85,
+     "s": 1.0,
+     "dir": -1,
+     "move": 90,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В руке — шоколадный батончик.",
+     "В руке — [шоколадный батончик]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "choco",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.5
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Секунда. Взгляд в глаза.",
+     "Секунда. {Взгляд в глаза}."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.38,
+     "s": 1.2,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 1.2,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сигнал принят.",
+     "Сигнал [принят]."
+    ]
+   ],
+   "stamp": "ПРИНЯТО",
+   "stamp_at": 0.3,
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Девятнадцатое июля. Пятница.",
+     "19 июля. [Пятница]."
+    ]
+   ],
+   "bg": "street",
+   "figs": [],
+   "mood": "night",
+   "sticker": "3. ПОБЕГ",
+   "info": {
+    "k": "date",
+    "d": 19,
+    "m": "ИЮЛЯ",
+    "year": 1985,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он выходит на пробежку.",
+     "Он выходит на [пробежку]."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.3,
+     "s": 1.05,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm",
+     "move": 220
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И уходит от слежки.",
+     "И {уходит от слежки}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.55,
+     "s": 1.05,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm",
+     "move": 260
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.12,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Поезд. Потом автобус к финской границе.",
+     "Поезд. Потом автобус к {финской границе}."
+    ]
+   ],
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.62,
+      0.38,
+      "МОСКВА"
+     ],
+     [
+      0.35,
+      0.2,
+      "ЛЕНИНГРАД"
+     ],
+     [
+      0.22,
+      0.13,
+      "ВЫБОРГ"
+     ]
+    ],
+    "label": "ПУТЬ К ГРАНИЦЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Подъезжают две машины британских дипломатов.",
+     "Подъезжают [две машины] британских дипломатов."
+    ]
+   ],
+   "bg": "road",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.35,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "car",
+     "x": 0.75,
+     "y": 0.84,
+     "s": 0.95
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он ложится в багажник.",
+     "Он ложится в {багажник}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.25
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Впереди — граница.",
+     "Впереди — {граница}."
+    ]
+   ],
+   "bg": "road",
+   "props": [
+    {
+     "k": "barrier",
+     "x": 0.35,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И собаки.",
+     "И {собаки}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.3
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

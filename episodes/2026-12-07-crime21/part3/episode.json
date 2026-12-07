@@ -1,0 +1,601 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Операция «Пимлико»",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Операция «Пимлико» — часть 3 из 3\nПолковник КГБ лежит в багажнике дипломатической машины, а у советско-финской границы машину обходят собаки. Подгузник младенца, «Финляндия» Сибелиуса в магнитоле — и цена побега: смертный приговор заочно и 6 лет разлуки с семьёй. И наконец — кто его выдал.\nГордиевский — герой или предатель? Пиши 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #кгб #побег #история",
+ "package": {
+  "title": "Операция «Пимлико» — часть 3",
+  "source": "Wikipedia 'Oleg Gordievsky' (MI6 from 1974, Copenhagen; London June 1982; rezident-designate late April 1985; telegram 16 May 1985, arrived 19 May; safe house outside Moscow, drugged, ~5 h interrogation; signal: Safeway bag, MI6 officer with Harrods bag eating a Mars bar, eye contact; 19 July 1985 jog, train to Leningrad, rendezvous south of Vyborg; boot of a Ford Sierra; two diplomats and wives; nappy dropped, dogs; death sentence in absentia; wife detained ~6 years; died 4 March 2025 aged 86); Spyscape 'Escape or Die' (1974–1985, KGB colonel, telegram, drugged and interrogated five hours, Safeway bag + Harrods/Mars bar, two diplomatic cars, diaper to distract dogs, Finlandia); RFE/RL 2015 'Thirty Years Later, Soviet-Era MI6 Double Agent Describes Escape' (recruited 1974 Copenhagen, cognac + KGB general 4 h, 19 July 1985 Friday, Leningrad station, Zelenogorsk, Vyborg, two cars, Finlandia, Ames); Irish News / PA 22.03.2025 obituary (Kutuzovsky Prospekt, Safeway bag, Harrods bag + Mars bar, two cars, Ford Sierra boot, nappy, Finlandia, death sentence in absentia, wife and two daughters reunited 1991, Ames); Euronews / CBC 2025 obituaries (died at 86); FBI 'Aldrich Ames' (arrested 21.02.1994, life sentence)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КРОТ|В КГБ",
+   "subtitle": "Москва · 1985",
+   "bg": "black",
+   "mood": "danger",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.6,
+     "y": 0.84,
+     "s": 1.0,
+     "closed": true
+    },
+    {
+     "k": "dog",
+     "x": 0.27,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "parts": [
+    [
+     "Он лежит в багажнике. Рядом нюхает пограничная собака.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Восемьдесят пятый. Полковник кагэбэ бежит из СССР.",
+     "1985-й. Полковник КГБ {бежит из СССР}."
+    ]
+   ],
+   "bg": "road",
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В машинах — дипломаты, их жёны и младенец.",
+     "В машинах — дипломаты, их [жёны] и [младенец]."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.68,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.88,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 5,
+    "label": "ЭКИПАЖ ПОБЕГА",
+    "hl": [
+     4
+    ],
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пограничный пост.",
+     "Пограничный {пост}."
+    ]
+   ],
+   "bg": "road",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 1.0,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "barrier",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 1.0
+    },
+    {
+     "k": "car",
+     "x": 0.75,
+     "y": 0.84,
+     "s": 0.8,
+     "dir": -1
+    }
+   ],
+   "sticker": "1. ГРАНИЦА",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Собака обходит машину.",
+     "{Собака} обходит машину."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.6,
+     "y": 0.84,
+     "s": 1.0,
+     "closed": true
+    },
+    {
+     "k": "dog",
+     "x": 0.27,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он лежит не дыша.",
+     "Он лежит {не дыша}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.25
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Жена дипломата меняет младенцу подгузник.",
+     "Жена дипломата меняет младенцу [подгузник]."
+    ]
+   ],
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 1.05,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Подгузник падает на землю.",
+     "Подгузник падает {на землю}."
+    ]
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Собаки отходят.",
+     "Собаки [отходят]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "dog",
+     "x": 0.4,
+     "y": 0.84,
+     "s": 1.1,
+     "dir": -1
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но любой звук — и конец.",
+     "Но любой звук — и {конец}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.25,
+     "closed": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Машины пропускают без обыска.",
+     "Машины пропускают [без обыска]."
+    ]
+   ],
+   "bg": "road",
+   "props": [
+    {
+     "k": "barrier",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 1.0,
+     "raise": true
+    },
+    {
+     "k": "car",
+     "x": 0.7,
+     "y": 0.84,
+     "s": 0.85
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Финляндия.",
+     "[Финляндия]."
+    ]
+   ],
+   "bg": "forest",
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "stamp": "ФИНЛЯНДИЯ",
+   "stamp_at": 0.2
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В машине включают «Финляндию» Сибелиуса.",
+     "В машине включают [«Финляндию»] Сибелиуса."
+    ]
+   ],
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "music",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.3
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он свободен.",
+     "Он [свободен]."
+    ]
+   ],
+   "bg": "forest",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "stamp": "СВОБОДЕН",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А в Москве — смертный приговор.",
+     "А в Москве — {смертный приговор}."
+    ]
+   ],
+   "bg": "city",
+   "figs": [],
+   "sticker": "2. ЦЕНА",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.4,
+     "text": "ЗАОЧНО|РАССТРЕЛ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Жена и две дочери остаются в СССР.",
+     "Жена и [две дочери] остаются в СССР."
+    ]
+   ],
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [],
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.55,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [],
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.5,
+     "dir": -1,
+     "acc": [],
+     "rim": "cool"
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шесть лет их не выпускают.",
+     "[6 лет] их {не выпускают}."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 6,
+    "label": "ЛЕТ РАЗЛУКИ",
+    "y": 0.22
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Семья встретится лишь в девяносто первом.",
+     "Семья встретится лишь в [1991-м]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "1991",
+    "label": "ВСТРЕЧА",
+    "y": 0.22
+   },
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Так кто же его выдал?",
+     "Так кто же его {выдал}?"
+    ]
+   ],
+   "bg": "board",
+   "figs": [],
+   "info": null,
+   "sticker": "3. ПРЕДАТЕЛЬ",
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Офицер ЦРУ Олдрич Эймс.",
+     "Офицер ЦРУ [Олдрич Эймс]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.2,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он продавал тайны ЦРУ советской разведке.",
+     "Он {продавал тайны} ЦРУ советской разведке."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В девяносто четвёртом его арестуют.",
+     "В [1994-м] его арестуют."
+    ]
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2
+    }
+   ],
+   "stamp": "ПОЖИЗНЕННОЕ",
+   "stamp_at": 0.45
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Гордиевский — герой или предатель? Пиши в комментариях.",
+     "Гордиевский — [герой] или [предатель]? Пиши в комментариях."
+    ]
+   ],
+   "bg": "black",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.8
+    }
+   ]
+  }
+ ]
+}
