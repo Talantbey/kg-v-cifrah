@@ -1620,6 +1620,70 @@ def pr_wanted(c, x, y, s, t, o):
 PROPS.update(wmoto=pr_wmoto, smoke=pr_smoke, wanted=pr_wanted)
 
 
+def pr_spycam(c, x, y, s, t, o):
+    """Miniature spy camera (Minox-like) with a flash of light."""
+    c.save(); c.translate(x, y); c.rotate(-0.15 + 0.05 * math.sin(t * 2)); c.scale(s, s)
+    src(c, "#C9D3E6"); rrect(c, -170, -60, 340, 120, 30); c.fill()
+    src(c, "#7D8AA6"); c.rectangle(-170, -14, 340, 28); c.fill()
+    src(c, "#0A1222"); c.arc(110, 0, 34, 0, 2 * math.pi); c.fill(); src(c, "#3E6DB5"); c.arc(110, 0, 18, 0, 2 * math.pi); c.fill()
+    src(c, "#FFFFFF", 0.7); c.arc(104, -7, 6, 0, 2 * math.pi); c.fill()
+    if (t * 1.2) % 1 < 0.12:
+        glow(c, 110, 0, 320, "#FFFFFF", 0.7)
+    c.restore()
+
+
+def pr_spyradio(c, x, y, s, t, o):
+    """Suitcase spy radio transmitter with blinking light and morse waves."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A1F15"); rrect(c, -240, -170, 480, 200, 16); c.fill()
+    src(c, "#14100B"); rrect(c, -220, -150, 440, 160, 10); c.fill()
+    for i, xx in enumerate((-150, -60)):
+        src(c, "#B9C2D6"); c.arc(xx, -70, 30, 0, 2 * math.pi); c.fill()
+        a = t * 1.5 + i; c.set_line_width(5); src(c, "#14100B"); c.move_to(xx, -70); c.line_to(xx + 22 * math.cos(a), -70 + 22 * math.sin(a)); c.stroke()
+    src(c, "#0B1220"); rrect(c, 20, -120, 170, 70, 6); c.fill()
+    for k in range(7):
+        h = 10 + 40 * abs(math.sin(t * 7 + k))
+        src(c, "#38E07B", 0.9); c.rectangle(34 + k * 22, -60 - h, 12, h); c.fill()
+    on = o.get("on", True) and (t * 3) % 1 < 0.5
+    glow(c, 160, -20, 40, C["red"], 0.95 if on else 0.2)
+    c.set_line_width(6); c.set_line_cap(cairo.LINE_CAP_ROUND); src(c, "#7D8AA6"); c.move_to(200, -170); c.line_to(260, -420); c.stroke()
+    if o.get("on", True):
+        c.set_line_width(5)
+        for r in (60, 110, 160):
+            src(c, C["yel"], max(0.0, 0.8 - ((t * 0.8 + r / 200) % 1))); c.arc(260, -420, r, -1.2, -0.3); c.stroke()
+    c.restore()
+
+
+def pr_passport(c, x, y, s, t, o):
+    """Closed passport with a gold emblem; o.text printed on it (e.g. «ПАСПОРТ»)."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -8))); c.scale(s, s)
+    src(c, o.get("col", "#6B1A24")); rrect(c, -150, -210, 300, 420, 16); c.fill()
+    c.set_line_width(4); src(c, C["yel"], 0.85); c.arc(0, -10, 62, 0, 2 * math.pi); c.stroke()
+    c.arc(0, -10, 40, 0, 2 * math.pi); c.stroke()
+    label(c, o.get("text", "ПАСПОРТ"), 0, 140, 34, C["yel"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_film(c, x, y, s, t, o):
+    """Strip of microfilm frames sliding in."""
+    c.save(); c.translate(x - 120 * (1 - sm(p(t, 0, 0.6))), y); c.rotate(-0.12); c.scale(s, s)
+    src(c, "#14161C"); c.rectangle(-320, -70, 640, 140); c.fill()
+    for i in range(16):
+        src(c, "#E9E4D8", 0.8); c.rectangle(-310 + i * 40, -62, 22, 12); c.fill(); c.rectangle(-310 + i * 40, 50, 22, 12); c.fill()
+    for i in range(4):
+        g = cairo.LinearGradient(0, -40, 0, 40)
+        g.add_color_stop_rgb(0, *hexc("#3B5A86")[:3]); g.add_color_stop_rgb(1, *hexc("#1B2C4E")[:3])
+        c.set_source(g); c.rectangle(-300 + i * 155, -40, 135, 80); c.fill()
+        c.set_line_width(2); src(c, "#9FB6DA", 0.8)
+        for k in range(4):
+            c.move_to(-290 + i * 155, -28 + k * 18); c.line_to(-180 + i * 155 - k * 10, -28 + k * 18); c.stroke()
+    glow(c, 0, 0, 380, C["cool"], 0.12)
+    c.restore()
+
+
+PROPS.update(spycam=pr_spycam, spyradio=pr_spyradio, passport=pr_passport, film=pr_film)
+
+
 def draw_props(ctx, props, t):
     for o in props:
         f = PROPS.get(o.get("k"))

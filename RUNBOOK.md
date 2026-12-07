@@ -1,4 +1,8 @@
-# Daily true-crime stories — runbook (night.mare.share)
+# Daily spy stories — runbook (night.mare.share)
+
+**Topic since 2026-12-07 (user's wish): real STATE-LEVEL ESPIONAGE stories** — spies, double agents, defectors,
+intelligence operations and spy exchanges between states. (Before that the topic was general true crime; everything
+else in this runbook — format, look, schedule, publishing — stays the same.)
 
 **Two real, documented criminal cases per day**, each told in **3 Reels of 45–60 s** (parts 1, 2, 3) as **2D animation**
 (flat night illustration, faceless silhouettes, infographics, stickers, stamps — theme `toon`, tools/toon.py), with a
@@ -24,25 +28,32 @@ The user's wishes (keep them):
 
 Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/videos/<file>.mp4`.
 
-## Choosing a case (strict)
+## Choosing a case (strict) — state-level espionage
 
 - Before choosing, `git pull --rebase` and read `episodes.md` AND the folder names in `episodes/` (the other slot of the
-  same day may already have taken a case). Never repeat a case (backlog `episodes/backlog/crime-*` first, if any).
-  Make the two cases of a day different in kind and country.
-- **Real and well documented**: at least 15 years old, and either decided in court or officially documented by police/FBI/
-  archives (famous unsolved cases are fine when described only through official facts).
-- Prefer cases without graphic violence: heists and robberies, art and museum thefts, hijackings, prison escapes, cons and
-  frauds, forgeries, smuggling, famous unsolved mysteries. If a case involves deaths, mention them briefly and neutrally.
-- **Never**: cases with child victims, sexual crimes, terrorism or mass shootings, suicides, torture; recent cases; cases
-  still in court; anything that could glorify the criminal or teach how to commit a crime.
-- **People**: never name or hint at suspects who were not convicted. Don't name private victims (use roles: «стюардесса»,
-  «охранник»); names only of convicted perpetrators or of the alias/case name everyone uses («Дэн Купер»).
-  No speculation presented as fact. All characters are drawn as faceless silhouettes — never try to portray a real face.
-- Every fact (dates, places, sums, numbers, quotes, outcomes) must come from at least **two reliable sources** found today
-  (official/FBI/police/courts/archives, Britannica, major media, serious history sites). If it can't be confirmed, leave it
-  out. Keep the sources in `package.source` (internal, never published).
+  same day may already have taken a case). Never repeat a case. Make the two cases of a day different in era and country
+  (e.g. WWII at 17:00, Cold War at 21:00; a Soviet agent in the West one day, a Western agent in the USSR the next).
+- **What fits**: spies working for a state, double agents, moles inside intelligence services, defectors and their
+  escapes, famous intelligence operations and deceptions, spy swaps, atomic espionage. Examples of the kind (check they
+  are not in episodes.md): Рихард Зорге; Кембриджская пятёрка / Ким Филби; Олег Пеньковский; бегство Олега Гордиевского
+  (операция «Пимлико»); Олдрич Эймс; Роберт Ханссен; Клаус Фукс; Рудольф Абель и обмен на мосту Глинике; операция
+  «Фарш» (Mincemeat); двойной агент Хуан Пухоль «Гарбо»; Мата Хари; «Дело Розенбергов»; Джордж Блейк и его побег;
+  туннель в Берлине (операция «Золото»); «Нелегалы» Анны Чапман 2010 года (обмен в Вене).
+- **Real and well documented**: at least 15 years old, and either decided in court, officially acknowledged by the
+  governments/services involved, or documented in declassified archives and serious histories. Many spy stories have
+  legends — tell only what at least **two reliable sources** confirm (official/declassified records, court records,
+  Britannica, major media, serious history sites); say «по данным…» / «позже выяснилось…» for anything disputed, and
+  leave out what can't be confirmed. Keep the sources in `package.source` (internal, never published).
+- **Neutral**: tell it as a story of people and an operation, not as propaganda for any country. No judgments about
+  today's states or politics, no current conflicts, no cases of the last 15 years, no living people who were never
+  convicted or officially acknowledged.
+- **Names**: convicted spies and officially acknowledged agents/officers may be named; private people (relatives,
+  colleagues, victims) by role only. Executions and deaths: briefly and neutrally, no graphic details.
+- **No tradecraft manual**: describe methods only at the level of the story (тайник, микроплёнка, шифр, радиопередатчик);
+  never step-by-step how to recruit, hide, communicate secretly or beat a polygraph.
+- All characters are faceless silhouettes; never try to portray a real face.
 
-## Script rules (the user's 20 rules, adapted to true crime + lessons from the statistics, 2026-12-02)
+## Script rules (the user's 20 rules + lessons from the statistics, 2026-12-02; apply them to spy stories)
 
 What the numbers showed (first 9 Reels, all views from non-followers): viewers leave at 17–26 s on average; a concrete
 creepy image in the first line was skipped least («В тюремной кровати лежит голова без тела.» — 25 % skip,
@@ -53,6 +64,8 @@ who never saw part 1. Nobody commented. Hence:
 1. **Hook formula (first 3 s, the `cover` shot)** — ONE concrete, visual, creepy or impossible detail, stated as a fact:
    «В тюремной кровати лежит голова без тела.», «Пассажир в костюме протягивает записку: у меня бомба.»,
    «Сейф открыт. Денег нет. А охрана ничего не слышала.»
+   Spy examples: «Полковник КГБ двадцать лет работает на британцев.», «В пачке сигарет — микроплёнка с планами ракет.»,
+   «Его меняют на мосту. Посередине — белая линия.»
    - NOT: «Представь: ты…», a date, a place, a name, a question to the viewer, a greeting, or ANY spoiler of how it ends.
    - Shot 2 raises the stakes at once: a number, a danger or a riddle («И это — лучшая тюрьма Америки.»).
    - Parts 2 and 3 open the same way with the most gripping image of THAT part (not a recap, not a part number).
@@ -146,7 +159,8 @@ is 20–28 shots / 45–60 s with the rules above.)
 - Props `props`: `{"k": ..., "x": 0..1, "y": 0..1, "s": scale}` — briefcase, bomb (open briefcase with wires), money (`n`
   stacks), bag ($ sack), note (`text`), parachute, plane, car, police (car with flashing lights), door, safe, phone (`ring`),
   clock, magnifier, fingerprint, footprints, handcuffs, newspaper (`text` headline), ticket (`text`, `sub`), frame (empty
-  picture frame), question, key, lamp, tie. Add `"in": 0.3` to pop a prop in after 0.3 s.
+  picture frame), question, key, lamp, tie, laptop (`mode`: code|alert|ok, `text`), coin, server (`alert`),
+  spycam (mini camera), spyradio (suitcase spy transmitter, `on`), passport (`text` = country/name line), film (microfilm strip). Add `"in": 0.3` to pop a prop in after 0.3 s.
 - FX `fx`: rain, snow, dust, fog, lightning, siren.
 - Info `info` (drawn in the upper part, `y` = centre 0..1, default 0.24; keep it above 0.40 so it doesn't hit the subtitles):
   `counter {to, from, pre, suf, label}`, `big {text, label}`, `timer {from: "02:59", to: "02:40", label}`,
@@ -165,7 +179,7 @@ is 20–28 shots / 45–60 s with the rules above.)
    part 3: the same either-or question as in the voice («Выжил ли Купер? Да или нет 👇») + «Начало — в части 1.»>
   <one line asking to share: «Отправь тому, кто любит загадки.»>
 
-  #реальныеистории #truecrime #загадки #историипреступлений … (5–8 hashtags)
+  #шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна … (5–8 hashtags, fit the case)
   ```
 
 ## Steps (S = your slot, 17 or 21)
