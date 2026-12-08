@@ -1,0 +1,462 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Человек, которого не было",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Человек, которого не было — часть 3 из 3\nГитлер перебрасывает танки в Грецию, а союзники высаживаются на Сицилии. И главный секрет операции — кто на самом деле лежит в могиле «майора Мартина» и почему его имя молчали полвека.\nГениальный обман или жестокий? Пиши 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #операцияфарш #история #обман",
+ "package": {
+  "title": "Человек, которого не было — часть 3",
+  "source": "IWM 'The War on Paper: Operation Mincemeat' (Montagu & Cholmondeley; homeless labourer died after swallowing rat poison; Major William Martin, Royal Marines; fiancée photo, engagement ring receipt, theatre ticket stub; letters pointing to Greece and Sardinia, Sicily a feint; launched from HMS Seraph early 30 April 1943 just over a mile off southern Spain; documents covertly opened, photographed, passed to German intelligence; Sardinia troops doubled, more divisions to Greece/Balkans; Sicily captured in just over a month); National WWII Museum 'Secret Agents, Secret Armies: Operation Mincemeat' (Trout memo, most probably Ian Fleming; homeless man from Wales, rat poison; briefcase shackled to wrist; Nye letter; canister with dry ice; Seraph; fisherman found body morning 30 April at Huelva; Abwehr officer in Huelva; funeral with full military honours; briefcase kept by Spanish Navy, returned 11 May, letters had been removed - spotted in London; Bletchley read traffic; Hitler 14 May: 1st Panzer Division France->Greece, divisions to Balkans; CWGC added Glyndwr Michael's name 1997; Montagu 'The Man Who Never Was' 1953, film 1956); History.com 'What was Operation Mincemeat' (Welsh tramp, London morgue; briefcase chained to wrist; Greece & Sardinia; Allied troops invaded Sicily 10 July 1943; German troops moved France->Greece); history.co.uk / Mental Floss (James Bond author link)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОРТФЕЛЬ|МЕРТВЕЦА",
+   "subtitle": "Испания · 1943",
+   "parts": [
+    [
+     "Немецкие танки уходят в Грецию. Не туда.",
+     ""
+    ]
+   ],
+   "bg": "road",
+   "mood": "danger",
+   "fx": [
+    "dust"
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сорок третий. Британцы подбросили немцам труп с фальшивыми письмами.",
+     "1943-й. Британцы подбросили немцам {труп} с [фальшивыми письмами]."
+    ]
+   ],
+   "bg": "sea",
+   "fx": [
+    "fog"
+   ],
+   "mood": "night",
+   "props": [
+    {
+     "k": "body",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "float": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четырнадцатое мая. Приказ Гитлера.",
+     "14 мая. {Приказ Гитлера}."
+    ]
+   ],
+   "bg": "black",
+   "fx": [],
+   "props": [],
+   "sticker": "1. ПРИКАЗ",
+   "info": {
+    "k": "date",
+    "d": 14,
+    "m": "МАЯ",
+    "year": 1943,
+    "y": 0.26
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Танковая дивизия — из Франции в Грецию.",
+     "[Танковая дивизия] — из Франции в {Грецию}."
+    ]
+   ],
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.15,
+      0.16,
+      "ФРАНЦИЯ"
+     ],
+     [
+      0.82,
+      0.38,
+      "ГРЕЦИЯ"
+     ]
+    ],
+    "label": "1-Я ТАНКОВАЯ",
+    "y": 0.26
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Новые дивизии — на Балканы.",
+     "Новые дивизии — на [Балканы]."
+    ]
+   ],
+   "bg": "road",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8
+    },
+    {
+     "k": "tank",
+     "x": 0.78,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На Сардинию — вдвое больше войск.",
+     "На [Сардинию] — {вдвое} больше войск."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "×2",
+    "label": "САРДИНИЯ",
+    "y": 0.3
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Немцы ждут удара не там.",
+     "Немцы ждут удара {не там}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0
+    }
+   ],
+   "stamp": "ПОВЕРИЛИ",
+   "stamp_at": 0.35
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Главный секрет — его настоящее имя.",
+     "Досмотри. Главный секрет — его [настоящее имя]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.3,
+     "text": "МАЙОР МАРТИН"
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ночь на десятое июля.",
+     "Ночь на 10 июля."
+    ]
+   ],
+   "bg": "sea",
+   "beach": false,
+   "sticker": "2. СИЦИЛИЯ",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 10,
+    "m": "ИЮЛЯ",
+    "year": 1943,
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Союзники высаживаются на Сицилии.",
+     "Союзники высаживаются на [Сицилии]."
+    ]
+   ],
+   "beach": true,
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 8,
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "sub",
+     "x": 0.8,
+     "y": 0.62,
+     "s": 0.4
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Остров взят чуть больше чем за месяц.",
+     "Остров взят чуть больше чем {за месяц}."
+    ]
+   ],
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "> 30",
+    "label": "ДНЕЙ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Обман сработал.",
+     "Обман [сработал]."
+    ]
+   ],
+   "bg": "black",
+   "info": null,
+   "mood": "warm",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.6,
+     "text": "СИЦИЛИЯ"
+    }
+   ],
+   "stamp": "СРАБОТАЛО",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А кто лежит в могиле майора Мартина?",
+     "А кто лежит в могиле {майора Мартина}?"
+    ]
+   ],
+   "sticker": "3. ИМЯ",
+   "mood": "night",
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "text": "МАЙОР|У. МАРТИН"
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бездомный из Уэльса. Глиндур Майкл.",
+     "Бездомный из [Уэльса]. [Глиндур Майкл]."
+    ]
+   ],
+   "bg": "street",
+   "fx": [
+    "fog"
+   ],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "cap"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его имя полвека держали в секрете.",
+     "Его имя {полвека} держали в секрете."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "info": {
+    "k": "big",
+    "text": "50+",
+    "label": "ЛЕТ ТАЙНЫ",
+    "y": 0.28
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Лишь потом его впишут на камень.",
+     "Лишь потом его впишут {на камень}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "text": "ГЛИНДУР|МАЙКЛ"
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "О нём напишут книгу и снимут фильмы.",
+     "О нём напишут [книгу] и снимут [фильмы]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2,
+     "text": "ЧЕЛОВЕК, КОТОРОГО НЕ БЫЛО"
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Человек, которого не было.",
+     "[Человек, которого не было]."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "peak"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Один бездомный обманул Гитлера.",
+     "Один {бездомный} обманул [Гитлера]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "stamp": "ОБМАНУТ",
+   "stamp_at": 0.4,
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Гениальный обман или жестокий? Пиши в комментариях.",
+     "[Гениальный] обман или {жестокий}? Пиши в комментариях."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  }
+ ]
+}

@@ -2742,3 +2742,180 @@ def pr_tape(c, x, y, s, t, o):
 PROPS.update(radio=pr_radio, walkie=pr_walkie, tape=pr_tape)
 BGS.update(xsection=bg_xsection, roof=bg_roof)
 GROUND.update(xsection=1440, roof=1560)
+
+
+# ============================================================ crime17 2026-12-08 (Operation Mincemeat): sea, submarine,
+# canister with dry ice, drowned officer with a briefcase chained to the wrist, photo, headstone, tank
+
+def bg_sea(ctx, t, cam, sc):
+    """Night sea off a southern coast: low hills with a few lights and a lighthouse beam far away, moonlit water with
+    moving wave lines, wet sand beach in front (ground 1660). sc.beach = False -> open sea to the bottom."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1330", "#24395F"); stars(c, t, 80, 800); moon(c, 300, 430, 60)
+    with Layer(ctx, cam, 0.25) as c:
+        c.move_to(-400, 1110)
+        for x in range(-400, W + 450, 50):
+            c.line_to(x, 1080 - 70 * math.sin(x * 0.004 + 1.3) - 30 * math.sin(x * 0.013))
+        c.line_to(W + 400, 1130); c.line_to(-400, 1130); c.close_path(); src(c, "#111D36"); c.fill()
+        for i, lx in enumerate((120, 260, 610, 690, 980)):
+            glow(c, lx, 1095 + (i % 2) * 8, 14, C["win"], 0.8)
+        lx, ly = 860, 980
+        src(c, "#1B2742"); c.move_to(lx - 18, 1110); c.line_to(lx - 10, ly); c.line_to(lx + 10, ly); c.line_to(lx + 18, 1110); c.fill()
+        a = t * 0.9
+        g = cairo.RadialGradient(lx, ly - 8, 0, lx, ly - 8, 900)
+        g.add_color_stop_rgba(0, *rgb(C["warm"], 0.35)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0))
+        c.set_source(g); c.move_to(lx, ly - 8)
+        c.arc(lx, ly - 8, 900, a % (2 * math.pi) - 0.08, a % (2 * math.pi) + 0.08); c.close_path(); c.fill()
+        glow(c, lx, ly - 8, 30, C["warm"], 0.9)
+    with Layer(ctx, cam, 0.45) as c:
+        g = cairo.LinearGradient(0, 1120, 0, 1700)
+        g.add_color_stop_rgb(0, *hexc("#22385F")[:3]); g.add_color_stop_rgb(1, *hexc("#0A1426")[:3])
+        c.set_source(g); c.rectangle(-400, 1120, W + 800, 900); c.fill()
+        for i in range(24):
+            y = 1135 + i * 15; ww = 40 + i * 7 + 20 * math.sin(t * 2 + i)
+            src(c, C["moon"], max(0, 0.5 - i * 0.018)); c.rectangle(300 - ww / 2 + 12 * math.sin(t * 1.4 + i * 0.7), y, ww, 4); c.fill()
+        for i in range(46):
+            x = (i * 131 + t * (18 + i % 5 * 6)) % (W + 500) - 250; y = 1150 + (i * 47) % 560
+            src(c, "#7FA0D6", 0.10 + 0.12 * (y - 1150) / 560); c.rectangle(x, y, 50 + (i % 4) * 20, 3); c.fill()
+    if sc.get("beach", True):
+        with Layer(ctx, cam, 0.85) as c:
+            sw = 1620 + 12 * math.sin(t * 1.3)
+            c.move_to(-400, sw)
+            for x in range(-400, W + 450, 60):
+                c.line_to(x, sw + 10 * math.sin(x * 0.012 + t))
+            c.line_to(W + 400, H + 300); c.line_to(-400, H + 300); c.close_path()
+            g = cairo.LinearGradient(0, 1610, 0, H); g.add_color_stop_rgb(0, *hexc("#3A3A44")[:3]); g.add_color_stop_rgb(1, *hexc("#121218")[:3])
+            c.set_source(g); c.fill()
+            c.set_line_width(5); src(c, "#E9F0FA", 0.55)
+            c.move_to(-400, sw)
+            for x in range(-400, W + 450, 60):
+                c.line_to(x, sw + 10 * math.sin(x * 0.012 + t))
+            c.stroke()
+
+
+def pr_sub(c, x, y, s, t, o):
+    """WWII submarine surfacing: long low hull, conning tower with periscope, water line and foam; y = water line."""
+    c.save(); c.translate(x, y + 6 * math.sin(t * 1.2)); c.scale(s * o.get("dir", 1), s)
+    src(c, "#05080F")
+    c.move_to(-460, -10); c.curve_to(-420, -60, -300, -70, -200, -70); c.line_to(330, -70)
+    c.curve_to(420, -70, 470, -40, 500, -10); c.line_to(-460, -10); c.close_path(); c.fill()
+    c.move_to(-60, -70); c.line_to(-40, -200); c.line_to(120, -200); c.line_to(160, -70); c.close_path(); c.fill()
+    c.rectangle(10, -330, 10, 130); c.fill(); c.rectangle(60, -290, 8, 90); c.fill()
+    rrect(c, 120, -110, 90, 24, 8); c.fill()
+    c.set_line_width(3); src(c, "#2A3A5A")
+    c.move_to(-420, -50); c.line_to(480, -50); c.stroke()
+    glow(c, 40, -170, 30, C["red"], 0.55 if (t * 1.4) % 1 < 0.5 else 0.15)
+    src(c, "#E9F0FA", 0.5)
+    for i in range(9):
+        xx = -470 + i * 120 + 20 * math.sin(t * 3 + i)
+        c.save(); c.translate(xx, -8); c.scale(1, 0.3); c.arc(0, 0, 34 + 10 * math.sin(t * 4 + i), 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_canister(c, x, y, s, t, o):
+    """Tall steel canister (dry ice inside): bolted lid, frost, white cold vapour drifting off; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -300, 380, C["cool"], 0.2)
+    g = cairo.LinearGradient(-130, 0, 130, 0)
+    for k, col in ((0, "#3A465E"), (0.35, "#AEB9CF"), (0.6, "#6F7D99"), (1, "#2A3349")):
+        g.add_color_stop_rgb(k, *hexc(col)[:3])
+    c.set_source(g); rrect(c, -130, -620, 260, 620, 30); c.fill()
+    src(c, "#1E2638"); rrect(c, -150, -650, 300, 60, 14); c.fill()
+    for bx in range(-120, 130, 40):
+        src(c, "#AEB9CF"); c.arc(bx, -620, 7, 0, 6.3); c.fill()
+    for yy in (-470, -250):
+        src(c, "#1E2638"); c.rectangle(-130, yy, 260, 14); c.fill()
+    src(c, "#E9F0FA", 0.35)
+    for i in range(12):
+        c.arc(-110 + (i * 37) % 220, -590 + (i * 53) % 560, 6 + i % 3 * 3, 0, 6.3); c.fill()
+    if o.get("vapour", True):
+        for i in range(7):
+            ph = (t * 0.45 + i / 7) % 1
+            xx = -90 + (i * 61) % 180 + 70 * ph * (1 if i % 2 else -1); yy = -660 - 260 * ph
+            gg = cairo.RadialGradient(xx, yy, 0, xx, yy, 70 + 80 * ph)
+            gg.add_color_stop_rgba(0, 1, 1, 1, 0.35 * (1 - ph)); gg.add_color_stop_rgba(1, 1, 1, 1, 0)
+            c.set_source(gg); c.arc(xx, yy, 70 + 80 * ph, 0, 6.3); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, -340, 40, C["red"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_body(c, x, y, s, t, o):
+    """Faceless officer lying on his back in a trench coat with a life jacket, bobbing on the water (o.float) or lying
+    on the sand; a briefcase on a chain at the wrist with a glinting chain; y = the line he lies on."""
+    bob = 8 * math.sin(t * 1.6) if o.get("float") else 0
+    c.save(); c.translate(x, y + bob); c.scale(s, s); c.rotate(math.radians(-90 + o.get("tilt", 3)))
+    draw_person(c, 0, 300, 600, "stand", 0.0, 1, ("coat",), "man", rim=o.get("rim", "cool"))
+    src(c, "#C8722A", 0.95); rrect(c, -48, 0, 96, 120, 22); c.fill()       # life jacket
+    src(c, "#7A3F12"); c.rectangle(-48, 50, 96, 10); c.fill()
+    c.restore()
+    if o.get("case", True):
+        bx, by = x + 40 * s, y + bob + 110 * s
+        c.save(); c.set_line_width(5 * s); src(c, C["yel"], 0.95)
+        for k in range(5):
+            c.save(); c.translate(x - 10 * s + k * 12 * s, y + bob + 40 * s + k * 14 * s); c.scale(1, 0.6)
+            c.arc(0, 0, 7 * s, 0, 6.3); c.restore(); c.stroke()
+        glow(c, x + 10 * s, y + bob + 70 * s, 50 * s, C["yel"], 0.25 + 0.2 * max(0, math.sin(t * 5)))
+        c.restore()
+        PROPS["briefcase"](c, bx + 40 * s, by + 40 * s, s * 0.9, t, {})
+    if o.get("float"):
+        c.save(); src(c, "#E9F0FA", 0.4)
+        for i in range(6):
+            xx = x + (i - 2.5) * 90 * s + 10 * math.sin(t * 3 + i)
+            c.save(); c.translate(xx, y + bob + 40 * s); c.scale(1, 0.25); c.arc(0, 0, 30 * s, 0, 6.3); c.restore(); c.fill()
+        c.restore()
+
+
+def pr_photo(c, x, y, s, t, o):
+    """Small wartime photo with a white border: a faceless young woman's silhouette; o.text = caption under it."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", 5))); c.scale(s, s)
+    src(c, "#000000", 0.35); c.rectangle(-150, -185, 310, 390); c.fill()
+    src(c, "#EFE7D6"); c.rectangle(-160, -200, 320, 400); c.fill()
+    g = cairo.LinearGradient(0, -170, 0, 120)
+    g.add_color_stop_rgb(0, *hexc("#8C8476")[:3]); g.add_color_stop_rgb(1, *hexc("#3E3A33")[:3])
+    c.set_source(g); c.rectangle(-135, -175, 270, 290); c.fill()
+    draw_person(c, 0, 330, 470, "stand", 0.0, 1, (), "woman", col="#1E1B17", rim="none")
+    src(c, "#EFE7D6"); c.rectangle(-160, 115, 320, 85); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 165, 34, C["ink"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_grave(c, x, y, s, t, o):
+    """Stone headstone with an engraved name (o.text, «|» = line break) and a small cross; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -260, 360, C["cool"], 0.15)
+    src(c, "#000000", 0.4); c.save(); c.translate(0, 0); c.scale(1, 0.15); c.arc(0, 0, 260, 0, 6.3); c.restore(); c.fill()
+    src(c, "#8F97A6"); c.move_to(-190, 0); c.line_to(-190, -420); c.curve_to(-190, -560, 190, -560, 190, -420); c.line_to(190, 0); c.close_path(); c.fill()
+    src(c, "#6B7383"); c.rectangle(170, -440, 20, 440); c.fill()
+    c.set_line_width(12); src(c, "#4A5262")
+    c.move_to(0, -480); c.line_to(0, -380); c.stroke(); c.move_to(-36, -445); c.line_to(36, -445); c.stroke()
+    lines = o.get("text", "").split("|") if o.get("text") else []
+    for i, l in enumerate(lines):
+        label(c, l, 0, -300 + i * 62, 44, "#2A303C", HEADF, shadow=False)
+    c.restore()
+
+
+def pr_tank(c, x, y, s, t, o):
+    """Side silhouette of a WWII tank rolling (tracks animated); y = ground."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, o.get("col", "#05080F"))
+    rrect(c, -260, -120, 520, 120, 50); c.fill()
+    c.move_to(-230, -120); c.line_to(-190, -200); c.line_to(220, -200); c.line_to(250, -120); c.close_path(); c.fill()
+    rrect(c, -110, -290, 220, 100, 24); c.fill()
+    c.rectangle(100, -260, 300, 26); c.fill()
+    src(c, "#2A3A5A")
+    for i in range(7):
+        c.arc(-200 + i * 66, -55, 30, 0, 6.3); c.fill()
+    c.set_line_width(4); src(c, "#5B6B8A")
+    off = (t * 120) % 30
+    for i in range(20):
+        xx = -250 + i * 30 - off
+        if -255 < xx < 255:
+            c.move_to(xx, -8); c.line_to(xx, 2); c.stroke()
+    c.restore()
+
+
+PROPS.update(sub=pr_sub, canister=pr_canister, body=pr_body, photo=pr_photo, grave=pr_grave, tank=pr_tank)
+BGS.update(sea=bg_sea)
+GROUND.update(sea=1660)

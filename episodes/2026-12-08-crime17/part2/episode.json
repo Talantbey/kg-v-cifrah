@@ -1,0 +1,547 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Человек, которого не было",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Человек, которого не было — часть 2 из 3\nИспанский рыбак находит в море британского майора с портфелем на цепи. Письма тайно вскрывают, фотографируют и передают немецкой разведке — а британцы находят на них улику. Теперь всё зависит от одного перехваченного приказа из Берлина.\nВаша версия — немцы поверили или раскусили обман? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #операцияфарш #история #обман",
+ "package": {
+  "title": "Человек, которого не было — часть 2",
+  "source": "IWM 'The War on Paper: Operation Mincemeat' (Montagu & Cholmondeley; homeless labourer died after swallowing rat poison; Major William Martin, Royal Marines; fiancée photo, engagement ring receipt, theatre ticket stub; letters pointing to Greece and Sardinia, Sicily a feint; launched from HMS Seraph early 30 April 1943 just over a mile off southern Spain; documents covertly opened, photographed, passed to German intelligence; Sardinia troops doubled, more divisions to Greece/Balkans; Sicily captured in just over a month); National WWII Museum 'Secret Agents, Secret Armies: Operation Mincemeat' (Trout memo, most probably Ian Fleming; homeless man from Wales, rat poison; briefcase shackled to wrist; Nye letter; canister with dry ice; Seraph; fisherman found body morning 30 April at Huelva; Abwehr officer in Huelva; funeral with full military honours; briefcase kept by Spanish Navy, returned 11 May, letters had been removed - spotted in London; Bletchley read traffic; Hitler 14 May: 1st Panzer Division France->Greece, divisions to Balkans; CWGC added Glyndwr Michael's name 1997; Montagu 'The Man Who Never Was' 1953, film 1956); History.com 'What was Operation Mincemeat' (Welsh tramp, London morgue; briefcase chained to wrist; Greece & Sardinia; Allied troops invaded Sicily 10 July 1943; German troops moved France->Greece); history.co.uk / Mental Floss (James Bond author link)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОРТФЕЛЬ|МЕРТВЕЦА",
+   "subtitle": "Испания · 1943",
+   "parts": [
+    [
+     "Рыбак вытаскивает из моря мёртвого британского майора.",
+     ""
+    ]
+   ],
+   "bg": "sea",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.28,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "body",
+     "x": 0.62,
+     "y": 0.85,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сорок третий. Британцы подбросили немцам фальшивку.",
+     "1943-й. Британцы подбросили немцам {фальшивку}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 2.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1943",
+    "label": "ИСПАНИЯ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. На письмах найдут одну улику.",
+     "Досмотри. На письмах найдут [одну улику]."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.6
+    },
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.77,
+     "s": 1.2,
+     "in": 0.4
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Испания не воюет.",
+     "[Испания] не воюет."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "sticker": "1. УЭЛЬВА",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.2,
+      "МАДРИД"
+     ],
+     [
+      0.18,
+      0.36,
+      "УЭЛЬВА"
+     ]
+    ],
+    "label": "ИСПАНИЯ · НЕЙТРАЛИТЕТ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но немецким агентам здесь рады.",
+     "Но {немецким агентам} здесь рады."
+    ]
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В Уэльве — офицер немецкой разведки.",
+     "В [Уэльве] — офицер {немецкой разведки}."
+    ]
+   ],
+   "bg": "street",
+   "info": null,
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Майора хоронят с воинскими почестями.",
+     "Майора хоронят с [воинскими почестями]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "text": "МАЙОР|У. МАРТИН"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А портфель остаётся у испанцев.",
+     "А {портфель} остаётся у испанцев."
+    ]
+   ],
+   "sticker": "2. ПОРТФЕЛЬ",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.2
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Письма тайно вскрывают.",
+     "Письма {тайно вскрывают}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.8
+    }
+   ],
+   "stamp": "ВСКРЫТО",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Каждую страницу фотографируют.",
+     "Каждую страницу {фотографируют}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.4
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И снимки уходят немецкой разведке.",
+     "И снимки уходят {немецкой разведке}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.3
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И кладут обратно.",
+     "И кладут {обратно}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Портфель возвращают британцам.",
+     "Портфель возвращают [британцам]."
+    ]
+   ],
+   "bg": "city",
+   "sticker": "3. УЛИКА",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В Лондоне письма изучают под лупой.",
+     "В [Лондоне] письма изучают {под лупой}."
+    ]
+   ],
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.42,
+     "y": 0.74,
+     "s": 1.4
+    },
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.77,
+     "s": 1.3
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Их открывали. Немцы видели всё.",
+     "Их {открывали}. Немцы видели всё."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.8
+    }
+   ],
+   "stamp": "ПРОЧИТАНО",
+   "stamp_at": 0.35,
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но увидеть — ещё не значит поверить.",
+     "Но увидеть — ещё не значит {поверить}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Если обман раскроют, Сицилия станет ловушкой.",
+     "Если обман раскроют, [Сицилия] станет {ловушкой}."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "radius",
+    "x": 0.6,
+    "yy": 0.22,
+    "label": "СИЦИЛИЯ",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А на кону — жизни тысяч солдат.",
+     "А на кону — {жизни тысяч солдат}."
+    ]
+   ],
+   "bg": "sea",
+   "beach": true,
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 8,
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Британцы слушают немецкий эфир.",
+     "Британцы слушают {немецкий эфир}."
+    ]
+   ],
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.66,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "sticker": "4. ПЕРЕХВАТ",
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И вот — новый приказ из Берлина.",
+     "И вот — {новый приказ} из [Берлина]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.8,
+     "text": "ПРИКАЗ|БЕРЛИН"
+    }
+   ],
+   "sfx": "boom",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его расшифровывают.",
+     "Его {расшифровывают}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.3
+    }
+   ],
+   "sfx": "tick",
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Офицер читает первую строчку.",
+     "Офицер читает {первую строчку}…"
+    ]
+   ],
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.62,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 1.2,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": "riser",
+   "cam": "shake"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
