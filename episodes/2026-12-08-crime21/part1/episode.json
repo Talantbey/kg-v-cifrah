@@ -1,0 +1,567 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Монета с тайной",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Монета с тайной — часть 1 из 3\nБруклин, 1953-й. Мальчик-газетчик роняет пятицентовую монету — а она раскалывается, и внутри микроплёнка со столбиками цифр. ФБР годами не может её прочитать. Ответ приходит из Парижа — вместе с перебежчиком.\nКак думаете, что найдут в номере отеля? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #кгб #фбр #история",
+ "package": {
+  "title": "Монета с тайной — часть 1",
+  "source": "FBI 'A Byte Out of History — Hollow Nickel' (2004: Brooklyn newspaper boy, June 1953, dropped nickel split in half, tiny photograph of numbers, FBI Lab could not crack it, 4 years later Hayhanen defected, 'Mark' = Col. Rudolf Abel arrested 21.06.1957, exchanged 1962 for U-2 pilot Powers); Wikipedia 'Hollow Nickel Case' (22.06.1953, Jimmy Bozart 14, Brooklyn Eagle, microfilm with groups of digits, no key, ~4 years; Hayhanen defected May 1957 in Paris when recalled to Moscow; message from Moscow to the new agent; hollow shaving brush, pencil, cipher pads, shortwave radios; guilty 25.10.1957, 30 years); History.com 'Pilot Gary Powers exchanged in U.S.-Soviet spy swap' (10.02.1962 Glienicke Bridge, white line in the centre, crossed at the same moment 8:52; Pryor released at another checkpoint; Hayhanen KGB lt. colonel walked into US embassy in Paris 1957; Emil R. Goldfus artist and photographer, Brooklyn studio; arrested 21.06.1957 Latham Hotel Manhattan; hollow pencil, shaving brush with microfilm, code book, radio; federal court in Brooklyn, 30 years; Donovan convinced the judge Abel might be useful as a hostage; U-2 from Peshawar 01.05.1960 shot down over Sverdlovsk, Powers 10 years in August 1960; Powers killed 1977 helicopter crash; Abel died 1971); Britannica 'Rudolf Abel' (original name William August Fisher, b. 11.07.1903 Newcastle upon Tyne, d. 15.11.1971 Moscow; Emil R. Goldfus artist/photographer; arrested by FBI 21.06.1957; Hayhanen testified; guilty 25.10.1957, 30 years; 10.02.1962 exchanged on a bridge between West Berlin and Potsdam for Powers and student Frederic Pryor held in East Germany since Aug 1961); Wikipedia 'Rudolf Abel' (Hotel Latham, INS + FBI, said nothing, called himself Rudolf Abel, Soviet citizen; Donovan defence; Glienicke Bridge, Pryor at Checkpoint Charlie; served just over 4 years; 'Bridge of Spies'); FRUS 1961–63 vol. V doc. 153 (10.02.1962 Abel for Powers and Pryor at the Glienicker Bridge)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МОНЕТА|С ТАЙНОЙ",
+   "subtitle": "Нью-Йорк — Берлин · 1953–1962",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "nickel",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.5,
+     "open": true,
+     "at": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Монета падает на асфальт и раскалывается пополам.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Внутри — крошечная плёнка с цифрами.",
+     "Внутри — крошечная {плёнка} с [цифрами]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.3
+    }
+   ],
+   "sfx": "boom",
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Её прочтут только через четыре года.",
+     "Досмотри. Её прочтут только через [4 года]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Нью-Йорк, лето пятьдесят третьего.",
+     "[Нью-Йорк], лето 1953-го."
+    ]
+   ],
+   "bg": "street",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. МОНЕТА",
+   "info": {
+    "k": "big",
+    "text": "1953",
+    "label": "БРУКЛИН",
+    "y": 0.22
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "cap",
+      "bag"
+     ],
+     "rim": "warm",
+     "move": 70
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Мальчик-газетчик собирает деньги за газеты.",
+     "Мальчик-газетчик собирает деньги за [газеты]."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.74,
+     "y": 0.8,
+     "s": 0.55,
+     "text": "BROOKLYN"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Одна монета падает — и открывается.",
+     "Одна монета падает — и {открывается}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "nickel",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.4,
+     "open": true,
+     "at": 0.2
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Плёнку передают в ФБР.",
+     "Плёнку передают в [ФБР]."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ФБР",
+    "label": "ЛАБОРАТОРИЯ",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шифровальщики бьются над ней годами.",
+     "Шифровальщики бьются над ней [годами]."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 4,
+    "label": "ГОДА БЕЗ ОТВЕТА",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ни ключа. Ни отправителя. Ничего.",
+     "Ни {ключа}. Ни {отправителя}. Ничего."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Май пятьдесят седьмого. Париж.",
+     "Май 1957-го. [Париж]."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "sticker": "2. ПАРИЖ",
+   "info": {
+    "k": "big",
+    "text": "1957",
+    "label": "ПАРИЖ",
+    "y": 0.22
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 60
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В американское посольство входит человек.",
+     "В [американское] посольство входит человек."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "door",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.38,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Подполковник кагэбэ.",
+     "Подполковник {КГБ}."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "figs": [],
+   "fx": [],
+   "stamp": "КГБ",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его вызывают в Москву. А он не хочет.",
+     "Его вызывают в {Москву}. А он [не хочет]."
+    ]
+   ],
+   "bg": "office",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он просит убежища.",
+     "Он просит [убежища]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.2,
+     "text": "USA"
+    }
+   ],
+   "stamp": "ПЕРЕБЕЖЧИК",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И выдаёт своего начальника в Нью-Йорке.",
+     "И выдаёт своего {начальника} в [Нью-Йорке]."
+    ]
+   ],
+   "props": [],
+   "bg": "board",
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.3,
+      "ПАРИЖ"
+     ],
+     [
+      0.78,
+      0.24,
+      "НЬЮ-ЙОРК"
+     ]
+    ],
+    "label": "1957",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Бруклин. Тихий художник и фотограф.",
+     "[Бруклин]. Тихий {художник} и фотограф."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "sticker": "3. ХУДОЖНИК",
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По документам — Эмиль Голдфус.",
+     "По документам — [Эмиль Голдфус]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.2,
+     "text": "GOLDFUS",
+     "col": "#1E2A4A"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но и это имя — ненастоящее.",
+     "Но и это имя — {ненастоящее}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать первое июня. Отель в Манхэттене.",
+     "21 июня. Отель в [Манхэттене]."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 21,
+    "m": "ИЮНЯ",
+    "year": 1957,
+    "y": 0.26
+   },
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Номер отеля. Тишина.",
+     "Номер отеля. {Тишина}."
+    ]
+   ],
+   "bg": "office",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В дверь стучат.",
+     "В дверь {стучат}."
+    ]
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он открывает. На пороге — ФБР.",
+     "Он открывает. На пороге — {ФБР}."
+    ]
+   ],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.72,
+     "s": 1.1,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.88,
+     "s": 1.0,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Монета с тайной",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Монета с тайной — часть 2 из 3\nВ вещах художника из Бруклина — полый карандаш, кисточка с микроплёнкой и рация. На допросах он молчит, суд признаёт его виновным, а адвокат уговаривает не казнить: однажды его можно будет обменять. А в 1960-м над Уралом сбивают американский самолёт-разведчик.\nВаша версия — получится обмен или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #кгб #фбр #история",
+ "package": {
+  "title": "Монета с тайной — часть 2",
+  "source": "FBI 'A Byte Out of History — Hollow Nickel' (2004: Brooklyn newspaper boy, June 1953, dropped nickel split in half, tiny photograph of numbers, FBI Lab could not crack it, 4 years later Hayhanen defected, 'Mark' = Col. Rudolf Abel arrested 21.06.1957, exchanged 1962 for U-2 pilot Powers); Wikipedia 'Hollow Nickel Case' (22.06.1953, Jimmy Bozart 14, Brooklyn Eagle, microfilm with groups of digits, no key, ~4 years; Hayhanen defected May 1957 in Paris when recalled to Moscow; message from Moscow to the new agent; hollow shaving brush, pencil, cipher pads, shortwave radios; guilty 25.10.1957, 30 years); History.com 'Pilot Gary Powers exchanged in U.S.-Soviet spy swap' (10.02.1962 Glienicke Bridge, white line in the centre, crossed at the same moment 8:52; Pryor released at another checkpoint; Hayhanen KGB lt. colonel walked into US embassy in Paris 1957; Emil R. Goldfus artist and photographer, Brooklyn studio; arrested 21.06.1957 Latham Hotel Manhattan; hollow pencil, shaving brush with microfilm, code book, radio; federal court in Brooklyn, 30 years; Donovan convinced the judge Abel might be useful as a hostage; U-2 from Peshawar 01.05.1960 shot down over Sverdlovsk, Powers 10 years in August 1960; Powers killed 1977 helicopter crash; Abel died 1971); Britannica 'Rudolf Abel' (original name William August Fisher, b. 11.07.1903 Newcastle upon Tyne, d. 15.11.1971 Moscow; Emil R. Goldfus artist/photographer; arrested by FBI 21.06.1957; Hayhanen testified; guilty 25.10.1957, 30 years; 10.02.1962 exchanged on a bridge between West Berlin and Potsdam for Powers and student Frederic Pryor held in East Germany since Aug 1961); Wikipedia 'Rudolf Abel' (Hotel Latham, INS + FBI, said nothing, called himself Rudolf Abel, Soviet citizen; Donovan defence; Glienicke Bridge, Pryor at Checkpoint Charlie; served just over 4 years; 'Bridge of Spies'); FRUS 1961–63 vol. V doc. 153 (10.02.1962 Abel for Powers and Pryor at the Glienicker Bridge)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МОНЕТА|С ТАЙНОЙ",
+   "subtitle": "Нью-Йорк — Берлин · 1953–1962",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "brush",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "В его бритвенной кисточке спрятана микроплёнка.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Нью-Йорк. Пойман советский шпион.",
+     "[Нью-Йорк]. Пойман {советский шпион}."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "1957",
+    "label": "АРЕСТ",
+    "y": 0.22
+   },
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "fx": [
+    "fog"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полый карандаш. С плёнкой внутри.",
+     "Полый [карандаш]. С {плёнкой} внутри."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "КИСТОЧКА",
+     "КАРАНДАШ",
+     "ШИФРЫ",
+     "РАЦИЯ"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.22
+   },
+   "props": [
+    {
+     "k": "pencil",
+     "x": 0.55,
+     "y": 0.66,
+     "s": 1.5,
+     "open": true
+    }
+   ],
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Его спасёт ракета над Уралом.",
+     "Досмотри. Его спасёт {ракета} над [Уралом]."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На допросах он молчит.",
+     "На допросах он {молчит}."
+    ]
+   ],
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. МОЛЧАНИЕ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.72,
+     "s": 1.1,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Называет только имя — Рудольф Абель.",
+     "Называет только имя — [Рудольф Абель]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.2,
+     "text": "АБЕЛЬ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но и это имя — чужое.",
+     "Но и это имя — {чужое}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Октябрь. Федеральный суд в Бруклине.",
+     "Октябрь. Федеральный [суд] в Бруклине."
+    ]
+   ],
+   "bg": "townhall",
+   "props": [],
+   "mood": "night",
+   "sticker": "2. СУД",
+   "info": {
+    "k": "big",
+    "text": "1957",
+    "label": "СУД",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать пятое октября. Виновен.",
+     "25 октября. {Виновен}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ему грозит смертная казнь.",
+     "Ему грозит {смертная казнь}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но адвокат Джеймс Донован просит: не казните.",
+     "Но адвокат [Джеймс Донован] просит: [не казните]."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Однажды его можно будет обменять.",
+     "Однажды его можно будет [обменять]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Приговор — тридцать лет.",
+     "Приговор — [30 лет]."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 30,
+    "suf": "",
+    "label": "ЛЕТ ТЮРЬМЫ",
+    "y": 0.24
+   },
+   "bg": "prison",
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И адвокат окажется прав.",
+     "И адвокат окажется {прав}."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Первое мая шестидесятого.",
+     "1 мая 1960-го."
+    ]
+   ],
+   "bg": "sky",
+   "plane": false,
+   "props": [
+    {
+     "k": "u2",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sticker": "3. РАКЕТА",
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "МАЯ",
+    "year": 1960,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Над Уралом — американский самолёт-разведчик.",
+     "Над [Уралом] — американский {самолёт-разведчик}."
+    ]
+   ],
+   "info": null,
+   "plane": false,
+   "props": [
+    {
+     "k": "u2",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ракета. Взрыв.",
+     "{Ракета}. {Взрыв}."
+    ]
+   ],
+   "plane": false,
+   "props": [
+    {
+     "k": "u2",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 1.0,
+     "hit": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пилот Пауэрс прыгает с парашютом.",
+     "Пилот [Пауэрс] прыгает с парашютом."
+    ]
+   ],
+   "plane": false,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "jump",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Москва даёт ему десять лет.",
+     "Москва даёт ему [10 лет]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "stamp": "10 ЛЕТ",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Теперь у каждой стороны — свой пленник.",
+     "Теперь у каждой стороны — свой {пленник}."
+    ]
+   ],
+   "bg": "board",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.3,
+      "АБЕЛЬ"
+     ],
+     [
+      0.78,
+      0.3,
+      "ПАУЭРС"
+     ]
+    ],
+    "label": "ОБМЕН?",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Тайные переговоры. Обмен назначен.",
+     "{Тайные} переговоры. [Обмен] назначен."
+    ]
+   ],
+   "info": null,
+   "bg": "bridge",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Утро. Мост. Белая линия посередине.",
+     "Утро. [Мост]. Белая линия посередине."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.68
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Кто шагнёт первым?",
+     "Кто шагнёт {первым}?"
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

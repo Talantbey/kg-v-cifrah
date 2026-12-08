@@ -1,0 +1,535 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Монета с тайной",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Монета с тайной — часть 3 из 3\nФевраль 1962-го, мост Глинике между Западным Берлином и Потсдамом. Советского разведчика и американского пилота ведут к белой линии посреди моста. А в финале — настоящее имя человека, которого все знали как Рудольфа Абеля.\nШпион за пилота — честный обмен? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #кгб #фбр #история",
+ "package": {
+  "title": "Монета с тайной — часть 3",
+  "source": "FBI 'A Byte Out of History — Hollow Nickel' (2004: Brooklyn newspaper boy, June 1953, dropped nickel split in half, tiny photograph of numbers, FBI Lab could not crack it, 4 years later Hayhanen defected, 'Mark' = Col. Rudolf Abel arrested 21.06.1957, exchanged 1962 for U-2 pilot Powers); Wikipedia 'Hollow Nickel Case' (22.06.1953, Jimmy Bozart 14, Brooklyn Eagle, microfilm with groups of digits, no key, ~4 years; Hayhanen defected May 1957 in Paris when recalled to Moscow; message from Moscow to the new agent; hollow shaving brush, pencil, cipher pads, shortwave radios; guilty 25.10.1957, 30 years); History.com 'Pilot Gary Powers exchanged in U.S.-Soviet spy swap' (10.02.1962 Glienicke Bridge, white line in the centre, crossed at the same moment 8:52; Pryor released at another checkpoint; Hayhanen KGB lt. colonel walked into US embassy in Paris 1957; Emil R. Goldfus artist and photographer, Brooklyn studio; arrested 21.06.1957 Latham Hotel Manhattan; hollow pencil, shaving brush with microfilm, code book, radio; federal court in Brooklyn, 30 years; Donovan convinced the judge Abel might be useful as a hostage; U-2 from Peshawar 01.05.1960 shot down over Sverdlovsk, Powers 10 years in August 1960; Powers killed 1977 helicopter crash; Abel died 1971); Britannica 'Rudolf Abel' (original name William August Fisher, b. 11.07.1903 Newcastle upon Tyne, d. 15.11.1971 Moscow; Emil R. Goldfus artist/photographer; arrested by FBI 21.06.1957; Hayhanen testified; guilty 25.10.1957, 30 years; 10.02.1962 exchanged on a bridge between West Berlin and Potsdam for Powers and student Frederic Pryor held in East Germany since Aug 1961); Wikipedia 'Rudolf Abel' (Hotel Latham, INS + FBI, said nothing, called himself Rudolf Abel, Soviet citizen; Donovan defence; Glienicke Bridge, Pryor at Checkpoint Charlie; served just over 4 years; 'Bridge of Spies'); FRUS 1961–63 vol. V doc. 153 (10.02.1962 Abel for Powers and Pryor at the Glienicker Bridge)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МОНЕТА|С ТАЙНОЙ",
+   "subtitle": "Нью-Йорк — Берлин · 1953–1962",
+   "bg": "bridge",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.28,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 30
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.72,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool",
+     "move": 30
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Посреди моста — белая линия. К ней ведут двух пленников.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Берлин, шестьдесят второй. Шпиона меняют на пилота.",
+     "[Берлин], 1962-й. {Шпиона} меняют на [пилота]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "1962",
+    "label": "БЕРЛИН",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Советский разведчик Рудольф Абель.",
+     "Советский разведчик [Рудольф Абель]."
+    ]
+   ],
+   "info": null,
+   "frame": "close",
+   "focus": [
+    0.28,
+    0.6
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.15,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Американский пилот Фрэнсис Гэри Пауэрс.",
+     "Американский пилот [Фрэнсис Гэри Пауэрс]."
+    ]
+   ],
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 1.15,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. В конце — его настоящее имя.",
+     "Досмотри. В конце — его {настоящее имя}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Десятое февраля. Мост Глинике.",
+     "10 февраля. Мост [Глинике]."
+    ]
+   ],
+   "bg": "bridge",
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "sticker": "1. МОСТ",
+   "info": {
+    "k": "date",
+    "d": 10,
+    "m": "ФЕВРАЛЯ",
+    "year": 1962,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но в сделке есть третий.",
+     "Но в сделке есть {третий}."
+    ]
+   ],
+   "bg": "black",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Американский студент, задержанный в Восточном Берлине.",
+     "Американский [студент], задержанный в {Восточном Берлине}."
+    ]
+   ],
+   "bg": "street",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его отпускают на другом пропускном пункте.",
+     "Его отпускают на другом [пропускном пункте]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "barrier",
+     "x": 0.6,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двоих выводят к белой линии.",
+     "Двоих выводят к [белой линии]."
+    ]
+   ],
+   "bg": "bridge",
+   "fx": [
+    "fog"
+   ],
+   "props": [],
+   "sticker": "2. ЛИНИЯ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.75,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шаг. Ещё шаг.",
+     "Шаг. Ещё {шаг}."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Они пересекают линию одновременно.",
+     "Они пересекают линию [одновременно]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.58,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "stamp": "ОБМЕН",
+   "stamp_at": 0.5
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пауэрс — на Запад. Абель — на Восток.",
+     "[Пауэрс] — на Запад. [Абель] — на Восток."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 1.0,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool",
+     "move": 50
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Абель отсидел чуть больше четырёх лет из тридцати.",
+     "Абель отсидел чуть больше [4 лет] из {30}."
+    ]
+   ],
+   "bg": "prison",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 30,
+    "to": 4,
+    "label": "ЛЕТ ВМЕСТО 30",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Так кто же он на самом деле?",
+     "Так кто же он на {самом деле}?"
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sticker": "3. ИМЯ",
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вильям Фишер.",
+     "[Вильям Фишер]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.3,
+     "text": "ФИШЕР"
+    }
+   ],
+   "sfx": "boom",
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Родился в Англии, в Ньюкасле.",
+     "Родился в [Англии], в Ньюкасле."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.26,
+      "НЬЮКАСЛ"
+     ],
+     [
+      0.72,
+      0.3,
+      "МОСКВА"
+     ]
+    ],
+    "label": "",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он умрёт в Москве в семьдесят первом.",
+     "Он умрёт в [Москве] в 1971-м."
+    ]
+   ],
+   "bg": "city",
+   "info": null,
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А мост назовут «мостом шпионов».",
+     "А мост назовут [«мостом шпионов»]."
+    ]
+   ],
+   "bg": "bridge",
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "stamp": "МОСТ ШПИОНОВ",
+   "stamp_at": 0.5
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шпион за пилота — честный обмен? Пиши: да или нет.",
+     "Шпион за пилота — честный обмен? Пиши: [да] или [нет]."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ]
+  }
+ ]
+}

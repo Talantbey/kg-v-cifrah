@@ -2919,3 +2919,172 @@ def pr_tank(c, x, y, s, t, o):
 PROPS.update(sub=pr_sub, canister=pr_canister, body=pr_body, photo=pr_photo, grave=pr_grave, tank=pr_tank)
 BGS.update(sea=bg_sea)
 GROUND.update(sea=1660)
+
+
+# ============================================================ crime21 2026-12-08 (Rudolf Abel): hollow nickel that splits
+# open with a microfilm of digits, hollow pencil, shaving brush, U-2 spy plane, night bridge with a white line
+
+def pr_nickel(c, x, y, s, t, o):
+    """Silver 5-cent coin. o.open: it falls apart into two halves (pops open at o.at s, default 0.35) and a tiny strip
+    of microfilm with rows of digits slides out; otherwise it spins slowly; y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 280, C["cool"], 0.18)
+    at = o.get("at", 0.35)
+    k = sm(p(t, at, at + 0.5)) if o.get("open") else 0.0
+
+    def face(cx, cy, rot, inner):
+        c.save(); c.translate(cx, cy); c.rotate(rot)
+        src(c, "#5E6573"); c.arc(0, 10, 130, 0, 2 * math.pi); c.fill()
+        g = cairo.RadialGradient(-50, -50, 10, 0, 0, 135)
+        g.add_color_stop_rgb(0, *hexc("#F2F4F8")[:3]); g.add_color_stop_rgb(1, *hexc("#9AA2B1")[:3])
+        c.set_source(g); c.arc(0, 0, 130, 0, 2 * math.pi); c.fill()
+        c.set_line_width(7); src(c, "#7D8596"); c.arc(0, 0, 112, 0, 2 * math.pi); c.stroke()
+        if inner:     # hollowed inside
+            src(c, "#2B303B"); c.arc(0, 0, 96, 0, 2 * math.pi); c.fill()
+            src(c, "#0F1218", 0.6); c.arc(8, 8, 90, 0, 2 * math.pi); c.fill()
+        else:
+            label(c, "5¢", 0, 30, 92, "#4A5160", HEADF, shadow=False)
+            label(c, "FIVE CENTS", 0, 92, 24, "#5E6573", LABF, shadow=False)
+        c.restore()
+
+    if k <= 0.001:
+        sx = max(0.2, abs(math.cos(t * 1.6))) if not o.get("still") else 1
+        c.save(); c.scale(sx, 1); face(0, 0, 0, False); c.restore()
+    else:
+        if k > 0.25:      # microfilm strip with digits
+            fk = sm(p(t, at + 0.25, at + 0.9))
+            c.save(); c.translate(0, -40 - 140 * fk); c.rotate(-0.08)
+            src(c, "#14161C"); c.rectangle(-170 * fk - 20, -38, 340 * fk + 40, 76); c.fill()
+            for i in range(int(6 * fk) + 1):
+                xx = -150 + i * 52
+                if xx < 170 * fk:
+                    src(c, "#C9D2E3", 0.85); c.rectangle(xx, -26, 44, 52); c.fill()
+                    for r in range(4):
+                        src(c, "#14161C"); c.rectangle(xx + 5, -20 + r * 12, 34, 4); c.fill()
+            c.restore()
+        face(-120 * k, 50 * k, -0.5 * k, True)
+        face(120 * k, 70 * k, 0.6 * k, False)
+    c.restore()
+
+
+def pr_pencil(c, x, y, s, t, o):
+    """Yellow pencil; o.open: the end comes off and a rolled microfilm slides out; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -12))); c.scale(s, s)
+    k = sm(p(t, 0.3, 0.8)) if o.get("open") else 0
+    src(c, "#E0A21E"); c.rectangle(-260, -26, 400, 52); c.fill()
+    src(c, "#B8862B"); c.rectangle(-260, -26, 400, 10); c.fill()
+    src(c, "#F1D3A0"); c.move_to(140, -26); c.line_to(220, 0); c.line_to(140, 26); c.close_path(); c.fill()
+    src(c, "#222222"); c.move_to(196, -8); c.line_to(220, 0); c.line_to(196, 8); c.close_path(); c.fill()
+    ox = -60 * k
+    src(c, "#9AA2B1"); c.rectangle(-300 + ox, -28, 44, 56); c.fill()
+    src(c, "#E77A8A"); rrect(c, -350 + ox, -26, 56, 52, 14); c.fill()
+    if k > 0.1:
+        src(c, "#14161C"); c.rectangle(-256 - 120 * k, -14, 120 * k, 28); c.fill()
+        src(c, "#C9D2E3", 0.7)
+        for i in range(int(5 * k)):
+            c.rectangle(-250 - 120 * k + i * 24, -8, 16, 16); c.fill()
+    c.restore()
+
+
+def pr_brush(c, x, y, s, t, o):
+    """Shaving brush standing on its handle; o.open: the handle unscrews and a microfilm roll glows inside; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    k = sm(p(t, 0.3, 0.8)) if o.get("open") else 0
+    src(c, "#000000", 0.35); c.save(); c.scale(1, 0.2); c.arc(0, 0, 130, 0, 6.3); c.restore(); c.fill()
+    g = cairo.LinearGradient(-90, 0, 90, 0)
+    for kk, col in ((0, "#3A2A1C"), (0.4, "#8A6A4A"), (1, "#2A1E14")):
+        g.add_color_stop_rgb(kk, *hexc(col)[:3])
+    c.set_source(g); rrect(c, -90, -230, 180, 230, 30); c.fill()
+    lift = 160 * k
+    c.save(); c.translate(-40 * k, -lift); c.rotate(-0.2 * k)
+    src(c, "#C9B48A"); rrect(c, -100, -270, 200, 50, 12); c.fill()
+    src(c, "#EDE3CE")
+    c.move_to(-95, -262); c.curve_to(-140, -420, -40, -520, 0, -520); c.curve_to(40, -520, 140, -420, 95, -262); c.close_path(); c.fill()
+    src(c, "#BFB197", 0.6); c.set_line_width(3)
+    for i in range(7):
+        c.move_to(-60 + i * 20, -270); c.line_to(-40 + i * 13, -480); c.stroke()
+    c.restore()
+    if k > 0.2:
+        glow(c, 0, -240, 110, C["yel"], 0.5 * k)
+        src(c, "#14161C"); c.rectangle(-34, -250 - 90 * k, 68, 90 * k); c.fill()
+        src(c, "#C9D2E3", 0.7)
+        for i in range(int(3 * k)):
+            c.rectangle(-24, -240 - 90 * k + 8 + i * 26, 48, 18); c.fill()
+    c.restore()
+
+
+def pr_u2(c, x, y, s, t, o):
+    """Black high-altitude spy plane (very long straight glider wings, slim fuselage) seen from above-front;
+    o.hit: a missile flash at the tail after 0.3 s and the plane tilts and trails smoke; y = centre."""
+    hit = o.get("hit")
+    k = sm(p(t, 0.3, 1.4)) if hit else 0
+    c.save(); c.translate(x + (0 if hit else 30 * math.sin(t * 0.5)), y + 120 * k); c.rotate(0.35 * k)
+    c.scale(s * o.get("dir", 1), s)
+    glow(c, 0, 0, 520, C["cool"], 0.18)
+    src(c, "#0B1222")
+    c.move_to(-430, -6); c.line_to(430, -6); c.line_to(440, 6); c.line_to(-440, 6); c.close_path(); c.fill()   # wings
+    rrect(c, -60, -24, 300, 40, 18); c.fill()
+    c.move_to(240, -24); c.curve_to(300, -20, 320, -4, 300, 16); c.line_to(240, 16); c.close_path(); c.fill()
+    c.move_to(-60, -14); c.line_to(-200, -6); c.line_to(-200, 4); c.line_to(-60, 16); c.close_path(); c.fill()
+    c.move_to(-180, -6); c.line_to(-210, -80); c.line_to(-170, -80); c.line_to(-150, -6); c.close_path(); c.fill()   # tail fin
+    c.rectangle(-240, -4, 90, 8); c.fill()
+    c.set_line_width(4); src(c, C["cool"], 0.85)
+    c.move_to(-430, -7); c.line_to(430, -7); c.stroke()
+    c.move_to(-60, -25); c.line_to(240, -25); c.curve_to(300, -21, 320, -5, 300, 16); c.stroke()
+    c.move_to(-180, -7); c.line_to(-210, -80); c.line_to(-170, -80); c.line_to(-150, -7); c.stroke()
+    src(c, "#2A3A5A"); rrect(c, 200, -22, 46, 14, 6); c.fill()
+    glow(c, 430, 0, 14, C["red"], 0.9 if (t * 1.3) % 1 < 0.2 else 0.2)
+    c.restore()
+    if hit and t > 0.3:
+        fx_ = x - 200 * s * o.get("dir", 1); fy = y
+        f = max(0.0, 1 - (t - 0.3) / 0.7)
+        glow(c, fx_, fy + 120 * k, 260 * s * (0.4 + f), C["ora"], 0.9 * f + 0.15)
+        c.save(); src(c, "#C8CCD6", 0.35)
+        for i in range(10):
+            ph = i / 10
+            c.arc(fx_ - 60 * i * s * o.get("dir", 1), fy + 120 * k - 30 * i * s, (20 + 8 * i) * s, 0, 6.3); c.fill()
+        c.restore()
+
+
+def bg_bridge(ctx, t, cam, sc):
+    """Night steel truss bridge over dark water seen along the roadway: arches converging to a vanishing point, lamps,
+    fog, and a white line painted across the middle of the road (ground 1660)."""
+    vx, vy = W / 2, 1060
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1330", "#22365C"); stars(c, t, 60, 700); moon(c, 820, 380, 54)
+    with Layer(ctx, cam, 0.2) as c:
+        src(c, "#111D36"); c.rectangle(-400, vy - 30, W + 800, 60); c.fill()
+        for i, lx in enumerate((80, 200, 880, 1000)):
+            glow(c, lx, vy - 10, 12, C["win"], 0.7)
+    with Layer(ctx, cam, 0.6) as c:
+        g = cairo.LinearGradient(0, vy, 0, H)
+        g.add_color_stop_rgb(0, *hexc("#1A2238")[:3]); g.add_color_stop_rgb(1, *hexc("#0B0F1A")[:3])
+        c.set_source(g); c.move_to(vx - 30, vy); c.line_to(vx + 30, vy); c.line_to(W + 500, H + 300); c.line_to(-500, H + 300)
+        c.close_path(); c.fill()
+        # white line across the road in the middle of the bridge
+        wl = 1330
+        hw = 30 + (W + 500 - 30) * (wl - vy) / (H + 300 - vy)
+        src(c, "#F3F6FB", 0.92); c.move_to(vx - hw, wl - 8); c.line_to(vx + hw, wl - 8); c.line_to(vx + hw * 1.04, wl + 10)
+        c.line_to(vx - hw * 1.04, wl + 10); c.close_path(); c.fill()
+        # trusses on both sides
+        c.set_line_width(14); src(c, "#4E6491")
+        for side in (-1, 1):
+            for i in range(8):
+                f = (i / 7.0) ** 1.6
+                bx = vx + side * (40 + 700 * f); top = vy - 40 - 900 * f; bot = vy + 20 + 700 * f
+                c.set_line_width(3 + 16 * f)
+                c.move_to(bx, bot); c.line_to(bx, top); c.stroke()
+                if i < 7:
+                    f2 = ((i + 1) / 7.0) ** 1.6
+                    bx2 = vx + side * (40 + 700 * f2); top2 = vy - 40 - 900 * f2; bot2 = vy + 20 + 700 * f2
+                    c.move_to(bx, top); c.line_to(bx2, top2); c.stroke()
+                    c.move_to(bx, bot); c.line_to(bx2, top2); c.stroke()
+                    c.move_to(bx, (top + bot) / 2); c.line_to(bx2, (top2 + bot2) / 2); c.stroke()
+                if i in (2, 4, 6):
+                    glow(c, bx - side * 10, top + 40 * f, 30 + 50 * f, C["warm"], 0.7)
+        fog_band(c, t, vy + 60, 220, 0.10)
+
+
+PROPS.update(nickel=pr_nickel, pencil=pr_pencil, brush=pr_brush, u2=pr_u2)
+BGS.update(bridge=bg_bridge)
+GROUND.update(bridge=1660)
