@@ -1,0 +1,562 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Агент H-21",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Агент H-21 — часть 1 из 3\nГолландка Маргарета Зелле становится звездой парижской сцены под именем Мата Хари. В разгар Первой мировой немецкий консул платит ей 20 000 франков и даёт код H-21 — а французская контрразведка предлагает работать на Францию. В Мадриде немецкий атташе отправляет в Берлин шифровку. А Париж слушает эфир.\nКак думаете, что будет, когда шифровку прочтут? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #матахари #перваямировая #история #париж",
+ "package": {
+  "title": "Агент H-21 — часть 1",
+  "source": "Britannica 'Mata Hari' (b. 7.08.1876 Leeuwarden, Margaretha Geertruida Zelle; marriage to officer Rudolph MacLeod, Java and Sumatra 1897–1902; Paris dancer from 1905; 'Mata Hari' = Malay for 'eye of the day'; late 1915 honorary German consul in The Hague offered money for information; arrested 13.02.1917; trial 24–25.07.1917; blamed for up to 50,000 French soldiers' deaths without evidence; executed 15.10.1917; refusal of blindfold 'probably true', kiss discredited; 2017 French documents -> many see her as scapegoat; guilt widely contested); History.com 'The Exotic Dancer Who Became WWI's Most Notorious Spy' (newspaper ad, married at 18; Karl Kroemer, fall 1915, 20,000 francs, codename H 21; Russian captain Vladimir de Masloff, 21; Major Arnold Kalle in Madrid; French wireless station at the Eiffel Tower intercepted Kalle's coded messages to Berlin naming H 21 — may have been a calculated ploy to expose her; arrested 13.02.1917; Saint-Lazare; trial 24.07.1917, prosecutor André Mornet; executed at dawn by 12 soldiers, refused blindfold; many researchers find the case flimsy); Chemins de mémoire (French Ministry of Armed Forces) 'Mata Hari' (advert of an officer seeking a wife, 1895; Toempong, Java; debut 13.05.1905; German consul in The Hague 1916, agent H 21; Captain Georges Ladoux, 1 million francs promised, never paid; Vadim Maslov wounded, Vittel; Falmouth Nov 1916; Madrid from 11.12.1916; arrest at the Elysée Palace hotel 13.02.1917; 14 interrogations; Saint-Lazare; trial 24.07.1917 in camera, 3rd military council; Vincennes 15.10.1917; refused blindfold; unclaimed body given to medico-legal institute; British archives: no crucial information); UK National Archives blog 13.10.2017 (MI5 files KV 2/1, KV 2/2 released; she demanded 1 million francs from Ladoux; Kalle message in a broken code; services dismissed her as a threat); TIME 13.10.2017 (married at 18; Kalle used a code he knew the French had cracked; verdict 25.07.1917; 50,000; executed at 41; body donated to Paris medical school); Mental Floss 13.02.2017 (newspaper ad; 20,000 francs, H21, May 1916; Kalle message 13.12.1916 with H21; Germans knew cipher was cracked; arrested 13.02.1917; twelve soldiers; age 41; probably guilty of nothing more than self-aggrandizement)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АГЕНТ|H-21",
+   "subtitle": "Париж · 1916–1917",
+   "bg": "paris",
+   "mood": "night",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Эйфелева башня ловит немецкую шифровку.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В ней — агент аш двадцать один.",
+     "В ней — агент {H-21}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.25,
+     "text": "H-21",
+     "at": 0.5
+    }
+   ],
+   "sfx": "boom",
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Этого агента знает весь Париж.",
+     "Этого агента знает [весь Париж]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. От шифровки зависит её жизнь.",
+     "Досмотри. От шифровки зависит {её жизнь}."
+    ]
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "text": "H-21",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Голландка Маргарета Зелле.",
+     "Голландка [Маргарета Зелле]."
+    ]
+   ],
+   "mood": "night",
+   "sticker": "1. ТАНЦОВЩИЦА",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "text": "M. ZELLE"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1876",
+    "label": "НИДЕРЛАНДЫ",
+    "y": 0.2
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В восемнадцать — замуж по объявлению.",
+     "В 18 — замуж по {объявлению}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0,
+     "text": "ОФИЦЕР ИЩЕТ ЖЕНУ"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Брак с офицером рушится.",
+     "Брак с офицером {рушится}."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 1.05,
+     "dir": -1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она уезжает в Париж.",
+     "Она уезжает в [Париж]."
+    ]
+   ],
+   "bg": "paris",
+   "waves": false,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "bag"
+     ],
+     "rim": "warm",
+     "move": 70
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Её имя на афишах — Мата Хари.",
+     "Её имя на афишах — [Мата Хари]."
+    ]
+   ],
+   "bg": "stage",
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "dance",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "whoosh",
+   "info": {
+    "k": "big",
+    "text": "MATA HARI",
+    "label": "«ОКО ДНЯ»",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но ей предложат совсем другую роль.",
+     "Но ей предложат {совсем другую роль}."
+    ]
+   ],
+   "info": null,
+   "mood": "danger",
+   "sfx": "riser",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Первая мировая. Голландия нейтральна.",
+     "{Первая мировая}. Голландия [нейтральна]."
+    ]
+   ],
+   "bg": "map",
+   "mood": "night",
+   "props": [],
+   "sticker": "2. H-21",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.64,
+      0.17,
+      "ГААГА"
+     ],
+     [
+      0.5,
+      0.24,
+      "ПАРИЖ"
+     ],
+     [
+      0.3,
+      0.31,
+      "МАДРИД"
+     ]
+    ],
+    "label": "1914–1916"
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Немецкий консул платит ей двадцать тысяч франков.",
+     "Немецкий консул платит ей 20 000 франков."
+    ]
+   ],
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.3,
+     "y": 0.82,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 1.05,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Её код — аш двадцать один.",
+     "Её код — {H-21}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "stamp": "H-21",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она влюбляется в русского капитана.",
+     "Она влюбляется в [русского капитана]."
+    ]
+   ],
+   "bg": "street",
+   "sticker": "3. ПАРИЖ",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.38,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 1.05,
+     "dir": -1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "К нему нужен пропуск.",
+     "К нему нужен [пропуск]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.2,
+     "text": "ПРОПУСК",
+     "sub": "ВИТТЕЛЬ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А пропуск — у контрразведки.",
+     "А пропуск — у {контрразведки}."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.68,
+     "s": 1.0,
+     "dir": -1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Капитан Ладу: работайте на Францию.",
+     "Капитан Ладу: работайте на [Францию]."
+    ]
+   ],
+   "mood": "night",
+   "frame": "close",
+   "focus": [
+    0.62,
+    0.6
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она просит миллион франков.",
+     "Она просит [1 000 000] франков."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "to": 1000000,
+    "from": 0,
+    "suf": " ФР.",
+    "label": "ЕЁ ЦЕНА",
+    "y": 0.22
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Декабрь. Мадрид. Немецкий атташе.",
+     "Декабрь. [Мадрид]. Немецкий атташе."
+    ]
+   ],
+   "info": null,
+   "bg": "city",
+   "sticker": "4. МАДРИД",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 1.05,
+     "dir": -1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он отправляет шифровку в Берлин.",
+     "Он отправляет {шифровку} в Берлин."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.7,
+     "on": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В ней снова — аш двадцать один.",
+     "В ней снова — {H-21}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "text": "H-21",
+     "at": 0.2
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А Эйфелева башня слушает.",
+     "А {Эйфелева башня} слушает."
+    ]
+   ],
+   "bg": "paris",
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

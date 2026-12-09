@@ -1,0 +1,475 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Агент H-21",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Агент H-21 — часть 2 из 3\nРадисты на Эйфелевой башне читают немецкие шифровки — и узнают в агенте H-21 танцовщицу Мата Хари. По версии историков, немцы могли сдать её нарочно. Арест в парижском отеле, тюрьма Сен-Лазар, 14 допросов и закрытый военный трибунал. Судьи возвращаются с приговором…\nВаша версия — виновна она или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #матахари #перваямировая #история #париж",
+ "package": {
+  "title": "Агент H-21 — часть 2",
+  "source": "Britannica 'Mata Hari' (b. 7.08.1876 Leeuwarden, Margaretha Geertruida Zelle; marriage to officer Rudolph MacLeod, Java and Sumatra 1897–1902; Paris dancer from 1905; 'Mata Hari' = Malay for 'eye of the day'; late 1915 honorary German consul in The Hague offered money for information; arrested 13.02.1917; trial 24–25.07.1917; blamed for up to 50,000 French soldiers' deaths without evidence; executed 15.10.1917; refusal of blindfold 'probably true', kiss discredited; 2017 French documents -> many see her as scapegoat; guilt widely contested); History.com 'The Exotic Dancer Who Became WWI's Most Notorious Spy' (newspaper ad, married at 18; Karl Kroemer, fall 1915, 20,000 francs, codename H 21; Russian captain Vladimir de Masloff, 21; Major Arnold Kalle in Madrid; French wireless station at the Eiffel Tower intercepted Kalle's coded messages to Berlin naming H 21 — may have been a calculated ploy to expose her; arrested 13.02.1917; Saint-Lazare; trial 24.07.1917, prosecutor André Mornet; executed at dawn by 12 soldiers, refused blindfold; many researchers find the case flimsy); Chemins de mémoire (French Ministry of Armed Forces) 'Mata Hari' (advert of an officer seeking a wife, 1895; Toempong, Java; debut 13.05.1905; German consul in The Hague 1916, agent H 21; Captain Georges Ladoux, 1 million francs promised, never paid; Vadim Maslov wounded, Vittel; Falmouth Nov 1916; Madrid from 11.12.1916; arrest at the Elysée Palace hotel 13.02.1917; 14 interrogations; Saint-Lazare; trial 24.07.1917 in camera, 3rd military council; Vincennes 15.10.1917; refused blindfold; unclaimed body given to medico-legal institute; British archives: no crucial information); UK National Archives blog 13.10.2017 (MI5 files KV 2/1, KV 2/2 released; she demanded 1 million francs from Ladoux; Kalle message in a broken code; services dismissed her as a threat); TIME 13.10.2017 (married at 18; Kalle used a code he knew the French had cracked; verdict 25.07.1917; 50,000; executed at 41; body donated to Paris medical school); Mental Floss 13.02.2017 (newspaper ad; 20,000 francs, H21, May 1916; Kalle message 13.12.1916 with H21; Germans knew cipher was cracked; arrested 13.02.1917; twelve soldiers; age 41; probably guilty of nothing more than self-aggrandizement)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АГЕНТ|H-21",
+   "subtitle": "Париж · 1916–1917",
+   "bg": "court",
+   "mood": "danger",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Её обвиняют в гибели пятидесяти тысяч солдат.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это Мата Хари — агент двух разведок.",
+     "Это [Мата Хари] — агент {двух разведок}."
+    ]
+   ],
+   "bg": "stage",
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "dance",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Доказательств почти нет.",
+     "Досмотри. {Доказательств} почти нет."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Париж, конец шестнадцатого.",
+     "[Париж], конец 1916-го."
+    ]
+   ],
+   "bg": "paris",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ШИФРОВКИ",
+   "info": {
+    "k": "big",
+    "text": "1916",
+    "label": "ПАРИЖ",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Эйфелева башня ловит шифровки из Мадрида.",
+     "{Эйфелева башня} ловит шифровки из Мадрида."
+    ]
+   ],
+   "info": null,
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Немецкий шифр уже взломан.",
+     "Немецкий шифр уже [взломан]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "text": "H-21",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Аш двадцать один — это она.",
+     "{H-21} — это она."
+    ]
+   ],
+   "stamp": "ОНА",
+   "stamp_at": 0.3,
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.3,
+     "text": "MATA HARI"
+    }
+   ],
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но есть странность.",
+     "Но есть {странность}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Немцы знали, что шифр читают.",
+     "Немцы [знали], что шифр читают."
+    ]
+   ],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.7,
+     "on": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Историки считают: её могли сдать нарочно.",
+     "Историки считают: её могли сдать {нарочно}."
+    ]
+   ],
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "peak"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Февраль семнадцатого. Парижский отель.",
+     "Февраль 1917-го. Парижский отель."
+    ]
+   ],
+   "bg": "office",
+   "figs": [],
+   "mood": "night",
+   "sticker": "2. АРЕСТ",
+   "info": {
+    "k": "date",
+    "d": 13,
+    "m": "ФЕВ",
+    "year": 1917,
+    "y": 0.29
+   },
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В номер входит полиция.",
+     "В номер входит {полиция}."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.68,
+     "s": 1.05,
+     "dir": -1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.86,
+     "s": 1.0,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Тюрьма Сен-Лазар. Четырнадцать допросов.",
+     "Тюрьма [Сен-Лазар]. {14} допросов."
+    ]
+   ],
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 14,
+    "from": 0,
+    "label": "ДОПРОСОВ",
+    "y": 0.22
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она твердит: я работала на Францию.",
+     "Она твердит: я работала на [Францию]."
+    ]
+   ],
+   "info": null,
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Июль. Военный трибунал.",
+     "Июль. [Военный трибунал]."
+    ]
+   ],
+   "bg": "court",
+   "figs": [],
+   "mood": "night",
+   "sticker": "3. СУД",
+   "info": {
+    "k": "date",
+    "d": 24,
+    "m": "ИЮЛ",
+    "year": 1917,
+    "y": 0.29
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двери закрыты для публики.",
+     "Двери {закрыты} для публики."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "lock",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Прокурор: пятьдесят тысяч погибших.",
+     "Прокурор: {50 000} погибших."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 50,
+    "label": "50 000 СОЛДАТ",
+    "y": 0.24
+   },
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Доказательств этому нет.",
+     "Доказательств этому [нет]."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Судьи уходят совещаться.",
+     "Судьи уходят {совещаться}."
+    ]
+   ],
+   "bg": "court",
+   "props": [],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она ждёт.",
+     "Она {ждёт}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.05,
+     "dir": 1,
+     "acc": [
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Судьи возвращаются.",
+     "Судьи {возвращаются}."
+    ]
+   ],
+   "figs": [],
+   "cam": "shake",
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Председатель зачитывает приговор…",
+     "Председатель зачитывает {приговор}…"
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.2,
+     "text": "ПРИГОВОР"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

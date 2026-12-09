@@ -717,6 +717,10 @@ def pose_angles(pose, t, ph=0.0):
         A.update(ua=(70, 55), fa=(80, 60), th=(100, 95), sh=(-40, -45), lean=40)
     elif pose == "kneel":
         A.update(ua=(50, 20), fa=(80, 40), th=(90, 5), sh=(0, -95), lean=10)
+    elif pose == "dance":   # graceful stage dance: one arm raised over the head, the other out, hips sway (crime21 2026-12-09)
+        s2 = math.sin(t * 2.4 + ph)
+        A.update(ua=(150 + 12 * s2, -95 - 15 * s2), fa=(200 + 10 * s2, -60 - 20 * s2), th=(8 + 10 * s2, -14), sh=(0, -30 - 10 * s2),
+                 lean=-4 + 6 * s2)
     return A
 
 
@@ -3237,3 +3241,166 @@ def bg_wall(ctx, t, cam, sc):
 PROPS.update(ladder=pr_ladder, window=pr_window, van=pr_van)
 BGS.update(wall=bg_wall)
 GROUND.update(wall=1660)
+
+
+# ============================================================ crime21 2026-12-09 (Mata Hari, agent H-21, 1916–1917): Paris night
+# with the Eiffel Tower radio station, a belle-époque stage with curtains and a spotlight, a military courtroom, a telegram
+
+def _eiffel(c, x, base, h, t, waves=True):
+    """Eiffel Tower silhouette (lattice, arches, platforms) with a blinking aerial light and radio waves from the top."""
+    w = h * 0.36
+    top = base - h
+    def side(sg):
+        c.move_to(x + sg * w / 2, base)
+        c.curve_to(x + sg * w * 0.30, base - h * 0.25, x + sg * w * 0.12, base - h * 0.55, x + sg * w * 0.035, top + h * 0.08)
+    src(c, "#0B1328")
+    c.move_to(x - w / 2, base); side(-1); c.line_to(x, top); c.line_to(x + w * 0.035, top + h * 0.08)
+    c.curve_to(x + w * 0.12, base - h * 0.55, x + w * 0.30, base - h * 0.25, x + w / 2, base); c.close_path(); c.fill()
+    # arch cut-out
+    src(c, "#1B2C4E"); c.move_to(x - w * 0.36, base); c.curve_to(x - w * 0.25, base - h * 0.17, x + w * 0.25, base - h * 0.17, x + w * 0.36, base)
+    c.close_path(); c.fill()
+    # lattice
+    c.set_line_width(2.5); src(c, C["warm"], 0.35)
+    for i in range(18):
+        f0 = i / 18; f1 = (i + 1) / 18
+        def wd(f):
+            return (w / 2) * (1 - f) ** 2.2 + w * 0.03
+        y0 = base - h * f0 * 0.92; y1 = base - h * f1 * 0.92
+        c.move_to(x - wd(f0), y0); c.line_to(x + wd(f1), y1); c.stroke()
+        c.move_to(x + wd(f0), y0); c.line_to(x - wd(f1), y1); c.stroke()
+    # outline glow + platforms
+    c.set_line_width(4); src(c, C["warm"], 0.75)
+    c.move_to(x - w / 2, base); side(-1); c.stroke(); c.move_to(x + w / 2, base); side(1); c.stroke()
+    c.move_to(x - w * 0.035, top + h * 0.08); c.line_to(x, top); c.line_to(x + w * 0.035, top + h * 0.08); c.stroke()
+    for f, ww in ((0.22, 0.30), (0.45, 0.17), (0.86, 0.06)):
+        yy = base - h * f
+        src(c, "#0B1328"); c.rectangle(x - w * ww - 10, yy - 10, 2 * w * ww + 20, 20); c.fill()
+        src(c, C["warm"], 0.8); c.rectangle(x - w * ww - 10, yy - 10, 2 * w * ww + 20, 4); c.fill()
+    c.set_line_width(5); src(c, "#B9C5DB"); c.move_to(x, top); c.line_to(x, top - 90); c.stroke()
+    glow(c, x, top - 92, 26, C["red"], 0.95 if (t * 1.4) % 1 < 0.35 else 0.25)
+    if waves:
+        _waves(c, x, top - 92, t, C["yel"], 4, 60, 70, -0.8, 0.8)
+
+
+def bg_paris(ctx, t, cam, sc):
+    """Paris at night: the Eiffel Tower (radio station) on the right with radio waves from the top (sc.waves = False to
+    hide), mansard roofs and chimneys, gas lamp (ground 1660)."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081026", "#1F3157"); stars(c, t, 80, 800); moon(c, 220, 330, 56)
+    with Layer(ctx, cam, 0.2) as c:
+        _eiffel(c, sc.get("tx", 0.66) * W, 1500, 1180, t, sc.get("waves", True))
+    with Layer(ctx, cam, 0.5) as c:
+        fog_band(c, t, 1380, 240, 0.12)
+        rnd = random.Random(5); x = -200
+        while x < W + 300:
+            bw = rnd.randint(150, 260); bh = rnd.randint(160, 330); base = 1660
+            src(c, "#0A1222"); c.rectangle(x, base - bh, bw, bh); c.fill()
+            c.move_to(x - 10, base - bh); c.line_to(x + 30, base - bh - 70); c.line_to(x + bw - 30, base - bh - 70)
+            c.line_to(x + bw + 10, base - bh); c.close_path(); c.fill()
+            src(c, "#0A1222"); c.rectangle(x + bw * 0.7, base - bh - 110, 26, 60); c.fill()
+            for wy in range(base - bh + 30, base - 40, 70):
+                for wx in range(x + 22, x + bw - 40, 56):
+                    if rnd.random() < 0.3:
+                        src(c, C["win"], 0.8); c.rectangle(wx, wy, 26, 38); c.fill()
+            x += bw + rnd.randint(0, 20)
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1660, C["near"]); lamp_post(c, 150, 1660, t)
+
+
+def bg_stage(ctx, t, cam, sc):
+    """Belle-époque stage: heavy red curtains with gold fringe, footlights, a warm spotlight cone in the middle, dark
+    audience heads at the bottom (ground 1500)."""
+    with Layer(ctx, cam, 0.0) as c:
+        src(c, "#120A10"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        g = cairo.LinearGradient(0, 300, 0, 1500)
+        g.add_color_stop_rgb(0, *hexc("#2A1420")[:3]); g.add_color_stop_rgb(1, *hexc("#4A2430")[:3])
+        c.set_source(g); c.rectangle(-400, 300, W + 800, 1200); c.fill()
+    with Layer(ctx, cam, 0.3) as c:
+        sw = 10 * math.sin(t * 0.8)
+        for side in (-1, 1):
+            x0 = -300 if side < 0 else W + 300
+            x1 = 250 + sw if side < 0 else W - 250 - sw
+            src(c, "#7A0F1E"); c.move_to(x0, 150); c.line_to(x1, 150); c.curve_to(x1 - side * 40, 800, x1 + side * 60, 1200, x1 - side * 30, 1520)
+            c.line_to(x0, 1520); c.close_path(); c.fill()
+            c.set_line_width(6); src(c, "#4A0812", 0.8)
+            for i in range(1, 6):
+                xx = x0 + (x1 - x0) * i / 6
+                c.move_to(xx, 150); c.curve_to(xx + 20, 600, xx - 20, 1000, xx, 1520); c.stroke()
+        src(c, "#8E1426"); c.rectangle(-400, 80, W + 800, 170); c.fill()
+        src(c, C["yel"], 0.85)
+        for xx in range(-380, W + 400, 40):
+            c.move_to(xx, 250); c.line_to(xx + 20, 290); c.line_to(xx + 40, 250); c.close_path(); c.fill()
+        g = cairo.LinearGradient(540, 250, 540, 1520)
+        g.add_color_stop_rgba(0, *rgb("#FFE7A3", 0.45)); g.add_color_stop_rgba(1, *rgb("#FFB547", 0.12))
+        c.set_source(g); c.move_to(470, 250); c.line_to(610, 250); c.line_to(860, 1520); c.line_to(220, 1520); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        src(c, "#2A1810"); c.rectangle(-400, 1500, W + 800, 140); c.fill()
+        src(c, "#5A3A20"); c.rectangle(-400, 1500, W + 800, 10); c.fill()
+        for xx in range(60, W, 120):
+            glow(c, xx, 1520, 40, C["warm"], 0.8)
+        src(c, "#05030A")
+        for i, xx in enumerate(range(-40, W + 80, 105)):
+            yy = 1760 + 20 * (i % 2)
+            c.arc(xx, yy, 48, 0, 6.3); c.fill(); rrect(c, xx - 70, yy + 30, 140, 200, 50); c.fill()
+
+
+def bg_court(ctx, t, cam, sc):
+    """Military courtroom, 1917: panelled wall, tall window, a long tribunal bench on a raised platform with seated
+    officers in peaked caps (silhouettes), hanging lamps (ground 1660)."""
+    with Layer(ctx, cam, 0.0) as c:
+        g = cairo.LinearGradient(0, 0, 0, 1660)
+        g.add_color_stop_rgb(0, *hexc("#141E36")[:3]); g.add_color_stop_rgb(1, *hexc("#24324F")[:3])
+        c.set_source(g); c.rectangle(-400, -400, W + 800, 2100); c.fill()
+        src(c, "#1A2440")
+        for xx in range(-300, W + 300, 220):
+            rrect(c, xx + 20, 700, 180, 380, 10); c.fill()
+        src(c, "#0D1528"); c.move_to(390, 640); c.line_to(390, 260); c.curve_to(390, 150, 690, 150, 690, 260); c.line_to(690, 640)
+        c.close_path(); c.fill()
+        src(c, "#3A5078", 0.6); c.move_to(410, 620); c.line_to(410, 270); c.curve_to(410, 180, 670, 180, 670, 270); c.line_to(670, 620)
+        c.close_path(); c.fill()
+        c.set_line_width(10); src(c, "#0D1528"); c.move_to(540, 180); c.line_to(540, 620); c.move_to(410, 400); c.line_to(670, 400); c.stroke()
+    with Layer(ctx, cam, 0.5) as c:
+        for lx in (230, 850):
+            c.set_line_width(4); src(c, "#0A0F1C"); c.move_to(lx, -100); c.line_to(lx, 330); c.stroke()
+            src(c, "#0A0F1C"); c.move_to(lx - 60, 380); c.line_to(lx + 60, 380); c.line_to(lx + 30, 330); c.line_to(lx - 30, 330); c.close_path(); c.fill()
+            glow(c, lx, 400, 160, C["warm"], 0.55)
+        # bench + judges
+        for i, jx in enumerate((300, 540, 780)):
+            draw_person(c, jx, 1180, 520, "sit", t, 1 if i < 2 else -1, ("peak",), "man", rim="cool")
+        src(c, "#2B1C12"); c.rectangle(-100, 1080, W + 200, 280); c.fill()
+        src(c, "#4A3220"); c.rectangle(-100, 1080, W + 200, 22); c.fill()
+        src(c, "#1A110A")
+        for xx in range(20, W, 180):
+            rrect(c, xx, 1130, 140, 190, 8); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1660, "#0A0F1A", "#1A2238")
+
+
+def pr_telegram(c, x, y, s, t, o):
+    """Yellowed telegram/decoded message form with typed lines; o.text = highlighted code word (red box, pops in at
+    o.at, default 0.4); y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -4))); c.scale(s, s)
+    src(c, "#000000", 0.4); c.rectangle(-300, -200, 620, 430); c.fill()
+    src(c, "#EADFC2"); c.rectangle(-310, -215, 620, 430); c.fill()
+    src(c, "#C9B98F"); c.rectangle(-310, -215, 620, 60); c.fill()
+    label(c, o.get("head", "TELEGRAMM"), 0, -185, 34, C["ink"], HEADF, shadow=False)
+    rnd = random.Random(3)
+    src(c, "#3A3A44", 0.75)
+    for i in range(7):
+        xx = -270
+        while xx < 250:
+            ww = rnd.randint(30, 90)
+            c.rectangle(xx, -120 + i * 44, ww, 14); c.fill(); xx += ww + 18
+    k = sm(p(t, o.get("at", 0.4), 0.3))
+    if o.get("text") and k > 0:
+        c.save(); c.translate(40, 30); c.scale(0.6 + 0.4 * k, 0.6 + 0.4 * k)
+        src(c, "#EADFC2"); rrect(c, -120, -42, 240, 84, 6); c.fill()
+        label(c, o["text"], 0, 0, 64, C["red"], HEADF, shadow=False)
+        c.set_line_width(7); src(c, C["red"], k); rrect(c, -124, -46, 248, 92, 8); c.stroke()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(telegram=pr_telegram)
+BGS.update(paris=bg_paris, stage=bg_stage, court=bg_court)
+GROUND.update(paris=1660, stage=1500, court=1660)
