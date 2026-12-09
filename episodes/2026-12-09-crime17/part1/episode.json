@@ -1,0 +1,605 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Лестница из спиц",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Лестница из спиц — часть 1 из 3\nБританский разведчик Джордж Блейк годами тайно работал на Москву — и получил 42 года, самый долгий срок в истории британских судов. Но в тюрьме у него появляются друзья, рация и план. Суббота, шесть вечера, вся тюрьма в кино — и через стену летит лестница из вязальных спиц.\nКак думаете, что ждёт его по ту сторону стены? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #побег #кгб #история",
+ "package": {
+  "title": "Лестница из спиц — часть 1",
+  "source": "FCO Historians 'What's the context? 22 October 1966: spy George Blake escapes from Wormwood Scrubs' (history.blog.gov.uk, 2016: SIS officer, captured by North Korean soldiers 1950, betrayed many agents incl. a network in East Germany and the Berlin tunnel, exposed by Polish defector Goleniewski, 42-year sentence 1961; 22.10.1966 scaled the wall on a ladder made from knitting needles; Irishman Sean Bourke helped over the wall and hid him, Michael Randle and Pat Pottle organised the onward journey; just before Christmas 1966 Randle with wife and children concealed Blake in their campervan, across the Channel to an East German border checkpoint; KGB's Kondrashev arranged Moscow; embarrassment for the government); Britannica 'George Blake' (b. 11.11.1922 Rotterdam; vice-consul Seoul, interned 1950–53; arrested April 1961, 42 years May 1961; escaped October 1966 with help of two peace activists and cellmate Bourke; agents betrayed: at least 42 by captors' account, ~600 by his own; d. 26.12.2020 Moscow); Wikipedia 'George Blake' (MI6 from 1944; became communist in Korean captivity and volunteered to the MGB; Operation Gold Berlin tunnel; 42 years = longest non-life sentence by a British court; 'one year per agent' newspaper claim called dubious — left out; escape 22.10.1966 between 18:00 and 19:00 during the weekly film show; Bourke smuggled a walkie-talkie; broke a window at the end of the corridor, rope ladder over the wall, fractured his wrist jumping; bedsit within 20 minutes; several safe houses; camper van across the Channel, West Germany, Helmstedt–Marienborn; Randle and Pottle tried 1991, jury acquitted despite direction; Ireland refused to extradite Bourke; died 26.12.2020 aged 98); Spyscape 'The Spy Who Got Away' (prisoners back in cells and alarm at 7 pm; rope ladder with knitting-needle rungs; 20-foot drop; walkie-talkie; longest prison term in Britain at the time; hundreds of agents); Vogel, History News Network 2021 'The Audacious Escape of George Blake' (Saturday 22.10.1966 weekly movie; gap between iron bars; broke his wrist; car rear-ended another at a crossing; largest manhunt in British history, airports/ports, a plane checked in Sydney; entirely an amateur affair, no KGB help; 17.12.1966 Randle, wife and two young children, secret compartment in the camper van, non-stop through Belgium and West Germany; dropped ~1 mile from the East German checkpoint near midnight 18.12; KGB officer met him; Moscow a week later); libcom.org '1966: The Blake prison escape' (film show 6–7 pm Saturday; bar cut; size-13 knitting-needle rungs; walkie-talkie; 20-foot drop, broken wrist; Randle and Pottle refused to deal with the Soviets, 'entirely unprofessional'; safe houses with friends; Randle's family in the camper van to East Berlin, Dec 1966; Blake 'serving 42 years', longest ever); Irish Examiner 2012 'An Irishman, a KGB spy, and a great escape' (25-ft wall, broke his wrist; car crash; compartment built by a carpenter friend; Randle, wife Anne and two children aged 3 and 4 as a holiday family; handed to KGB in East Berlin; Bourke fought extradition successfully 1968; Randle and Pottle cleared 1991)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЛЕСТНИЦА|ИЗ СПИЦ",
+   "subtitle": "Лондон · 1966",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "ladder",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.8,
+     "drop": true
+    }
+   ],
+   "parts": [
+    [
+     "Верёвочная лестница. Вместо ступенек — вязальные спицы.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По ней лезет шпион с самым долгим сроком в Британии.",
+     "По ней лезет {шпион} с самым долгим сроком в [Британии]."
+    ]
+   ],
+   "bg": "wall",
+   "props": [
+    {
+     "k": "ladder",
+     "x": 0.62,
+     "y": 0.29,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.62,
+     "s": 0.62,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри. Вытащат его вовсе не шпионы.",
+     "Досмотри. Вытащат его вовсе {не шпионы}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Джордж Блейк. Британский разведчик.",
+     "[Джордж Блейк]. Британский разведчик."
+    ]
+   ],
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ШПИОН",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "МИ-6",
+    "label": "БРИТАНСКАЯ РАЗВЕДКА",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В корейском плену он сам предлагает услуги Москве.",
+     "В корейском {плену} он сам предлагает услуги [Москве]."
+    ]
+   ],
+   "bg": "black",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3,
+     "on": true
+    }
+   ],
+   "stamp": "АГЕНТ",
+   "stamp_at": 0.9
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он сдаёт секретный туннель под Берлином.",
+     "Он сдаёт секретный {туннель} под [Берлином]."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.3,
+      "ЗАПАД"
+     ],
+     [
+      0.75,
+      0.3,
+      "ВОСТОК"
+     ]
+    ],
+    "label": "ТУННЕЛЬ В БЕРЛИНЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И, по его же словам, сотни агентов.",
+     "И, по его же словам, {сотни} агентов."
+    ]
+   ],
+   "bg": "black",
+   "mood": "danger",
+   "info": {
+    "k": "people",
+    "n": 12,
+    "label": "СОТНИ АГЕНТОВ",
+    "missing": true,
+    "y": 0.24
+   },
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шестьдесят первый. Его разоблачают.",
+     "1961-й. Его {разоблачают}."
+    ]
+   ],
+   "bg": "office",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.35,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 1.0,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "stamp": "РАСКРЫТ",
+   "stamp_at": 0.5,
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Приговор — сорок два года.",
+     "Приговор — {42 года}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "42",
+    "label": "ГОДА ТЮРЬМЫ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В тюрьме он сходится с ирландцем.",
+     "В тюрьме он сходится с [ирландцем]."
+    ]
+   ],
+   "bg": "prison",
+   "props": [],
+   "info": null,
+   "sticker": "2. ТЮРЬМА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.32,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.95,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И с двумя борцами против ядерной бомбы.",
+     "И с двумя борцами против {ядерной бомбы}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.55,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Те выходят раньше — и готовят побег.",
+     "Те выходят раньше — и готовят {побег}."
+    ]
+   ],
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ирландец тайно передаёт ему рацию.",
+     "Ирландец тайно передаёт ему {рацию}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "walkie",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.2
+    }
+   ],
+   "sfx": "tick",
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать второе октября шестьдесят шестого.",
+     "22 октября 1966-го."
+    ]
+   ],
+   "bg": "prison",
+   "props": [],
+   "sticker": "3. ПОБЕГ",
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "ОКТЯБРЯ",
+    "year": 1966,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шесть вечера. Вся тюрьма смотрит кино.",
+     "18:00. Вся тюрьма смотрит [кино]."
+    ]
+   ],
+   "info": {
+    "k": "clock",
+    "time": "18:00",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В семь — проверка. У него час.",
+     "В 19:00 — проверка. У него {1 час}."
+    ]
+   ],
+   "figs": [],
+   "info": {
+    "k": "timer",
+    "from": "60:00",
+    "to": "59:52",
+    "label": "ДО ПРОВЕРКИ",
+    "y": 0.24
+   },
+   "mood": "danger",
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он выбивает окно в коридоре.",
+     "Он выбивает {окно} в коридоре."
+    ]
+   ],
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.95,
+     "broken": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Протискивается между прутьями.",
+     "Протискивается между {прутьями}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.95,
+     "gap": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.72
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через стену летит лестница.",
+     "Через стену летит [лестница]."
+    ]
+   ],
+   "bg": "wall",
+   "props": [
+    {
+     "k": "ladder",
+     "x": 0.62,
+     "y": 0.29,
+     "s": 0.8,
+     "drop": true
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он лезет наверх.",
+     "Он лезет {наверх}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.62,
+     "s": 0.62,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "ladder",
+     "x": 0.62,
+     "y": 0.29,
+     "s": 0.8
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Внизу — шесть метров.",
+     "Внизу — {6 метров}."
+    ]
+   ],
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "6 М",
+    "label": "ВНИЗ",
+    "y": 0.22
+   },
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он прыгает…",
+     "Он {прыгает}…"
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "fall",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

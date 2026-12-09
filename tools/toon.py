@@ -3088,3 +3088,152 @@ def bg_bridge(ctx, t, cam, sc):
 PROPS.update(nickel=pr_nickel, pencil=pr_pencil, brush=pr_brush, u2=pr_u2)
 BGS.update(bridge=bg_bridge)
 GROUND.update(bridge=1660)
+
+
+# ============================================================ crime17 2026-12-09 (George Blake's escape, 1966): rope ladder
+# with knitting-needle rungs, barred gothic prison window, 1960s camper van with a hidden compartment, prison wall outside
+
+def pr_ladder(c, x, y, s, t, o):
+    """Rope ladder whose rungs are thin knitting needles (with round knobs), hanging and swinging from a hook at (x, y);
+    o.n rungs (default 9); o.drop: it unrolls downward over the first 0.7 s (thrown over a wall)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = o.get("n", 9); step = 92
+    k = sm(p(t, o.get("at", 0.0), 0.7)) if o.get("drop") else 1.0
+    L = n * step * k + 20
+    sw = 0.05 * math.sin(t * 1.7)
+    c.rotate(sw)
+    # hook over the top
+    c.set_line_width(12); src(c, "#7E8798"); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.arc(0, -10, 40, math.pi, 2 * math.pi); c.stroke()
+    for side in (-90, 90):
+        c.set_line_width(11); src(c, "#C9A56B")
+        c.move_to(side * 0.5, 0); c.curve_to(side, L * 0.3, side * 1.02, L * 0.6, side + 6 * math.sin(t * 2), L); c.stroke()
+        c.set_line_width(3); src(c, "#8C6C3E", 0.8)
+        for i in range(int(L / 18)):
+            yy = i * 18
+            c.move_to(side - 5, yy); c.line_to(side + 5, yy + 10); c.stroke()
+    for i in range(n):
+        yy = 60 + i * step
+        if yy > L - 10:
+            break
+        c.set_line_width(9); src(c, "#B8C4D9"); c.move_to(-112, yy); c.line_to(112, yy); c.stroke()
+        c.set_line_width(3); src(c, "#FFFFFF", 0.7); c.move_to(-100, yy - 3); c.line_to(100, yy - 3); c.stroke()
+        src(c, C["red"]); c.arc(-118, yy, 13, 0, 6.3); c.fill()
+        src(c, "#8E9AB0"); c.move_to(112, yy - 5); c.line_to(132, yy); c.line_to(112, yy + 5); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_window(c, x, y, s, t, o):
+    """Tall gothic prison window with iron bars and a lit corridor glow behind; o.gap: two bars bent apart into a narrow
+    gap; o.broken: glass shards fly out at o.at (default 0.2); y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, C["warm"], 0.25)
+    src(c, "#2A3550"); c.move_to(-200, 330); c.line_to(-200, -150); c.curve_to(-200, -330, 200, -330, 200, -150)
+    c.line_to(200, 330); c.close_path(); c.fill()
+    g = cairo.LinearGradient(0, -300, 0, 300)
+    g.add_color_stop_rgb(0, *hexc("#FFD98A")[:3]); g.add_color_stop_rgb(1, *hexc("#C8802A")[:3])
+    c.set_source(g); c.move_to(-160, 300); c.line_to(-160, -140); c.curve_to(-160, -290, 160, -290, 160, -140)
+    c.line_to(160, 300); c.close_path(); c.fill()
+    c.set_line_width(5); src(c, "#7A5A2A", 0.6)
+    for yy in (-100, 20, 140, 260):
+        c.move_to(-160, yy); c.line_to(160, yy); c.stroke()
+    gap = o.get("gap"); bend = sm(p(t, 0.1, 0.6)) if gap else 0
+    c.set_line_width(20); c.set_line_cap(cairo.LINE_CAP_ROUND); src(c, "#11151F")
+    for i, bx in enumerate((-110, -40, 40, 110)):
+        if gap and i in (1, 2):
+            d = (-1 if i == 1 else 1) * 50 * bend
+            c.move_to(bx, -250); c.curve_to(bx + d, -60, bx + d, 120, bx, 300); c.stroke()
+        else:
+            c.move_to(bx, -250); c.line_to(bx, 300); c.stroke()
+    c.set_line_width(16); c.move_to(-160, 80); c.line_to(-70, 80); c.move_to(70, 80); c.line_to(160, 80); c.stroke()
+    if o.get("broken"):
+        k = p(t, o.get("at", 0.2), 0.8)
+        if k > 0:
+            rnd = random.Random(7)
+            for _ in range(16):
+                ang = rnd.uniform(0, 6.3); dist = rnd.uniform(80, 380) * k
+                sx, sy = math.cos(ang) * dist, math.sin(ang) * dist + 300 * k * k
+                c.save(); c.translate(sx, sy); c.rotate(ang + t * 5)
+                src(c, "#DDEBFF", 0.85 * (1 - k * 0.6)); c.move_to(0, -18); c.line_to(14, 10); c.line_to(-12, 14)
+                c.close_path(); c.fill(); c.restore()
+    c.restore()
+
+
+def pr_van(c, x, y, s, t, o):
+    """1960s camper van, side view, two-tone; y = ground, o.dir; o.xray: the side becomes see-through, showing a man
+    lying in a hidden compartment under the floor at the back (red glow) and a family (two adults, two small children)
+    in the seats; o.drive: wheels spin and the body bobs."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    bob = 3 * math.sin(t * 14) if o.get("drive", True) else 0
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 420, 0, 6.3); c.restore(); c.fill()
+    c.translate(0, bob)
+    xr = o.get("xray")
+    # body
+    lower = "#C9563A"; upper = "#EDE6D6"
+    src(c, lower); rrect(c, -380, -250, 760, 190, 30); c.fill()
+    src(c, upper); rrect(c, -380, -470, 760, 240, 50); c.fill()
+    src(c, "#B8B0A0"); c.rectangle(-380, -255, 760, 12); c.fill()
+    # V front (right side = front)
+    src(c, "#F6F0E2"); c.move_to(300, -470); c.line_to(380, -380); c.line_to(380, -240); c.line_to(300, -240); c.close_path(); c.fill()
+    if xr:
+        src(c, "#0B1426", 0.92); rrect(c, -350, -440, 640, 360, 24); c.fill()
+        # seats + family
+        for sx_, h_ in ((180, 1.0), (60, 1.0), (-80, 0.62), (-170, 0.58)):
+            src(c, "#2B3B60"); rrect(c, sx_ - 40, -270, 90, 100, 10); c.fill()
+            src(c, "#03060C"); c.arc(sx_, -370 + (1 - h_) * 120, 30 * h_ + 6, 0, 6.3); c.fill()
+            rrect(c, sx_ - 28 * h_ - 6, -342 + (1 - h_) * 120, 56 * h_ + 12, 100 * h_, 18); c.fill()
+        src(c, "#5C6E92"); c.rectangle(-350, -168, 640, 10); c.fill()   # floor
+        # hidden compartment under the floor
+        pulse = 0.6 + 0.4 * math.sin(t * 4)
+        glow(c, -60, -110, 380, C["red"], 0.35 * pulse)
+        src(c, C["red"], 0.45 * pulse); rrect(c, -345, -155, 600, 92, 10); c.fill()
+        c.set_line_width(6); src(c, C["red"]); c.set_dash([20, 10]); rrect(c, -345, -155, 600, 92, 10); c.stroke(); c.set_dash([])
+        src(c, "#03060C"); c.arc(200, -112, 30, 0, 6.3); c.fill()
+        rrect(c, -310, -136, 490, 52, 24); c.fill()
+    else:
+        for wx in (-300, -150, 0, 150):
+            src(c, "#1F3159"); rrect(c, wx, -440, 120, 110, 14); c.fill()
+            src(c, "#FFCF6B", 0.35); rrect(c, wx + 8, -432, 40, 94, 10); c.fill()
+        src(c, "#9DB2D8"); c.move_to(300, -440); c.line_to(365, -380); c.line_to(300, -330); c.close_path(); c.fill()
+        src(c, "#A9443A"); c.rectangle(-100, -230, 6, 160); c.fill()
+    # headlight + bumper
+    glow(c, 378, -150, 50, "#FFF3C4", 0.9); src(c, "#9AA2B1"); c.rectangle(-390, -80, 790, 20); c.fill()
+    for wx in (-250, 250):
+        src(c, "#050608"); c.arc(wx, -40, 72, 0, 6.3); c.fill(); src(c, "#C9CED8"); c.arc(wx, -40, 30, 0, 6.3); c.fill()
+        a = -t * 9 if o.get("drive", True) else 0
+        c.set_line_width(6); src(c, "#50586A")
+        for i in range(3):
+            aa = a + i * 2.1
+            c.move_to(wx, -40); c.line_to(wx + math.cos(aa) * 28, -40 + math.sin(aa) * 28); c.stroke()
+    c.restore()
+
+
+def bg_wall(ctx, t, cam, sc):
+    """Outside a Victorian prison at night: a towering brick wall (top at y≈560) across the right two-thirds, a narrow
+    street with a lamp and a parked-car glow on the left (ground 1660)."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#060C1E", "#1A2A4C"); stars(c, t, 60, 600); moon(c, 180, 330, 48)
+    with Layer(ctx, cam, 0.3) as c:
+        skyline(c, t, 41, 1150, 120, 340, "#0D1830", win_p=0.18)
+    with Layer(ctx, cam, 0.6) as c:
+        wx = 300; top = 560
+        src(c, "#3A2A26"); c.rectangle(wx, top, W + 500, 1660 - top); c.fill()
+        rnd = random.Random(11)
+        for r, yy in enumerate(range(top, 1660, 46)):
+            off = 0 if r % 2 else 50
+            for xx in range(wx - 100 + off, W + 400, 100):
+                c.set_source_rgb(*mix("#5C4036", "#33241F", rnd.random())); c.rectangle(xx + 3, yy + 3, 94, 40); c.fill()
+        src(c, "#1C1412"); c.rectangle(wx, top - 30, W + 500, 40); c.fill()
+        src(c, "#000000", 0.35); c.rectangle(wx, top, 40, 1660 - top); c.fill()
+        g = cairo.LinearGradient(wx, 0, wx + 700, 0)
+        g.add_color_stop_rgba(0, *rgb("#000000", 0)); g.add_color_stop_rgba(1, *rgb("#000000", 0.45))
+        c.set_source(g); c.rectangle(wx, top, W + 500, 1660 - top); c.fill()
+        lamp_post(c, 150, 1660, t, 820)
+    with Layer(ctx, cam, 0.9) as c:
+        ground(c, 1660, "#05090F", "#141C2C")
+        src(c, "#9FB6DA", 0.08); c.rectangle(-400, 1672, W + 800, 30); c.fill()
+
+
+PROPS.update(ladder=pr_ladder, window=pr_window, van=pr_van)
+BGS.update(wall=bg_wall)
+GROUND.update(wall=1660)

@@ -1,0 +1,517 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Лестница из спиц",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Лестница из спиц — часть 3 из 3\nФургон с семьёй и беглым шпионом в тайнике едет через всю Европу к Восточной Германии. Чем закончился побег, сколько Блейк на самом деле отсидел из 42 лет — и что решили присяжные, когда через 25 лет судили его помощников.\nПомощники — герои или преступники? 👇 Начало — в части 1.\nОтправь тому, кто любит спорить о справедливости.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #побег #кгб #история",
+ "package": {
+  "title": "Лестница из спиц — часть 3",
+  "source": "FCO Historians 'What's the context? 22 October 1966: spy George Blake escapes from Wormwood Scrubs' (history.blog.gov.uk, 2016: SIS officer, captured by North Korean soldiers 1950, betrayed many agents incl. a network in East Germany and the Berlin tunnel, exposed by Polish defector Goleniewski, 42-year sentence 1961; 22.10.1966 scaled the wall on a ladder made from knitting needles; Irishman Sean Bourke helped over the wall and hid him, Michael Randle and Pat Pottle organised the onward journey; just before Christmas 1966 Randle with wife and children concealed Blake in their campervan, across the Channel to an East German border checkpoint; KGB's Kondrashev arranged Moscow; embarrassment for the government); Britannica 'George Blake' (b. 11.11.1922 Rotterdam; vice-consul Seoul, interned 1950–53; arrested April 1961, 42 years May 1961; escaped October 1966 with help of two peace activists and cellmate Bourke; agents betrayed: at least 42 by captors' account, ~600 by his own; d. 26.12.2020 Moscow); Wikipedia 'George Blake' (MI6 from 1944; became communist in Korean captivity and volunteered to the MGB; Operation Gold Berlin tunnel; 42 years = longest non-life sentence by a British court; 'one year per agent' newspaper claim called dubious — left out; escape 22.10.1966 between 18:00 and 19:00 during the weekly film show; Bourke smuggled a walkie-talkie; broke a window at the end of the corridor, rope ladder over the wall, fractured his wrist jumping; bedsit within 20 minutes; several safe houses; camper van across the Channel, West Germany, Helmstedt–Marienborn; Randle and Pottle tried 1991, jury acquitted despite direction; Ireland refused to extradite Bourke; died 26.12.2020 aged 98); Spyscape 'The Spy Who Got Away' (prisoners back in cells and alarm at 7 pm; rope ladder with knitting-needle rungs; 20-foot drop; walkie-talkie; longest prison term in Britain at the time; hundreds of agents); Vogel, History News Network 2021 'The Audacious Escape of George Blake' (Saturday 22.10.1966 weekly movie; gap between iron bars; broke his wrist; car rear-ended another at a crossing; largest manhunt in British history, airports/ports, a plane checked in Sydney; entirely an amateur affair, no KGB help; 17.12.1966 Randle, wife and two young children, secret compartment in the camper van, non-stop through Belgium and West Germany; dropped ~1 mile from the East German checkpoint near midnight 18.12; KGB officer met him; Moscow a week later); libcom.org '1966: The Blake prison escape' (film show 6–7 pm Saturday; bar cut; size-13 knitting-needle rungs; walkie-talkie; 20-foot drop, broken wrist; Randle and Pottle refused to deal with the Soviets, 'entirely unprofessional'; safe houses with friends; Randle's family in the camper van to East Berlin, Dec 1966; Blake 'serving 42 years', longest ever); Irish Examiner 2012 'An Irishman, a KGB spy, and a great escape' (25-ft wall, broke his wrist; car crash; compartment built by a carpenter friend; Randle, wife Anne and two children aged 3 and 4 as a holiday family; handed to KGB in East Berlin; Bourke fought extradition successfully 1968; Randle and Pottle cleared 1991)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЛЕСТНИЦА|ИЗ СПИЦ",
+   "subtitle": "Лондон · 1966",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "van",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.95,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "В тайнике семейного фургона лежит беглый шпион.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шестьдесят шестой. Он сбежал из лондонской тюрьмы.",
+     "1966-й. Он сбежал из {лондонской тюрьмы}."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1966",
+    "label": "ДЕКАБРЬ",
+    "y": 0.22
+   },
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Джордж Блейк. Его ищет вся Британия.",
+     "[Джордж Блейк]. Его ищет {вся Британия}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.85,
+     "text": "G. BLAKE"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А фургон с детьми плывёт через Ла-Манш.",
+     "А фургон с детьми плывёт через [Ла-Манш]."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.45,
+      0.3,
+      "ЛА-МАНШ"
+     ],
+     [
+      0.8,
+      0.24,
+      "БЕРЛИН"
+     ]
+    ],
+    "label": "ДЕКАБРЬ 1966",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Потом — Западная Германия. Почти без остановок.",
+     "Потом — Западная [Германия]. Почти без остановок."
+    ]
+   ],
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "van",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Остаётся последний рубеж.",
+     "Остаётся {последний рубеж}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "У границы Блейк вылезает из тайника.",
+     "У границы Блейк вылезает из [тайника]."
+    ]
+   ],
+   "bg": "forest",
+   "mood": "night",
+   "props": [
+    {
+     "k": "van",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8,
+     "drive": false
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.62,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И один идёт к пограничникам.",
+     "И {один} идёт к пограничникам."
+    ]
+   ],
+   "bg": "road",
+   "props": [
+    {
+     "k": "barrier",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 60
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его встречает офицер КГБ.",
+     "Его встречает офицер {КГБ}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 1.0,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вскоре он уже в Москве.",
+     "Вскоре он уже в [Москве]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "stamp": "СБЕЖАЛ",
+   "stamp_at": 0.4,
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Из сорока двух лет он отсидел чуть больше пяти.",
+     "Из {42} лет он отсидел чуть больше [5]."
+    ]
+   ],
+   "sticker": "ИТОГ",
+   "info": {
+    "k": "counter",
+    "from": 42,
+    "to": 5,
+    "label": "ЛЕТ ОТСИДЕЛ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Для Британии — громкий позор.",
+     "Для Британии — {громкий позор}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.85,
+     "text": "BLAKE IN MOSCOW"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но главный суд — впереди.",
+     "Но главный {суд} — впереди."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Помощники молчат больше двадцати лет.",
+     "Помощники молчат больше [20 лет]."
+    ]
+   ],
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 22,
+    "suf": "+",
+    "label": "ЛЕТ МОЛЧАНИЯ",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Потом сами пишут книгу о побеге.",
+     "Потом сами пишут {книгу} о побеге."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.4,
+     "text": "THE BLAKE ESCAPE"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Девяносто первый. Их судят.",
+     "1991-й. Их {судят}."
+    ]
+   ],
+   "bg": "office",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1991",
+    "label": "СУД",
+    "y": 0.22
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Судья напоминает: по закону — виновны.",
+     "Судья напоминает: по закону — {виновны}."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.6,
+     "s": 1.1,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А присяжные их оправдывают.",
+     "А присяжные их [оправдывают]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "stamp": "ОПРАВДАНЫ",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "mood": "warm"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ирландца не выдала Ирландия.",
+     "Ирландца не выдала [Ирландия]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.2,
+     "text": "IRELAND",
+     "col": "#1D5A3A"
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Блейк умер в Москве в девяносто восемь лет.",
+     "Блейк умер в [Москве] в 98 лет."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "2020",
+    "label": "МОСКВА · 98 ЛЕТ",
+    "y": 0.22
+   },
+   "fx": [
+    "snow"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Помощники шпиона — герои или преступники? Пиши в комментариях.",
+     "Помощники шпиона — [герои] или [преступники]? Пиши в комментариях."
+    ]
+   ],
+   "info": null,
+   "fx": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "mood": "danger"
+  }
+ ]
+}
