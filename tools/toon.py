@@ -3404,3 +3404,98 @@ def pr_telegram(c, x, y, s, t, o):
 PROPS.update(telegram=pr_telegram)
 BGS.update(paris=bg_paris, stage=bg_stage, court=bg_court)
 GROUND.update(paris=1660, stage=1500, court=1660)
+
+
+# ============================================================ crime17 2026-12-10 (Robert Hanssen, FBI mole, 1985–2001): night
+# park with a small wooden footbridge over a creek (dead-drop site), black plastic garbage bag, a pile of diamonds
+
+def bg_park(ctx, t, cam, sc):
+    """Suburban park at night: bare trees, a creek in a hollow and a small wooden footbridge across the middle
+    (deck at y≈1330, dark gap underneath), a dirt path in front (ground 1660)."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#060E22", "#1A2D52"); stars(c, t, 70, 700); moon(c, 860, 930, 46)
+    with Layer(ctx, cam, 0.2) as c:
+        treeline(c, 21, 1180, 220, 380, "#16284A", (30, 60))
+        fog_band(c, t, 1180, 220, 0.14)
+    with Layer(ctx, cam, 0.5) as c:
+        treeline(c, 22, 1300, 360, 560, "#0E1B34", (50, 110))
+        # creek hollow
+        src(c, "#0A1222"); c.move_to(-400, 1300); c.curve_to(200, 1300, 260, 1470, W / 2, 1470)
+        c.curve_to(W - 260, 1470, W - 200, 1300, W + 400, 1300); c.line_to(W + 400, 1700); c.line_to(-400, 1700); c.close_path(); c.fill()
+        g = cairo.LinearGradient(0, 1420, 0, 1500)
+        g.add_color_stop_rgba(0, *rgb("#3B5A8C", 0.55)); g.add_color_stop_rgba(1, *rgb("#0A1222", 0.0))
+        c.set_source(g); c.rectangle(-400, 1420, W + 800, 80); c.fill()
+        for i in range(6):
+            xx = (i * 190 + t * 40) % (W + 200) - 100
+            src(c, C["moon"], 0.25); c.rectangle(xx, 1440 + (i % 3) * 12, 60, 3); c.fill()
+        # footbridge
+        bx0, bx1, deck = 170, W - 170, 1330
+        src(c, "#000000", 0.55); c.rectangle(bx0 + 40, deck + 30, bx1 - bx0 - 80, 120); c.fill()   # dark gap underneath
+        src(c, "#4A3524"); c.rectangle(bx0, deck, bx1 - bx0, 34); c.fill()
+        src(c, "#2C1F15"); c.rectangle(bx0, deck + 34, bx1 - bx0, 12); c.fill()
+        for xx in range(bx0, bx1, 46):
+            src(c, "#5C4330", 0.8); c.rectangle(xx, deck + 2, 3, 30); c.fill()
+        for xx in (bx0 + 10, bx0 + 260, W / 2 - 6, bx1 - 270, bx1 - 22):
+            src(c, "#3A2A1C"); c.rectangle(xx, deck - 120, 16, 120); c.fill()
+            src(c, "#2C1F15"); c.rectangle(xx + 2, deck + 46, 12, 130); c.fill()
+        src(c, "#5C4330"); c.rectangle(bx0, deck - 124, bx1 - bx0, 14); c.fill()
+        src(c, "#4A3524"); c.rectangle(bx0, deck - 66, bx1 - bx0, 9); c.fill()
+        src(c, C["warm"], 0.25); c.rectangle(bx0, deck - 124, bx1 - bx0, 3); c.fill()
+        fog_band(c, t * 1.3, 1440, 160, 0.12)
+    with Layer(ctx, cam, 0.9) as c:
+        ground(c, 1660, "#04070F", "#121A2A")
+        src(c, "#2A2A2E", 0.5); c.move_to(W / 2 - 120, 1660); c.line_to(W / 2 + 120, 1660); c.line_to(W / 2 + 330, H + 50)
+        c.line_to(W / 2 - 330, H + 50); c.close_path(); c.fill()
+
+
+def pr_trashbag(c, x, y, s, t, o):
+    """Black plastic garbage bag tied at the top, shiny highlights; o.small: a flat folded package instead; y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -130, 260, C["cool"], 0.14)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.18); c.arc(0, 0, 200, 0, 6.3); c.fill(); c.restore()
+    if o.get("small"):
+        glow(c, 0, -60, 300, C["cool"], 0.3)
+        src(c, "#262A34"); rrect(c, -190, -120, 380, 120, 26); c.fill()
+        c.set_line_width(6); src(c, "#86B6FF", 0.7); rrect(c, -190, -120, 380, 120, 26); c.stroke()
+        c.set_line_width(4); src(c, "#3A4050"); c.move_to(-170, -100); c.curve_to(-60, -80, 60, -110, 170, -90); c.stroke()
+        src(c, "#9FB6DA", 0.35); c.move_to(-150, -95); c.curve_to(-100, -110, -40, -108, 0, -104); c.set_line_width(6); c.stroke()
+        src(c, "#2A2E38"); c.rectangle(-40, -125, 80, 128); c.fill()                   # tape band
+    else:
+        src(c, "#121419"); c.move_to(-40, -300); c.curve_to(-190, -250, -230, -40, -150, 0); c.line_to(150, 0)
+        c.curve_to(230, -40, 190, -250, 40, -300); c.close_path(); c.fill()
+        src(c, "#121419"); c.move_to(-40, -300); c.line_to(-70, -370); c.line_to(-10, -330); c.line_to(10, -380)
+        c.line_to(30, -330); c.line_to(80, -360); c.line_to(40, -300); c.close_path(); c.fill()   # tied ears
+        c.set_line_width(5); src(c, "#2E3340")
+        for k in (-80, 10, 95):
+            c.move_to(k, -260); c.curve_to(k + 25, -180, k - 20, -90, k + 10, -20); c.stroke()
+        c.set_line_width(10); src(c, "#B9C5DB", 0.35)
+        c.move_to(-130, -200); c.curve_to(-150, -140, -140, -80, -110, -40); c.stroke()
+        src(c, "#B9C5DB", 0.2); c.move_to(110, -230); c.curve_to(140, -170, 135, -110, 120, -70); c.stroke()
+    c.restore()
+
+
+def pr_diamonds(c, x, y, s, t, o):
+    """Small pile of cut diamonds on a dark velvet cloth, twinkling; y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 320, C["cool"], 0.22)
+    src(c, "#1A1030"); c.save(); c.scale(1, 0.45); c.arc(0, 40, 300, 0, 6.3); c.fill(); c.restore()
+    rnd = random.Random(5)
+    for i in range(9):
+        dx = rnd.uniform(-190, 190); dy = rnd.uniform(-40, 60); r = rnd.uniform(34, 56)
+        c.save(); c.translate(dx, dy)
+        src(c, "#DDEBFF"); c.move_to(-r, 0); c.line_to(-r * 0.6, -r * 0.5); c.line_to(r * 0.6, -r * 0.5); c.line_to(r, 0)
+        c.line_to(0, r * 0.95); c.close_path(); c.fill()
+        src(c, "#9FC3F5"); c.move_to(-r, 0); c.line_to(r, 0); c.line_to(0, r * 0.95); c.close_path(); c.fill()
+        src(c, "#FFFFFF", 0.8); c.move_to(-r * 0.6, -r * 0.5); c.line_to(-r * 0.15, 0); c.line_to(-r, 0); c.close_path(); c.fill()
+        tw = 0.5 + 0.5 * math.sin(t * 5 + i * 1.7)
+        if tw > 0.75:
+            c.set_line_width(4); src(c, "#FFFFFF", tw)
+            c.move_to(-r * 0.2, -r * 0.9); c.line_to(-r * 0.2, -r * 0.1); c.stroke()
+            c.move_to(-r * 0.6, -r * 0.5); c.line_to(r * 0.2, -r * 0.5); c.stroke()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(trashbag=pr_trashbag, diamonds=pr_diamonds)
+BGS.update(park=bg_park)
+GROUND.update(park=1660)

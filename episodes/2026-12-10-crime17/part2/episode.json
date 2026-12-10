@@ -1,0 +1,561 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Крот в ФБР",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Крот в ФБР — часть 2 из 3\nВ досье на крота — кусок чёрного пакета из тайника и плёнка с телефонным разговором 1986 года. Отпечатки и голос ведут к Роберту Ханссену — 25 лет в ФБР. Но для суда его нужно поймать с поличным: новый кабинет с камерами, помощник-наблюдатель и воскресная поездка в парк.\nВаша версия — получится у них взять его с поличным или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #фбр #кгб #история",
+ "package": {
+  "title": "Крот в ФБР — часть 2",
+  "source": "FBI 'Robert Hanssen' (fbi.gov/history/cases-and-criminals/robert-hanssen: special agent from 12.01.1976; Freeh statement — voluntarily became a KGB agent in 1985 while supervising a counterintelligence squad, first letter to the KGB; never met his handlers, never revealed his identity or where he worked; alias 'Ramon Garcia'; disclosed two KGB officials recruited by the US, tried and executed; human sources, technical operations, methods; >$1.4 million in cash, bank funds and diamonds; after Ames the agencies focused incorrectly on a veteran CIA case officer for nearly two years; 2000 — original Russian documentation obtained; Jan 2001 office at HQ outfitted with cameras and microphones, young assistant; ~300 personnel; $50,000 left by Russians at another drop; arrest 18.02.2001 at a footbridge in Foxstone Park, Vienna VA; guilty plea 15 counts 06.07.2001; life without parole 10.05.2002; died 05.06.2023 aged 79); FBI affidavit 2001 (irp.fas.org: letter postmarked 01.10.1985 'my identity and actual position must be left unstated'; KGB called him 'B'; first drop under a wooden footbridge in a park; >$600,000 in cash and diamonds plus >= $800,000 in a Moscow bank; Russian material included plastic wrapping of a package and a recording of a telephone conversation of 'B' with a KGB officer); TIME 2001 'The FBI Spy' (fall 2000: piece of black plastic garbage bag, two latent fingerprints matched Hanssen; tape of an August 1986 phone call, two FBI analysts concluded 'without reservation' that B was Hanssen; $50,000 found 12.02 at another park; reassigned 12.01); EBSCO Research Starters (file from Moscow Nov 2000 incl. tape, voice recognized; kept identity secret; 18.02.2001 package under a bridge, arrested walking back to his car); History.com 'Robert Hanssen: American traitor' (joined FBI 1976; KGB 1985; $7 million paid to an ex-KGB officer for the information — 'по данным прессы'; plastic garbage bag at Foxstone; reportedly 'What took you so long?' — 'говорят'; pleaded guilty to avoid death penalty; motivated by money; died in his cell 05.06.2023, supermax near Florence, Colorado); CBS News 'A traitor on tape' (death penalty dropped, life without parole, Florence CO, $1.4 million cash, diamonds, escrow); NPR 2023 ('called the most destructive spy in U.S. history', died at 79). Left out as unconfirmed by 2 read sources: Patton quote, tunnel under the Soviet embassy, 1979 GRU start, number of documents."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КРОТ|В ФБР",
+   "subtitle": "США · 1985–2001",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "small": true
+    },
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 0.8,
+     "in": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "На куске пакета — два отпечатка пальцев.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Двухтысячный. ФБР ищет крота у себя.",
+     "2000-й. ФБР ищет {крота} у себя."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Досье купили у бывшего офицера КГБ.",
+     "Досье купили у бывшего офицера {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 7000000,
+    "pre": "$",
+    "label": "ЦЕНА ДОСЬЕ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "По данным прессы — за семь миллионов долларов.",
+     "По данным прессы — за [$7 000 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "small": true
+    }
+   ],
+   "sticker": "1. ПАКЕТ",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Внутри — обёртка из тайника.",
+     "Внутри — {обёртка} из тайника."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.42,
+     "y": 0.73,
+     "s": 0.7
+    },
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Отпечатки проверяют по картотеке.",
+     "Отпечатки проверяют по [картотеке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "sticker": "2. ПЛЁНКА",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А ещё — плёнка. Август восемьдесят шестого.",
+     "А ещё — {плёнка}. Август 1986-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.62,
+     "y": 0.7,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.36,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Крот звонит офицеру КГБ.",
+     "Крот звонит офицеру {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "mood": "night",
+   "frame": "close",
+   "parts": [
+    [
+     "ФБР слушает голос. И узнаёт его.",
+     "ФБР слушает голос. И [узнаёт его]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "stamp": "СОВПАЛО",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "Отпечатки тоже совпадают.",
+     "Отпечатки тоже {совпадают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Роберт Ханссен. Двадцать пять лет в ФБР.",
+     "[Роберт Ханссен]. 25 лет в ФБР."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Но для суда нужно поймать его с поличным.",
+     "Для суда нужно поймать его {с поличным}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "sticker": "3. ЛОВУШКА",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Январь. Его вдруг повышают.",
+     "Январь 2001-го. Его вдруг [повышают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.74,
+     "y": 0.32,
+     "s": 0.6,
+     "in": 0.3
+    }
+   ],
+   "mood": "danger",
+   "sfx": "tick",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "В новом кабинете — скрытые камеры.",
+     "В новом кабинете — {скрытые камеры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 0.75,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Рядом — молодой помощник. Он следит.",
+     "Рядом — молодой помощник. Он {следит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "park",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "В другом парке находят пятьдесят тысяч.",
+     "В другом парке находят [$50 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Их оставили русские. Для него.",
+     "Их оставили {русские}. Для него."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "ФЕВРАЛЬ",
+    "year": 2001,
+    "y": 0.26
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Восемнадцатое февраля. Воскресенье.",
+     "18 февраля. Воскресенье."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Ханссен едет в парк.",
+     "Ханссен едет в [парк]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "park",
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.66,
+     "y": 0.81,
+     "s": 0.6,
+     "small": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.42,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Кладёт пакет под мостик.",
+     "Кладёт {пакет} под мостик."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red",
+     "move": 30
+    }
+   ],
+   "props": [],
+   "cam": "shake",
+   "sfx": "riser",
+   "frame": "close",
+   "parts": [
+    [
+     "Идёт к машине. А из-за деревьев…",
+     "Идёт к машине. {А из-за деревьев…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

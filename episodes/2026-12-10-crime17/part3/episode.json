@@ -1,0 +1,450 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Крот в ФБР",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Крот в ФБР — часть 3 из 3\nФевраль 2001-го, парк, мостик — и агенты ФБР из-за деревьев. Что продал крот, сколько ему заплатили и почему русские так и не узнали его имени. Суд, признание и приговор человеку, которого назвали самым разрушительным шпионом в истории США.\nА как думаете вы: ради чего он предал — деньги или самолюбие? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #фбр #кгб #история",
+ "package": {
+  "title": "Крот в ФБР — часть 3",
+  "source": "FBI 'Robert Hanssen' (fbi.gov/history/cases-and-criminals/robert-hanssen: special agent from 12.01.1976; Freeh statement — voluntarily became a KGB agent in 1985 while supervising a counterintelligence squad, first letter to the KGB; never met his handlers, never revealed his identity or where he worked; alias 'Ramon Garcia'; disclosed two KGB officials recruited by the US, tried and executed; human sources, technical operations, methods; >$1.4 million in cash, bank funds and diamonds; after Ames the agencies focused incorrectly on a veteran CIA case officer for nearly two years; 2000 — original Russian documentation obtained; Jan 2001 office at HQ outfitted with cameras and microphones, young assistant; ~300 personnel; $50,000 left by Russians at another drop; arrest 18.02.2001 at a footbridge in Foxstone Park, Vienna VA; guilty plea 15 counts 06.07.2001; life without parole 10.05.2002; died 05.06.2023 aged 79); FBI affidavit 2001 (irp.fas.org: letter postmarked 01.10.1985 'my identity and actual position must be left unstated'; KGB called him 'B'; first drop under a wooden footbridge in a park; >$600,000 in cash and diamonds plus >= $800,000 in a Moscow bank; Russian material included plastic wrapping of a package and a recording of a telephone conversation of 'B' with a KGB officer); TIME 2001 'The FBI Spy' (fall 2000: piece of black plastic garbage bag, two latent fingerprints matched Hanssen; tape of an August 1986 phone call, two FBI analysts concluded 'without reservation' that B was Hanssen; $50,000 found 12.02 at another park; reassigned 12.01); EBSCO Research Starters (file from Moscow Nov 2000 incl. tape, voice recognized; kept identity secret; 18.02.2001 package under a bridge, arrested walking back to his car); History.com 'Robert Hanssen: American traitor' (joined FBI 1976; KGB 1985; $7 million paid to an ex-KGB officer for the information — 'по данным прессы'; plastic garbage bag at Foxstone; reportedly 'What took you so long?' — 'говорят'; pleaded guilty to avoid death penalty; motivated by money; died in his cell 05.06.2023, supermax near Florence, Colorado); CBS News 'A traitor on tape' (death penalty dropped, life without parole, Florence CO, $1.4 million cash, diamonds, escrow); NPR 2023 ('called the most destructive spy in U.S. history', died at 79). Left out as unconfirmed by 2 read sources: Patton quote, tunnel under the Soviet embassy, 1979 GRU start, number of documents."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КРОТ|В ФБР",
+   "subtitle": "США · 1985–2001",
+   "bg": "park",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.22,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.55,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.86,
+     "s": 0.75,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Из-за деревьев выходят агенты ФБР.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Две тысячи первый. Агент ФБР годами шпионил на Москву.",
+     "2001-й. Агент ФБР годами шпионил на {Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На Роберте Ханссене — наручники.",
+     "На [Роберте Ханссене] — {наручники}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "park",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Говорят, он спросил: «Что так долго?»",
+     "Говорят, он спросил: [«Что так долго?»]"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.7,
+     "small": true
+    }
+   ],
+   "stamp": "УЛИКА",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Под мостиком — пакет с секретными документами.",
+     "Под мостиком — пакет с {секретными документами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "label": "ЧЕЛОВЕК В ОПЕРАЦИИ",
+    "y": 0.25
+   },
+   "sticker": "1. ИТОГ",
+   "parts": [
+    [
+     "Над делом работали триста человек.",
+     "Над делом работали 300 человек."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Что он продал?",
+     "Что он {продал}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ИМЕНА АГЕНТОВ",
+     "ОПЕРАЦИИ",
+     "МЕТОДЫ"
+    ],
+    "done": 3,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Имена агентов. Операции. Методы.",
+     "Имена агентов. Операции. Методы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.32,
+     "y": 0.68,
+     "s": 1.0,
+     "n": 4
+    },
+    {
+     "k": "diamonds",
+     "x": 0.68,
+     "y": 0.66,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Шестьсот тысяч долларов — наличными и бриллиантами.",
+     "[$600 000] — наличными и бриллиантами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "Ещё восемьсот тысяч — в банке в Москве.",
+     "Ещё [$800 000] — в банке в Москве."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но своего имени он русским так и не назвал.",
+     "Но своего {имени} он русским так и не назвал."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "mood": "danger",
+   "sticker": "2. СУД",
+   "parts": [
+    [
+     "Ему грозит смертная казнь.",
+     "Ему грозит {смертная казнь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Июль две тысячи первого. Он признаёт вину.",
+     "Июль 2001-го. Он [признаёт вину]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 15,
+    "label": "ПУНКТОВ ОБВИНЕНИЯ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "Пятнадцать пунктов обвинения в шпионаже.",
+     "15 пунктов обвинения в {шпионаже}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Казни не будет.",
+     "Казни [не будет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 10,
+    "m": "МАЙ",
+    "year": 2002,
+    "y": 0.26
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Десятое мая две тысячи второго. Приговор.",
+     "10 мая 2002-го. {Приговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "mood": "danger",
+   "stamp": "ПОЖИЗНЕННО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Пожизненно. Без права выйти.",
+     "{Пожизненно}. Без права выйти."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "parts": [
+    [
+     "Он умер в тюрьме в двадцать третьем, в семьдесят девять лет.",
+     "Умер в тюрьме в 2023-м, в 79 лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.75,
+     "text": "КРОТ В ФБР"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Его называли самым разрушительным шпионом в истории США.",
+     "Самый {разрушительный шпион} в истории США."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "park",
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.7,
+     "small": true
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Ради чего он предал: деньги или самолюбие? Пиши в комментариях.",
+     "Ради чего: [деньги] или [самолюбие]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

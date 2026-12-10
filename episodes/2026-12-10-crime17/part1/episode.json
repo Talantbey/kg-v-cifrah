@@ -1,0 +1,544 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Крот в ФБР",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Крот в ФБР — часть 1 из 3\nОсень 1985-го. Офицер КГБ получает письмо без подписи — с именами людей, которые тайно работают на американцев. Автор никогда не встречается с русскими: только тайники под мостиками в парках, наличные и бриллианты. А сам он — агент ФБР, который ловит шпионов. Годами его ищут не там, пока бывший офицер КГБ не приносит досье на крота.\nКак думаете, что ФБР найдёт в этой папке? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #фбр #кгб #история",
+ "package": {
+  "title": "Крот в ФБР — часть 1",
+  "source": "FBI 'Robert Hanssen' (fbi.gov/history/cases-and-criminals/robert-hanssen: special agent from 12.01.1976; Freeh statement — voluntarily became a KGB agent in 1985 while supervising a counterintelligence squad, first letter to the KGB; never met his handlers, never revealed his identity or where he worked; alias 'Ramon Garcia'; disclosed two KGB officials recruited by the US, tried and executed; human sources, technical operations, methods; >$1.4 million in cash, bank funds and diamonds; after Ames the agencies focused incorrectly on a veteran CIA case officer for nearly two years; 2000 — original Russian documentation obtained; Jan 2001 office at HQ outfitted with cameras and microphones, young assistant; ~300 personnel; $50,000 left by Russians at another drop; arrest 18.02.2001 at a footbridge in Foxstone Park, Vienna VA; guilty plea 15 counts 06.07.2001; life without parole 10.05.2002; died 05.06.2023 aged 79); FBI affidavit 2001 (irp.fas.org: letter postmarked 01.10.1985 'my identity and actual position must be left unstated'; KGB called him 'B'; first drop under a wooden footbridge in a park; >$600,000 in cash and diamonds plus >= $800,000 in a Moscow bank; Russian material included plastic wrapping of a package and a recording of a telephone conversation of 'B' with a KGB officer); TIME 2001 'The FBI Spy' (fall 2000: piece of black plastic garbage bag, two latent fingerprints matched Hanssen; tape of an August 1986 phone call, two FBI analysts concluded 'without reservation' that B was Hanssen; $50,000 found 12.02 at another park; reassigned 12.01); EBSCO Research Starters (file from Moscow Nov 2000 incl. tape, voice recognized; kept identity secret; 18.02.2001 package under a bridge, arrested walking back to his car); History.com 'Robert Hanssen: American traitor' (joined FBI 1976; KGB 1985; $7 million paid to an ex-KGB officer for the information — 'по данным прессы'; plastic garbage bag at Foxstone; reportedly 'What took you so long?' — 'говорят'; pleaded guilty to avoid death penalty; motivated by money; died in his cell 05.06.2023, supermax near Florence, Colorado); CBS News 'A traitor on tape' (death penalty dropped, life without parole, Florence CO, $1.4 million cash, diamonds, escrow); NPR 2023 ('called the most destructive spy in U.S. history', died at 79). Left out as unconfirmed by 2 read sources: Patton quote, tunnel under the Soviet embassy, 1979 GRU start, number of documents."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КРОТ|В ФБР",
+   "subtitle": "США · 1985–2001",
+   "bg": "park",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.75,
+     "small": true
+    }
+   ],
+   "parts": [
+    [
+     "Под мостиком в парке — чёрный пакет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "stamp": "СЕКРЕТНО",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "Внутри — секреты ФБР.",
+     "Внутри — {секреты ФБР}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Его выдаст кусок пакета.",
+     "Досмотри. Его выдаст {кусок пакета}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "ОКТЯБРЬ",
+    "year": 1985,
+    "y": 0.26
+   },
+   "sticker": "1. ПИСЬМО",
+   "parts": [
+    [
+     "Осень восемьдесят пятого.",
+     "Осень 1985-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.35,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.68,
+     "y": 0.75,
+     "s": 0.55,
+     "head": "ПИСЬМО"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Офицер КГБ получает письмо без подписи.",
+     "Офицер {КГБ} получает письмо без подписи."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.85,
+     "head": "ПИСЬМО",
+     "text": "???"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "«Кто я — останется тайной».",
+     "«Кто я — останется [тайной]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.72,
+     "y": 0.6,
+     "s": 0.9,
+     "text": "ИМЕНА"
+    }
+   ],
+   "parts": [
+    [
+     "В письме — советские офицеры, работающие на США.",
+     "В письме — советские офицеры, работающие на [США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ВЫДАНЫ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Как минимум двоих расстреляют.",
+     "Как минимум двоих {расстреляют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "«Б»",
+    "label": "ТАК ЕГО НАЗЫВАЮТ В КГБ",
+    "y": 0.26
+   },
+   "sticker": "2. ТАЙНИК",
+   "sfx": "riser",
+   "parts": [
+    [
+     "В КГБ его зовут просто — «Б».",
+     "В {КГБ} его зовут просто — [«Б»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Он никогда не встречается с русскими.",
+     "Он {никогда} не встречается с русскими."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "park",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.42,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.66,
+     "y": 0.81,
+     "s": 0.6,
+     "small": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Только тайники под мостиками.",
+     "Только [тайники] под мостиками."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.32,
+     "y": 0.68,
+     "s": 1.0,
+     "n": 4
+    },
+    {
+     "k": "diamonds",
+     "x": 0.68,
+     "y": 0.66,
+     "s": 0.8,
+     "in": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Платят наличными и бриллиантами.",
+     "Платят [наличными] и [бриллиантами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "diamonds",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1400000,
+    "pre": "$",
+    "label": "ЗА ВСЕ ГОДЫ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "Больше миллиона четырёхсот тысяч долларов.",
+     "Больше 1 400 000 долларов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sticker": "3. КТО ОН",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кто он — не знает даже КГБ.",
+     "Но кто он — не знает {даже КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Роберт Ханссен. Агент ФБР с семьдесят шестого.",
+     "[Роберт Ханссен]. Агент ФБР с 1976-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "stamp": "КРОТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Его работа — ловить шпионов.",
+     "Его работа — {ловить шпионов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.32,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "ФБР и ЦРУ ищут крота.",
+     "ФБР и ЦРУ ищут {крота}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "stamp": "НЕ ТОТ",
+   "stamp_at": 0.5,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Почти два года подозревают не того.",
+     "Почти 2 года подозревают {не того}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "В двухтысячном объявляется бывший офицер КГБ.",
+     "В 2000-м объявляется бывший офицер {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "У него досье на крота.",
+     "У него {досье на крота}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "small": true,
+     "in": 0.5
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "ФБР открывает папку. А там…",
+     "ФБР открывает папку. {А там…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
