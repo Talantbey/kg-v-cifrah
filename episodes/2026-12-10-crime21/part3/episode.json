@@ -1,0 +1,532 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Друг посла",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Друг посла — часть 3 из 3\nАрест, признание и смертный приговор. Япония готова обменять разведчика, но Москва делает вид, что не знает его. Чем закончилась история человека, которого его страна признала только через 20 лет.\nИзменил ли Зорге ход войны? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #зорге #токио #история",
+ "package": {
+  "title": "Друг посла — часть 3",
+  "source": "Britannica 'Richard Sorge' (b. 04.10.1895 Baku; KPD 1919; Moscow 1924; joined Nazi Party 1933 as cover; German press correspondent in Tokyo; political adviser to ambassador Maj. Gen. Eugen Ott; 12.05.1941 reported 170 German divisions would attack the Soviet frontier; Aug 1941 reported Japan going south, not north, freeing Soviet troops for the west; arrested 18.10.1941; he and Ozaki Hotsumi executed; Hero of the Soviet Union 1964); HISTORY.com 'Soviet master spy is hanged by the Japanese' (journalist cover, worked out of the German embassy with access to confidential files; Ozaki adviser to the cabinet; May 1941 invasion warning, Stalin ignored it; Aug 1941 Japan to the South Pacific, troops moved off the Manchurian border; exposed 18.10.1941 with ring; hanged 07.11.1944; Hero 20 years later); nippon.com 'Tokyo Espionage: Legendary Soviet Spy Richard Sorge' (arrived Tokyo 1933; WWI permanent limp; Nazi Party, expert on Japan; drinking, affairs, motorcycle; Ott military attaché then ambassador 1938, Sorge trusted adviser with access to classified information; Ozaki — Asahi correspondent, consultant to PM Konoe; Max Clausen radioed to Moscow; Kremlin took no precautions; Sept 1941 dispatch on Japan's decision, troops moved west to Moscow; police narrowing down the illicit radio broadcasts; Miyagi gave up names under interrogation; arrested at home 18 Oct; full account to the authorities, sentenced to death; Japan tried to exchange him several times, Moscow refused to admit knowledge; hanged 07.11.1944; 1960s Hero; remains moved to Tama Cemetery 1950); Izvestia 2023 'Наш человек в Токио' (limp after WWI wound; Ott attaché then ambassador, friends; Ozaki adviser to the PM; Clausen radio operator; never reported an exact date of the invasion — legend; several reports that Japan would not fight the USSR in 1941, many divisions moved west from the Far East; radio detected but resident not found, tracked via Miyagi; arrested 18.10.1941; sentenced to death 29.09.1943 with Ozaki; exchange — a version, Kremlin silent; hanged 07.11.1944 aged 49; Hero 1964, 20 years later; grave at Tama). Left out as unconfirmed/legend: exact date 'June 22', Stalin's insults, last words, 1938 motorcycle crash, number of ring members, Ott's reaction."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДРУГ|ПОСЛА",
+   "subtitle": "Токио · Вторая мировая",
+   "bg": "tokyo",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.2,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.52,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.84,
+     "s": 0.75,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Полиция уводит лучшего друга посла Германии.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.5,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Токио, сорок первый. Разведчик Рихард Зорге.",
+     "Токио, 1941-й. Разведчик [Рихард Зорге]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 5,
+    "label": "СЕТЬ ЗОРГЕ",
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Вместе с ним берут всю его сеть.",
+     "Берут {всю его сеть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Своя страна от него откажется.",
+     "Досмотри. Своя страна {от него откажется}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.7,
+     "y": 0.6,
+     "s": 0.9,
+     "text": "ПОКАЗАНИЯ"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "sticker": "1. ДОПРОС",
+   "parts": [
+    [
+     "В тюрьме он даёт полные показания.",
+     "Он даёт {полные показания}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Теперь — тюремная камера.",
+     "Теперь — {тюремная камера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "sticker": "2. СУД",
+   "mood": "night",
+   "parts": [
+    [
+     "Закрытый суд.",
+     "Закрытый суд."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "Приговор — смертная казнь.",
+     "Приговор — {смертная казнь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Такой же — советнику премьера.",
+     "Такой же — {советнику премьера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "mood": "warm",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но шанс выжить ещё есть.",
+     "Но шанс выжить [ещё есть]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bridge",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "По данным историков, Япония предлагает обмен.",
+     "Япония предлагает [обмен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ТИШИНА",
+   "stamp_at": 0.35,
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "Москва молчит.",
+     "Москва {молчит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.8,
+     "text": "НЕ ЗНАЕМ"
+    }
+   ],
+   "parts": [
+    [
+     "Своего разведчика она не признаёт.",
+     "Своего разведчика {не признаёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "3 ГОДА",
+    "label": "В ТЮРЬМЕ",
+    "y": 0.28
+   },
+   "mood": "night",
+   "parts": [
+    [
+     "Он ждёт три года.",
+     "Он ждёт 3 года."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "НОЯБРЯ",
+    "year": 1944,
+    "y": 0.26
+   },
+   "sticker": "3. ФИНАЛ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Седьмое ноября сорок четвёртого.",
+     "7 ноября 1944-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "prison",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Рихарда Зорге казнят в Токио.",
+     "Рихарда Зорге {казнят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "49",
+    "label": "ЛЕТ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Ему сорок девять лет.",
+     "Ему 49 лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Советника премьера тоже казнят.",
+     "Советника премьера {тоже казнят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "20 ЛЕТ",
+    "label": "1944 — 1964",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Потом — двадцать лет тишины.",
+     "Потом — 20 лет {тишины}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "mood": "warm",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "В шестьдесят четвёртом СССР наконец признаёт его.",
+     "В 1964-м СССР {наконец признаёт} его."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": "ГЕРОЙ",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Посмертно — Герой Советского Союза.",
+     "Посмертно — [Герой Советского Союза]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "mood": "night",
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Его могила — в Токио.",
+     "Его могила — в [Токио]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Изменил ли он ход войны? Пиши: да или нет.",
+     "Изменил ли он ход войны? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}

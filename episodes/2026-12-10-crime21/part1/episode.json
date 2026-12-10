@@ -1,0 +1,570 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Друг посла",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Друг посла — часть 1 из 3\nТокио, 1930-е. Немецкий журналист и член нацистской партии Рихард Зорге — лучший друг германского посла и свой человек в посольстве. Но на самом деле он работает на советскую разведку. Весной 1941-го в Москву летит его шифровка о войне.\nКак думаете, поверят ли ему в Москве? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #зорге #токио #история",
+ "package": {
+  "title": "Друг посла — часть 1",
+  "source": "Britannica 'Richard Sorge' (b. 04.10.1895 Baku; KPD 1919; Moscow 1924; joined Nazi Party 1933 as cover; German press correspondent in Tokyo; political adviser to ambassador Maj. Gen. Eugen Ott; 12.05.1941 reported 170 German divisions would attack the Soviet frontier; Aug 1941 reported Japan going south, not north, freeing Soviet troops for the west; arrested 18.10.1941; he and Ozaki Hotsumi executed; Hero of the Soviet Union 1964); HISTORY.com 'Soviet master spy is hanged by the Japanese' (journalist cover, worked out of the German embassy with access to confidential files; Ozaki adviser to the cabinet; May 1941 invasion warning, Stalin ignored it; Aug 1941 Japan to the South Pacific, troops moved off the Manchurian border; exposed 18.10.1941 with ring; hanged 07.11.1944; Hero 20 years later); nippon.com 'Tokyo Espionage: Legendary Soviet Spy Richard Sorge' (arrived Tokyo 1933; WWI permanent limp; Nazi Party, expert on Japan; drinking, affairs, motorcycle; Ott military attaché then ambassador 1938, Sorge trusted adviser with access to classified information; Ozaki — Asahi correspondent, consultant to PM Konoe; Max Clausen radioed to Moscow; Kremlin took no precautions; Sept 1941 dispatch on Japan's decision, troops moved west to Moscow; police narrowing down the illicit radio broadcasts; Miyagi gave up names under interrogation; arrested at home 18 Oct; full account to the authorities, sentenced to death; Japan tried to exchange him several times, Moscow refused to admit knowledge; hanged 07.11.1944; 1960s Hero; remains moved to Tama Cemetery 1950); Izvestia 2023 'Наш человек в Токио' (limp after WWI wound; Ott attaché then ambassador, friends; Ozaki adviser to the PM; Clausen radio operator; never reported an exact date of the invasion — legend; several reports that Japan would not fight the USSR in 1941, many divisions moved west from the Far East; radio detected but resident not found, tracked via Miyagi; arrested 18.10.1941; sentenced to death 29.09.1943 with Ozaki; exchange — a version, Kremlin silent; hanged 07.11.1944 aged 49; Hero 1964, 20 years later; grave at Tama). Left out as unconfirmed/legend: exact date 'June 22', Stalin's insults, last words, 1938 motorcycle crash, number of ring members, Ott's reaction."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДРУГ|ПОСЛА",
+   "subtitle": "Токио · Вторая мировая",
+   "bg": "tokyo",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.34,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.66,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "wine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Лучший друг посла Германии — советский шпион.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.85,
+     "head": "СЕКРЕТНО",
+     "text": "БЕРЛИН"
+    }
+   ],
+   "stamp": "СЕКРЕТНО",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "И посол сам открывает ему секреты.",
+     "И посол сам открывает ему {секреты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Главная шифровка — впереди.",
+     "Досмотри. Главная {шифровка} — впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "props": [],
+   "sticker": "1. ЖУРНАЛИСТ",
+   "parts": [
+    [
+     "Токио, тридцатые годы.",
+     "Токио, 1930-е."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Немецкий журналист Рихард Зорге.",
+     "Немецкий журналист [Рихард Зорге]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.75,
+     "text": "ЯПОНИЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Его считают лучшим знатоком Японии.",
+     "Лучший {знаток} Японии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "parts": [
+    [
+     "Он даже вступает в нацистскую партию.",
+     "Он даже вступает в {нацистскую партию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "figs": [],
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Пьёт, гоняет на мотоцикле, крутит романы.",
+     "Пьёт, гоняет на [мотоцикле], крутит романы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "stamp": "МАСКА",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но это — только маска.",
+     "Но это — {только маска}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "2. СЕТЬ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "На самом деле он работает на советскую разведку.",
+     "На самом деле он работает на {советскую разведку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.32,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "С ним — советник японского премьера.",
+     "С ним — [советник японского премьера]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.66,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Немец-радист передаёт шифровки в Москву.",
+     "Радист передаёт шифровки в {Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.32,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.68,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Его друг — Ойген Отт, будущий посол Германии.",
+     "Его друг — [Ойген Отт], будущий посол."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.75,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "А Зорге работает прямо в посольстве.",
+     "А Зорге работает {прямо в посольстве}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "head": "СЕКРЕТНО",
+     "text": "ВЕРМАХТ"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Секретные бумаги — у него в руках.",
+     "Секретные бумаги — {у него в руках}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 12,
+    "m": "МАЯ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "props": [],
+   "sticker": "3. ВОЙНА",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Весна сорок первого.",
+     "Весна 1941-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "road",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Он узнаёт: Германия готовит удар по СССР.",
+     "Германия готовит {удар по СССР}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 170,
+    "label": "ДИВИЗИЙ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Сто семьдесят дивизий у границы.",
+     "170 дивизий у границы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Шифровка летит в Москву.",
+     "Шифровка летит в {Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.8,
+     "head": "ТОКИО",
+     "text": "ВОЙНА"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Её кладут на стол в Кремле.",
+     "Её кладут на стол в {Кремле}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "06:00",
+    "to": "05:59",
+    "label": "ДО ВОЙНЫ",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "До войны — считанные недели.",
+     "До войны — {считанные недели}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Поверят ли ему в Москве?",
+     "{Поверят ли ему} в Москве?"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

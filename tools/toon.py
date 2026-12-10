@@ -3499,3 +3499,62 @@ def pr_diamonds(c, x, y, s, t, o):
 PROPS.update(trashbag=pr_trashbag, diamonds=pr_diamonds)
 BGS.update(park=bg_park)
 GROUND.update(park=1660)
+
+
+# ============================================================ Tokyo (Sorge, 2026-12-10)
+
+def _pagoda(c, x, base, h, col):
+    """Five-tier pagoda silhouette with upturned eaves, spire on top."""
+    tiers = 5; th = h * 0.78 / tiers; y = base
+    for i in range(tiers):
+        bw = 210 - i * 28; rw = bw + 90
+        src(c, col); c.rectangle(x - bw / 2, y - th * 0.62, bw, th * 0.62); c.fill()
+        ry = y - th * 0.62
+        c.move_to(x - rw / 2 - 26, ry - 14); c.line_to(x - rw / 2 + 10, ry + 6); c.line_to(x + rw / 2 - 10, ry + 6)
+        c.line_to(x + rw / 2 + 26, ry - 14); c.line_to(x + bw / 2 - 20, ry - th * 0.38); c.line_to(x - bw / 2 + 20, ry - th * 0.38)
+        c.close_path(); c.fill()
+        y = ry - th * 0.38
+    c.rectangle(x - 6, y - h * 0.22, 12, h * 0.22); c.fill()
+    for k in range(5):
+        c.arc(x, y - 20 - k * 34, 14, 0, 2 * math.pi); c.fill()
+
+
+def bg_tokyo(ctx, t, cam, sc):
+    """Tokyo at night, 1930s–40s: a pagoda on the right, low wooden houses with curved roofs and glowing paper windows,
+    a string of red paper lanterns, ground 1660."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#070D22", "#22305A"); stars(c, t, 80, 800); moon(c, 230, 360, 60)
+    with Layer(ctx, cam, 0.2) as c:
+        skyline(c, t, 7, 1430, 160, 380, C["far"], 0.12, 0.4)
+        _pagoda(c, sc.get("px", 0.74) * W, 1440, 820, "#0E1A33")
+    with Layer(ctx, cam, 0.5) as c:
+        fog_band(c, t, 1400, 240, 0.12)
+        rnd = random.Random(11); x = -160
+        while x < W + 260:
+            bw = rnd.randint(200, 300); bh = rnd.randint(120, 210); base = 1660
+            src(c, "#0A1222"); c.rectangle(x, base - bh, bw, bh); c.fill()
+            ry = base - bh
+            c.move_to(x - 40, ry + 10); c.curve_to(x - 10, ry - 6, x + 20, ry - 40, x + 40, ry - 80)
+            c.line_to(x + bw - 40, ry - 80); c.curve_to(x + bw - 20, ry - 40, x + bw + 10, ry - 6, x + bw + 40, ry + 10)
+            c.close_path(); c.fill()
+            for wx in range(x + 24, x + bw - 50, 70):
+                if rnd.random() < 0.45:
+                    src(c, "#F2C46B", 0.75); c.rectangle(wx, base - bh + 30, 46, 62); c.fill()
+                    src(c, "#0A1222", 0.8); c.rectangle(wx + 21, base - bh + 30, 4, 62); c.fill()
+                    c.rectangle(wx, base - bh + 59, 46, 4); c.fill()
+            x += bw + rnd.randint(20, 60)
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1660, C["near"])
+        y0 = 1250
+        c.set_line_width(3); src(c, "#05080F"); c.move_to(-50, y0 - 20); c.curve_to(300, y0 + 60, 780, y0 + 60, W + 50, y0 - 20); c.stroke()
+        for i in range(7):
+            lx = 60 + i * 160; u = lx / W
+            ly = y0 - 20 + 4 * 80 * u * (1 - u) * 0.75 + 40
+            sw = math.sin(t * 1.6 + i) * 4
+            glow(c, lx + sw, ly, 70, C["red"], 0.35)
+            src(c, "#C8322E"); c.save(); c.translate(lx + sw, ly); c.scale(1, 1.25); c.arc(0, 0, 30, 0, 2 * math.pi); c.restore(); c.fill()
+            src(c, "#2A0A0A"); c.rectangle(lx + sw - 18, ly - 40, 36, 8); c.fill(); c.rectangle(lx + sw - 18, ly + 32, 36, 8); c.fill()
+
+
+BGS.update(tokyo=bg_tokyo)
+GROUND.update(tokyo=1660)

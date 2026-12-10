@@ -1,0 +1,545 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Друг посла",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Друг посла — часть 2 из 3\nВойна начинается — и Зорге оказывается прав. Теперь Москве нужен ответ на главный вопрос: ударит ли Япония с востока? Шифровка с ответом уходит в эфир, но японская полиция уже охотится за неизвестным передатчиком.\nВаша версия — успеет он уйти или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #зорге #токио #история",
+ "package": {
+  "title": "Друг посла — часть 2",
+  "source": "Britannica 'Richard Sorge' (b. 04.10.1895 Baku; KPD 1919; Moscow 1924; joined Nazi Party 1933 as cover; German press correspondent in Tokyo; political adviser to ambassador Maj. Gen. Eugen Ott; 12.05.1941 reported 170 German divisions would attack the Soviet frontier; Aug 1941 reported Japan going south, not north, freeing Soviet troops for the west; arrested 18.10.1941; he and Ozaki Hotsumi executed; Hero of the Soviet Union 1964); HISTORY.com 'Soviet master spy is hanged by the Japanese' (journalist cover, worked out of the German embassy with access to confidential files; Ozaki adviser to the cabinet; May 1941 invasion warning, Stalin ignored it; Aug 1941 Japan to the South Pacific, troops moved off the Manchurian border; exposed 18.10.1941 with ring; hanged 07.11.1944; Hero 20 years later); nippon.com 'Tokyo Espionage: Legendary Soviet Spy Richard Sorge' (arrived Tokyo 1933; WWI permanent limp; Nazi Party, expert on Japan; drinking, affairs, motorcycle; Ott military attaché then ambassador 1938, Sorge trusted adviser with access to classified information; Ozaki — Asahi correspondent, consultant to PM Konoe; Max Clausen radioed to Moscow; Kremlin took no precautions; Sept 1941 dispatch on Japan's decision, troops moved west to Moscow; police narrowing down the illicit radio broadcasts; Miyagi gave up names under interrogation; arrested at home 18 Oct; full account to the authorities, sentenced to death; Japan tried to exchange him several times, Moscow refused to admit knowledge; hanged 07.11.1944; 1960s Hero; remains moved to Tama Cemetery 1950); Izvestia 2023 'Наш человек в Токио' (limp after WWI wound; Ott attaché then ambassador, friends; Ozaki adviser to the PM; Clausen radio operator; never reported an exact date of the invasion — legend; several reports that Japan would not fight the USSR in 1941, many divisions moved west from the Far East; radio detected but resident not found, tracked via Miyagi; arrested 18.10.1941; sentenced to death 29.09.1943 with Ozaki; exchange — a version, Kremlin silent; hanged 07.11.1944 aged 49; Hero 1964, 20 years later; grave at Tama). Left out as unconfirmed/legend: exact date 'June 22', Stalin's insults, last words, 1938 motorcycle crash, number of ring members, Ott's reaction."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДРУГ|ПОСЛА",
+   "subtitle": "Токио · Вторая мировая",
+   "bg": "tokyo",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.72,
+     "y": 0.82,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Полиция слышит чужой передатчик. Но найти не может.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Токио, сорок первый. Разведчик Рихард Зорге.",
+     "Токио, 1941-й. Разведчик [Рихард Зорге]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.32,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.68,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Лучший друг посла Германии.",
+     "Лучший друг {посла Германии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Главная шифровка — впереди.",
+     "Досмотри. Главная {шифровка} — впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.8,
+     "head": "ТОКИО",
+     "text": "ВОЙНА"
+    }
+   ],
+   "sticker": "1. НЕ ВЕРЯТ",
+   "parts": [
+    [
+     "Весной он предупреждает: Германия нападёт.",
+     "Весной: Германия {нападёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "НЕ ВЕРЯТ",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Москва не принимает мер.",
+     "Москва {не принимает мер}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "ИЮНЯ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "fx": [
+    "dust"
+   ],
+   "parts": [
+    [
+     "Двадцать второе июня. Германия нападает.",
+     "22 июня. Германия {нападает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "tokyo",
+   "mood": "night",
+   "fx": [],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Он был прав.",
+     "Он {был прав}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главный вопрос — ещё впереди.",
+     "Но главный вопрос — {ещё впереди}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ВОПРОС",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "?",
+    "label": "ЯПОНИЯ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Ударит ли Япония с востока?",
+     "Ударит ли {Япония} с востока?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.68,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Советник премьера знает ответ.",
+     "Советник премьера {знает ответ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "НА ЮГ",
+    "label": "НЕ НА СССР",
+    "y": 0.28
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Ответ: Япония пойдёт на юг.",
+     "Ответ: Япония пойдёт [на юг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Шифровка уходит в Москву.",
+     "Шифровка уходит в {Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "rail",
+   "props": [],
+   "figs": [],
+   "parts": [
+    [
+     "Москва снимает дивизии с Дальнего Востока.",
+     "Дивизии уходят с [Дальнего Востока]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "warm",
+   "parts": [
+    [
+     "По данным историков, это помогло удержать Москву.",
+     "По данным историков — помогло [удержать Москву]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "mood": "danger",
+   "sticker": "3. ОХОТА",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но полиция уже рядом.",
+     "Но полиция {уже рядом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "prison",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Арестован японский агент группы.",
+     "Арестован {агент группы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.62,
+     "y": 0.68,
+     "s": 0.8,
+     "text": "ИМЕНА"
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.28,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "На допросе он называет имена.",
+     "На допросе он {называет имена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "ОКТЯБРЯ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Восемнадцатое октября.",
+     "18 октября."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "tokyo",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red",
+     "move": 70
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.1,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "red",
+     "move": 70
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.78,
+     "y": 0.9,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Полиция идёт к дому Зорге.",
+     "Полиция идёт к {дому Зорге}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.9
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close",
+   "parts": [
+    [
+     "Стук в дверь.",
+     "{Стук в дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Зорге идёт открывать…",
+     "Зорге идёт {открывать…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
