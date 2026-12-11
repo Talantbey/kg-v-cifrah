@@ -1,0 +1,514 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион Карибского кризиса",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион Карибского кризиса — часть 3 из 3\nФинал истории полковника Олега Пеньковского: ловушка у тайника, арест британского курьера Гревилла Винна, суд в Москве и обмен шпионами в 1964-м. В СССР его называют предателем, на Западе — шпионом, который помог избежать ядерной войны.\nПредатель или спаситель? Пиши свой ответ 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #карибскийкризис #пеньковский #история",
+ "package": {
+  "title": "Шпион Карибского кризиса — часть 3",
+  "source": "Britannica 'Oleg Vladimirovich Penkovsky' (b. 23.04.1919; artillery officer WWII, wounded 1944; GRU colonel by 1960; cover: State Committee for the Coordination of Scientific Research; April 1961 via Greville Wynne offered services to British intelligence; >5,000 photographs of classified documents Apr 1961–Aug 1962; info on Soviet missiles invaluable; arrested 22.10.1962; executed 16.05.1963 per official Soviet announcement, other reports differ; 'probably the West's most valuable double agent'); Wikipedia 'Oleg Penkovsky' (approached American students on the Bolshoy Moskvoretsky Bridge 1960 with a package for the US embassy; CIA delayed; MI6 recruited Wynne; April 1961 London — two American and two British officers; SS-4/SS-5 manuals, U-2 photos of 14.10.1962 compared with them; arrested 22.10.1962, the day Kennedy announced the missiles; 2 Nov 1962 signal that a dead drop was loaded, CIA officer Richard Jacob under diplomatic cover arrested at the drop, declared persona non grata; tried with Wynne May 1963, death; shot 16.05.1963; burned-alive story = folk story, left out); CIA Studies in Intelligence 'Review Essay: The Courier' (students on the Moskvoretsky Bridge Aug 1960, two envelopes for the embassy; Mount Royal Hotel London 20.04.1961, CIA+MI6 officers; Minox camera; candy box for passing film to Janet Chisholm, mother of three; KGB searched his apartment, camera in a special drawer; Jacob ambushed at the dead drop; Wynne arrested in Budapest; Wynne 8 years, exchanged 22.04.1964 for Konon Molody/Gordon Lonsdale; 'spy who saved the world'); Wikipedia 'Greville Wynne' (businessman recruited by MI6 Nov 1960; arrested Nov 1962; pleaded guilty May 1963, 8 years; exchanged April 1964 for Lonsdale); Spartacus Educational (5,000 papers in 14 months; Minox found in raid; Wynne arrested in Budapest; executed 16.05.1963); Kommersant 2021 (5,500 documents; candy boxes to a mother of many children on Tsvetnoy Boulevard); Moskvich Mag 2023 (students 1960, Americans did not believe; surveillance from Dec 1961 after contact with a British diplomat's wife; second encounter Jan 1962 identified him; trial May 1963; shot 16.05.1963); RBTH 2021 (Minox from London 1961; seen with Janet Chisholm; KGB watched almost a year, secret search; Wynne exchanged April 1964 for Molody); Radio Svoboda 2003 (CIA first did not believe; Wynne arrested in Budapest; verdict 11.05.1963; burned-alive rumour rejected); Moskva 24 2014 (manuals used to identify missiles in Cuba; arrested 22.10.1962). Left out as single-source/legend: exact surveillance method, 'burned alive', number of exposed officers, 17 meetings/52 hours, exact place of the 1964 exchange, war-warning signal."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "5000 СНИМКОВ|ДЛЯ ЗАПАДА",
+   "subtitle": "МОСКВА · 1960–1963",
+   "mood": "danger",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.8,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Американского дипломата хватают прямо у тайника.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": "ЛОВУШКА",
+   "stamp_at": 0.25,
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это ловушка КГБ.",
+     "Это {ловушка КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Москва, шестьдесят второй. Шпион Пеньковский уже в камере.",
+     "Москва, 1962-й. Шпион [Пеньковский] — {в камере}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. В конце — обмен шпионами.",
+     "Досмотри. В конце — [обмен шпионами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.0,
+     "text": "USA",
+     "col": "#1C2E5A"
+    }
+   ],
+   "parts": [
+    [
+     "Дипломата высылают из СССР.",
+     "Дипломата {высылают} из СССР."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "red",
+     "move": 0
+    }
+   ],
+   "sticker": "1. КУРЬЕР",
+   "mood": "danger",
+   "parts": [
+    [
+     "Курьера Винна хватают в Будапеште.",
+     "Курьера [Винна] хватают в {Будапеште}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.32,
+      0.36,
+      "БУДАПЕШТ"
+     ],
+     [
+      0.76,
+      0.18,
+      "МОСКВА"
+     ]
+    ],
+    "label": "ПОД КОНВОЕМ"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Его везут в Москву.",
+     "Его везут в {Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "sticker": "2. СУД",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Май шестьдесят третьего. Суд.",
+     "Май 1963-го. {Суд}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.62,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool",
+     "move": 0
+    }
+   ],
+   "parts": [
+    [
+     "На скамье — оба: полковник и курьер.",
+     "На скамье — [оба]: полковник и курьер."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "8 ЛЕТ",
+    "label": "ВИННУ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Винну — восемь лет.",
+     "Винну — 8 лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "stamp": "РАССТРЕЛ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Пеньковскому — расстрел.",
+     "Пеньковскому — {расстрел}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "МАЯ",
+    "year": 1963,
+    "y": 0.27
+   },
+   "mood": "night",
+   "parts": [
+    [
+     "По официальным данным, приговор исполнен в мае.",
+     "По официальным данным — {16 мая}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "44",
+    "label": "ГОДА",
+    "y": 0.27
+   },
+   "bg": "black",
+   "props": [],
+   "parts": [
+    [
+     "Ему было сорок четыре года.",
+     "Ему было 44 года."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sticker": "3. ОБМЕН",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А что же англичанин?",
+     "А что же {англичанин}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.75,
+     "s": 0.75,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Апрель шестьдесят четвёртого. Его меняют.",
+     "Апрель 1964-го. Его [меняют]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "parts": [
+    [
+     "На советского разведчика Конона Молодого.",
+     "На советского разведчика [Конона Молодого]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.0,
+     "text": "ЛОНСДЕЙЛ"
+    }
+   ],
+   "parts": [
+    [
+     "В Лондоне его знали как Гордона Лонсдейла.",
+     "В Лондоне — [Гордон Лонсдейл]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "<1,5",
+    "label": "ГОДА В ТЮРЬМЕ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Винн отсидел меньше полутора лет.",
+     "Винн отсидел {меньше 1,5 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "А снимки Пеньковского — больше пяти тысяч.",
+     "Снимков Пеньковского — больше 5000."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "В СССР его называют предателем.",
+     "В СССР — {предатель}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "missile",
+     "x": 0.45,
+     "y": 0.84,
+     "s": 0.85
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "На Западе: он помог избежать ядерной войны.",
+     "На Западе: помог избежать [ядерной войны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Предатель или спаситель? Пиши в комментариях.",
+     "{Предатель} или [спаситель]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

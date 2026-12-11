@@ -3558,3 +3558,62 @@ def bg_tokyo(ctx, t, cam, sc):
 
 BGS.update(tokyo=bg_tokyo)
 GROUND.update(tokyo=1660)
+
+
+def pr_candybox(c, x, y, s, t, o):
+    """Soviet-style box of chocolates tied with a ribbon; o.open: lid lifts after 0.3 s and rolls of film show inside;
+    y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -6))); c.scale(s, s)
+    glow(c, 0, 0, 300, C["warm"], 0.16)
+    src(c, "#5A1420"); rrect(c, -230, -110, 460, 220, 14); c.fill()                       # box
+    if o.get("open"):
+        k = sm(p(t, 0.3, 0.9))
+        src(c, "#2A0A10"); rrect(c, -210, -92, 420, 184, 10); c.fill()
+        for i in range(4):                                                                  # film rolls inside
+            cx = -150 + i * 100
+            src(c, "#14161C"); c.arc(cx, 0, 40, 0, 6.3); c.fill()
+            src(c, "#9FB6DA", 0.8); c.arc(cx, 0, 18, 0, 6.3); c.fill()
+            src(c, "#E9E4D8", 0.7); c.rectangle(cx + 30, -8, 36, 16); c.fill()
+        glow(c, 0, 0, 260, C["cool"], 0.18 * k)
+        c.save(); c.translate(-200 * k, -110 - 120 * k); c.rotate(-0.35 * k)
+        src(c, "#7A1C2C"); rrect(c, -240, -10, 480, 230, 14); c.fill()
+        c.restore()
+    else:
+        src(c, "#7A1C2C"); rrect(c, -240, -120, 480, 230, 14); c.fill()                   # lid
+        c.set_line_width(4); src(c, C["yel"], 0.8); rrect(c, -210, -95, 420, 180, 10); c.stroke()
+        for i in range(3):                                                                  # flowers
+            cx = -120 + i * 120
+            for a in range(5):
+                src(c, "#F3C6D0", 0.9); c.arc(cx + 22 * math.cos(a * 1.256), -5 + 22 * math.sin(a * 1.256), 14, 0, 6.3); c.fill()
+            src(c, C["yel"]); c.arc(cx, -5, 10, 0, 6.3); c.fill()
+        src(c, C["yel"]); c.rectangle(-240, -16, 480, 22); c.fill(); c.rectangle(-12, -120, 24, 230); c.fill()   # ribbon
+        c.arc(-26, -20, 22, 0, 6.3); c.fill(); c.arc(26, -20, 22, 0, 6.3); c.fill()
+        if o.get("text"):
+            label(c, o["text"], 0, 70, 34, C["yel"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_missile(c, x, y, s, t, o):
+    """Ballistic missile on a wheeled trailer seen from the side (y = ground); o.up: the missile rises to vertical after
+    0.3 s; o.col silhouette colour."""
+    k = sm(p(t, 0.3, 1.3)) if o.get("up") else 0
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    glow(c, 0, -200, 420, C["red"], 0.12)
+    col = o.get("col", "#0A1222")
+    src(c, col); rrect(c, -330, -90, 600, 50, 10); c.fill()                                # trailer
+    c.move_to(270, -90); c.line_to(380, -60); c.line_to(380, -40); c.line_to(270, -40); c.close_path(); c.fill()
+    for wx in (-260, -170, 150):
+        src(c, "#1E2A44"); c.arc(wx, -30, 34, 0, 6.3); c.fill(); src(c, "#5B6B8A"); c.arc(wx, -30, 12, 0, 6.3); c.fill()
+    c.save(); c.translate(-250, -110); c.rotate(-math.pi / 2 * k)                            # missile pivots at the tail
+    src(c, "#C9D3E6"); rrect(c, 0, -34, 520, 68, 30); c.fill()
+    c.move_to(520, -34); c.curve_to(600, -30, 640, -10, 660, 0); c.curve_to(640, 10, 600, 30, 520, 34); c.close_path(); c.fill()
+    src(c, C["red"]); c.rectangle(380, -34, 24, 68); c.fill()
+    src(c, "#7D8AA6")
+    for sgn in (-1, 1):
+        c.move_to(0, sgn * 34); c.line_to(-30, sgn * 80); c.line_to(70, sgn * 34); c.close_path(); c.fill()
+    src(c, "#7D8AA6", 0.8); c.rectangle(120, -6, 220, 12); c.fill()
+    c.restore()
+    c.restore()
+
+
+PROPS.update(candybox=pr_candybox, missile=pr_missile)

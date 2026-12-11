@@ -1,0 +1,737 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион Карибского кризиса",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион Карибского кризиса — часть 1 из 3\nМосква, 1960-й. Советский полковник военной разведки Олег Пеньковский предлагает свои секреты Западу. Конверт на мосту, британский бизнесмен-курьер, мини-фотоаппарат и коробка конфет на московском бульваре. Но однажды за встречей наблюдают чужие глаза.\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #карибскийкризис #пеньковский #история",
+ "package": {
+  "title": "Шпион Карибского кризиса — часть 1",
+  "source": "Britannica 'Oleg Vladimirovich Penkovsky' (b. 23.04.1919; artillery officer WWII, wounded 1944; GRU colonel by 1960; cover: State Committee for the Coordination of Scientific Research; April 1961 via Greville Wynne offered services to British intelligence; >5,000 photographs of classified documents Apr 1961–Aug 1962; info on Soviet missiles invaluable; arrested 22.10.1962; executed 16.05.1963 per official Soviet announcement, other reports differ; 'probably the West's most valuable double agent'); Wikipedia 'Oleg Penkovsky' (approached American students on the Bolshoy Moskvoretsky Bridge 1960 with a package for the US embassy; CIA delayed; MI6 recruited Wynne; April 1961 London — two American and two British officers; SS-4/SS-5 manuals, U-2 photos of 14.10.1962 compared with them; arrested 22.10.1962, the day Kennedy announced the missiles; 2 Nov 1962 signal that a dead drop was loaded, CIA officer Richard Jacob under diplomatic cover arrested at the drop, declared persona non grata; tried with Wynne May 1963, death; shot 16.05.1963; burned-alive story = folk story, left out); CIA Studies in Intelligence 'Review Essay: The Courier' (students on the Moskvoretsky Bridge Aug 1960, two envelopes for the embassy; Mount Royal Hotel London 20.04.1961, CIA+MI6 officers; Minox camera; candy box for passing film to Janet Chisholm, mother of three; KGB searched his apartment, camera in a special drawer; Jacob ambushed at the dead drop; Wynne arrested in Budapest; Wynne 8 years, exchanged 22.04.1964 for Konon Molody/Gordon Lonsdale; 'spy who saved the world'); Wikipedia 'Greville Wynne' (businessman recruited by MI6 Nov 1960; arrested Nov 1962; pleaded guilty May 1963, 8 years; exchanged April 1964 for Lonsdale); Spartacus Educational (5,000 papers in 14 months; Minox found in raid; Wynne arrested in Budapest; executed 16.05.1963); Kommersant 2021 (5,500 documents; candy boxes to a mother of many children on Tsvetnoy Boulevard); Moskvich Mag 2023 (students 1960, Americans did not believe; surveillance from Dec 1961 after contact with a British diplomat's wife; second encounter Jan 1962 identified him; trial May 1963; shot 16.05.1963); RBTH 2021 (Minox from London 1961; seen with Janet Chisholm; KGB watched almost a year, secret search; Wynne exchanged April 1964 for Molody); Radio Svoboda 2003 (CIA first did not believe; Wynne arrested in Budapest; verdict 11.05.1963; burned-alive rumour rejected); Moskva 24 2014 (manuals used to identify missiles in Cuba; arrested 22.10.1962). Left out as single-source/legend: exact surveillance method, 'burned alive', number of exposed officers, 17 meetings/52 hours, exact place of the 1964 exchange, war-warning signal."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "5000 СНИМКОВ|ДЛЯ ЗАПАДА",
+   "subtitle": "МОСКВА · 1960–1963",
+   "mood": "night",
+   "bg": "bridge",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat",
+      "note"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.72,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.7,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "На мосту незнакомец суёт двум американцам конверт.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "ДЛЯ ПОСОЛЬСТВА США"
+    }
+   ],
+   "stamp": "СЕКРЕТНО",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "В конверте — предложение шпионить.",
+     "В конверте — предложение {шпионить}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "А пишет его советский полковник.",
+     "Пишет его {советский полковник}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Впереди — ядерный кризис.",
+     "Досмотри. Впереди — {ядерный кризис}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. КОНВЕРТ",
+   "info": {
+    "k": "big",
+    "text": "1960",
+    "label": "МОСКВА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Москва, шестидесятый год.",
+     "Москва, 1960-й."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Олег Пеньковский. Полковник разведки.",
+     "[Олег Пеньковский]. Полковник {ГРУ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Но американцы ему не верят.",
+     "Но американцы {не верят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "mood": "night",
+   "sticker": "2. КУРЬЕР",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тогда в Москву приезжает англичанин.",
+     "И тогда в Москву приезжает [англичанин]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Бизнесмен Гревилл Винн.",
+     "Бизнесмен [Гревилл Винн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "red",
+     "move": 0
+    }
+   ],
+   "stamp": "МИ-6",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "На деле — курьер британской разведки.",
+     "На деле — курьер {британской разведки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.32,
+      "МОСКВА"
+     ],
+     [
+      0.24,
+      0.2,
+      "ЛОНДОН"
+     ]
+    ],
+    "label": "ДЕЛОВАЯ ПОЕЗДКА"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Апрель шестьдесят первого. Лондон.",
+     "Апрель 1961-го. [Лондон]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.7,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.7,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "В отеле его ждут ЦРУ и МИ-6.",
+     "В отеле ждут [ЦРУ] и [МИ-6]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": null,
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.2
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Ему дают мини-фотоаппарат «Минокс».",
+     "Ему дают мини-фотоаппарат [«Минокс»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.78,
+     "y": 0.6,
+     "s": 0.8
+    },
+    {
+     "k": "telegram",
+     "x": 0.62,
+     "y": 0.8,
+     "s": 0.55,
+     "head": "СЕКРЕТНО",
+     "text": "РАКЕТЫ"
+    }
+   ],
+   "parts": [
+    [
+     "Дома он снимает секретные документы.",
+     "Дома он снимает {секретные документы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 5000,
+    "suf": "+",
+    "label": "СНИМКОВ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Больше пяти тысяч снимков.",
+     "Больше 5000 снимков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sticker": "3. КОНФЕТЫ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но плёнку нужно как-то передать.",
+     "Но плёнку нужно {как-то передать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.42,
+     "dir": -1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.78,
+     "s": 0.38,
+     "dir": -1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Бульвар. Жена британского дипломата с детьми.",
+     "Бульвар. Жена [британского дипломата] с детьми."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.66,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "candybox",
+     "x": 0.48,
+     "y": 0.66,
+     "s": 0.45,
+     "in": 0.2
+    }
+   ],
+   "parts": [
+    [
+     "Он передаёт ей коробку конфет.",
+     "Он передаёт ей [коробку конфет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "candybox",
+     "x": 0.55,
+     "y": 0.72,
+     "s": 1.3,
+     "open": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А внутри — плёнки с секретами.",
+     "А внутри — {плёнки с секретами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.66,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Конец года. Новая встреча.",
+     "Конец 1961-го. {Новая встреча}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Он не знает одного.",
+     "Он не знает {одного}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.82,
+     "s": 0.95,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.25,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.45,
+     "s": 0.6,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "stamp": "СЛЕЖКА",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "За этой женщиной уже следит КГБ.",
+     "За ней уже следит {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.6
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "parts": [
+    [
+     "И сейчас они увидят его лицо.",
+     "И сейчас они {увидят его лицо}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

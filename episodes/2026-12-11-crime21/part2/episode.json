@@ -1,0 +1,546 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион Карибского кризиса",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион Карибского кризиса — часть 2 из 3\nМосква, 1962-й. КГБ уже следит за полковником Пеньковским, а над Кубой американский самолёт-шпион находит советские ракеты. В день, когда Кеннеди объявляет об этом миру, Пеньковского арестовывают. А в ЦРУ получают сигнал: тайник заполнен.\nВаша версия — что ждёт американца у тайника? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #карибскийкризис #пеньковский #история",
+ "package": {
+  "title": "Шпион Карибского кризиса — часть 2",
+  "source": "Britannica 'Oleg Vladimirovich Penkovsky' (b. 23.04.1919; artillery officer WWII, wounded 1944; GRU colonel by 1960; cover: State Committee for the Coordination of Scientific Research; April 1961 via Greville Wynne offered services to British intelligence; >5,000 photographs of classified documents Apr 1961–Aug 1962; info on Soviet missiles invaluable; arrested 22.10.1962; executed 16.05.1963 per official Soviet announcement, other reports differ; 'probably the West's most valuable double agent'); Wikipedia 'Oleg Penkovsky' (approached American students on the Bolshoy Moskvoretsky Bridge 1960 with a package for the US embassy; CIA delayed; MI6 recruited Wynne; April 1961 London — two American and two British officers; SS-4/SS-5 manuals, U-2 photos of 14.10.1962 compared with them; arrested 22.10.1962, the day Kennedy announced the missiles; 2 Nov 1962 signal that a dead drop was loaded, CIA officer Richard Jacob under diplomatic cover arrested at the drop, declared persona non grata; tried with Wynne May 1963, death; shot 16.05.1963; burned-alive story = folk story, left out); CIA Studies in Intelligence 'Review Essay: The Courier' (students on the Moskvoretsky Bridge Aug 1960, two envelopes for the embassy; Mount Royal Hotel London 20.04.1961, CIA+MI6 officers; Minox camera; candy box for passing film to Janet Chisholm, mother of three; KGB searched his apartment, camera in a special drawer; Jacob ambushed at the dead drop; Wynne arrested in Budapest; Wynne 8 years, exchanged 22.04.1964 for Konon Molody/Gordon Lonsdale; 'spy who saved the world'); Wikipedia 'Greville Wynne' (businessman recruited by MI6 Nov 1960; arrested Nov 1962; pleaded guilty May 1963, 8 years; exchanged April 1964 for Lonsdale); Spartacus Educational (5,000 papers in 14 months; Minox found in raid; Wynne arrested in Budapest; executed 16.05.1963); Kommersant 2021 (5,500 documents; candy boxes to a mother of many children on Tsvetnoy Boulevard); Moskvich Mag 2023 (students 1960, Americans did not believe; surveillance from Dec 1961 after contact with a British diplomat's wife; second encounter Jan 1962 identified him; trial May 1963; shot 16.05.1963); RBTH 2021 (Minox from London 1961; seen with Janet Chisholm; KGB watched almost a year, secret search; Wynne exchanged April 1964 for Molody); Radio Svoboda 2003 (CIA first did not believe; Wynne arrested in Budapest; verdict 11.05.1963; burned-alive rumour rejected); Moskva 24 2014 (manuals used to identify missiles in Cuba; arrested 22.10.1962). Left out as single-source/legend: exact surveillance method, 'burned alive', number of exposed officers, 17 meetings/52 hours, exact place of the 1964 exchange, war-warning signal."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "5000 СНИМКОВ|ДЛЯ ЗАПАДА",
+   "subtitle": "МОСКВА · 1960–1963",
+   "mood": "night",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.33,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.78,
+     "y": 0.6,
+     "s": 0.8
+    },
+    {
+     "k": "telegram",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 0.55,
+     "head": "СЕКРЕТНО",
+     "text": "РАКЕТА"
+    }
+   ],
+   "parts": [
+    [
+     "В Вашингтоне читают секретную инструкцию к советской ракете.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Её снял на плёнку советский полковник.",
+     "Её снял {советский полковник}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Москва, шестьдесят второй. Полковник шпионит на Запад.",
+     "Москва, 1962-й. [Пеньковский] шпионит на Запад."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри до последней секунды.",
+     "Досмотри до {последней секунды}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.95,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.65,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "mood": "danger",
+   "sticker": "1. СЛЕЖКА",
+   "parts": [
+    [
+     "Но КГБ его уже заметил.",
+     "Но {КГБ} его уже заметил."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    },
+    {
+     "k": "footprints",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "За ним следят месяцами.",
+     "За ним следят {месяцами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.55,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.18,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Его квартиру тайно обыскивают.",
+     "Квартиру {тайно обыскивают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.2
+    }
+   ],
+   "stamp": "УЛИКА",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "parts": [
+    [
+     "И находят фотоаппарат в потайном ящике.",
+     "Находят {фотоаппарат} в потайном ящике."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "danger",
+   "info": {
+    "k": "big",
+    "text": "1962",
+    "label": "КАРИБСКИЙ КРИЗИС",
+    "y": 0.27
+   },
+   "sticker": "2. КУБА",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А тем временем мир — на краю войны.",
+     "А мир — {на краю войны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "plane": false,
+   "mood": "night",
+   "info": null,
+   "props": [
+    {
+     "k": "u2",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 1.05
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Октябрь. Над Кубой — самолёт-шпион.",
+     "Октябрь 1962-го. Над Кубой — [У-2]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "missile",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 1.15
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "На снимках — советские ракеты.",
+     "На снимках — {советские ракеты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "radius",
+    "x": 0.55,
+    "yy": 0.3,
+    "label": "ДАЛЬНОСТЬ?"
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Какие это ракеты? Куда долетят?",
+     "{Какие} ракеты? {Куда} долетят?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "missile",
+     "x": 0.45,
+     "y": 0.84,
+     "s": 0.85,
+     "up": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "По данным ЦРУ, ответ — в его плёнках.",
+     "Ответ — в [плёнках Пеньковского]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "ОКТЯБРЯ",
+    "year": 1962,
+    "y": 0.27
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Двадцать второе октября.",
+     "22 октября."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8,
+     "text": "РАКЕТЫ НА КУБЕ"
+    }
+   ],
+   "parts": [
+    [
+     "Кеннеди объявляет: на Кубе — советские ракеты.",
+     "Кеннеди: на Кубе — {советские ракеты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "mood": "danger",
+   "parts": [
+    [
+     "В тот же день Пеньковского арестовывают.",
+     "В тот же день — {арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "night",
+   "sticker": "3. СИГНАЛ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в ЦРУ об этом ещё не знают.",
+     "Но в ЦРУ {ещё не знают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Второе ноября. Сигнал: тайник заполнен.",
+     "2 ноября. Сигнал: {тайник заполнен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Американский дипломат идёт к тайнику.",
+     "Американский дипломат идёт к [тайнику]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он не знает, где сейчас Пеньковский.",
+     "Он не знает, {где сейчас Пеньковский}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Рука тянется к тайнику.",
+     "Рука тянется {к тайнику}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И в этот момент…",
+     "{И в этот момент…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
