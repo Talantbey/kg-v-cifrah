@@ -1,0 +1,543 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Агент Гарбо",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Агент Гарбо — часть 1 из 3\n1941-й. Испанец Хуан Пухоль ненавидит Гитлера и просится шпионом к британцам — ему трижды отказывают. Тогда он обманом становится агентом немецкой разведки и «едет в Лондон». А на деле сидит в Лиссабоне и пишет донесения по путеводителю. Пока британцы не выходят на его след.\nКак думаете, что британцы сделают с ним в Англии? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #история #высадкавнормандии",
+ "package": {
+  "title": "Агент Гарбо — часть 1",
+  "source": "MI5 'Agent GARBO' (mi5.gov.uk/agent-garbo: born Barcelona 1912, Spanish Civil War; 1941 three approaches to the British in Madrid and Lisbon rebuffed; posed as pro-Nazi Spanish official going to London; Lisbon: Blue Guide, reference books, magazines from library; Glasgow 'litre of wine'; April 1942 contact with MI6, brought to London; case officer Tomás Harris; 27 sub-agents; 315 letters ~2,000 words; radio from Aug 1943, >500 messages Jan 1944–D-Day; 03:00 6 June message, German operator not on air; 9 June message: Normandy a diversion, Pas de Calais, FUSAG under Patton; 2 armoured + 19 infantry divisions kept in Pas de Calais July–August; Iron Cross 29.07.1944; MBE Dec 1944; Venezuela, died Caracas 1988); Wikipedia 'Juan Pujol García' (3 approaches from Jan 1941; codename Arabel/Alaric; tourist guide, library magazines, newsreels; Glasgow wine/metric; moved to Britain 24.04.1942; 27 agents; 315 letters; >500 radio messages; 3 AM call, Germans replied at 8 AM; 9 June message passed to Hitler; 2 armoured + 19 infantry divisions July–August; Iron Cross 29.07.1944; MBE 25.11.1944; faked death malaria Angola 1949 with MI5 help; Venezuela; Nigel West met him 20.05.1984; died 10.10.1988 Caracas); Thames & Hudson blog (codename Arabel; Lisbon library; rejected Madrid and Lisbon; Plymouth April 1942; 27 sub-agents; advance D-Day notice timed to make no difference; 9 June message went to Hitler; Iron Cross 29 July); History.com (Becky Little: rebuffed, Lisbon, 27 imaginary spies, Harris; 1949 British ambassador: died of malaria in Africa; Nigel West found him 1984; died 1988; Klein: rebuffed three times; Hitler withheld reinforcements 7 weeks); National WWII Museum (anti-fascist, rejected Jan 1941; GC&CS decoded his reports, MI6 recruited 1942; Nigel West, New Orleans 20.05.1984; died 1988). MBE month differs (Nov vs Dec 1944) -> 'в конце 44-го' not used precisely. Left out (1 source only): $340,000 paid, wife's threat to go to Spanish embassy, Normandy beach visit 1984, 8 AM reply time."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "27 ШПИОНОВ|ИЗ ВОЗДУХА",
+   "subtitle": "ЛИССАБОН · ЛОНДОН · 1941–1944",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat",
+      "note"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Шпион «из Лондона» ни разу не был в Англии.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.85,
+     "head": "ОТЧЁТ ИЗ ЛОНДОНА",
+     "text": "ВЕРНО"
+    }
+   ],
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "А немецкая разведка верит каждому слову.",
+     "А {немецкая разведка} верит каждому слову."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: его донесение прочтёт Гитлер.",
+     "Досмотри: его донесение прочтёт {Гитлер}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1941",
+    "label": "ИСПАНИЯ",
+    "y": 0.26
+   },
+   "sticker": "1. ОТКАЗ",
+   "parts": [
+    [
+     "Сорок первый год. Испания.",
+     "1941-й. [Испания]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Испанец Хуан Пухоль.",
+     "Испанец [Хуан Пухоль]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он ненавидит Гитлера.",
+     "Он {ненавидит} Гитлера."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Он просится шпионом к британцам.",
+     "Он просится шпионом к [британцам]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 3,
+    "label": "ОТКАЗА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Ему отказывают. Трижды.",
+     "Ему {отказывают}. Трижды."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "sticker": "2. ПЛАН",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Тогда он идёт к немцам.",
+     "Тогда он идёт к {немцам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9,
+     "text": "ИСПАНИЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Притворяется фанатом нацистов.",
+     "Притворяется {фанатом нацистов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.32,
+      0.36,
+      "МАДРИД"
+     ],
+     [
+      0.44,
+      0.16,
+      "ЛОНДОН"
+     ]
+    ],
+    "label": "ОБЕЩАНИЕ"
+   },
+   "parts": [
+    [
+     "И обещает: я еду в Лондон.",
+     "И обещает: я еду в [Лондон]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "stamp": "АГЕНТ АБВЕРА",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "parts": [
+    [
+     "Немцы берут его. Кличка — «Арабель».",
+     "Немцы берут его. Кличка — [«Арабель»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но в Лондон он не едет.",
+     "Но в Лондон он {не едет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.4,
+      0.3,
+      "МАДРИД"
+     ],
+     [
+      0.18,
+      0.38,
+      "ЛИССАБОН"
+     ]
+    ],
+    "label": "НА САМОМ ДЕЛЕ"
+   },
+   "parts": [
+    [
+     "Он тихо живёт в Лиссабоне.",
+     "Он тихо живёт в [Лиссабоне]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8,
+     "text": "ПУТЕВОДИТЕЛЬ ПО АНГЛИИ"
+    }
+   ],
+   "sticker": "3. ЛОЖЬ",
+   "parts": [
+    [
+     "В руках — путеводитель по Англии.",
+     "В руках — [путеводитель] по Англии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.7,
+     "y": 0.7,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Журналы и справочники из библиотеки.",
+     "Журналы и справочники из [библиотеки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.62,
+     "y": 0.74,
+     "s": 0.6,
+     "head": "ДОНЕСЕНИЕ",
+     "text": "ВЫДУМКА"
+    }
+   ],
+   "parts": [
+    [
+     "И сочиняет донесения.",
+     "И {сочиняет} донесения."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "wine",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Пишет: в Глазго за литр вина сделают всё.",
+     "Пишет: в Глазго за [литр вина] сделают всё."
+    ]
+   ],
+   "bg": "black",
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "stamp": "ОШИБКА",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "wine",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Но британцы не меряют литрами.",
+     "Но британцы {не меряют литрами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "on": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Зато британцы перехватывают его донесения.",
+     "Зато британцы {перехватывают} его донесения."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.75,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Разведка выходит на его след.",
+     "Разведка выходит {на его след}."
+    ]
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Апрель сорок второго. Его везут в Англию.",
+     "Апрель 1942-го. Его {везут в Англию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": "ЛОНДОН",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "А там его уже ждут…",
+     "А там его {уже ждут}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

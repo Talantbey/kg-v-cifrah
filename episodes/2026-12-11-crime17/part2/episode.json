@@ -1,0 +1,428 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Агент Гарбо",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Агент Гарбо — часть 2 из 3\nВ Лондоне Гарбо и его куратор выдумывают 27 агентов, которых никогда не было, — и сотни донесений немцам. Перед высадкой в Нормандии британцы идут на риск: Гарбо сам предупреждает немцев. А 9 июня отправляет главное донесение войны.\nВаша версия — поверит Гитлер или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #история #высадкавнормандии",
+ "package": {
+  "title": "Агент Гарбо — часть 2",
+  "source": "MI5 'Agent GARBO' (mi5.gov.uk/agent-garbo: born Barcelona 1912, Spanish Civil War; 1941 three approaches to the British in Madrid and Lisbon rebuffed; posed as pro-Nazi Spanish official going to London; Lisbon: Blue Guide, reference books, magazines from library; Glasgow 'litre of wine'; April 1942 contact with MI6, brought to London; case officer Tomás Harris; 27 sub-agents; 315 letters ~2,000 words; radio from Aug 1943, >500 messages Jan 1944–D-Day; 03:00 6 June message, German operator not on air; 9 June message: Normandy a diversion, Pas de Calais, FUSAG under Patton; 2 armoured + 19 infantry divisions kept in Pas de Calais July–August; Iron Cross 29.07.1944; MBE Dec 1944; Venezuela, died Caracas 1988); Wikipedia 'Juan Pujol García' (3 approaches from Jan 1941; codename Arabel/Alaric; tourist guide, library magazines, newsreels; Glasgow wine/metric; moved to Britain 24.04.1942; 27 agents; 315 letters; >500 radio messages; 3 AM call, Germans replied at 8 AM; 9 June message passed to Hitler; 2 armoured + 19 infantry divisions July–August; Iron Cross 29.07.1944; MBE 25.11.1944; faked death malaria Angola 1949 with MI5 help; Venezuela; Nigel West met him 20.05.1984; died 10.10.1988 Caracas); Thames & Hudson blog (codename Arabel; Lisbon library; rejected Madrid and Lisbon; Plymouth April 1942; 27 sub-agents; advance D-Day notice timed to make no difference; 9 June message went to Hitler; Iron Cross 29 July); History.com (Becky Little: rebuffed, Lisbon, 27 imaginary spies, Harris; 1949 British ambassador: died of malaria in Africa; Nigel West found him 1984; died 1988; Klein: rebuffed three times; Hitler withheld reinforcements 7 weeks); National WWII Museum (anti-fascist, rejected Jan 1941; GC&CS decoded his reports, MI6 recruited 1942; Nigel West, New Orleans 20.05.1984; died 1988). MBE month differs (Nov vs Dec 1944) -> 'в конце 44-го' not used precisely. Left out (1 source only): $340,000 paid, wife's threat to go to Spanish embassy, Normandy beach visit 1984, 8 AM reply time."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "27 ШПИОНОВ|ИЗ ВОЗДУХА",
+   "subtitle": "ЛИССАБОН · ЛОНДОН · 1941–1944",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.52,
+     "y": 0.68,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Двадцать семь шпионов. И ни одного настоящего.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 27,
+    "label": "АГЕНТОВ — ВСЕ ВЫДУМАНЫ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "Сорок второй. Испанец дурачит нацистов — для британцев.",
+     "1942-й. Испанец дурачит {нацистов} — для [британцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "figs": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: на кону — высадка.",
+     "Досмотри: на кону — {высадка}."
+    ]
+   ],
+   "bg": "city",
+   "info": null
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "stamp": "ГАРБО",
+   "stamp_at": 0.3,
+   "sticker": "1. СЕТЬ",
+   "parts": [
+    [
+     "Кличка у британцев — «Гарбо».",
+     "Кличка у британцев — [«Гарбо»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "С куратором Харрисом он выдумывает агентов.",
+     "С куратором [Харрисом] он выдумывает агентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "people",
+    "n": 27,
+    "label": "АГЕНТОВ",
+    "hl": [
+     3,
+     11,
+     19
+    ],
+    "missing": true,
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "Двадцать семь человек. Никого из них нет.",
+     "27 человек. {Никого из них нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 315,
+    "label": "ПИСЕМ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "Триста пятнадцать писем немцам.",
+     "315 писем немцам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Потом — радио. Больше пятисот сообщений.",
+     "Потом — радио. Больше 500 сообщений."
+    ]
+   ],
+   "info": null
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но это была только подготовка.",
+     "Но это была {только подготовка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.46,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.36,
+      0.34,
+      "НОРМАНДИЯ"
+     ]
+    ],
+    "label": "ПЛАН"
+   },
+   "parts": [
+    [
+     "Сорок четвёртый. Союзники готовят высадку.",
+     "1944-й. Союзники готовят [высадку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "radius",
+    "x": 0.4,
+    "yy": 0.3,
+    "label": "НОРМАНДИЯ"
+   },
+   "parts": [
+    [
+     "Удар — в Нормандии.",
+     "Удар — в {Нормандии}."
+    ]
+   ],
+   "sticker": "2. ВЫСАДКА"
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "fx": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "И британцы идут на риск.",
+     "И британцы идут [на риск]."
+    ]
+   ],
+   "info": null
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Гарбо сам предупредит немцев о высадке.",
+     "Гарбо сам {предупредит немцев} о высадке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "clock",
+    "time": "03:00",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Но за считаные часы. Когда уже поздно.",
+     "Но за считаные часы. Когда {уже поздно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95,
+     "on": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Шестое июня. Три часа ночи.",
+     "6 июня. 3 часа ночи."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95,
+     "on": false
+    }
+   ],
+   "stamp": "ТИШИНА",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Немецкий радист не отвечает.",
+     "Немецкий радист {не отвечает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "props": [],
+   "mood": "danger",
+   "fx": [
+    "fog"
+   ],
+   "parts": [
+    [
+     "Ответят только утром. Высадка уже идёт.",
+     "Ответят только утром. {Высадка уже идёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главный ход ещё впереди.",
+     "Но {главный ход} ещё впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 9,
+    "m": "ИЮНЬ",
+    "year": 1944,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Девятое июня. Главное донесение Гарбо.",
+     "9 июня. [Главное донесение] Гарбо."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "Не поверят — танки пойдут на Нормандию.",
+     "Не поверят — {танки пойдут} на Нормандию."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.8,
+     "head": "ДОНЕСЕНИЕ «АРАБЕЛЯ»",
+     "text": "9.06.1944"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Донесение у Гитлера. И он…",
+     "Донесение у {Гитлера}. И он…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

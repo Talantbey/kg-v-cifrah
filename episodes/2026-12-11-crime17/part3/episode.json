@@ -1,0 +1,402 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Агент Гарбо",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Агент Гарбо — часть 3 из 3\nНемцы верят Гарбо и держат 21 дивизию у Па-де-Кале, ожидая удара, которого не будет. Он получает Железный крест от нацистов и орден от британцев. А после войны «умирает» от малярии в Африке — чтобы исчезнуть.\nКто он — гений или великий лжец? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #история #высадкавнормандии",
+ "package": {
+  "title": "Агент Гарбо — часть 3",
+  "source": "MI5 'Agent GARBO' (mi5.gov.uk/agent-garbo: born Barcelona 1912, Spanish Civil War; 1941 three approaches to the British in Madrid and Lisbon rebuffed; posed as pro-Nazi Spanish official going to London; Lisbon: Blue Guide, reference books, magazines from library; Glasgow 'litre of wine'; April 1942 contact with MI6, brought to London; case officer Tomás Harris; 27 sub-agents; 315 letters ~2,000 words; radio from Aug 1943, >500 messages Jan 1944–D-Day; 03:00 6 June message, German operator not on air; 9 June message: Normandy a diversion, Pas de Calais, FUSAG under Patton; 2 armoured + 19 infantry divisions kept in Pas de Calais July–August; Iron Cross 29.07.1944; MBE Dec 1944; Venezuela, died Caracas 1988); Wikipedia 'Juan Pujol García' (3 approaches from Jan 1941; codename Arabel/Alaric; tourist guide, library magazines, newsreels; Glasgow wine/metric; moved to Britain 24.04.1942; 27 agents; 315 letters; >500 radio messages; 3 AM call, Germans replied at 8 AM; 9 June message passed to Hitler; 2 armoured + 19 infantry divisions July–August; Iron Cross 29.07.1944; MBE 25.11.1944; faked death malaria Angola 1949 with MI5 help; Venezuela; Nigel West met him 20.05.1984; died 10.10.1988 Caracas); Thames & Hudson blog (codename Arabel; Lisbon library; rejected Madrid and Lisbon; Plymouth April 1942; 27 sub-agents; advance D-Day notice timed to make no difference; 9 June message went to Hitler; Iron Cross 29 July); History.com (Becky Little: rebuffed, Lisbon, 27 imaginary spies, Harris; 1949 British ambassador: died of malaria in Africa; Nigel West found him 1984; died 1988; Klein: rebuffed three times; Hitler withheld reinforcements 7 weeks); National WWII Museum (anti-fascist, rejected Jan 1941; GC&CS decoded his reports, MI6 recruited 1942; Nigel West, New Orleans 20.05.1984; died 1988). MBE month differs (Nov vs Dec 1944) -> 'в конце 44-го' not used precisely. Left out (1 source only): $340,000 paid, wife's threat to go to Spanish embassy, Normandy beach visit 1984, 8 AM reply time."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "27 ШПИОНОВ|ИЗ ВОЗДУХА",
+   "subtitle": "ЛИССАБОН · ЛОНДОН · 1941–1944",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.6,
+     "head": "ЖЕЛЕЗНЫЙ КРЕСТ",
+     "text": "АРАБЕЛЬ"
+    }
+   ],
+   "parts": [
+    [
+     "Нацисты дают ему Железный крест.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "ДВОЙНОЙ АГЕНТ",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "А он все годы работает на британцев.",
+     "А он все годы работает на {британцев}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.75,
+     "y": 0.74,
+     "s": 0.6,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Июнь сорок четвёртого. Высадка в Нормандии.",
+     "Июнь 1944-го. Высадка в [Нормандии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: потом он обманет весь мир.",
+     "Досмотри: потом он обманет {весь мир}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.85,
+     "head": "ДОНЕСЕНИЕ «АРАБЕЛЯ»",
+     "text": "9.06.1944"
+    }
+   ],
+   "sticker": "1. ОБМАН",
+   "parts": [
+    [
+     "Донесение Гарбо читает Гитлер.",
+     "Донесение Гарбо читает {Гитлер}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.36,
+      0.18,
+      "ЛОНДОН"
+     ],
+     [
+      0.62,
+      0.36,
+      "ПА-ДЕ-КАЛЕ"
+     ]
+    ],
+    "label": "«ГЛАВНЫЙ УДАР»"
+   },
+   "parts": [
+    [
+     "Нормандия — отвлечение. Главный удар — Па-де-Кале.",
+     "Нормандия — отвлечение. Главный удар — [Па-де-Кале]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "stamp": "ПОВЕРИЛИ",
+   "stamp_at": 0.25,
+   "cam": "shake",
+   "parts": [
+    [
+     "Немцы верят.",
+     "Немцы {верят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 21,
+    "label": "ДИВИЗИЯ ЖДЁТ",
+    "y": 0.25
+   },
+   "parts": [
+    [
+     "У Па-де-Кале остаётся двадцать одна дивизия.",
+     "У Па-де-Кале остаётся 21 дивизия."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "tank",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Две танковые и девятнадцать пехотных.",
+     "2 танковые и 19 пехотных."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ИЮЛЬ",
+     "АВГУСТ"
+    ],
+    "done": 2,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Весь июль и август они ждут удара.",
+     "Весь июль и август они [ждут удара]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Которого не будет.",
+     "Которого {не будет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НАГРАДЫ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А потом — награда. От Гитлера.",
+     "А потом — награда. От {Гитлера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 29,
+    "m": "ИЮЛЬ",
+    "year": 1944,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать девятое июля. Железный крест.",
+     "29 июля. [Железный крест]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "palace",
+   "parts": [
+    [
+     "А британцы — свой орден.",
+     "А британцы — [свой орден]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "sticker": "3. СМЕРТЬ",
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но после войны он исчезает.",
+     "Но после войны он {исчезает}."
+    ]
+   ],
+   "bg": "black",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9,
+     "text": "Х. ПУХОЛЬ"
+    }
+   ],
+   "mood": "night",
+   "bg": "forest",
+   "parts": [
+    [
+     "Сорок девятый. Пухоль умер от малярии в Анголе.",
+     "1949-й. Пухоль {умер от малярии} в Анголе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9,
+     "text": "Х. ПУХОЛЬ"
+    }
+   ],
+   "stamp": "ИНСЦЕНИРОВКА",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Это неправда. Смерть подстроили вместе с британцами.",
+     "Это {неправда}. Смерть подстроили вместе с британцами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Он тихо живёт в Венесуэле.",
+     "Он тихо живёт в [Венесуэле]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.8,
+     "text": "ГАРБО ЖИВ"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Тридцать пять лет спустя его находит британский писатель.",
+     "35 лет спустя его находит британский писатель."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "parts": [
+    [
+     "Он умер в восемьдесят восьмом, в Каракасе.",
+     "Он умер в 1988-м, в Каракасе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Гений или великий лжец? Пиши в комментариях.",
+     "[Гений] или [лжец]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}
