@@ -1,0 +1,612 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Двойная игра",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Двойная игра — часть 1 из 3\n1939 год. Уильям Себолд, немец с американским паспортом, приезжает навестить мать в Германию. Гестапо и военная разведка предлагают ему стать шпионом — и намекают, что иначе пострадают родные. Он соглашается, проходит шпионскую школу и с микроплёнками плывёт в Нью-Йорк. Но перед этим заходит в консульство США.\nКак думаете, что он сказал в консульстве? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #фбр #история",
+ "package": {
+  "title": "Двойная игра — часть 1",
+  "source": "FBI History 'Duquesne Spy Ring' (fbi.gov/history/famous-cases/duquesne-spy-ring: Sebold naturalized 10.02.1936, worked in industrial and aircraft plants; Feb 1939 visit to mother in Mülheim, Gestapo agent in Hamburg; Sept 1939 Dr. Gassner asks about US planes and to spy, feared reprisals against relatives; passport stolen, US Consulate in Cologne, wish to cooperate with FBI; Hamburg training: codes, microphotographs, five microphotographs; 'Harry Sawyer'; arrived NY 08.02.1940; FBI shortwave station on Long Island, 16 months, >300 messages sent, 200 received; bogus Manhattan office with hidden microphones, two-way mirror, cameras; Duquesne vehemently anti-British, explained starting fires at plants, photos/plans of a new bomb; dynamite brought; $2,900 for a bomb sight; 33 arrested, 19 pleaded guilty, 14 tried in Brooklyn from 03.09.1941, all guilty 13.12.1941 six days after Pearl Harbor; 02.01.1942 sentences over 300 years; Duquesne 18 years); Wikipedia 'Duquesne Spy Ring' and 'William G. Sebold' (born 1899 Mülheim; Times Square office 'Diesel Research Company'; seven-week training incl. shortwave radio; arrival 08.02.1940; Norden bombsight plans; largest espionage case in US history that ended in convictions; Duquesne Boer War veteran, 18 years; Sebold new identity in California, died 16.02.1970; film 'The House on 92nd Street' (1945)); Spyscape 'Hitler's spies' (threats to family, microphotographs, Long Island radio, 33 convicted, Duquesne 18 years); Time 1941 'Espionage: Caught in the Act'. Left out (single source/disputed): watch-back microfilm, jail record blackmail detail, chicken farm, arrest exact date, Sebold testimony details, emigration year (1921/1922)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДВОЙНАЯ|ИГРА",
+   "subtitle": "ГЕРМАНИЯ — НЬЮ-ЙОРК · 1939–1942",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.2
+    }
+   ],
+   "parts": [
+    [
+     "В кармане у него — пять нацистских микроплёнок.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "sfx": "boom",
+   "mood": "danger",
+   "stamp": "СЕКРЕТНО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "И он везёт их в Нью-Йорк.",
+     "И он везёт их в [Нью-Йорк]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Это потом снимет Голливуд.",
+     "Досмотри. Это потом снимет [Голливуд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.75,
+     "y": 0.62,
+     "s": 0.6,
+     "text": "USA"
+    }
+   ],
+   "sticker": "1. ПОЕЗДКА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Уильям Себолд. Немец с паспортом США.",
+     "[Уильям Себолд]. Немец с [паспортом США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "rail",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1939",
+    "label": "ГЕРМАНИЯ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Тридцать девятый. Он едет к матери в Германию.",
+     "1939-й. Он едет к [матери] в Германию."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.72,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red",
+     "move": 30
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "В порту к нему подходит незнакомец.",
+     "В порту к нему подходит {незнакомец}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ГЕСТАПО",
+   "stamp_at": 0.25,
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "parts": [
+    [
+     "Гестапо. «С вами свяжутся».",
+     "{Гестапо}. «С вами свяжутся»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Проходит полгода. Стук в дверь.",
+     "Проходит полгода. {Стук в дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [],
+   "sticker": "2. ВЕРБОВКА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Гостя интересуют американские самолёты.",
+     "Гостя интересуют [американские самолёты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "Он предлагает стать шпионом рейха.",
+     "Он предлагает стать {шпионом рейха}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Откажешься — пострадают родные.",
+     "Откажешься — {пострадают родные}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "АГЕНТ",
+   "stamp_at": 0.2,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Себолд соглашается.",
+     "Себолд {соглашается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1,
+     "text": "USA"
+    },
+    {
+     "k": "question",
+     "x": 0.8,
+     "y": 0.78,
+     "s": 0.6,
+     "in": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Вскоре у него крадут паспорт.",
+     "Вскоре у него {крадут паспорт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Он идёт в консульство США.",
+     "Он идёт в [консульство США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "riser",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "parts": [
+    [
+     "Что он там сказал — пока тайна.",
+     "Что он там сказал — {пока тайна}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "3. ШКОЛА",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.1,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "В Гамбурге его учат шпионскому делу.",
+     "В Гамбурге его учат [шпионскому делу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ШИФРЫ",
+     "МИКРОПЛЁНКИ",
+     "РАЦИЯ"
+    ],
+    "done": 3,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Шифры. Микроплёнки. Радиопередатчик.",
+     "[Шифры]. [Микроплёнки]. [Радиопередатчик]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sfx": "whoosh",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.22,
+      "ГЕНУЯ"
+     ],
+     [
+      0.2,
+      0.3,
+      "НЬЮ-ЙОРК"
+     ]
+    ],
+    "label": "ГАРРИ СОЙЕР"
+   },
+   "parts": [
+    [
+     "Он отплывает в Америку.",
+     "Он отплывает в [Америку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": {
+    "k": "date",
+    "d": 8,
+    "m": "ФЕВРАЛЬ",
+    "year": 1940,
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "Восьмое февраля сорокового. Нью-Йорк.",
+     "8 февраля 1940-го. [Нью-Йорк]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.82,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Здесь его ждут агенты рейха.",
+     "Здесь его ждут {агенты рейха}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.62,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Себолд стучит в первую дверь.",
+     "Себолд стучит в {первую дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "И дверь открывается…",
+     "И дверь {открывается}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

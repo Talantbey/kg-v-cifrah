@@ -1,0 +1,670 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Двойная игра",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Двойная игра — часть 2 из 3\nСеболд — двойной агент: ещё в Германии он всё рассказал американцам. ФБР строит для него тайную радиостанцию, а в Манхэттене открывает контору с зеркалом, за которым работает камера. Шпионы рейха приходят один за другим — и даже их главный, Фриц Дюкейн.\nВаша версия — всех ли поймают? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #фбр #история",
+ "package": {
+  "title": "Двойная игра — часть 2",
+  "source": "FBI History 'Duquesne Spy Ring' (fbi.gov/history/famous-cases/duquesne-spy-ring: Sebold naturalized 10.02.1936, worked in industrial and aircraft plants; Feb 1939 visit to mother in Mülheim, Gestapo agent in Hamburg; Sept 1939 Dr. Gassner asks about US planes and to spy, feared reprisals against relatives; passport stolen, US Consulate in Cologne, wish to cooperate with FBI; Hamburg training: codes, microphotographs, five microphotographs; 'Harry Sawyer'; arrived NY 08.02.1940; FBI shortwave station on Long Island, 16 months, >300 messages sent, 200 received; bogus Manhattan office with hidden microphones, two-way mirror, cameras; Duquesne vehemently anti-British, explained starting fires at plants, photos/plans of a new bomb; dynamite brought; $2,900 for a bomb sight; 33 arrested, 19 pleaded guilty, 14 tried in Brooklyn from 03.09.1941, all guilty 13.12.1941 six days after Pearl Harbor; 02.01.1942 sentences over 300 years; Duquesne 18 years); Wikipedia 'Duquesne Spy Ring' and 'William G. Sebold' (born 1899 Mülheim; Times Square office 'Diesel Research Company'; seven-week training incl. shortwave radio; arrival 08.02.1940; Norden bombsight plans; largest espionage case in US history that ended in convictions; Duquesne Boer War veteran, 18 years; Sebold new identity in California, died 16.02.1970; film 'The House on 92nd Street' (1945)); Spyscape 'Hitler's spies' (threats to family, microphotographs, Long Island radio, 33 convicted, Duquesne 18 years); Time 1941 'Espionage: Caught in the Act'. Left out (single source/disputed): watch-back microfilm, jail record blackmail detail, chicken farm, arrest exact date, Sebold testimony details, emigration year (1921/1922)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДВОЙНАЯ|ИГРА",
+   "subtitle": "ГЕРМАНИЯ — НЬЮ-ЙОРК · 1939–1942",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.7,
+     "xray": true,
+     "at": 0.6,
+     "rec": true
+    }
+   ],
+   "parts": [
+    [
+     "В зеркале офиса спрятана камера.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "Нью-Йорк, сороковой. Приехал шпион рейха.",
+     "Нью-Йорк, 1940-й. Приехал {шпион рейха}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ДВОЙНОЙ",
+   "stamp_at": 0.25,
+   "sfx": "boom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Но он — двойной агент.",
+     "Но он — [двойной агент]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "sticker": "1. КОНСУЛЬСТВО",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "В консульстве США он рассказал всё.",
+     "В консульстве США он [рассказал всё]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "И согласился работать на ФБР.",
+     "И согласился работать на [ФБР]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А главный шпион сам придёт в ловушку.",
+     "А главный шпион сам придёт {в ловушку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "forest",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.7,
+     "on": true
+    }
+   ],
+   "sticker": "2. РАЦИЯ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "ФБР строит тайную радиостанцию.",
+     "ФБР строит [тайную радиостанцию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.2,
+      0.3,
+      "ЛОНГ-АЙЛЕНД"
+     ],
+     [
+      0.78,
+      0.2,
+      "ГЕРМАНИЯ"
+     ]
+    ],
+    "label": "ЭФИР"
+   },
+   "parts": [
+    [
+     "Германия думает: это пишет Себолд.",
+     "Германия думает: это пишет [Себолд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "pre": ">",
+    "label": "СООБЩЕНИЙ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Больше трёхсот сообщений за шестнадцать месяцев.",
+     "Больше 300 сообщений за 16 месяцев."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sfx": "riser",
+   "figs": [],
+   "stamp": "ЛОВУШКА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Но главная ловушка — в Манхэттене.",
+     "Но главная ловушка — {в Манхэттене}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "3. ОФИС",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.7,
+     "y": 0.45,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Себолд открывает контору.",
+     "Себолд открывает [контору]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.95
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "На стене — большое зеркало.",
+     "На стене — большое [зеркало]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.95,
+     "xray": true,
+     "rec": true
+    }
+   ],
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "А за ним — камера ФБР.",
+     "А за ним — {камера ФБР}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.78,
+     "y": 0.45,
+     "s": 0.55,
+     "rec": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.15,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Шпионы приходят один за другим.",
+     "Шпионы приходят {один за другим}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.1,
+     "text": "СЕКРЕТНО"
+    }
+   ],
+   "parts": [
+    [
+     "Им нужен секретный прицел бомбардировщиков.",
+     "Им нужен {секретный прицел} бомбардировщиков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.78,
+     "y": 0.45,
+     "s": 0.55,
+     "rec": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "И вот входит главный.",
+     "И вот входит {главный}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "sticker": "ДЮКЕЙН",
+   "parts": [
+    [
+     "Фриц Дюкейн. Старый враг Британии.",
+     "[Фриц Дюкейн]. Старый {враг Британии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.1,
+     "text": "БОМБА"
+    }
+   ],
+   "parts": [
+    [
+     "Он приносит чертежи новой бомбы.",
+     "Он приносит {чертежи новой бомбы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "smoke",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "И объясняет, как поджигать заводы.",
+     "И объясняет, как {поджигать заводы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "props": [
+    {
+     "k": "bomb",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.5
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Другой шпион приносит динамит.",
+     "Другой шпион приносит {динамит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.95,
+     "xray": true,
+     "at": 0.0,
+     "rec": true
+    }
+   ],
+   "parts": [
+    [
+     "Камера снимает всё.",
+     "Камера {снимает всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 33,
+    "label": "ШПИОНЫ",
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Июнь сорок первого. У ФБР — тридцать три имени.",
+     "Июнь 1941-го. У ФБР — {33 имени}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "cam": "shake",
+   "sfx": "riser",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "red",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "red",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.7,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Агенты получают приказ…",
+     "Агенты получают {приказ}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

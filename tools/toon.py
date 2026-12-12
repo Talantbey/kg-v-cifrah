@@ -3874,3 +3874,45 @@ def bg_council(ctx, t, cam, sc):
 
 BGS.update(council=bg_council)
 GROUND.update(council=1660)
+
+
+def pr_mirror(c, x, y, s, t, o):
+    """Big wall mirror in a dark frame (a two-way mirror); y = centre. o.xray: the glass fades (from o.at, default 0.2)
+    to show the hidden room behind it — a movie camera on a tripod with a crouching operator, red glow; o.rec: a
+    blinking red REC light."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A1F15"); rrect(c, -250, -320, 500, 640, 18); c.fill()
+    src(c, "#4A3624"); c.set_line_width(10); rrect(c, -236, -306, 472, 612, 12); c.stroke()
+    g = cairo.LinearGradient(-220, -290, 220, 290)
+    g.add_color_stop_rgb(0, *hexc("#9FB6D8")[:3]); g.add_color_stop_rgb(0.5, *hexc("#4E6488")[:3])
+    g.add_color_stop_rgb(1, *hexc("#7E95BC")[:3])
+    c.set_source(g); c.rectangle(-220, -290, 440, 580); c.fill()
+    k = sm(p(t, o.get("at", 0.2), 0.7)) if o.get("xray") else 0.0
+    if k > 0:
+        c.save(); c.rectangle(-220, -290, 440, 580); c.clip()
+        src(c, "#1A0A0C", k); c.rectangle(-220, -290, 440, 580); c.fill()
+        glow(c, 0, 40, 330, C["red"], 0.45 * k)
+        # tripod
+        c.set_line_width(10); c.set_line_cap(cairo.LINE_CAP_ROUND); src(c, "#05070C", k)
+        for dx in (-70, 0, 70):
+            c.move_to(-30, 20); c.line_to(-30 + dx, 270); c.stroke()
+        # movie camera with two reels, lens to the viewer side
+        src(c, "#05070C", k); rrect(c, -110, -60, 170, 90, 10); c.fill()
+        for rx in (-75, 10):
+            c.arc(rx, -95, 46, 0, 6.3); c.fill()
+        c.rectangle(55, -40, 60, 50); c.fill()
+        src(c, "#9AB8FF", 0.8 * k); c.arc(118, -15, 16, 0, 6.3); c.fill()
+        # operator silhouette
+        src(c, "#05070C", k); c.arc(-150, -70, 34, 0, 6.3); c.fill(); rrect(c, -200, -36, 100, 230, 40); c.fill()
+        c.restore()
+    # reflection streaks
+    src(c, "#FFFFFF", 0.22 * (1 - k)); c.move_to(-180, -290); c.line_to(-110, -290); c.line_to(-220, -80)
+    c.line_to(-220, -200); c.close_path(); c.fill()
+    src(c, "#FFFFFF", 0.12 * (1 - k)); c.move_to(60, 290); c.line_to(140, 290); c.line_to(220, 130); c.line_to(220, 30)
+    c.close_path(); c.fill()
+    if o.get("rec") and (t * 2) % 1 < 0.55:
+        glow(c, 180, -250, 34, C["red"], 0.95)
+    c.restore()
+
+
+PROPS.update(mirror=pr_mirror)

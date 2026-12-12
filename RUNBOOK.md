@@ -161,7 +161,7 @@ is 20–28 shots / 45–60 s with the rules above.)
   clock, magnifier, fingerprint, footprints, handcuffs, newspaper (`text` headline), ticket (`text`, `sub`), frame (empty
   picture frame), question, key, lamp, tie, laptop (`mode`: code|alert|ok, `text`), coin, server (`alert`),
   spycam (mini camera), spyradio (suitcase spy transmitter, `on`), passport (`text` = country/name line), film (microfilm strip). Also: sub (surfacing submarine, y = water line), canister (steel container with cold vapour, `vapour`, `text`), body (lying
-  faceless officer with life jacket and a briefcase on a chain, `float`), photo (old photo of a woman), grave (headstone, `text`), tank.
+  faceless officer with life jacket and a briefcase on a chain, `float`), photo (old photo of a woman), grave (headstone, `text`), tank. mirror (two-way wall mirror; `xray`: shows the hidden camera room behind it, `rec`: blinking red light).
   Background `sea` (night coast with lighthouse; `"beach": false` = open water). Add `"in": 0.3` to pop a prop in after 0.3 s.
 - FX `fx`: rain, snow, dust, fog, lightning, siren.
 - Info `info` (drawn in the upper part, `y` = centre 0..1, default 0.24; keep it above 0.40 so it doesn't hit the subtitles):

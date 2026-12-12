@@ -1,0 +1,571 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Двойная игра",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Двойная игра — часть 3 из 3\nФБР арестовывает 33 шпиона рейха. Девятнадцать признают вину, четырнадцать идут в суд — и посреди процесса Америка вступает во Вторую мировую. Приговор — больше 300 лет на всех. А Себолд получает новое имя, а его история — фильм.\nСеболд — предатель или герой? Пиши в комментариях 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #двойнойагент #фбр #история",
+ "package": {
+  "title": "Двойная игра — часть 3",
+  "source": "FBI History 'Duquesne Spy Ring' (fbi.gov/history/famous-cases/duquesne-spy-ring: Sebold naturalized 10.02.1936, worked in industrial and aircraft plants; Feb 1939 visit to mother in Mülheim, Gestapo agent in Hamburg; Sept 1939 Dr. Gassner asks about US planes and to spy, feared reprisals against relatives; passport stolen, US Consulate in Cologne, wish to cooperate with FBI; Hamburg training: codes, microphotographs, five microphotographs; 'Harry Sawyer'; arrived NY 08.02.1940; FBI shortwave station on Long Island, 16 months, >300 messages sent, 200 received; bogus Manhattan office with hidden microphones, two-way mirror, cameras; Duquesne vehemently anti-British, explained starting fires at plants, photos/plans of a new bomb; dynamite brought; $2,900 for a bomb sight; 33 arrested, 19 pleaded guilty, 14 tried in Brooklyn from 03.09.1941, all guilty 13.12.1941 six days after Pearl Harbor; 02.01.1942 sentences over 300 years; Duquesne 18 years); Wikipedia 'Duquesne Spy Ring' and 'William G. Sebold' (born 1899 Mülheim; Times Square office 'Diesel Research Company'; seven-week training incl. shortwave radio; arrival 08.02.1940; Norden bombsight plans; largest espionage case in US history that ended in convictions; Duquesne Boer War veteran, 18 years; Sebold new identity in California, died 16.02.1970; film 'The House on 92nd Street' (1945)); Spyscape 'Hitler's spies' (threats to family, microphotographs, Long Island radio, 33 convicted, Duquesne 18 years); Time 1941 'Espionage: Caught in the Act'. Left out (single source/disputed): watch-back microfilm, jail record blackmail detail, chicken farm, arrest exact date, Sebold testimony details, emigration year (1921/1922)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДВОЙНАЯ|ИГРА",
+   "subtitle": "ГЕРМАНИЯ — НЬЮ-ЙОРК · 1939–1942",
+   "bg": "street",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "ФБР арестовывает тридцать три нацистских шпиона.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.8,
+     "xray": true,
+     "rec": true
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Шестнадцать месяцев их обманывал двойной агент.",
+     "16 месяцев их обманывал [двойной агент]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПОЙМАНЫ",
+   "stamp_at": 0.25,
+   "sfx": "boom",
+   "bg": "prison",
+   "props": [],
+   "parts": [
+    [
+     "Это крупнейший шпионский процесс Америки.",
+     "Это крупнейший {шпионский процесс} Америки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "mood": "night",
+   "parts": [
+    [
+     "Досмотри. В конце — Голливуд.",
+     "Досмотри. В конце — [Голливуд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. СУД",
+   "info": {
+    "k": "people",
+    "n": 33,
+    "label": "АРЕСТОВАНЫ",
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Девятнадцать сразу признают вину.",
+     "19 сразу {признают вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Четырнадцать решают бороться в суде.",
+     "14 решают {бороться в суде}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 3,
+    "m": "СЕНТЯБРЬ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Третье сентября. Бруклин. Процесс начинается.",
+     "3 сентября. Бруклин. [Процесс начинается]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "У ФБР — плёнки из офиса.",
+     "У ФБР — [плёнки из офиса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Процесс идёт три месяца.",
+     "Процесс идёт [3 месяца]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sfx": "riser",
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "ДЕКАБРЬ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "И тут — седьмое декабря.",
+     "И тут — {7 декабря}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "info": null,
+   "fx": [
+    "fog"
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "thunder",
+   "props": [
+    {
+     "k": "smoke",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Япония атакует Пёрл-Харбор.",
+     "Япония атакует {Пёрл-Харбор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "fx": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0,
+     "text": "ВОЙНА"
+    }
+   ],
+   "parts": [
+    [
+     "Америка вступает в войну.",
+     "Америка вступает {в войну}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "parts": [
+    [
+     "Через шесть дней — вердикт.",
+     "Через 6 дней — {вердикт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ВИНОВНЫ",
+   "stamp_at": 0.2,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Все четырнадцать — виновны.",
+     "Все 14 — {виновны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "2. ПРИГОВОР",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "pre": ">",
+    "suf": " ЛЕТ",
+    "label": "ТЮРЬМЫ НА ВСЕХ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Всем вместе — больше трёхсот лет.",
+     "Всем вместе — больше {300 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": {
+    "k": "big",
+    "text": "18",
+    "label": "ЛЕТ ДЮКЕЙНУ",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "fx": [],
+   "parts": [
+    [
+     "Дюкейну — восемнадцать лет тюрьмы.",
+     "Дюкейну — {18 лет} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "sfx": "riser",
+   "sticker": "3. СЕБОЛД",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "А что же Себолд?",
+     "А что же [Себолд]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1,
+     "text": "??? ???"
+    }
+   ],
+   "parts": [
+    [
+     "Ему дают новое имя.",
+     "Ему дают [новое имя]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "Он тихо живёт в Калифорнии.",
+     "Он тихо живёт в [Калифорнии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "grave",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "text": "1899–1970"
+    }
+   ],
+   "parts": [
+    [
+     "И умирает в семидесятом году.",
+     "И умирает в 1970-м."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А Голливуд снимает о нём фильм.",
+     "А [Голливуд] снимает о нём фильм."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1945",
+    "label": "ФИЛЬМ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "«Дом на девяносто второй улице».",
+     "«Дом на 92-й улице», 1945."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "mirror",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.8,
+     "xray": true,
+     "at": 0.0,
+     "rec": true
+    }
+   ],
+   "figs": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Себолд — предатель или герой? Пиши в комментариях.",
+     "Себолд — [предатель] или [герой]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}
