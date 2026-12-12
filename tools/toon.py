@@ -3617,3 +3617,260 @@ def pr_missile(c, x, y, s, t, o):
 
 
 PROPS.update(candybox=pr_candybox, missile=pr_missile)
+
+
+def _eagle(c, col, dark, a=1.0):
+    """Stylised spread-wing eagle with a striped shield, centred at 0,0, about 380 px wide."""
+    for sgn in (-1, 1):                                                                   # wings: fanned feathers
+        for i in range(6):
+            ang = math.radians(-70 + i * 17)
+            L = 175 - i * 12
+            x0, y0 = sgn * 30, -30 + i * 6
+            x1, y1 = sgn * (30 + L * math.cos(ang)), -30 + L * math.sin(ang)
+            c.move_to(x0, y0 - 14); c.line_to(x1, y1 - 10); c.line_to(x1 + sgn * 6, y1 + 16); c.line_to(x0, y0 + 18)
+            c.close_path(); src(c, col if i % 2 == 0 else dark, a); c.fill()
+    src(c, col, a); c.move_to(-34, 60); c.line_to(0, 130); c.line_to(34, 60); c.close_path(); c.fill()   # tail
+    src(c, dark, a); c.move_to(-14, 70); c.line_to(0, 120); c.line_to(14, 70); c.close_path(); c.fill()
+    src(c, col, a); c.save(); c.scale(1, 1.25); c.arc(0, -40, 34, 0, 6.3); c.restore(); c.fill()        # neck/head
+    src(c, dark, a); c.arc(8, -62, 6, 0, 6.3); c.fill()                                    # eye
+    src(c, C["yel"], a); c.move_to(26, -56); c.line_to(52, -44); c.line_to(26, -38); c.close_path(); c.fill()  # beak
+    # shield
+    c.move_to(-46, -6); c.line_to(46, -6); c.line_to(46, 40); c.curve_to(46, 70, 10, 84, 0, 92)
+    c.curve_to(-10, 84, -46, 70, -46, 40); c.close_path()
+    c.save(); c.clip_preserve(); src(c, "#E9E1CF", a); c.fill()
+    for i in range(6):
+        src(c, "#B5332E", 0.85 * a); c.rectangle(-46 + i * 16, 18, 8, 80); c.fill()
+    src(c, "#2B3F73", 0.9 * a); c.rectangle(-50, -10, 100, 28); c.fill()
+    c.restore()
+
+
+def pr_seal(c, x, y, s, t, o):
+    """Hand-carved wooden Great-Seal-style plaque (round, eagle with shield, ring of stars); y = centre.
+    o.waves: red sound arcs radiate from it (it is listening); o.open: after 0.3 s the plaque splits apart and shows the
+    hidden capsule with its thin antenna inside; o.hang: draws a nail and cord above it."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    R = 250
+    if o.get("hang"):
+        src(c, "#1A120A", 0.9); c.set_line_width(5); c.move_to(-120, -R + 40); c.line_to(0, -R - 90); c.line_to(120, -R + 40); c.stroke()
+        src(c, "#9AA3B5"); c.arc(0, -R - 92, 10, 0, 6.3); c.fill()
+    glow(c, 0, 0, R * 1.6, C["warm"], 0.16)
+    k = sm(p(t, 0.3, 0.9)) if o.get("open") else 0
+    if k > 0:                                                                                  # inner cavity + capsule
+        glow(c, 0, 0, R, C["red"], 0.35 * k)
+        src(c, "#120A06"); c.arc(0, 0, R * 0.62, 0, 6.3); c.fill()
+        c.save(); c.scale(1.1 + 0.25 * k, 1.1 + 0.25 * k)
+        src(c, "#B9C2D3"); rrect(c, -34, -10, 68, 52, 10); c.fill()
+        src(c, "#6E7890"); c.rectangle(-34, -10, 68, 10); c.fill()
+        c.set_line_width(4); src(c, "#D7DEEA"); c.move_to(0, -10); c.line_to(0, -150); c.stroke()
+        c.restore()
+    for half in ((-1, 0), (1, 0)) if k > 0 else ((0, 0),):
+        sgn = half[0]
+        c.save()
+        if k > 0:
+            c.translate(sgn * 260 * k, 30 * k); c.rotate(sgn * 0.25 * k)
+            c.rectangle(0 if sgn > 0 else -R - 30, -R - 30, R + 30, 2 * R + 60); c.clip()
+        g = cairo.RadialGradient(-60, -80, 20, 0, 0, R)
+        g.add_color_stop_rgb(0, *mix("#C98A4B", "#C98A4B", 0)); g.add_color_stop_rgb(1, *mix("#7A4A22", "#7A4A22", 0))
+        c.set_source(g); c.arc(0, 0, R, 0, 6.3); c.fill()
+        c.set_line_width(14); src(c, "#4E2E14"); c.arc(0, 0, R - 8, 0, 6.3); c.stroke()
+        c.set_line_width(3); src(c, "#E0A868", 0.6); c.arc(0, 0, R - 30, 0, 6.3); c.stroke()
+        for i in range(13):                                                                    # star ring
+            a = -math.pi / 2 + (i - 6) * 0.2
+            sx, sy = (R - 58) * math.cos(a), (R - 58) * math.sin(a)
+            src(c, "#F3D9A8", 0.9); c.arc(sx, sy, 7, 0, 6.3); c.fill()
+        for j in range(9):                                                                     # wood grain
+            src(c, "#5A3418", 0.18); c.set_line_width(3)
+            c.move_to(-R, -150 + j * 38); c.curve_to(-80, -170 + j * 38, 80, -130 + j * 38, R, -150 + j * 38); c.stroke()
+        c.save(); c.translate(0, 20); c.scale(0.95, 0.95); _eagle(c, "#E4B47A", "#8A5528"); c.restore()
+        c.restore()
+    if o.get("waves") and k == 0:
+        for i in range(3):
+            ph = (t * 0.9 + i / 3) % 1
+            c.set_line_width(10 * (1 - ph) + 2); src(c, C["red"], 0.75 * (1 - ph))
+            for sgn in (-1, 1):
+                c.arc(0, 0, R + 20 + ph * 260, (math.pi if sgn < 0 else 0) - 0.5, (math.pi if sgn < 0 else 0) + 0.5)
+                c.new_sub_path()
+            c.stroke()
+    c.restore()
+
+
+def pr_bug(c, x, y, s, t, o):
+    """Close-up of the passive listening capsule: a small metal cylinder with a membrane and a long thin antenna, no wires,
+    no battery; o.beam: radio waves come in from the left and go back out (it 'wakes up'); y = centre of the capsule."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 340, C["cool"], 0.18)
+    if o.get("beam"):
+        for i in range(5):
+            ph = (t * 1.2 + i / 5) % 1
+            bx = -520 + ph * 420
+            c.set_line_width(8); src(c, C["yel"], 0.9 * (1 - ph * 0.5))
+            c.arc(bx, 0, 60 + 20 * i % 3, -0.6, 0.6); c.stroke()
+        for i in range(4):
+            ph = (t * 1.0 + i / 4) % 1
+            c.set_line_width(7); src(c, C["red"], 0.85 * (1 - ph))
+            c.arc(0, -330, 40 + ph * 240, -2.4, -0.7); c.stroke()
+    src(c, "#2A3142"); rrect(c, -130, -70, 260, 200, 28); c.fill()
+    g = cairo.LinearGradient(-130, 0, 130, 0)
+    g.add_color_stop_rgb(0, *mix("#7C879E", "#7C879E", 0)); g.add_color_stop_rgb(0.45, *mix("#E3E8F2", "#E3E8F2", 0))
+    g.add_color_stop_rgb(1, *mix("#5D6780", "#5D6780", 0))
+    c.set_source(g); rrect(c, -120, -60, 240, 180, 24); c.fill()
+    src(c, "#C9D1DF"); c.save(); c.scale(1, 0.32); c.arc(0, -190, 120, 0, 6.3); c.restore(); c.fill()    # membrane top
+    src(c, "#9AA4B8"); c.save(); c.scale(1, 0.32); c.arc(0, -190, 90, 0, 6.3); c.restore(); c.fill()
+    c.set_line_width(10); src(c, "#DDE3EE"); c.move_to(0, -66); c.line_to(0, -560); c.stroke()             # antenna
+    src(c, "#DDE3EE"); c.arc(0, -560, 12, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_theremin(c, x, y, s, t, o):
+    """Theremin: a wooden cabinet on legs with a vertical rod antenna on the right and a loop antenna on the left;
+    a faceless hand hovers in the air beside the rod and moves, music notes float up (y = floor)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -420, 420, C["warm"], 0.15)
+    src(c, "#1E140C")
+    for lx in (-200, 200):
+        c.rectangle(lx - 10, -330, 20, 330); c.fill()
+    src(c, "#6A4325"); rrect(c, -260, -470, 520, 150, 16); c.fill()
+    src(c, "#8A5A32"); rrect(c, -240, -455, 480, 30, 10); c.fill()
+    for kx in (-60, 0, 60):
+        src(c, "#E9E1CF"); c.arc(kx, -380, 14, 0, 6.3); c.fill()
+    c.set_line_width(10); src(c, "#D7DEEA"); c.move_to(220, -470); c.line_to(220, -900); c.stroke()      # pitch rod
+    c.set_line_width(10); c.move_to(-260, -420); c.line_to(-330, -420); c.stroke()                        # volume loop
+    c.save(); c.translate(-400, -420); c.scale(1, 0.55); c.arc(0, 0, 70, 0, 6.3); c.restore(); c.stroke()
+    hx = 360 + 25 * math.sin(t * 3.2)
+    hy = -700 + 30 * math.sin(t * 2.1)
+    src(c, C["sil"]); c.save(); c.translate(hx, hy)
+    rrect(c, -30, -40, 70, 90, 26); c.fill()
+    for i in range(4):
+        rrect(c, -36 + i * 18, -96, 14, 62, 7); c.fill()
+    c.rectangle(10, 40, 50, 160); c.fill()
+    c.restore()
+    glow(c, 220, -700, 140, C["cool"], 0.25 + 0.1 * math.sin(t * 6))
+    for i in range(3):
+        ph = (t * 0.6 + i / 3) % 1
+        nx, ny = 100 + 120 * i, -900 - ph * 320
+        src(c, C["yel"], 0.9 * (1 - ph)); c.arc(nx, ny, 16, 0, 6.3); c.fill()
+        c.set_line_width(5); c.move_to(nx + 14, ny); c.line_to(nx + 14, ny - 60); c.stroke()
+    c.restore()
+
+
+PROPS.update(seal=pr_seal, bug=pr_bug, theremin=pr_theremin)
+
+
+def bg_mansion(ctx, t, cam, sc):
+    """Neoclassical mansion at night (an embassy residence): white columned portico with a pediment, two wings with lit
+    tall windows, a low iron fence and snow-dusted lawn (ground 1660)."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081128", "#1E3058"); stars(c, t, 60, 700); moon(c, 180, 360, 46)
+    with Layer(ctx, cam, 0.2) as c:
+        treeline(c, 17, 1250, 160, 320, "#13213F", (30, 60))
+    with Layer(ctx, cam, 0.45) as c:
+        src(c, "#B9C2D3"); c.rectangle(-60, 900, 1200, 400); c.fill()                        # main block
+        src(c, "#9AA4B8"); c.rectangle(-60, 880, 1200, 30); c.fill()
+        for i in range(7):                                                                    # wing windows
+            wx = -20 + i * 160
+            if 330 < wx < 700:
+                continue
+            for row in (0, 1):
+                lit = (i + row) % 3 != 1
+                src(c, C["win"] if lit else "#24345A", 0.95 if lit else 1)
+                rrect(c, wx, 960 + row * 160, 70, 120, 30); c.fill()
+                if lit:
+                    glow(c, wx + 35, 1020 + row * 160, 110, C["warm"], 0.18)
+        src(c, "#DCE2EC"); c.move_to(300, 760); c.line_to(540, 600); c.line_to(780, 760); c.close_path(); c.fill()  # pediment
+        src(c, "#9AA4B8"); c.move_to(340, 745); c.line_to(540, 625); c.line_to(740, 745); c.close_path(); c.fill()
+        src(c, "#DCE2EC"); c.rectangle(290, 760, 500, 40); c.fill()
+        for i in range(6):                                                                    # columns
+            cx = 320 + i * 88
+            src(c, "#EEF2F8"); c.rectangle(cx, 800, 40, 460); c.fill()
+            src(c, "#C2CAD8"); c.rectangle(cx + 28, 800, 12, 460); c.fill()
+        src(c, "#3A2A1C"); rrect(c, 495, 1080, 90, 180, 40); c.fill()                       # door
+        glow(c, 540, 1170, 160, C["warm"], 0.2)
+        src(c, "#8C96AB"); c.rectangle(260, 1260, 560, 40); c.fill()                          # steps
+        src(c, "#7A8499"); c.rectangle(230, 1300, 620, 40); c.fill()
+    with Layer(ctx, cam, 0.7) as c:
+        ground(c, 1340, "#0B1426", "#2A3A5C")
+        src(c, "#DCE6F5", 0.35); c.rectangle(-400, 1340, W + 800, 18); c.fill()
+        src(c, C["sil"])
+        c.rectangle(-400, 1560, W + 800, 12); c.fill(); c.rectangle(-400, 1640, W + 800, 14); c.fill()  # fence
+        for i in range(-6, 30):
+            fx = i * 44
+            c.rectangle(fx, 1520, 8, 140); c.fill()
+            c.move_to(fx - 6, 1522); c.line_to(fx + 4, 1500); c.line_to(fx + 14, 1522); c.close_path(); c.fill()
+        ground(c, 1660, C["near"])
+
+
+def bg_study(ctx, t, cam, sc):
+    """An ambassador's study at night: dark wood panelling, bookshelves on the left, a curtained window on the right,
+    a wide desk with a green lamp, a chair; the wall area x 260..820, y 380..1000 is left free for a plaque (prop seal)
+    (ground 1660)."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#2A1C14"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        for i in range(-3, 14):                                                               # panels
+            src(c, "#33231A"); rrect(c, i * 130 + 14, 1080, 102, 520, 8); c.fill()
+        src(c, "#4A3222"); c.rectangle(-400, 1050, W + 800, 22); c.fill()
+        glow(c, 540, 680, 520, C["warm"], 0.1)
+        src(c, "#1A110B"); c.rectangle(-60, 200, 280, 860); c.fill()                         # bookshelf
+        rnd = random.Random(5)
+        for sh in range(5):
+            y0 = 240 + sh * 165
+            src(c, "#4A3222"); c.rectangle(-60, y0 + 130, 280, 14); c.fill()
+            bx = -50
+            while bx < 200:
+                bw = rnd.randint(16, 30); bh = rnd.randint(80, 125)
+                src(c, rnd.choice(["#6B2A22", "#2C4A3A", "#3B3F6B", "#7A5A2A", "#4E2E44"]))
+                c.rectangle(bx, y0 + 130 - bh, bw, bh); c.fill(); bx += bw + 3
+        src(c, "#0A1328"); c.rectangle(860, 300, 300, 640); c.fill()                         # window
+        src(c, C["cool"], 0.12); c.rectangle(860, 300, 300, 640); c.fill()
+        src(c, "#5A1420")
+        c.move_to(830, 260); c.curve_to(900, 500, 860, 800, 900, 980); c.line_to(830, 980); c.close_path(); c.fill()
+        c.move_to(1180, 260); c.curve_to(1110, 500, 1150, 800, 1110, 980); c.line_to(1180, 980); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.7) as c:
+        src(c, "#120C08"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, "#4A2E1A"); c.rectangle(240, 1360, 640, 40); c.fill()                         # desk
+        src(c, "#2E1C10"); c.rectangle(260, 1400, 600, 260); c.fill()
+        src(c, "#3E2716"); c.rectangle(300, 1440, 240, 80); c.fill(); c.rectangle(580, 1440, 240, 80); c.fill()
+        src(c, "#1F6B4F"); c.save(); c.translate(760, 1290); c.scale(1, 0.5); c.arc(0, 0, 60, math.pi, 2 * math.pi); c.restore(); c.fill()
+        src(c, "#B08A3A"); c.rectangle(755, 1290, 10, 70); c.fill(); c.rectangle(725, 1350, 70, 12); c.fill()
+        c.save(); c.translate(760, 1360); c.scale(1, 0.15); glow(c, 0, 0, 240, C["warm"], 0.5); c.restore()
+        src(c, C["paper"], 0.9); c.rectangle(420, 1346, 140, 12); c.fill()
+
+
+BGS.update(mansion=bg_mansion, study=bg_study)
+GROUND.update(mansion=1660, study=1660)
+
+
+def bg_council(ctx, t, cam, sc):
+    """A world council chamber (1960): tall blue-grey hall with a large abstract mural, a horseshoe table seen from the
+    open end with seated silhouettes and small microphones, press lights (ground 1660). The free speaking spot is in the
+    middle front (x≈0.5)."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#16223C"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        src(c, "#22335A"); c.rectangle(80, 260, 920, 640); c.fill()                         # mural
+        rnd = random.Random(9)
+        for i in range(14):
+            src(c, rnd.choice(["#3B5A8A", "#2E4870", "#5A6F98", "#8A6A3A", "#4A3A6A"]), 0.8)
+            x0, y0 = rnd.uniform(100, 900), rnd.uniform(280, 820)
+            c.move_to(x0, y0); c.line_to(x0 + rnd.uniform(60, 180), y0 + rnd.uniform(-60, 80))
+            c.line_to(x0 + rnd.uniform(-40, 120), y0 + rnd.uniform(60, 160)); c.close_path(); c.fill()
+        src(c, "#0E1830"); c.set_line_width(14); c.rectangle(80, 260, 920, 640); c.stroke()
+        for lx in (160, 540, 920):
+            glow(c, lx, 200, 200, C["warm"], 0.18)
+    with Layer(ctx, cam, 0.5) as c:
+        src(c, "#0D1528"); c.rectangle(-400, 1000, W + 800, 700); c.fill()
+        for i in range(9):                                                                    # seated delegates
+            a = math.pi * (0.1 + 0.8 * i / 8)
+            sx, sy = 540 - 470 * math.cos(a), 1180 - 160 * math.sin(a)
+            src(c, C["sil"]); rrect(c, sx - 34, sy - 60, 68, 90, 24); c.fill(); c.arc(sx, sy - 88, 26, 0, 6.3); c.fill()
+        c.set_line_width(60); src(c, "#3A2A1C")                                               # horseshoe table
+        c.save(); c.translate(540, 1240); c.scale(1, 0.38); c.arc(0, 0, 470, math.pi * 1.0, math.pi * 2.0); c.restore(); c.stroke()
+        for i in range(9):
+            a = math.pi * (0.1 + 0.8 * i / 8)
+            mx, my = 540 - 470 * math.cos(a), 1240 - 178 * math.sin(a)
+            c.set_line_width(4); src(c, "#9AA4B8"); c.move_to(mx, my - 20); c.line_to(mx + 10, my - 60); c.stroke()
+            src(c, "#9AA4B8"); c.arc(mx + 10, my - 62, 7, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.7) as c:
+        ground(c, 1660, C["near"])
+
+
+BGS.update(council=bg_council)
+GROUND.update(council=1660)

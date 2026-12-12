@@ -1,0 +1,664 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Орёл с ушами",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Орёл с ушами — часть 1 из 3\nМосква, 1945-й. Советские школьники дарят послу США Авереллу Гарриману резной деревянный герб с орлом. Герб годами висит в кабинете резиденции посла — а внутри спрятан микрофон без батареек и проводов. В 1952-м новый посол Джордж Кеннан и техник начинают тайный поиск.\nКак думаете, что услышал техник? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #прослушка #термен #история",
+ "package": {
+  "title": "Орёл с ушами — часть 1",
+  "source": "CIA 'Compromise of the Great Seal' (cia.gov/stories, 26.05.2020: seal presented 1945 to Ambassador W. Averell Harriman, hung in the office of the ambassador's residence; discovered 1952 during the ambassadorship of George Kennan in a technical sweep; no power source, no batteries, no wires; illuminated by a high-frequency signal from a car parked outside the residence; potentially limitless lifespan; U-2 shot down 01.05.1960; Lodge showed a wooden replica at the UN Security Council 26.05.1960); NSA National Cryptologic Museum exhibit 'Cold War: Great Seal' (04.08.1945 Soviet school children gave a carving of the Great Seal to Harriman; ambassador's Moscow residential office; radio waves from a van outside; replica molded from the original); NSA History Today 'The Thing and I' (M. Nixon, 2018: 1951 interception of embassy conversations; State Dept technician with a receiver while the ambassador dictated as a pre-arranged cover, signal strongest at the seal, removed from the wall, device inside; placed in the library); Crypto Museum 'The Thing' (Pioneer organisation, 4 Aug 1945; library of Spaso House; found 10.09.1952 by DoS technician posing as house guest, Kennan dictating; 1951 British operator and 1952 US interception; resonant cavity, illuminated from a building or van; invented by Leon Theremin in a sharashka for the NKVD; Theremin 1896–1993; Lodge UN 26.05.1960); Air & Space Forces 'Cleaning the Bug House' (2012; Lodge at the UN to counter U-2 complaints); Cosmos 'The man who made the first electronic instrument' (theremin played without touching; world tours, settled in the US; 1938 returned, imprisoned; eavesdropping devices; seal device 'The Thing' found 1952; died Moscow 1993 aged 97; August 1945 boys from a Soviet youth organisation); New Atlas 'Good vibrations' (concerts across Europe and the US in the 1920s–30s; historians disagree whether he returned in 1938 voluntarily or was kidnapped; imprisoned almost immediately; sharashka; The Thing in the wooden seal presented in 1945, required no power supply). Left out (single source/disputed): exact years count (6 vs 7), '4 minutes', number of children, wood species, Stalin Prize, '100 bugs' quote, Peter Wright/SATYR, building across the street."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ОРЁЛ|С УШАМИ",
+   "subtitle": "МОСКВА · 1945–1960",
+   "mood": "night",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.31,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.42000000000000004,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.78,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "parts": [
+    [
+     "Дети дарят послу США деревянного орла.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1,
+     "waves": true
+    }
+   ],
+   "stamp": "ПРОСЛУШКА",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "А внутри орла — микрофон.",
+     "А внутри орла — {микрофон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Без батареек. Без единого провода.",
+     "Без батареек. Без {единого провода}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Его автор — знаменитый музыкант.",
+     "Досмотри. Его автор — [знаменитый музыкант]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. ПОДАРОК",
+   "info": {
+    "k": "big",
+    "text": "1945",
+    "label": "МОСКВА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Москва, лето сорок пятого.",
+     "Москва, лето 1945-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.31,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42000000000000004,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "К послу США приходят советские школьники.",
+     "К послу США приходят [советские школьники]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.9,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "parts": [
+    [
+     "Их встречает посол Аверелл Гарриман.",
+     "Их встречает посол [Аверелл Гарриман]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.12,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.22999999999999998,
+     "s": 0.46,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.55,
+     "in": 0.2
+    }
+   ],
+   "parts": [
+    [
+     "Дети дарят ему резной герб США.",
+     "Дети дарят ему [резной герб США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.15
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "parts": [
+    [
+     "Орёл, щит, звёзды. Ручная работа.",
+     "Орёл, щит, звёзды. [Ручная работа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "sticker": "2. КАБИНЕТ",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Герб вешают в кабинете резиденции.",
+     "Герб вешают в [кабинете резиденции]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "riser",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "parts": [
+    [
+     "Но этот орёл не просто висит.",
+     "Но этот орёл {не просто висит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true,
+     "waves": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.42,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 0.75,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Он слышит каждое слово.",
+     "Он слышит {каждое слово}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.5
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Годы идут. Послы меняются.",
+     "Годы идут. [Послы меняются]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2
+    }
+   ],
+   "sticker": "3. ЭФИР",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И вдруг — странный сигнал в эфире.",
+     "И вдруг — {странный сигнал} в эфире."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Американский радист ловит чужую передачу.",
+     "Американский радист ловит [чужую передачу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А в ней — разговоры американцев.",
+     "А в ней — {разговоры американцев}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "props": [],
+   "stamp": "УТЕЧКА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Где-то в посольстве — жучок.",
+     "Где-то в посольстве — {жучок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1952",
+    "label": "НОВЫЙ ПОСОЛ",
+    "y": 0.13
+   },
+   "parts": [
+    [
+     "Пятьдесят второй. Посол — Джордж Кеннан.",
+     "1952-й. Посол — [Джордж Кеннан]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.78,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "hat",
+      "briefcase"
+     ],
+     "rim": "cool",
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "К нему тайно приезжает техник.",
+     "К нему тайно приезжает [техник]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.42,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.72,
+     "dir": -1,
+     "acc": [],
+     "rim": "cool"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Кеннан начинает диктовать письмо.",
+     "Кеннан начинает [диктовать письмо]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.2,
+     "on": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Техник включает приёмник.",
+     "Техник включает {приёмник}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.0,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Надевает наушники. И замирает.",
+     "Надевает наушники. И {замирает}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

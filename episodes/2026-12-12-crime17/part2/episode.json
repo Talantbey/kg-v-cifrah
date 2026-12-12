@@ -1,0 +1,496 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Орёл с ушами",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Орёл с ушами — часть 2 из 3\nМосква, 1952-й. Посол диктует письмо, а техник с приёмником идёт по кабинету. Сигнал ведёт к гербу. Внутри — крошечная капсула без батареек и проводов, которую американцы прозвали «Штукой». Но как она работала — и кто её придумал?\nВаша версия — кто автор этой «Штуки»? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит загадки.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #прослушка #термен #история",
+ "package": {
+  "title": "Орёл с ушами — часть 2",
+  "source": "CIA 'Compromise of the Great Seal' (cia.gov/stories, 26.05.2020: seal presented 1945 to Ambassador W. Averell Harriman, hung in the office of the ambassador's residence; discovered 1952 during the ambassadorship of George Kennan in a technical sweep; no power source, no batteries, no wires; illuminated by a high-frequency signal from a car parked outside the residence; potentially limitless lifespan; U-2 shot down 01.05.1960; Lodge showed a wooden replica at the UN Security Council 26.05.1960); NSA National Cryptologic Museum exhibit 'Cold War: Great Seal' (04.08.1945 Soviet school children gave a carving of the Great Seal to Harriman; ambassador's Moscow residential office; radio waves from a van outside; replica molded from the original); NSA History Today 'The Thing and I' (M. Nixon, 2018: 1951 interception of embassy conversations; State Dept technician with a receiver while the ambassador dictated as a pre-arranged cover, signal strongest at the seal, removed from the wall, device inside; placed in the library); Crypto Museum 'The Thing' (Pioneer organisation, 4 Aug 1945; library of Spaso House; found 10.09.1952 by DoS technician posing as house guest, Kennan dictating; 1951 British operator and 1952 US interception; resonant cavity, illuminated from a building or van; invented by Leon Theremin in a sharashka for the NKVD; Theremin 1896–1993; Lodge UN 26.05.1960); Air & Space Forces 'Cleaning the Bug House' (2012; Lodge at the UN to counter U-2 complaints); Cosmos 'The man who made the first electronic instrument' (theremin played without touching; world tours, settled in the US; 1938 returned, imprisoned; eavesdropping devices; seal device 'The Thing' found 1952; died Moscow 1993 aged 97; August 1945 boys from a Soviet youth organisation); New Atlas 'Good vibrations' (concerts across Europe and the US in the 1920s–30s; historians disagree whether he returned in 1938 voluntarily or was kidnapped; imprisoned almost immediately; sharashka; The Thing in the wooden seal presented in 1945, required no power supply). Left out (single source/disputed): exact years count (6 vs 7), '4 minutes', number of children, wood species, Stalin Prize, '100 bugs' quote, Peter Wright/SATYR, building across the street."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ОРЁЛ|С УШАМИ",
+   "subtitle": "МОСКВА · 1945–1960",
+   "mood": "danger",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true,
+     "waves": true
+    }
+   ],
+   "parts": [
+    [
+     "В наушниках техника звучит голос посла.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "1952",
+    "label": "МОСКВА",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Москва, пятьдесят второй. У посла США ищут жучок.",
+     "Москва, 1952-й. У [посла США] ищут {жучок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "info": null,
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.72,
+     "dir": -1,
+     "acc": [],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Посол диктует дальше. Будто ничего.",
+     "Посол диктует дальше. [Будто ничего]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Этот орёл ещё попадёт в ООН.",
+     "Досмотри. Этот орёл ещё попадёт в [ООН]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "sticker": "1. ПОИСК",
+   "parts": [
+    [
+     "Техник идёт по кабинету с приёмником.",
+     "Техник идёт по кабинету с [приёмником]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true,
+     "waves": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "У стены с гербом — сильнее всего.",
+     "У стены с гербом — {сильнее всего}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он смотрит на орла. Орёл — на него.",
+     "Он смотрит на орла. Орёл — {на него}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.32,
+     "s": 0.9,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.56,
+     "y": 0.56,
+     "s": 0.5
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Техник снимает герб со стены.",
+     "Техник [снимает герб] со стены."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.05,
+     "open": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И внутри находит её.",
+     "И внутри находит {её}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "stamp": "НАЙДЕН",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Металлическая капсула с тонким усиком.",
+     "Металлическая капсула с [тонким усиком]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЗАГАДКА",
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Но у неё нет ни батареек, ни проводов.",
+     "Но у неё нет ни {батареек}, ни {проводов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Как она вообще передаёт звук?",
+     "Как она вообще [передаёт звук]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Ответ оказался гениальным.",
+     "Ответ оказался [гениальным]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.6,
+     "y": 0.88,
+     "s": 0.8,
+     "beam": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Снаружи на неё направляют радиолуч.",
+     "Снаружи на неё направляют [радиолуч]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "parts": [
+    [
+     "И она отражает его — вместе с голосами.",
+     "И она отражает его — {вместе с голосами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "mood": "night",
+   "props": [
+    {
+     "k": "van",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "По данным ЦРУ, луч шёл из машины.",
+     "По данным ЦРУ, луч шёл [из машины]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "THE THING",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Американцы прозвали её просто — «Штука».",
+     "Американцы прозвали её просто — [«Штука»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "3. АВТОР",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кто её придумал?",
+     "Но кто её {придумал}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "stage",
+   "props": [],
+   "figs": [],
+   "mood": "night",
+   "parts": [
+    [
+     "Его имя Америка знает.",
+     "Его имя [Америка знает]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Когда-то он выступал на их сценах.",
+     "Когда-то он выступал [на их сценах]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И зал ему аплодировал.",
+     "И зал ему {аплодировал}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

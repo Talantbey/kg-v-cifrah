@@ -1,0 +1,452 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Орёл с ушами",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Орёл с ушами — часть 3 из 3\nАвтор жучка — Лев Термен, изобретатель терменвокса, на котором играют, не касаясь инструмента. Гастроли по Европе и Америке, возвращение в СССР в 1938-м, арест и секретная лаборатория. А в мае 1960-го герб с тайником показывают всему миру на Совете Безопасности ООН.\nПовесил бы такой подарок у себя? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #прослушка #термен #история",
+ "package": {
+  "title": "Орёл с ушами — часть 3",
+  "source": "CIA 'Compromise of the Great Seal' (cia.gov/stories, 26.05.2020: seal presented 1945 to Ambassador W. Averell Harriman, hung in the office of the ambassador's residence; discovered 1952 during the ambassadorship of George Kennan in a technical sweep; no power source, no batteries, no wires; illuminated by a high-frequency signal from a car parked outside the residence; potentially limitless lifespan; U-2 shot down 01.05.1960; Lodge showed a wooden replica at the UN Security Council 26.05.1960); NSA National Cryptologic Museum exhibit 'Cold War: Great Seal' (04.08.1945 Soviet school children gave a carving of the Great Seal to Harriman; ambassador's Moscow residential office; radio waves from a van outside; replica molded from the original); NSA History Today 'The Thing and I' (M. Nixon, 2018: 1951 interception of embassy conversations; State Dept technician with a receiver while the ambassador dictated as a pre-arranged cover, signal strongest at the seal, removed from the wall, device inside; placed in the library); Crypto Museum 'The Thing' (Pioneer organisation, 4 Aug 1945; library of Spaso House; found 10.09.1952 by DoS technician posing as house guest, Kennan dictating; 1951 British operator and 1952 US interception; resonant cavity, illuminated from a building or van; invented by Leon Theremin in a sharashka for the NKVD; Theremin 1896–1993; Lodge UN 26.05.1960); Air & Space Forces 'Cleaning the Bug House' (2012; Lodge at the UN to counter U-2 complaints); Cosmos 'The man who made the first electronic instrument' (theremin played without touching; world tours, settled in the US; 1938 returned, imprisoned; eavesdropping devices; seal device 'The Thing' found 1952; died Moscow 1993 aged 97; August 1945 boys from a Soviet youth organisation); New Atlas 'Good vibrations' (concerts across Europe and the US in the 1920s–30s; historians disagree whether he returned in 1938 voluntarily or was kidnapped; imprisoned almost immediately; sharashka; The Thing in the wooden seal presented in 1945, required no power supply). Left out (single source/disputed): exact years count (6 vs 7), '4 minutes', number of children, wood species, Stalin Prize, '100 bugs' quote, Peter Wright/SATYR, building across the street."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ОРЁЛ|С УШАМИ",
+   "subtitle": "МОСКВА · 1945–1960",
+   "mood": "night",
+   "bg": "stage",
+   "figs": [],
+   "props": [
+    {
+     "k": "theremin",
+     "x": 0.45,
+     "y": 0.93,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Он играет музыку, не касаясь инструмента.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Пятьдесят второй. В гербе посла США — жучок.",
+     "1952-й. В гербе посла США — {жучок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "stage",
+   "props": [
+    {
+     "k": "theremin",
+     "x": 0.45,
+     "y": 0.93,
+     "s": 0.7
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Его автор — этот музыкант.",
+     "Его автор — [этот музыкант]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "theremin",
+     "x": 0.45,
+     "y": 0.93,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Лев Термен. Изобретатель терменвокса.",
+     "[Лев Термен]. Изобретатель [терменвокса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sticker": "1. СЦЕНА",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.3,
+      "МОСКВА"
+     ],
+     [
+      0.52,
+      0.22,
+      "ЕВРОПА"
+     ],
+     [
+      0.18,
+      0.32,
+      "США"
+     ]
+    ],
+    "label": "ГАСТРОЛИ"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "В двадцатые — концерты в Европе и США.",
+     "1920-е: концерты в [Европе и США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Он остаётся жить в США.",
+     "Он остаётся жить [в США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А потом — резкий поворот.",
+     "А потом — {резкий поворот}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.18,
+      0.32,
+      "США"
+     ],
+     [
+      0.78,
+      0.3,
+      "СССР"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Тридцать восьмой. Он возвращается в СССР.",
+     "1938-й. Он [возвращается в СССР]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "hat"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Сам или его увезли — историки спорят.",
+     "Сам или его увезли — {историки спорят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "Почти сразу его арестовывают.",
+     "Почти сразу его {арестовывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ШАРАШКА",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Его отправляют в шарашку — тюремную лабораторию.",
+     "Его отправляют в {шарашку} — тюремную лабораторию."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "bug",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "beam": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Там он и создаёт «Штуку».",
+     "Там он и создаёт [«Штуку»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true
+    }
+   ],
+   "info": null,
+   "sticker": "3. ООН",
+   "sfx": "riser",
+   "figs": [],
+   "bg": "study",
+   "parts": [
+    [
+     "А орёл ещё выйдет на мировую сцену.",
+     "А орёл ещё выйдет на {мировую сцену}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "props": [
+    {
+     "k": "u2",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.9,
+     "hit": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Шестидесятый. Над СССР сбит американский разведчик.",
+     "1960-й. Над СССР сбит {американский разведчик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "council",
+   "props": [],
+   "mood": "night",
+   "parts": [
+    [
+     "Советский Союз обвиняет США в шпионаже.",
+     "СССР обвиняет США в {шпионаже}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 26,
+    "m": "МАЯ",
+    "year": 1960,
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Совет Безопасности ООН.",
+     "[Совет Безопасности ООН]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.62,
+     "y": 0.58,
+     "s": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "Посол США Лодж достаёт герб.",
+     "Посол США [Лодж] достаёт герб."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.05,
+     "open": true
+    }
+   ],
+   "stamp": "РАСКРЫТО",
+   "stamp_at": 0.9,
+   "cam": "shake",
+   "parts": [
+    [
+     "И показывает миру тайник внутри.",
+     "И показывает миру {тайник внутри}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "stage",
+   "figs": [],
+   "props": [
+    {
+     "k": "theremin",
+     "x": 0.45,
+     "y": 0.93,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "А Термен доживёт до девяноста семи лет.",
+     "А Термен доживёт до [97 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [
+    {
+     "k": "seal",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.62,
+     "hang": true,
+     "waves": true
+    }
+   ],
+   "figs": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Повесил бы такой подарок у себя? Пиши: да или нет.",
+     "Повесил бы такой подарок? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}
