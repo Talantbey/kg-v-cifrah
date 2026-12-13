@@ -1,0 +1,479 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион на миллиард",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион на миллиард — часть 3 из 3\nТолкачёва задерживают на дороге с дачи, а через несколько дней офицер ЦРУ идёт на встречу — прямо в засаду КГБ. Кто выдал агента, чем закончился суд и почему его портрет сегодня висит в штаб-квартире ЦРУ — в финале.\nРади чего он рисковал — месть или деньги? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #цру #кгб #история",
+ "package": {
+  "title": "Шпион на миллиард — часть 3",
+  "source": "Wikipedia 'Adolf Tolkachev' (chief designer at Phazotron-NIIR, fighter radars; Jan 1977–Feb 1978 five attempts to approach cars with US diplomatic plates, one at a gas station to CIA Moscow chief Gardner Hathaway; CIA feared KGB provocation; officer John Guilsher assigned; took documents home, almost 200 rolls of film at one meeting; asked for music/art supplies for son and a cyanide pill; initially refused payment; wife's parents persecuted under Stalin, Solzhenitsyn/Sakharov; 1985 compromised, CIA officer arrested at meeting and questioned at Lubyanka, cameras seized; Edward Lee Howard likely source, Aldrich Ames apparently also passed name; arrested by KGB Alpha returning from countryside; executed 24.09.1986; painting at CIA HQ); CIA Studies in Intelligence, B. Royden 'Tolkachev, A Worthy Successor to Penkovsky' (2003: Jan 1977 gas-station note, HQ declined, further notes 1977–78, first meeting New Year's Day 1979 in bitter cold, 91 pages of notes; 'dissident at heart'; Pentax, lunch-hour photography at home; ~200 rolls June 1980; L-pill request; 13 June 1985 officer seized by >dozen KGB, expelled next week; TASS 20.09.1985; FBI Howard affidavits); NPR 05.07.2015 interview with David Hoffman 'The Billion Dollar Spy' (documents in coat pocket at lunch, photographed at home, returned; wife's parents purged; Howard trained to be his handler, failed polygraph, fired, 'decided to get even'); Russia Beyond 04.02.2019 (gas station Jan 1977, lunch breaks, pill under tongue, June 9 1985 roadblock, 13 June officer arrest, Lubyanka, cameras, rubles, art supplies for son, expelled a week later; Howard, Ames); Rambler 21.11.2025 (NIIR; first meeting 01.01.1979; Pentax; rock cassettes for son; money not main concern; arrested 09.06.1985; Supreme Court of the USSR, art. 64 'a', death sentence, executed 24.09.1986; Howard fired, revenge; Ames alternative); AiF 28.10.2018 (5 attempts, contact 01.01.1979, poison capsule, Alpha detained him returning from dacha June 1985); Spyscape (pill under tongue when called to boss; Beatles/Led Zeppelin for son; USAF $2bn estimate; executed 1986); National Security Archive 05.02.2016 (Politburo 25.09.1986: 'Yesterday, Tolkachev's sentence was carried out'); military.com 2025 (portrait at CIA HQ). Left out (single source/disputed): note text, exact number of attempts beyond 5, payment sums, wife's fate, names of case officers, KGB secrecy claims, 'billions saved' figures."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШПИОН|НА МИЛЛИАРД",
+   "subtitle": "МОСКВА · 1977–1986",
+   "bg": "road",
+   "mood": "danger",
+   "fx": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "coat"
+     ],
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "acc": [
+      "coat"
+     ],
+     "pose": "stand",
+     "x": 0.82,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "barrier",
+     "x": 0.85,
+     "y": 0.9,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Посреди дороги его машину окружает спецназ КГБ.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Восемьдесят пятый. Шесть лет он работал на ЦРУ.",
+     "1985-й. [6 лет] он работал на {ЦРУ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в ЦРУ об этом ещё не знают.",
+     "Но в ЦРУ об этом {ещё не знают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "1. ЛОВУШКА",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 13,
+    "m": "ИЮНЬ",
+    "year": 1985,
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "coat",
+      "bag"
+     ],
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Тринадцатое июня. Офицер ЦРУ идёт на встречу.",
+     "13 июня. Офицер [ЦРУ] идёт на встречу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 8,
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его ждут больше десятка сотрудников КГБ.",
+     "Его ждут {больше 10} сотрудников {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ЗАСАДА",
+   "stamp_at": 0.15,
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "coat"
+     ],
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Засада.",
+     "{Засада}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "figs": [],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Офицера везут на Лубянку.",
+     "Офицера везут на {Лубянку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.32,
+     "y": 0.64,
+     "s": 0.9
+    },
+    {
+     "k": "money",
+     "x": 0.7,
+     "y": 0.7,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "В сумке — мини-камеры и деньги.",
+     "В сумке — [мини-камеры] и [деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.8,
+     "text": "USA"
+    }
+   ],
+   "parts": [
+    [
+     "Через неделю его высылают из СССР.",
+     "Через неделю его [высылают из СССР]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "sticker": "2. ПРЕДАТЕЛЬ",
+   "props": [],
+   "sfx": "riser",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но кто выдал агента?",
+     "Но {кто выдал} агента?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "По данным ЦРУ и ФБР — Эдвард Ли Ховард.",
+     "По данным ЦРУ и ФБР — {Эдвард Ли Ховард}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "Тот самый уволенный сотрудник ЦРУ.",
+     "Тот самый {уволенный} сотрудник ЦРУ."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie",
+      "coat"
+     ],
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "По другим данным, имя назвал и Олдрич Эймс.",
+     "По другим данным, имя назвал и {Олдрич Эймс}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": "3. СУД",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "coat"
+     ],
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Толкачёва судят за измену родине.",
+     "Толкачёва судят за {измену родине}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.25,
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "Приговор — высшая мера.",
+     "Приговор — {высшая мера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 24,
+    "m": "СЕНТЯБРЬ",
+    "year": 1986,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Сентябрь восемьдесят шестого. Приговор исполнен.",
+     "Сентябрь 1986-го. Приговор {исполнен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "parts": [
+    [
+     "Но история на этом не кончилась.",
+     "Но история на этом {не кончилась}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [],
+   "parts": [
+    [
+     "Сегодня его портрет висит в штаб-квартире ЦРУ.",
+     "Сегодня его портрет висит в [штаб-квартире] ЦРУ."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$1 000 000 000",
+    "label": "ШПИОН НА МИЛЛИАРД",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Его называют шпионом на миллиард долларов.",
+     "Его называют [шпионом на миллиард]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "parts": [
+    [
+     "А сначала он даже отказывался от денег.",
+     "А сначала он даже {отказывался от денег}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Так ради чего он рисковал: месть или деньги?",
+     "Ради чего он рисковал: [месть] или [деньги]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Пиши в комментариях.",
+     "Пиши в [комментариях]."
+    ]
+   ]
+  }
+ ]
+}

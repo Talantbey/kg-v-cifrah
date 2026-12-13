@@ -4019,3 +4019,111 @@ def pr_fatman(c, x, y, s, t, o):
 
 
 PROPS.update(mushroom=pr_mushroom, fatman=pr_fatman)
+
+
+# ---- 2026-12-13 slot 21 (Tolkachev): gas station background, fighter jet with radar, poison capsule
+
+def bg_gas(ctx, t, cam, sc):
+    """Soviet-era city gas station on a winter night: apartment blocks with lit windows behind, a flat canopy with
+    cold lamps over two old fuel pumps, snowy ground (ground 1660). Put a `car` prop at y 1660 next to the pumps."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A1430", "#1E3256"); stars(c, t, 50, 600, seed=7)
+    with Layer(ctx, cam, 0.3) as c:
+        rnd = random.Random(13)
+        for i in range(5):
+            bx = -120 + i * 260; bh = rnd.uniform(520, 760); top = 1420 - bh
+            src(c, "#14213E"); c.rectangle(bx, top, 220, bh); c.fill()
+            for row in range(int(bh // 70)):
+                for col in range(4):
+                    if rnd.random() < 0.35:
+                        src(c, C["win"], rnd.uniform(0.35, 0.75))
+                        c.rectangle(bx + 18 + col * 50, top + 24 + row * 70, 28, 34); c.fill()
+    with Layer(ctx, cam, 0.7) as c:
+        src(c, "#0B1426"); c.rectangle(-400, 1420, W + 800, 300); c.fill()
+        # canopy
+        src(c, "#1C2A44"); c.rectangle(80, 1000, 900, 70); c.fill()
+        src(c, C["red"], 0.85); c.rectangle(80, 1050, 900, 12); c.fill()
+        for lx in (250, 530, 810):
+            glow(c, lx, 1080, 260, "#CFE3FF", 0.22)
+            src(c, "#EAF4FF"); c.rectangle(lx - 50, 1068, 100, 10); c.fill()
+        src(c, "#0A1222"); c.rectangle(140, 1070, 26, 590); c.fill(); c.rectangle(900, 1070, 26, 590); c.fill()
+        # pumps
+        for px in (380, 680):
+            src(c, "#2A3A5A"); rrect(c, px - 45, 1420, 90, 240, 8); c.fill()
+            src(c, "#EAF4FF", 0.85); c.rectangle(px - 30, 1445, 60, 40); c.fill()
+            src(c, C["ink"]); face(c, LABF, 26)
+            c.move_to(px - 22, 1475); c.show_text("А-76")
+            c.set_line_width(6); src(c, "#0A1222"); c.move_to(px + 45, 1520); c.curve_to(px + 90, 1540, px + 80, 1610, px + 50, 1630); c.stroke()
+        # sign
+        src(c, "#0A1222"); c.rectangle(960, 900, 16, 760); c.fill()
+        src(c, "#16305A"); rrect(c, 900, 820, 136, 110, 10); c.fill()
+        src(c, "#FFFFFF"); face(c, HEADF, 52); c.move_to(928, 895); c.show_text("АЗС")
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1660, "#0C1424", "#1A2740")
+        src(c, "#DCE6F5", 0.18); c.rectangle(-400, 1660, W + 800, 14); c.fill()
+
+
+BGS.update(gas=bg_gas)
+GROUND.update(gas=1660)
+
+
+def pr_jet(c, x, y, s, t, o):
+    """Side view of a twin-tail jet fighter silhouette (generic, no markings); y = centre; o.dir 1 = nose right.
+    o.radar: radar arcs pulse out of the nose; o.plan: drawn as a white-line blueprint on a blue sheet;
+    o.fly: px/s horizontal drift."""
+    x = x + o.get("fly", 0) * t * o.get("dir", 1)
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    plan = o.get("plan")
+    if plan:
+        src(c, "#16447A"); rrect(c, -420, -230, 840, 460, 10); c.fill()
+        c.set_line_width(1.5); src(c, "#3E6FA8", 0.6)
+        for i in range(-400, 420, 40):
+            c.move_to(i, -220); c.line_to(i, 220); c.stroke()
+        for j in range(-200, 220, 40):
+            c.move_to(-410, j); c.line_to(410, j); c.stroke()
+    def body():
+        c.move_to(360, 0); c.line_to(250, -26); c.line_to(120, -40); c.line_to(60, -70)          # nose, canopy
+        c.curve_to(20, -88, -30, -80, -60, -46); c.line_to(-250, -46); c.line_to(-330, -170)   # spine, fins
+        c.line_to(-380, -170); c.line_to(-350, -40); c.line_to(-380, -20); c.line_to(-380, 22)
+        c.line_to(-250, 30); c.line_to(-40, 34); c.line_to(200, 22); c.close_path()
+        c.move_to(-60, 20); c.line_to(-260, 110); c.line_to(-300, 110); c.line_to(-200, 20); c.close_path()   # wing
+    if plan:
+        c.set_line_width(5); src(c, "#EAF2FF"); body(); c.stroke()
+        c.set_dash([10, 8]); c.arc(300, 0, 40, 0, 6.3); c.stroke(); c.set_dash([])
+        c.set_line_width(2); c.move_to(-380, 160); c.line_to(360, 160); c.stroke()
+        for xx in (-380, 360):
+            c.move_to(xx, 148); c.line_to(xx, 172); c.stroke()
+    else:
+        src(c, o.get("col", "#1A2440")); body(); c.fill_preserve()
+        c.set_line_width(5); src(c, C["cool"], 0.75); c.stroke()
+        src(c, C["cool"], 0.55); c.move_to(110, -42); c.line_to(62, -66); c.curve_to(30, -80, 0, -74, -20, -50); c.close_path(); c.fill()
+        on = (t * 1.5) % 1 < 0.2
+        glow(c, -340, -165, 20, C["red"], 0.9 if on else 0.3)
+        glow(c, -385, 0, 60, C["ora"], 0.5)
+    if o.get("radar"):
+        c.set_line_width(6)
+        for i in range(4):
+            k = ((t * 0.9) + i / 4) % 1
+            src(c, "#7CF0B0", 0.8 * (1 - k))
+            c.arc(360, 0, 40 + 380 * k, -0.45, 0.45); c.stroke()
+    c.restore()
+
+
+def pr_pill(c, x, y, s, t, o):
+    """A tiny glass ampoule/capsule held in a small open box, glinting (the 'L-pill'); y = centre; o.text = label."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A2230"); rrect(c, -150, -40, 300, 120, 14); c.fill()
+    src(c, "#4A2A3A"); rrect(c, -136, -28, 272, 96, 10); c.fill()
+    c.save(); c.rotate(-0.12)
+    src(c, "#E9F2FF", 0.85); rrect(c, -90, -10, 180, 44, 22); c.fill()
+    src(c, C["red"], 0.9); rrect(c, -90, -10, 90, 44, 22); c.fill(); c.rectangle(-30, -10, 30, 44); c.fill()
+    src(c, "#FFFFFF", 0.7); rrect(c, -70, -2, 120, 8, 4); c.fill()
+    c.restore()
+    glow(c, 60 + 20 * math.sin(t * 3), -10, 50, "#FFFFFF", 0.25 + 0.2 * math.sin(t * 5))
+    if o.get("text"):
+        src(c, C["paper"]); face(c, LABF, 34)
+        ext = c.text_extents(o["text"]); c.move_to(-ext.width / 2, 130); c.show_text(o["text"])
+    c.restore()
+
+
+PROPS.update(jet=pr_jet, pill=pr_pill)

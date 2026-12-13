@@ -1,0 +1,517 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион на миллиард",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион на миллиард — часть 2 из 3\nКаждый обед советский конструктор Адольф Толкачёв уносит домой секретные документы, снимает их и к концу обеда кладёт на место. Так — шесть лет. Он просит у ЦРУ рок-музыку для сына и ампулу с ядом. А за океаном увольняют сотрудника, который знал о нём всё.\nВаша версия — это обычная проверка или конец? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #цру #кгб #история",
+ "package": {
+  "title": "Шпион на миллиард — часть 2",
+  "source": "Wikipedia 'Adolf Tolkachev' (chief designer at Phazotron-NIIR, fighter radars; Jan 1977–Feb 1978 five attempts to approach cars with US diplomatic plates, one at a gas station to CIA Moscow chief Gardner Hathaway; CIA feared KGB provocation; officer John Guilsher assigned; took documents home, almost 200 rolls of film at one meeting; asked for music/art supplies for son and a cyanide pill; initially refused payment; wife's parents persecuted under Stalin, Solzhenitsyn/Sakharov; 1985 compromised, CIA officer arrested at meeting and questioned at Lubyanka, cameras seized; Edward Lee Howard likely source, Aldrich Ames apparently also passed name; arrested by KGB Alpha returning from countryside; executed 24.09.1986; painting at CIA HQ); CIA Studies in Intelligence, B. Royden 'Tolkachev, A Worthy Successor to Penkovsky' (2003: Jan 1977 gas-station note, HQ declined, further notes 1977–78, first meeting New Year's Day 1979 in bitter cold, 91 pages of notes; 'dissident at heart'; Pentax, lunch-hour photography at home; ~200 rolls June 1980; L-pill request; 13 June 1985 officer seized by >dozen KGB, expelled next week; TASS 20.09.1985; FBI Howard affidavits); NPR 05.07.2015 interview with David Hoffman 'The Billion Dollar Spy' (documents in coat pocket at lunch, photographed at home, returned; wife's parents purged; Howard trained to be his handler, failed polygraph, fired, 'decided to get even'); Russia Beyond 04.02.2019 (gas station Jan 1977, lunch breaks, pill under tongue, June 9 1985 roadblock, 13 June officer arrest, Lubyanka, cameras, rubles, art supplies for son, expelled a week later; Howard, Ames); Rambler 21.11.2025 (NIIR; first meeting 01.01.1979; Pentax; rock cassettes for son; money not main concern; arrested 09.06.1985; Supreme Court of the USSR, art. 64 'a', death sentence, executed 24.09.1986; Howard fired, revenge; Ames alternative); AiF 28.10.2018 (5 attempts, contact 01.01.1979, poison capsule, Alpha detained him returning from dacha June 1985); Spyscape (pill under tongue when called to boss; Beatles/Led Zeppelin for son; USAF $2bn estimate; executed 1986); National Security Archive 05.02.2016 (Politburo 25.09.1986: 'Yesterday, Tolkachev's sentence was carried out'); military.com 2025 (portrait at CIA HQ). Left out (single source/disputed): note text, exact number of attempts beyond 5, payment sums, wife's fate, names of case officers, KGB secrecy claims, 'billions saved' figures."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШПИОН|НА МИЛЛИАРД",
+   "subtitle": "МОСКВА · 1977–1986",
+   "bg": "street",
+   "mood": "night",
+   "fx": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ],
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Каждый обед он уносит домой секретные чертежи.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "stamp": "АГЕНТ ЦРУ",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "Москва, семьдесят девятый. Инженер работает на ЦРУ.",
+     "Москва, 1979-й. Инженер работает на {ЦРУ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 6,
+    "label": "ЛЕТ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "И так — шесть лет.",
+     "И так — [6 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: его погубит один человек.",
+     "Досмотри: его погубит {один человек}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "1. ОБЕД",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "13:00",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Обед. Он выходит с работы.",
+     "Обед. Он выходит с [работы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "В кармане пальто — секретные документы.",
+     "В кармане пальто — {секретные документы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "spycam",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.2
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Дома снимает каждый лист на камеру.",
+     "Дома снимает [каждый лист] на камеру."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "И к концу обеда кладёт всё на место.",
+     "И к концу обеда кладёт всё [на место]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 200,
+    "label": "ПЛЁНОК",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "За одну встречу — почти двести плёнок.",
+     "За одну встречу — почти [200 плёнок]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПРИЧИНА",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но зачем он так рискует?",
+     "Но {зачем} он так рискует?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Родителей его жены репрессировали при Сталине.",
+     "Родителей его жены {репрессировали} при Сталине."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Сам он говорил: «В душе я диссидент».",
+     "Сам он говорил: «В душе я [диссидент]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "sticker": "3. ЦЕНА",
+   "figs": [],
+   "props": [
+    {
+     "k": "jet",
+     "x": 0.48,
+     "y": 0.7,
+     "s": 0.85,
+     "radar": true,
+     "fly": 25
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Американцы узнают советские радары.",
+     "Американцы узнают [советские радары]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "jet",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.85,
+     "plan": true
+    }
+   ],
+   "parts": [
+    [
+     "На годы вперёд.",
+     "На [годы вперёд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "music",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.2
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Он просит рок-музыку для сына.",
+     "Он просит [рок-музыку] для сына."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "pill",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.4
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И ещё одно. Ампулу с ядом.",
+     "И ещё одно. {Ампулу с ядом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ЯД",
+   "stamp_at": 0.25,
+   "cam": "shake",
+   "parts": [
+    [
+     "На случай ареста.",
+     "На случай {ареста}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "4. ОШИБКА",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "А в Америке увольняют сотрудника ЦРУ.",
+     "А в Америке увольняют [сотрудника] ЦРУ."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Его готовили работать с этим агентом.",
+     "Его готовили работать {с этим агентом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "МЕСТЬ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "И он решил отомстить.",
+     "И он решил {отомстить}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "sticker": "5. ИЮНЬ 1985",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Июнь восемьдесят пятого. Он едет с дачи.",
+     "Июнь 1985-го. Он едет [с дачи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "barrier",
+     "x": 0.75,
+     "y": 0.9,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Впереди на дороге — пост.",
+     "Впереди на дороге — {пост}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "parts": [
+    [
+     "Машину останавливают…",
+     "Машину {останавливают}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

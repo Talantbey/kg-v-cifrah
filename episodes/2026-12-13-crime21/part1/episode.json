@@ -1,0 +1,591 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шпион на миллиард",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шпион на миллиард — часть 1 из 3\nМосква, январь 1977-го. На заправке незнакомец подкидывает записку шефу ЦРУ — и в ответ тишина: американцы боятся ловушки КГБ. Больше года он пробует снова и снова. Он — конструктор секретных радаров, и он готов отдать их. Наконец, 1 января 1979-го, ему назначают встречу.\nКак думаете, кто идёт ему навстречу — ЦРУ или КГБ? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #цру #кгб #история",
+ "package": {
+  "title": "Шпион на миллиард — часть 1",
+  "source": "Wikipedia 'Adolf Tolkachev' (chief designer at Phazotron-NIIR, fighter radars; Jan 1977–Feb 1978 five attempts to approach cars with US diplomatic plates, one at a gas station to CIA Moscow chief Gardner Hathaway; CIA feared KGB provocation; officer John Guilsher assigned; took documents home, almost 200 rolls of film at one meeting; asked for music/art supplies for son and a cyanide pill; initially refused payment; wife's parents persecuted under Stalin, Solzhenitsyn/Sakharov; 1985 compromised, CIA officer arrested at meeting and questioned at Lubyanka, cameras seized; Edward Lee Howard likely source, Aldrich Ames apparently also passed name; arrested by KGB Alpha returning from countryside; executed 24.09.1986; painting at CIA HQ); CIA Studies in Intelligence, B. Royden 'Tolkachev, A Worthy Successor to Penkovsky' (2003: Jan 1977 gas-station note, HQ declined, further notes 1977–78, first meeting New Year's Day 1979 in bitter cold, 91 pages of notes; 'dissident at heart'; Pentax, lunch-hour photography at home; ~200 rolls June 1980; L-pill request; 13 June 1985 officer seized by >dozen KGB, expelled next week; TASS 20.09.1985; FBI Howard affidavits); NPR 05.07.2015 interview with David Hoffman 'The Billion Dollar Spy' (documents in coat pocket at lunch, photographed at home, returned; wife's parents purged; Howard trained to be his handler, failed polygraph, fired, 'decided to get even'); Russia Beyond 04.02.2019 (gas station Jan 1977, lunch breaks, pill under tongue, June 9 1985 roadblock, 13 June officer arrest, Lubyanka, cameras, rubles, art supplies for son, expelled a week later; Howard, Ames); Rambler 21.11.2025 (NIIR; first meeting 01.01.1979; Pentax; rock cassettes for son; money not main concern; arrested 09.06.1985; Supreme Court of the USSR, art. 64 'a', death sentence, executed 24.09.1986; Howard fired, revenge; Ames alternative); AiF 28.10.2018 (5 attempts, contact 01.01.1979, poison capsule, Alpha detained him returning from dacha June 1985); Spyscape (pill under tongue when called to boss; Beatles/Led Zeppelin for son; USAF $2bn estimate; executed 1986); National Security Archive 05.02.2016 (Politburo 25.09.1986: 'Yesterday, Tolkachev's sentence was carried out'); military.com 2025 (portrait at CIA HQ). Left out (single source/disputed): note text, exact number of attempts beyond 5, payment sums, wife's fate, names of case officers, KGB secrecy claims, 'billions saved' figures."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШПИОН|НА МИЛЛИАРД",
+   "subtitle": "МОСКВА · 1977–1986",
+   "bg": "gas",
+   "mood": "night",
+   "fx": [
+    "snow"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat",
+      "note"
+     ],
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.9,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "На заправке незнакомец подкидывает записку шефу ЦРУ.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "boom",
+   "stamp": "КГБ",
+   "stamp_at": 0.3,
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "parts": [
+    [
+     "В Москве. На глазах у КГБ.",
+     "В {Москве}. На глазах у {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "fx": [],
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$1 000 000 000",
+    "label": "ЦЕНА ШПИОНА",
+    "y": 0.28
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Его назовут шпионом на миллиард долларов.",
+     "Досмотри. Его назовут [шпионом на миллиард]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "gas",
+   "fx": [
+    "snow"
+   ],
+   "sticker": "1. ЗАПИСКА",
+   "info": {
+    "k": "big",
+    "text": "1977",
+    "label": "ЯНВАРЬ",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.9,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Январь семьдесят седьмого.",
+     "Январь 1977-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "figs": [],
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7,
+     "text": "СТРОГО ТАЙНО"
+    }
+   ],
+   "parts": [
+    [
+     "В записке — просьба о тайной встрече.",
+     "В записке — просьба о [тайной встрече]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "stamp": "ТИШИНА",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но ЦРУ не отвечает.",
+     "Но {ЦРУ не отвечает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Там боятся ловушки КГБ.",
+     "Там боятся {ловушки КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "2. ПОПЫТКИ",
+   "info": {
+    "k": "counter",
+    "from": 1,
+    "to": 5,
+    "label": "ПОПЫТОК",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Он пробует снова. И снова.",
+     "Он пробует [снова]. И [снова]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Ловит машины американских дипломатов.",
+     "Ловит машины [американских дипломатов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 13,
+    "label": "МЕСЯЦЕВ ТИШИНЫ",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Больше года — без ответа.",
+     "Больше года — {без ответа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "3. КТО ОН",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.95,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Кто он такой? Адольф Толкачёв.",
+     "Кто он такой? [Адольф Толкачёв]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "parts": [
+    [
+     "Ведущий конструктор секретного института.",
+     "Ведущий конструктор [секретного института]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "figs": [],
+   "props": [
+    {
+     "k": "jet",
+     "x": 0.48,
+     "y": 0.7,
+     "s": 0.85,
+     "radar": true,
+     "fly": 25
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он создаёт радары для истребителей.",
+     "Он создаёт [радары] для {истребителей}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "jet",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.85,
+     "plan": true
+    }
+   ],
+   "stamp": "СОВ. СЕКРЕТНО",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И он готов отдать эти секреты.",
+     "И он готов {отдать эти секреты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "mood": "night",
+   "figs": [],
+   "parts": [
+    [
+     "Наконец ЦРУ решается.",
+     "Наконец [ЦРУ решается]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.6,
+     "text": "ВСТРЕЧА"
+    }
+   ],
+   "parts": [
+    [
+     "Ему назначают встречу.",
+     "Ему назначают [встречу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "fx": [
+    "snow"
+   ],
+   "sticker": "4. ВСТРЕЧА",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "ЯНВАРЬ",
+    "year": 1979,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Первое января семьдесят девятого.",
+     "1 января 1979-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Новогодняя Москва. Лютый мороз.",
+     "Новогодняя Москва. Лютый {мороз}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Толкачёв идёт по пустой улице.",
+     "Толкачёв идёт по [пустой улице]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "move": 30
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.78,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Навстречу — незнакомец.",
+     "Навстречу — {незнакомец}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "frame": "close",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "parts": [
+    [
+     "Свой из ЦРУ? Или человек КГБ?",
+     "Свой из [ЦРУ]? Или человек {КГБ}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "riser",
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.42,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "red",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.9,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Он делает шаг навстречу…",
+     "Он делает {шаг навстречу}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
