@@ -3916,3 +3916,106 @@ def pr_mirror(c, x, y, s, t, o):
 
 
 PROPS.update(mirror=pr_mirror)
+
+
+def bg_desert(ctx, t, cam, sc):
+    """New Mexico desert at night (1940s atomic test sites / Los Alamos mesas): deep blue sky with stars, flat-topped
+    mesas on the horizon, a steel test tower far away on the left, scrub bushes; ground 1640. Put prop `mushroom`
+    above the horizon for an explosion."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#081028", "#2C3A62"); stars(c, t, 90, 1000, seed=11)
+    with Layer(ctx, cam, 0.25) as c:
+        src(c, "#1A2442")
+        c.move_to(-400, 1300); c.line_to(-60, 1300); c.line_to(0, 1180); c.line_to(300, 1170); c.line_to(350, 1300)
+        c.line_to(620, 1300); c.line_to(680, 1220); c.line_to(980, 1210); c.line_to(1040, 1300); c.line_to(W + 400, 1300)
+        c.line_to(W + 400, 1400); c.line_to(-400, 1400); c.close_path(); c.fill()
+        src(c, "#2A2A40"); c.rectangle(-400, 1300, W + 800, 120); c.fill()
+        c.set_line_width(3); src(c, "#0B1022")                                               # test tower
+        for dx in (-14, 14):
+            c.move_to(160 + dx * 2, 1300); c.line_to(160 + dx * 0.6, 1150); c.stroke()
+        for k in range(5):
+            y = 1290 - k * 30; c.move_to(160 - 26 + k * 3, y); c.line_to(160 + 26 - k * 3, y); c.stroke()
+        src(c, "#0B1022"); c.rectangle(148, 1140, 24, 14); c.fill()
+    with Layer(ctx, cam, 0.5) as c:
+        g = cairo.LinearGradient(0, 1400, 0, 1700)
+        g.add_color_stop_rgb(0, *hexc("#3A3346")[:3]); g.add_color_stop_rgb(1, *hexc("#1A1626")[:3])
+        c.set_source(g); c.rectangle(-400, 1400, W + 800, 400); c.fill()
+        rnd = random.Random(21)
+        for _ in range(16):
+            bx, by = rnd.uniform(-100, W + 100), rnd.uniform(1430, 1620); r = rnd.uniform(14, 34)
+            src(c, "#14111E"); c.arc(bx, by, r, math.pi, 2 * math.pi); c.fill()
+    with Layer(ctx, cam, 0.8) as c:
+        ground(c, 1640, "#0E0B16")
+
+
+BGS.update(desert=bg_desert)
+GROUND.update(desert=1640)
+
+
+def pr_mushroom(c, x, y, s, t, o):
+    """An atomic explosion: blinding flash, then a rising fireball that turns into a mushroom cloud; (x, y) = base
+    of the stem on the horizon. o.h = stem length factor (default 1). o.at = start (s, default 0.1); o.grow = seconds to full size (default 1.2)."""
+    k = sm(p(t, o.get("at", 0.1), o.get("grow", 1.2)))
+    hh = o.get("h", 1.0)                                                                   # stem length factor
+    fl = max(0.0, 1 - abs(t - o.get("at", 0.1)) / 0.35)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -300 * k * hh, 900, "#FFE6A8", 0.25 + 0.55 * fl)
+    glow(c, 0, -300 * k * hh, 420, C["ora"], 0.35 * k)
+    # stem
+    sw = 50 + 30 * k
+    g = cairo.LinearGradient(0, 0, 0, -520 * k * hh)
+    g.add_color_stop_rgb(0, *hexc("#7A3A22")[:3]); g.add_color_stop_rgb(1, *hexc("#E8A04A")[:3])
+    c.set_source(g)
+    c.move_to(-sw * 1.4, 0); c.curve_to(-sw * 0.6, -150 * k * hh, -sw * 0.5, -380 * k * hh, -sw * 0.7, -520 * k * hh)
+    c.line_to(sw * 0.7, -520 * k * hh); c.curve_to(sw * 0.5, -380 * k * hh, sw * 0.6, -150 * k * hh, sw * 1.4, 0); c.close_path(); c.fill()
+    # cap
+    cy = -560 * k * hh - 40; R = 60 + 210 * k
+    rnd = random.Random(4)
+    for i in range(14):
+        a = i / 14 * 2 * math.pi
+        bx, by = math.cos(a) * R * 0.8, cy + math.sin(a) * R * 0.38
+        col = "#FFD27A" if math.sin(a) > 0.2 else ("#E07A2A" if math.sin(a) > -0.4 else "#9A4A2A")
+        src(c, col); c.arc(bx, by, R * (0.34 + rnd.uniform(0, 0.08)) + 4 * math.sin(t * 3 + i), 0, 6.3); c.fill()
+    src(c, "#FFF2C8", 0.8); c.arc(0, cy + R * 0.12, R * 0.45, 0, 6.3); c.fill()
+    # base dust ring
+    src(c, "#5A3A2E", 0.85 * k); c.save(); c.scale(1, 0.25); c.arc(0, 0, 120 + 260 * k, math.pi, 2 * math.pi); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_fatman(c, x, y, s, t, o):
+    """A stylised 1945 implosion bomb: fat dark-olive egg body with a box tail and bolts, drawn as a technical
+    drawing when o.plan (blueprint lines and dimension marks on a blue sheet); y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    plan = o.get("plan")
+    if plan:
+        src(c, "#16447A"); rrect(c, -380, -260, 760, 520, 10); c.fill()
+        c.set_line_width(1.5); src(c, "#3E6FA8", 0.6)
+        for i in range(-360, 380, 40):
+            c.move_to(i, -250); c.line_to(i, 250); c.stroke()
+        for j in range(-240, 260, 40):
+            c.move_to(-370, j); c.line_to(370, j); c.stroke()
+    body, line = ("#16447A", "#EAF2FF") if plan else ("#4A5234", "#1A1D12")
+    c.set_line_width(6 if plan else 5)
+    # tail box
+    src(c, body); c.rectangle(150, -120, 170, 240); c.fill(); src(c, line); c.rectangle(150, -120, 170, 240); c.stroke()
+    c.move_to(150, -120); c.line_to(320, 120); c.stroke(); c.move_to(150, 120); c.line_to(320, -120); c.stroke()
+    # egg body
+    src(c, body); c.save(); c.scale(1.25, 1); c.arc(-60, 0, 170, 0, 6.3); c.restore(); c.fill_preserve()
+    src(c, line); c.stroke()
+    if not plan:
+        src(c, "#FFFFFF", 0.12); c.save(); c.scale(1.25, 1); c.arc(-100, -60, 70, 0, 6.3); c.restore(); c.fill()
+    for i in range(10):
+        a = i / 10 * 2 * math.pi
+        src(c, line); c.arc(-75 + math.cos(a) * 150 * 1.25, math.sin(a) * 150, 5, 0, 6.3); c.fill()
+    src(c, line); c.set_line_width(4); c.move_to(-75, -170); c.line_to(-75, 170); c.stroke()
+    if plan:
+        c.set_line_width(2); src(c, "#EAF2FF", 0.9)                                         # dimension marks
+        c.move_to(-290, 210); c.line_to(320, 210); c.stroke()
+        for xx in (-290, 320):
+            c.move_to(xx, 198); c.line_to(xx, 222); c.stroke()
+        c.save(); c.scale(1.25, 1); c.set_dash([10, 8]); c.arc(-60, 0, 90, 0, 6.3); c.stroke(); c.restore()
+        c.set_dash([])
+    c.restore()
+
+
+PROPS.update(mushroom=pr_mushroom, fatman=pr_fatman)

@@ -1,0 +1,648 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Чертёж атомной бомбы",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Чертёж атомной бомбы — часть 2 из 3\nАмериканцы взламывают старые советские шифровки — и всё сходится на Клаусе Фуксе. Но шифровки секретны, в суде их не покажешь. Следователь МИ-5 Уильям Скардон неделями просто разговаривает с ним. Фукс всё отрицает… до четвёртого разговора.\nВаша версия — что он скажет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #атомнаябомба #холоднаявойна #история",
+ "package": {
+  "title": "Чертёж атомной бомбы — часть 2",
+  "source": "MI5 'Klaus Fuchs' (mi5.gov.uk/history/the-cold-war/klaus-fuchs: German Communist Party, fled to Britain 1933; interned, sent to Canada; 1941 Tube Alloys; late 1941 offered information to the Soviets himself, GRU; courier SONYA; 1943 to the US, Manhattan Project; contact known only as 'Raymond' (Harry Gold), meetings in New York and Santa Fe; 1946 Harwell; Venona decrypts included reports of Fuchs' meetings with Gold, could not be used in court; Skardon (ex-Special Branch) gained confidence, confronted him Dec 1949, denied, a month later confessed - conscience; partial confession; pleaded guilty, short trial, maximum 14 years under Official Secrets Act; believed Soviets had a right to know; effectively a copy of the US design; East Germany, died 1988); GOV.UK History blog (02.03.2020: fled 1933, Tube Alloys from 1941, US 1943, VENONA, arrested February 1950, sentenced 1 March 1950 to 14 years); The National Archives 'Klaus Fuchs confesses' (KV 6/134: statement taken by W.J. Skardon at the War Office 27.01.1950, initialled each page; 'the worst I have done ... the principle of the design of the plutonium bomb'); History Today 'Atom Spy Klaus Fuchs Jailed' (confessed 27.01.1950, arrested 02.02.1950, pleaded guilty at the Old Bailey 01.03.1950, maximum 14 years; Fat Man; Harwell 1946; released 1959 after nine years, East Germany; Venona message decoded 1949); AHF profile Klaus Fuchs (interned July 1940, Quebec; Los Alamos August 1944, Theoretical Division, implosion / Fat Man; present at Trinity 16.07.1945; Venona 1949; released 23.06.1959, East Germany, Rossendorf; died 28.01.1988; experts estimate 1-2 years earlier); AHF 'Manhattan Project Spies' (Gold in Santa Fe 1945, Castillo Street bridge, plans of Fat Man from his briefcase; Haynes: plutonium bomb, theoretical division); NPS 'Klaus Fuchs' (1941 began passing information; present at Trinity; courier in Santa Fe; returned 1946; confessed voluntarily at the fourth interrogation); Physics Today (witnessed Trinity; Harwell physics department; accelerated the Soviet bomb by a year or two); FBI 'Atom Spy Case/Rosenbergs' (arrested 02.02.1950, 14 years maximum; Fuchs did not know his contact's identity; identified as Harry Gold, Philadelphia chemist; Gold confessed 22.05.1950; led to David Greenglass, Los Alamos; to Julius and Ethel Rosenberg; executed 19.06.1953); History.com 'atomic bomb soviet spies' (Greenglass Army machinist at Los Alamos; Rosenbergs executed June 1953; Fuchs led to Gold); Crime Library (Gold 'Raymond'; agreed to meet in June on a bridge in Santa Fe); FRUS 1950 v1 editorial note (arrested London 02.02.1950; 01.03 pleaded guilty, maximum 14 years). Left out (single source or disputed): father in Leipzig, exact date of the Soviet test and its detection, Gold's 30-year sentence, trial length, Peierls as second suspect, Banbury, 1944 date of the Venona message."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЧЕРТЁЖ|АТОМНОЙ БОМБЫ",
+   "subtitle": "ЛОС-АЛАМОС · ЛОНДОН · 1941–1950",
+   "bg": "board",
+   "mood": "night",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "head": "ШИФРОВКА"
+    }
+   ],
+   "parts": [
+    [
+     "Старую шифровку наконец прочитали. В ней — он.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.95,
+     "head": "ШИФРОВКА"
+    }
+   ],
+   "stamp": "РАСШИФРОВАНО",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Советский агент. Учёный. Атомщик.",
+     "Советский агент. [Учёный]. {Атомщик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "desert",
+   "props": [
+    {
+     "k": "mushroom",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.8,
+     "h": 1.4,
+     "at": 0.1,
+     "grow": 1.2
+    }
+   ],
+   "mood": "night",
+   "cam": "shake",
+   "sfx": "thunder",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Сорок девятый. СССР взорвал копию американской бомбы.",
+     "1949-й. СССР взорвал {копию американской бомбы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Досмотри. Его поймают без единой улики.",
+     "Досмотри. Его поймают [без единой улики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "1. ШИФРОВКИ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.36,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.6,
+     "head": "ШИФРОВКА"
+    }
+   ],
+   "info": null,
+   "parts": [
+    [
+     "Американцы взломали шифровки военных лет.",
+     "Американцы взломали [шифровки военных лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "ВЕНОНА",
+    "label": "ДЕШИФРОВКА",
+    "y": 0.3,
+    "size": 150
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Проект «Венона».",
+     "Проект [«Венона»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.34,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat",
+      "briefcase"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.66,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "В них — отчёты о встречах с курьером.",
+     "В них — отчёты о {встречах с курьером}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.42,
+    0.58
+   ],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Всё сходится на Клаусе Фуксе.",
+     "Всё сходится на [Клаусе Фуксе]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "lock",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Но доказать это нельзя.",
+     "Но доказать это {нельзя}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "mood": "night",
+   "figs": [],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Шифровки секретны. В суд их не принесёшь.",
+     "Шифровки {секретны}. В суд их не принесёшь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": "ПРИЗНАНИЕ?",
+   "stamp_at": 0.3,
+   "figs": [],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Нужно его признание.",
+     "Нужно [его признание]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "sticker": "2. ДОПРОС",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [
+      "coat",
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "За дело берётся контрразведчик Уильям Скардон.",
+     "За дело берётся [Уильям Скардон]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Он не кричит. Не угрожает.",
+     "Он не {кричит}. Не {угрожает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.7
+    }
+   ],
+   "sfx": "tick",
+   "info": null,
+   "parts": [
+    [
+     "Просто разговаривает. Неделями.",
+     "Просто [разговаривает]. Неделями."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sticker": "ДЕКАБРЬ 1949",
+   "sfx": "heart",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Декабрь сорок девятого. Прямой вопрос.",
+     "Декабрь 1949-го. {Прямой вопрос}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.32,
+    0.6
+   ],
+   "stamp": "НЕТ",
+   "stamp_at": 0.3,
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Фукс всё отрицает.",
+     "Фукс всё {отрицает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "timer",
+    "from": "00:30",
+    "to": "00:20",
+    "label": "ВРЕМЯ"
+   },
+   "sfx": "tick",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Улик нет. Время уходит.",
+     "Улик {нет}. Время уходит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "sticker": "ЯНВАРЬ 1950",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "riser",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Месяц спустя — четвёртый разговор.",
+     "Месяц спустя — [четвёртый разговор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "heart",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Улик по-прежнему нет.",
+     "Улик {по-прежнему нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.82,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.32,
+    0.58
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "И вдруг Фукс начинает говорить сам.",
+     "И вдруг Фукс {начинает говорить} сам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "danger",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.8,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.25,
+      0.32,
+      "США"
+     ]
+    ],
+    "label": ""
+   },
+   "sfx": "heart",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "А его слова потянут цепочку через океан…",
+     "А его слова потянут {цепочку через океан}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

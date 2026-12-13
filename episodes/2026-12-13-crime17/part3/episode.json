@@ -1,0 +1,536 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Чертёж атомной бомбы",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Чертёж атомной бомбы — часть 3 из 3\nКлаус Фукс подписывает признание, суд в Олд-Бейли даёт ему 14 лет. А его рассказ о курьере «Раймонде» запускает цепочку арестов в США: Гарри Голд, Дэвид Грингласс, супруги Розенберг. Что стало с самим Фуксом — в финале.\nПредатель или идеалист? Одно слово 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #атомнаябомба #холоднаявойна #история",
+ "package": {
+  "title": "Чертёж атомной бомбы — часть 3",
+  "source": "MI5 'Klaus Fuchs' (mi5.gov.uk/history/the-cold-war/klaus-fuchs: German Communist Party, fled to Britain 1933; interned, sent to Canada; 1941 Tube Alloys; late 1941 offered information to the Soviets himself, GRU; courier SONYA; 1943 to the US, Manhattan Project; contact known only as 'Raymond' (Harry Gold), meetings in New York and Santa Fe; 1946 Harwell; Venona decrypts included reports of Fuchs' meetings with Gold, could not be used in court; Skardon (ex-Special Branch) gained confidence, confronted him Dec 1949, denied, a month later confessed - conscience; partial confession; pleaded guilty, short trial, maximum 14 years under Official Secrets Act; believed Soviets had a right to know; effectively a copy of the US design; East Germany, died 1988); GOV.UK History blog (02.03.2020: fled 1933, Tube Alloys from 1941, US 1943, VENONA, arrested February 1950, sentenced 1 March 1950 to 14 years); The National Archives 'Klaus Fuchs confesses' (KV 6/134: statement taken by W.J. Skardon at the War Office 27.01.1950, initialled each page; 'the worst I have done ... the principle of the design of the plutonium bomb'); History Today 'Atom Spy Klaus Fuchs Jailed' (confessed 27.01.1950, arrested 02.02.1950, pleaded guilty at the Old Bailey 01.03.1950, maximum 14 years; Fat Man; Harwell 1946; released 1959 after nine years, East Germany; Venona message decoded 1949); AHF profile Klaus Fuchs (interned July 1940, Quebec; Los Alamos August 1944, Theoretical Division, implosion / Fat Man; present at Trinity 16.07.1945; Venona 1949; released 23.06.1959, East Germany, Rossendorf; died 28.01.1988; experts estimate 1-2 years earlier); AHF 'Manhattan Project Spies' (Gold in Santa Fe 1945, Castillo Street bridge, plans of Fat Man from his briefcase; Haynes: plutonium bomb, theoretical division); NPS 'Klaus Fuchs' (1941 began passing information; present at Trinity; courier in Santa Fe; returned 1946; confessed voluntarily at the fourth interrogation); Physics Today (witnessed Trinity; Harwell physics department; accelerated the Soviet bomb by a year or two); FBI 'Atom Spy Case/Rosenbergs' (arrested 02.02.1950, 14 years maximum; Fuchs did not know his contact's identity; identified as Harry Gold, Philadelphia chemist; Gold confessed 22.05.1950; led to David Greenglass, Los Alamos; to Julius and Ethel Rosenberg; executed 19.06.1953); History.com 'atomic bomb soviet spies' (Greenglass Army machinist at Los Alamos; Rosenbergs executed June 1953; Fuchs led to Gold); Crime Library (Gold 'Raymond'; agreed to meet in June on a bridge in Santa Fe); FRUS 1950 v1 editorial note (arrested London 02.02.1950; 01.03 pleaded guilty, maximum 14 years). Left out (single source or disputed): father in Leipzig, exact date of the Soviet test and its detection, Gold's 30-year sentence, trial length, Peierls as second suspect, Banbury, 1944 date of the Venona message."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЧЕРТЁЖ|АТОМНОЙ БОМБЫ",
+   "subtitle": "ЛОС-АЛАМОС · ЛОНДОН · 1941–1950",
+   "bg": "study",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.82,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.62,
+     "y": 0.74,
+     "s": 0.9,
+     "text": "ПРИЗНАНИЕ"
+    }
+   ],
+   "parts": [
+    [
+     "Физик ставит инициалы на каждой странице признания.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "fatman",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.85,
+     "plan": true
+    }
+   ],
+   "stamp": "ШПИОН",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "mood": "danger",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Признания в атомном шпионаже.",
+     "Признания в {атомном шпионаже}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 27,
+    "m": "ЯНВАРЬ",
+    "year": 1950,
+    "y": 0.22
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Лондон, пятидесятый. Клаус Фукс сдаётся контрразведке.",
+     "Лондон, 1950-й. [Клаус Фукс] сдаётся контрразведке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Досмотри. Его признание погубит других.",
+     "Досмотри. Его признание {погубит других}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "fatman",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95
+    }
+   ],
+   "sticker": "1. ПРИЗНАНИЕ",
+   "mood": "danger",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Худшее, говорит он, — устройство плутониевой бомбы.",
+     "Худшее, говорит он, — {плутониевая бомба}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "2. АРЕСТ",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "acc": [],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.46,
+     "y": 0.66,
+     "s": 0.7,
+     "in": 0.4
+    }
+   ],
+   "sfx": "boom",
+   "info": null,
+   "parts": [
+    [
+     "Второе февраля — арест.",
+     "2 февраля — {арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "МАРТ",
+    "year": 1950,
+    "y": 0.22
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Первое марта — суд.",
+     "1 марта — [суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.3,
+   "figs": [],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Фукс признаёт вину.",
+     "Фукс {признаёт вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "to": 14,
+    "from": 0,
+    "suf": " ЛЕТ",
+    "label": "МАКСИМУМ",
+    "y": 0.3
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Четырнадцать лет. Максимум.",
+     "14 лет. {Максимум}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "sfx": "riser",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.8,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.25,
+      0.32,
+      "США"
+     ]
+    ],
+    "label": "ФБР"
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Но главное — за океаном.",
+     "Но главное — {за океаном}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "sticker": "3. ЦЕПОЧКА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.66,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.66,
+     "y": 0.3,
+     "s": 0.6
+    }
+   ],
+   "info": null,
+   "parts": [
+    [
+     "Фукс не знал настоящего имени «Раймонда».",
+     "Фукс не знал настоящего имени [«Раймонда»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "ФБР находит его. Химик Гарри Голд.",
+     "ФБР находит его. Химик [Гарри Голд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "stamp": "ПРИЗНАЛСЯ",
+   "stamp_at": 0.3,
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "В мае Голд признаётся.",
+     "В мае Голд {признаётся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "desert",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "И называет механика из Лос-Аламоса.",
+     "И называет механика из [Лос-Аламоса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.34,
+     "y": 0.75,
+     "s": 0.75
+    },
+    {
+     "k": "photo",
+     "x": 0.66,
+     "y": 0.76,
+     "s": 0.75
+    }
+   ],
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Дэвид Грингласс выводит на супругов Розенберг.",
+     "[Дэвид Грингласс] выводит на {супругов Розенберг}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "danger",
+   "sfx": "thunder",
+   "figs": [],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "В пятьдесят третьем их казнят.",
+     "В 1953-м их {казнят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "to": 9,
+    "from": 0,
+    "suf": " ЛЕТ",
+    "label": "ИЗ 14",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "А Фукс отсидит девять лет.",
+     "А Фукс отсидит [9 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.3,
+      "АНГЛИЯ"
+     ],
+     [
+      0.7,
+      0.2,
+      "ГДР"
+     ]
+    ],
+    "label": "1959"
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Выйдет и уедет в ГДР, снова физиком.",
+     "Выйдет и уедет в [ГДР], снова физиком."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "1–2",
+    "label": "ГОДА",
+    "y": 0.3
+   },
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "По оценкам, он ускорил советскую бомбу на год-два.",
+     "По оценкам — ускорил бомбу [на 1–2 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "props": [],
+   "info": null,
+   "parts": [
+    [
+     "Сам он верил: СССР имеет право знать.",
+     "Сам он верил: СССР имеет [право знать]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "figs": [],
+   "info": null,
+   "parts": [
+    [
+     "Предатель или идеалист? Пиши одно слово.",
+     "[Предатель] или [идеалист]? Пиши одно слово."
+    ]
+   ]
+  }
+ ]
+}
