@@ -1,0 +1,513 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Тоннель под Берлином",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Тоннель под Берлином — часть 1 из 3\nБерлин, 1950-е. Город поделён, а под восточной улицей идут кабели советской армии. ЦРУ и британская разведка тайно роют тоннель длиной 450 метров прямо под границей — из склада с радарной станцией. Почти год магнитофоны пишут чужие разговоры. А в апреле 1956-го на той стороне солдаты начинают вскрывать улицу.\nКак думаете, это случайность или нет? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #берлин #цру #история",
+ "package": {
+  "title": "Тоннель под Берлином — часть 1",
+  "source": "CIA 'Berlin Tunnel: America's Ear Behind the Iron Curtain' (cia.gov/stories, 2024: 1,476 ft; cover = US Air Force radar site and warehouse in West Berlin, warehouse basement for the spoil; 3,100 tons of soil, 125 tons of steel liner, rings ~6 ft; Dulles approved Jan 1954, construction ~1 year; collection from 11.05.1955; exceptionally rainy spring, short circuits, soldiers unearth a cable to check damage and find it tapped and routed into a tunnel, 21.04.1956 (22.04 in Berlin); KGB knew through George Blake, KGB mole in MI6, during the planning stages, let it run to protect him; 'accidental' discovery planned for propaganda; intelligence genuine, no disinformation; 50,000 reels of tape, 443,000 transcribed conversations); CIA Museum 'About the Berlin Tunnel' (same figures; collection began May 1955, nearly a year; to protect Blake; press coverage marvelled at the audacity); NPR 2008 'CIA Looks Back On A Secret Postwar Berlin Tunnel' (1,476 ft, 3,100 tons, operated 11 months, Blake, Weiner); Wikipedia 'Operation Gold' (450 m, 1.8 m diameter, warehouse in Neukölln/Rudow with ELINT station as cover, Altglienicke; taps 11 months 11 days; Blake attended planning meetings in London and alerted the KGB; sign in German and Russian 'Entry is forbidden by the commanding general'; no known disinformation; 1961 Blake arrested, only then the West learned the tunnel was compromised); Bundesarchiv 'Kabelkrimi im Kalten Krieg' (decision Dec 1953, tunnel from Rudow from autumn 1954, finished May 1955, cables under Schönefelder Chaussee Moscow–Wünsdorf; eleven months, 50,000 magnetic tapes; 22.04.1956 street torn up, tunnel exposed; steel door sign 'Eintritt verboten im Auftrage des kommandierenden Generals'; Blake informed the Soviets, they did not disrupt it to protect him; international press conference 23.04.1956; open to visitors for some weeks); GHDI 'Public viewing of an American spy tunnel in East Berlin, May 3, 1956' (May 1955–April 1956, eleven months, opened to East Berliners 03.05.1956); Irish Times 30.01.2008 (heavy rains damaged a cable in spring 1956 = excuse to inspect; news conference; ~50,000 East Berliners paraded through; Blake; Kondrashev: traffic genuine); FCO Historians blog 2016 + Britannica 'George Blake' (betrayed the Berlin tunnel; 42-year sentence 1961; escaped 1966, Moscow). Left out (single source or disputed): cost ($6.5–6.7 M), exact numbers of conversations/hours (sources differ), 50,000 visitors, frost-free ground worry, sewer accident, Khrushchev's UK visit, Harvey."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ТОННЕЛЬ|ПОД ГРАНИЦЕЙ",
+   "subtitle": "БЕРЛИН · 1954–1956",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.66,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Под чужой улицей сидят люди в наушниках.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.95
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "stamp": "СЕКРЕТНО",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Они слушают телефоны советской армии.",
+     "Они слушают телефоны {советской армии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. Главная тайна — не под землёй.",
+     "Досмотри. Главная тайна — {не под землёй}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.0,
+   "props": [],
+   "mood": "night",
+   "sticker": "1. ГОРОД",
+   "info": {
+    "k": "big",
+    "text": "1954",
+    "label": "БЕРЛИН",
+    "y": 0.2
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Пятидесятые. Берлин поделён на Запад и Восток.",
+     "1950-е. [Берлин] поделён на [Запад] и {Восток}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.0,
+   "frame": "close",
+   "focus": [
+    0.78,
+    0.42
+   ],
+   "sfx": "tick",
+   "info": null,
+   "parts": [
+    [
+     "Под восточной улицей — кабели связи.",
+     "Под восточной улицей — [кабели связи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.34,
+      "БЕРЛИН"
+     ],
+     [
+      0.78,
+      0.2,
+      "МОСКВА"
+     ]
+    ],
+    "icon": "none"
+   },
+   "parts": [
+    [
+     "По ним идут разговоры с Москвой.",
+     "По ним идут разговоры {с Москвой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "sticker": "2. ПЛАН",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.32,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "ЦРУ и британцы задумывают дерзкий план.",
+     "[ЦРУ] и британцы задумывают {дерзкий план}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig_from": 0.0,
+   "dig": 1.0,
+   "figs": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Прорыть тоннель прямо под границей.",
+     "Прорыть [тоннель] прямо {под границей}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 450,
+    "suf": " М",
+    "label": "ДЛИНА ТОННЕЛЯ",
+    "y": 0.3
+   },
+   "props": [],
+   "parts": [
+    [
+     "Длиной четыреста пятьдесят метров.",
+     "Длиной 450 метров."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.5,
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "Одна ошибка — и скандал на весь мир.",
+     "Одна ошибка — и {скандал} на весь мир."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.0,
+   "mood": "night",
+   "sticker": "3. СКЛАД",
+   "frame": "close",
+   "focus": [
+    0.24,
+    0.32
+   ],
+   "parts": [
+    [
+     "Прикрытие — склад и радарная станция.",
+     "Прикрытие — [склад] и [радарная станция]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.6,
+   "frame": "close",
+   "focus": [
+    0.22,
+    0.48
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 3100,
+    "suf": " Т",
+    "label": "ЗЕМЛИ",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Землю тайно прячут в подвале склада.",
+     "Землю тайно прячут [в подвале склада]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "dark",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.45,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Стены тоннеля — стальные кольца.",
+     "Стены тоннеля — [стальные кольца]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "figs": [],
+   "sticker": "4. КАБЕЛЬ",
+   "sfx": "boom",
+   "frame": "close",
+   "focus": [
+    0.78,
+    0.5
+   ],
+   "parts": [
+    [
+     "Май пятьдесят пятого. Кабели подключены.",
+     "Май 1955-го. Кабели [подключены]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.28,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Магнитофоны крутятся днём и ночью.",
+     "Магнитофоны крутятся [днём и ночью]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 50000,
+    "label": "КАТУШЕК ПЛЁНКИ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Всего — пятьдесят тысяч катушек плёнки.",
+     "Всего — 50 000 катушек плёнки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "info": null,
+   "sfx": "heart",
+   "parts": [
+    [
+     "Москва говорит. Запад слушает.",
+     "{Москва} говорит. [Запад] слушает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "fx": [
+    "rain"
+   ],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "АПРЕЛЯ",
+    "year": 1956,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Апрель пятьдесят шестого. Дождливая весна.",
+     "Апрель 1956-го. Дождливая весна."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "breach": true,
+   "fx": [],
+   "info": null,
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.74,
+     "s": 0.3,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.92,
+     "s": 0.3,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "На восточной стороне солдаты вскрывают улицу.",
+     "На восточной стороне солдаты {вскрывают улицу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "breach": true,
+   "frame": "close",
+   "focus": [
+    0.8,
+    0.42
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Прямо над кабелями.",
+     "Прямо {над кабелями}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "figs": [],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.95
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А внизу магнитофоны ещё пишут…",
+     "А внизу магнитофоны {ещё пишут}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Тоннель под Берлином",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Тоннель под Берлином — часть 3 из 3\nПредатель — Джордж Блейк, офицер британской разведки и агент КГБ. Москва знала о тоннеле с самого начала, но почти год молчала, чтобы спасти своего агента. Разговоры на плёнках при этом оказались настоящими.\nКто выиграл эту партию: ЦРУ или КГБ? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #берлин #цру #история",
+ "package": {
+  "title": "Тоннель под Берлином — часть 3",
+  "source": "CIA 'Berlin Tunnel: America's Ear Behind the Iron Curtain' (cia.gov/stories, 2024: 1,476 ft; cover = US Air Force radar site and warehouse in West Berlin, warehouse basement for the spoil; 3,100 tons of soil, 125 tons of steel liner, rings ~6 ft; Dulles approved Jan 1954, construction ~1 year; collection from 11.05.1955; exceptionally rainy spring, short circuits, soldiers unearth a cable to check damage and find it tapped and routed into a tunnel, 21.04.1956 (22.04 in Berlin); KGB knew through George Blake, KGB mole in MI6, during the planning stages, let it run to protect him; 'accidental' discovery planned for propaganda; intelligence genuine, no disinformation; 50,000 reels of tape, 443,000 transcribed conversations); CIA Museum 'About the Berlin Tunnel' (same figures; collection began May 1955, nearly a year; to protect Blake; press coverage marvelled at the audacity); NPR 2008 'CIA Looks Back On A Secret Postwar Berlin Tunnel' (1,476 ft, 3,100 tons, operated 11 months, Blake, Weiner); Wikipedia 'Operation Gold' (450 m, 1.8 m diameter, warehouse in Neukölln/Rudow with ELINT station as cover, Altglienicke; taps 11 months 11 days; Blake attended planning meetings in London and alerted the KGB; sign in German and Russian 'Entry is forbidden by the commanding general'; no known disinformation; 1961 Blake arrested, only then the West learned the tunnel was compromised); Bundesarchiv 'Kabelkrimi im Kalten Krieg' (decision Dec 1953, tunnel from Rudow from autumn 1954, finished May 1955, cables under Schönefelder Chaussee Moscow–Wünsdorf; eleven months, 50,000 magnetic tapes; 22.04.1956 street torn up, tunnel exposed; steel door sign 'Eintritt verboten im Auftrage des kommandierenden Generals'; Blake informed the Soviets, they did not disrupt it to protect him; international press conference 23.04.1956; open to visitors for some weeks); GHDI 'Public viewing of an American spy tunnel in East Berlin, May 3, 1956' (May 1955–April 1956, eleven months, opened to East Berliners 03.05.1956); Irish Times 30.01.2008 (heavy rains damaged a cable in spring 1956 = excuse to inspect; news conference; ~50,000 East Berliners paraded through; Blake; Kondrashev: traffic genuine); FCO Historians blog 2016 + Britannica 'George Blake' (betrayed the Berlin tunnel; 42-year sentence 1961; escaped 1966, Moscow). Left out (single source or disputed): cost ($6.5–6.7 M), exact numbers of conversations/hours (sources differ), 50,000 visitors, frost-free ground worry, sewer accident, Khrushchev's UK visit, Harvey."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ТОННЕЛЬ|ПОД ГРАНИЦЕЙ",
+   "subtitle": "БЕРЛИН · 1954–1956",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Предатель сидел на совещании, где придумали тоннель.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "figs": [],
+   "mood": "night",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Речь о тайном тоннеле ЦРУ под Берлином.",
+     "Речь о тайном тоннеле [ЦРУ] под [Берлином]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Москва знала о нём с самого начала.",
+     "{Москва знала} о нём с самого начала."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "night",
+   "sticker": "1. КРОТ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Его зовут Джордж Блейк.",
+     "Его зовут [Джордж Блейк]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "text": "MI6 · ЛОНДОН"
+    }
+   ],
+   "parts": [
+    [
+     "Офицер британской разведки МИ-6.",
+     "Офицер британской разведки [МИ-6]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "text": "MI6 · ЛОНДОН"
+    }
+   ],
+   "stamp": "КРОТ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "И тайный агент КГБ.",
+     "И тайный агент {КГБ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Он сидит на совещаниях, где готовят тоннель.",
+     "Он сидит на совещаниях, где готовят [тоннель]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.6,
+     "on": true
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И сразу сообщает Москве.",
+     "И сразу сообщает {Москве}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но КГБ делает странный ход.",
+     "Но [КГБ] делает {странный ход}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "props": [],
+   "dig_from": 0.0,
+   "dig": 1.0,
+   "tap": true,
+   "mood": "night",
+   "sticker": "2. ТИШИНА",
+   "parts": [
+    [
+     "Тоннель не трогают.",
+     "Тоннель {не трогают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 11,
+    "label": "МЕСЯЦЕВ",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Одиннадцать месяцев ЦРУ слушает их кабели.",
+     "11 месяцев [ЦРУ] слушает их кабели."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.9
+    }
+   ],
+   "info": null,
+   "sfx": "tick",
+   "parts": [
+    [
+     "Зачем отдавать свои секреты?",
+     "Зачем отдавать {свои секреты}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Чтобы спасти своего агента.",
+     "Чтобы спасти [своего агента]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Закроешь тоннель — и Блейка вычислят.",
+     "Закроешь тоннель — и Блейка {вычислят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.95
+    }
+   ],
+   "mood": "night",
+   "sticker": "3. ПЛЁНКИ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Может, по кабелям гнали ложь?",
+     "Может, по кабелям гнали {ложь}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "ЦРУ потом всё проверит.",
+     "[ЦРУ] потом всё проверит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.95
+    }
+   ],
+   "stamp": "НАСТОЯЩИЕ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Нет. Разговоры были настоящими.",
+     "Нет. Разговоры были [настоящими]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А у крота — свой финал.",
+     "А у крота — {свой финал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.72,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.8,
+     "in": 0.3
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Шестьдесят первый. Блейка разоблачают.",
+     "1961-й. Блейка {разоблачают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "42",
+    "label": "ГОДА ТЮРЬМЫ",
+    "y": 0.3
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сорок два года тюрьмы.",
+     "{42 года} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "wall",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.2,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [],
+     "rim": "red",
+     "move": 120
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Через пять лет он сбежит в Москву.",
+     "Через 5 лет он {сбежит в Москву}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 1.0,
+   "tap": true,
+   "figs": [],
+   "mood": "night",
+   "stamp": "НИЧЬЯ?",
+   "stamp_at": 0.6,
+   "parts": [
+    [
+     "КГБ знал всё. А ЦРУ получило правду.",
+     "[КГБ] знал всё. А [ЦРУ] получило правду."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Кто выиграл эту партию: ЦРУ или КГБ? Пиши в комментариях.",
+     "Кто выиграл: [ЦРУ] или [КГБ]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

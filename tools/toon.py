@@ -4127,3 +4127,163 @@ def pr_pill(c, x, y, s, t, o):
 
 
 PROPS.update(jet=pr_jet, pill=pr_pill)
+
+
+# ============================================================ crime17 2026-12-14 (Berlin spy tunnel, Operation Gold):
+# round steel-lined tunnel interior, border cross-section with a tunnel under the sector line
+
+def bg_spytunnel(ctx, t, cam, sc):
+    """Inside a round tunnel lined with bolted steel rings, receding to a vanishing point (540, 1000); thick telephone
+    cables along the right wall, caged lamps on top, duckboard floor (ground 1640). sc.far = "dark|lamp|door|light":
+    door = steel door with a forbidding sign at the far end; light = torch beams coming from the far end."""
+    vx, vy = 540, 1000
+    far = sc.get("far", "lamp")
+    with Layer(ctx, cam, 0.1) as c:
+        src(c, "#05080F"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        if far == "lamp":
+            glow(c, vx, vy, 260, C["warm"], 0.35)
+        elif far == "light":
+            for k in range(3):
+                a = 0.35 + 0.25 * math.sin(t * 4 + k * 2)
+                glow(c, vx - 40 + k * 40 + 20 * math.sin(t * 2 + k), vy + 10, 200, "#EAF4FF", a * 0.6)
+    with Layer(ctx, cam, 0.45) as c:
+        n = 16
+        for i in range(n, -1, -1):
+            f = 0.78 ** i
+            r = 900 * f
+            shade = mix("#05080F", "#4B5A78", max(0.0, 1 - i / n) ** 1.2)
+            c.set_line_width(max(2, 60 * f)); c.set_source_rgb(*shade)
+            c.arc(vx, vy, r, 0, 2 * math.pi); c.stroke()
+            if i < 9:   # bolts
+                for k in range(16):
+                    a = k * math.pi / 8
+                    src(c, "#8C9BB8", 0.6 * (1 - i / 9))
+                    c.arc(vx + math.cos(a) * r, vy + math.sin(a) * r, max(1.5, 9 * f), 0, 6.3); c.fill()
+        # gaps between rings (darker bands)
+        for i in range(n):
+            f = 0.78 ** i
+            c.set_line_width(max(1, 8 * f)); src(c, "#020409", 0.8)
+            c.arc(vx, vy, 900 * f * 0.89, 0, 2 * math.pi); c.stroke()
+        if far == "door":
+            src(c, "#2A3550"); rrect(c, vx - 70, vy - 110, 140, 200, 8); c.fill()
+            src(c, C["paper"]); c.rectangle(vx - 60, vy - 80, 120, 50); c.fill()
+            src(c, C["red"]); c.rectangle(vx - 60, vy - 80, 120, 10); c.fill()
+            for j in range(3):
+                src(c, C["ink"], 0.8); c.rectangle(vx - 50, vy - 62 + j * 10, 100 - j * 20, 5); c.fill()
+            glow(c, vx, vy, 160, C["cool"], 0.25)
+        # lamps on top
+        for i in (1, 3, 5, 7):
+            f = 0.78 ** i; lx, ly = vx, vy - 900 * f * 0.86
+            glow(c, lx, ly + 20 * f, 260 * f, C["warm"], 0.45)
+            src(c, "#FFE7B0"); c.arc(lx, ly + 10 * f, 22 * f, 0, 6.3); c.fill()
+        # cables along the right wall: 3 lines converging to the vanishing point
+        for k, col in enumerate(("#121212", "#1C1C1C", "#0E0E0E")):
+            a = -0.22 + k * 0.12
+            x0, y0 = vx + math.cos(a) * 860, vy + math.sin(a) * 860
+            c.set_line_width(46 - k * 6); src(c, col)
+            c.move_to(x0, y0); c.line_to(vx + math.cos(a) * 30, vy + math.sin(a) * 30); c.stroke()
+            c.set_line_width(4); src(c, "#3E4A62", 0.7)
+            c.move_to(x0, y0 - 14); c.line_to(vx + math.cos(a) * 30, vy + math.sin(a) * 30 - 1); c.stroke()
+    with Layer(ctx, cam, 0.8) as c:
+        # duckboard floor
+        src(c, "#2A1E14"); c.move_to(-400, 1700); c.line_to(W + 400, 1700); c.line_to(vx + 40, vy + 80); c.line_to(vx - 40, vy + 80); c.close_path(); c.fill()
+        for i in range(14):
+            f = 0.78 ** i
+            yy = vy + 80 + (1700 - vy - 80) * f
+            hw = 40 + (W / 2 + 400) * f
+            c.set_line_width(max(1, 10 * f)); src(c, "#140E08")
+            c.move_to(vx - hw, yy); c.line_to(vx + hw, yy); c.stroke()
+        src(c, "#000000", 0.5); c.rectangle(-400, 1700, W + 800, 600); c.fill()
+        g = cairo.LinearGradient(0, 1640, 0, H)
+        g.add_color_stop_rgba(0, *rgb("#000000", 0)); g.add_color_stop_rgba(1, *rgb("#000000", 0.6))
+        c.set_source(g); c.rectangle(-400, 1640, W + 800, H); c.fill()
+
+
+def bg_borderx(ctx, t, cam, sc):
+    """Cut-away view across a sector border at night. Surface at y 760: West on the left (a warehouse with a white
+    radar dome, chain-link fence), the border line at x 560 (striped post + red dashed line down through the earth),
+    East on the right (a road with a street lamp; three telephone cables run under it at y≈840). The tunnel runs from
+    the warehouse basement (x 200) under the border to below the cables (x 880) at y 1250–1330 (BELOW the subtitles'
+    centre band is avoided: keep sc.tlabel short). sc.dig 0..1 = tunnel length (grows from sc.dig_from in 1.5 s);
+    sc.tap -> tap chamber up to the cables with a pulsing yellow glow; sc.breach -> the road above the cables is dug
+    open (red torch glow); sc.side_labels (default True) -> «ЗАПАД» / «ВОСТОК» tags; sc.tlabel -> text under tunnel."""
+    sy = 760
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#060C1E", "#16264A"); stars(c, t, 60, 600, seed=21)
+    with Layer(ctx, cam, 0.35) as c:
+        skyline(c, t, 77, sy - 120, 60, 200, "#0D1830", win_p=0.12)
+        # West: warehouse + radar dome
+        src(c, "#24365C"); c.rectangle(40, sy - 230, 380, 230); c.fill()
+        src(c, "#0A1222"); c.rectangle(40, sy - 240, 380, 16); c.fill()
+        for k in range(4):
+            src(c, C["win"], 0.25); c.rectangle(70 + k * 90, sy - 170, 50, 40); c.fill()
+        src(c, "#0A1222"); c.rectangle(300, sy - 330, 16, 100); c.fill()
+        src(c, "#DCE6F5"); c.arc(308, sy - 350, 62, math.pi, 2 * math.pi); c.fill()
+        src(c, "#B9C5DB"); c.rectangle(246, sy - 352, 124, 18); c.fill()
+        glow(c, 308, sy - 380, 120, C["cool"], 0.18)
+        c.set_line_width(2); src(c, "#7D8CA8", 0.6)
+        for xx in range(20, 540, 24):
+            c.move_to(xx, sy - 60); c.line_to(xx + 24, sy); c.stroke(); c.move_to(xx + 24, sy - 60); c.line_to(xx, sy); c.stroke()
+        # border post
+        for j in range(6):
+            src(c, C["red"] if j % 2 == 0 else "#F3EEE2"); c.rectangle(552, sy - 180 + j * 30, 18, 30); c.fill()
+        # East: road + lamp
+        src(c, "#1A2236"); c.rectangle(600, sy - 24, W - 560, 24); c.fill()
+        src(c, "#F3EEE2", 0.5)
+        for xx in range(620, W + 40, 90):
+            c.rectangle(xx, sy - 14, 44, 5); c.fill()
+        lamp_post(c, 980, sy - 24, t, 300)
+        src(c, "#05090F"); c.rectangle(-400, sy - 6, W + 800, 12); c.fill()
+        # earth
+        src(c, "#2A1E16"); c.rectangle(-400, sy + 6, W + 800, H); c.fill()
+        rnd = random.Random(9)
+        for _ in range(150):
+            src(c, "#3A2A1E", 0.9); c.arc(rnd.uniform(-100, W + 100), rnd.uniform(sy + 30, H), rnd.uniform(3, 10), 0, 6.3); c.fill()
+        for k in range(5):
+            src(c, "#20160F"); c.rectangle(-400, sy + 140 + k * 200, W + 800, 6); c.fill()
+        # border line down through the earth
+        c.set_line_width(6); src(c, C["red"], 0.85); c.set_dash([22, 16])
+        c.move_to(561, sy); c.line_to(561, H); c.stroke(); c.set_dash([])
+        # cables under the road
+        for k in range(3):
+            c.set_line_width(14); src(c, "#0A0A0A"); c.move_to(600, sy + 70 + k * 24); c.line_to(W + 400, sy + 70 + k * 24); c.stroke()
+        # warehouse basement + shaft
+        src(c, "#0B1220"); c.rectangle(80, sy + 10, 300, 170); c.fill()
+        glow(c, 230, sy + 90, 130, C["warm"], 0.35)
+        ty0, ty1 = 1250, 1330
+        src(c, "#05080F"); c.rectangle(170, sy + 180, 70, ty1 - sy - 180); c.fill()
+        x_start, x_end = 170, 900
+        d0 = sc.get("dig_from", sc.get("dig", 1.0)); d1 = sc.get("dig", 1.0)
+        d = d0 + (d1 - d0) * sm(min(1.0, t / 1.5))
+        xe = x_start + (x_end - x_start) * d
+        src(c, "#05080F"); c.rectangle(x_start, ty0, xe - x_start, ty1 - ty0); c.fill()
+        c.set_line_width(5); src(c, "#7D8CA8", 0.8)
+        for xx in range(int(x_start) + 40, int(xe) - 6, 46):
+            c.move_to(xx, ty0); c.line_to(xx, ty1); c.stroke()           # steel rings
+        src(c, "#5A6884"); c.rectangle(x_start, ty0, xe - x_start, 6); c.fill(); c.rectangle(x_start, ty1 - 6, xe - x_start, 6); c.fill()
+        if d < 0.999:
+            glow(c, xe, (ty0 + ty1) / 2, 70, C["warm"], 0.5)
+        else:
+            for xx in range(260, 880, 150):
+                glow(c, xx, ty0 + 30, 40, C["warm"], 0.45)
+        if sc.get("tap"):
+            src(c, "#05080F"); c.rectangle(850, sy + 130, 80, ty0 - sy - 120); c.fill()
+            c.set_line_width(4); src(c, C["yel"], 0.9)
+            for k in range(3):
+                c.move_to(870 + k * 20, sy + 80 + k * 24); c.line_to(870 + k * 20, ty0 + 20); c.stroke()
+            glow(c, 890, sy + 100, 120 + 20 * math.sin(t * 6), C["yel"], 0.55)
+        if sc.get("breach"):
+            src(c, "#05080F"); c.move_to(820, sy - 4); c.line_to(960, sy - 4); c.line_to(930, sy + 130); c.line_to(850, sy + 130); c.close_path(); c.fill()
+            src(c, "#3A2A1E"); c.move_to(780, sy); c.line_to(820, sy - 40); c.line_to(860, sy); c.close_path(); c.fill()
+            c.move_to(930, sy); c.line_to(980, sy - 46); c.line_to(1020, sy); c.close_path(); c.fill()
+            for k in range(2):
+                glow(c, 860 + k * 60 + 15 * math.sin(t * 3 + k), sy + 70, 90, "#EAF4FF", 0.30 + 0.1 * math.sin(t * 5 + k))
+        if sc.get("side_labels", True):
+            for (txt, x, col) in (("ЗАПАД", 270, C["cool"]), ("ВОСТОК", 830, C["red"])):
+                label(c, txt, x, 1560, 46, col, HEADF, stroke=6)
+        if sc.get("tlabel"):
+            label(c, sc["tlabel"], (x_start + xe) / 2, ty1 + 90, 60, C["yel"], HEADF, stroke=6)
+
+
+BGS.update(spytunnel=bg_spytunnel, borderx=bg_borderx)
+GROUND.update(spytunnel=1560, borderx=760)

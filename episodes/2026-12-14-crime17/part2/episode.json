@@ -1,0 +1,528 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Тоннель под Берлином",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Тоннель под Берлином — часть 2 из 3\nСолдаты раскапывают кабель «после дождей» и находят прослушку. По стальной трубе они доходят до двери с надписью «Вход воспрещён». Москва устраивает пресс-конференцию и пускает в тоннель берлинцев. Но находка была не случайной.\nВаша версия — кто их предупредил? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #берлин #цру #история",
+ "package": {
+  "title": "Тоннель под Берлином — часть 2",
+  "source": "CIA 'Berlin Tunnel: America's Ear Behind the Iron Curtain' (cia.gov/stories, 2024: 1,476 ft; cover = US Air Force radar site and warehouse in West Berlin, warehouse basement for the spoil; 3,100 tons of soil, 125 tons of steel liner, rings ~6 ft; Dulles approved Jan 1954, construction ~1 year; collection from 11.05.1955; exceptionally rainy spring, short circuits, soldiers unearth a cable to check damage and find it tapped and routed into a tunnel, 21.04.1956 (22.04 in Berlin); KGB knew through George Blake, KGB mole in MI6, during the planning stages, let it run to protect him; 'accidental' discovery planned for propaganda; intelligence genuine, no disinformation; 50,000 reels of tape, 443,000 transcribed conversations); CIA Museum 'About the Berlin Tunnel' (same figures; collection began May 1955, nearly a year; to protect Blake; press coverage marvelled at the audacity); NPR 2008 'CIA Looks Back On A Secret Postwar Berlin Tunnel' (1,476 ft, 3,100 tons, operated 11 months, Blake, Weiner); Wikipedia 'Operation Gold' (450 m, 1.8 m diameter, warehouse in Neukölln/Rudow with ELINT station as cover, Altglienicke; taps 11 months 11 days; Blake attended planning meetings in London and alerted the KGB; sign in German and Russian 'Entry is forbidden by the commanding general'; no known disinformation; 1961 Blake arrested, only then the West learned the tunnel was compromised); Bundesarchiv 'Kabelkrimi im Kalten Krieg' (decision Dec 1953, tunnel from Rudow from autumn 1954, finished May 1955, cables under Schönefelder Chaussee Moscow–Wünsdorf; eleven months, 50,000 magnetic tapes; 22.04.1956 street torn up, tunnel exposed; steel door sign 'Eintritt verboten im Auftrage des kommandierenden Generals'; Blake informed the Soviets, they did not disrupt it to protect him; international press conference 23.04.1956; open to visitors for some weeks); GHDI 'Public viewing of an American spy tunnel in East Berlin, May 3, 1956' (May 1955–April 1956, eleven months, opened to East Berliners 03.05.1956); Irish Times 30.01.2008 (heavy rains damaged a cable in spring 1956 = excuse to inspect; news conference; ~50,000 East Berliners paraded through; Blake; Kondrashev: traffic genuine); FCO Historians blog 2016 + Britannica 'George Blake' (betrayed the Berlin tunnel; 42-year sentence 1961; escaped 1966, Moscow). Left out (single source or disputed): cost ($6.5–6.7 M), exact numbers of conversations/hours (sources differ), 50,000 visitors, frost-free ground worry, sewer accident, Khrushchev's UK visit, Harvey."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ТОННЕЛЬ|ПОД ГРАНИЦЕЙ",
+   "subtitle": "БЕРЛИН · 1954–1956",
+   "bg": "spytunnel",
+   "far": "light",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.36,
+     "s": 0.72,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.64,
+     "s": 0.66,
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Под улицей солдаты находят чужой тоннель.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "figs": [],
+   "dig": 1.0,
+   "tap": true,
+   "mood": "night",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это тайный тоннель ЦРУ под Берлином.",
+     "Это тайный тоннель [ЦРУ] под [Берлином]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "tape",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Почти год он подслушивает советские кабели.",
+     "Почти [год] он подслушивает {советские кабели}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "fx": [
+    "rain"
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "props": [],
+   "sticker": "1. ПОВОД",
+   "sfx": "thunder",
+   "parts": [
+    [
+     "Официально — дожди и поломки на линии.",
+     "Официально — [дожди] и поломки на линии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "fx": [],
+   "breach": true,
+   "dig": 1.0,
+   "tap": true,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.74,
+     "s": 0.3,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.78,
+    0.42
+   ],
+   "parts": [
+    [
+     "Солдаты раскапывают кабель.",
+     "Солдаты {раскапывают кабель}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "breach": true,
+   "dig": 1.0,
+   "tap": true,
+   "figs": [],
+   "stamp": "ПРОСЛУШКА",
+   "stamp_at": 0.4,
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "И видят: к нему кто-то подключился.",
+     "И видят: к нему {кто-то подключился}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "light",
+   "mood": "night",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Провода уходят вниз, в стальную трубу.",
+     "Провода уходят вниз, в [стальную трубу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "figs": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но самое странное — не этот тоннель.",
+     "Но самое странное — {не этот тоннель}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "door",
+   "props": [],
+   "mood": "night",
+   "sticker": "2. ДВЕРЬ",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.38,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.62,
+     "s": 0.68,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Солдаты идут по тоннелю на запад.",
+     "Солдаты идут по тоннелю [на запад]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "door",
+   "figs": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.52
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Впереди — стальная дверь с табличкой.",
+     "Впереди — [стальная дверь] с табличкой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0,
+     "text": "ВХОД ВОСПРЕЩЁН"
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "На ней по-русски и по-немецки: «Вход воспрещён».",
+     "На ней по-русски и по-немецки: {«Вход воспрещён»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "3. ШОУ",
+   "sfx": "riser",
+   "mood": "night",
+   "parts": [
+    [
+     "Москва не прячет находку. Наоборот.",
+     "[Москва] не прячет находку. {Наоборот}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": {
+    "k": "date",
+    "d": 23,
+    "m": "АПРЕЛЯ",
+    "year": 1956,
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Двадцать третьего апреля — пресс-конференция.",
+     "23 апреля — [пресс-конференция]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "text": "ТОННЕЛЬ ШПИОНОВ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Журналистам показывают шпионский тоннель.",
+     "Журналистам показывают [шпионский тоннель]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "spytunnel",
+   "far": "lamp",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "parts": [
+    [
+     "Потом туда пускают тысячи берлинцев.",
+     "Потом туда пускают [тысячи берлинцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Кажется, ЦРУ просто не повезло.",
+     "Кажется, [ЦРУ] просто {не повезло}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но через пять лет всплывёт правда.",
+     "Но через [5 лет] всплывёт правда."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "stamp": "НЕ СЛУЧАЙНО",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "parts": [
+    [
+     "Находка была не случайной.",
+     "Находка была {не случайной}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig_from": 0.0,
+   "dig": 0.4,
+   "tap": false,
+   "breach": false,
+   "figs": [],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Москва знала о тоннеле с самого начала.",
+     "{Москва знала} о тоннеле с самого начала."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "borderx",
+   "dig": 0.0,
+   "frame": "close",
+   "focus": [
+    0.22,
+    0.5
+   ],
+   "parts": [
+    [
+     "Ещё до первой лопаты.",
+     "Ещё до {первой лопаты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Значит, её кто-то предупредил.",
+     "Значит, её {кто-то предупредил}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "frame": "close",
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто-то из тех, кто сидел за этим столом…",
+     "Кто-то из тех, кто {сидел за этим столом}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
