@@ -1,0 +1,541 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Слуга с ключом",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Слуга с ключом — часть 2 из 3\nДнём слуга поёт послу под пианино, ночью снимает тайны союзников — даже кодовое слово высадки во Франции. Лондон узнаёт об утечке, а у немецкого куратора появляется новая секретарша со своей тайной.\nВаша версия — успеет Цицерон уйти или его поймают? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #цицерон #анкара #история",
+ "package": {
+  "title": "Слуга с ключом — часть 2",
+  "source": "Wikipedia 'Elyesa Bazna' (valet to Sir Hughe Knatchbull-Hugessen, British ambassador in Ankara, 1943; 26.10.1943 approach to German embassy via Jenke's wife and SD officer L. C. Moyzisch; £20,000 for two rolls; impressions/copies of key to document box and safe; photographed while ambassador slept/bathed/played piano, sang German Lieder; codename Cicero from von Papen for eloquence; Moscow/Tehran/Cairo conferences, 'until Overlord is launched'; German FO doubted reliability, Ribbentrop wary, showed prints to Hitler; MI5/Kolbe-Dulles warning, British security men, alarm; Cornelia (Nele) Kapp hired Jan 1944, spied for Americans; left embassy spring 1944 without trouble, identified only after war; about half paid in counterfeit notes (Operation Bernhard); night watchman in Munich, died 21.12.1970 Munich; disputed whether under British control); Hansard HC Deb 18.10.1950 vol 478 cc2023-4 (Bevin: valet photographed highly secret documents and sold films to the Germans, no documents stolen); CIA Historical Review, D. Heatts 'Footnote to Cicero' (paid in English pound notes, counterfeit money, Nele Kapp escape to Americans via Cyprus/Cairo, 'Cicero himself was never brought to book', poor man in Ankara); Warfare History Network, K. Bell 2005 (wax impressions while drawing bath, £20,000 first two rolls then £15,000, Moscow conference, Overlord, German scepticism, British search and new locks, resigned and vanished into Ankara, notes counterfeit exposed by bank, hotel collapsed, sued West Germany for pension - dismissed, night watchman in Munich, died Dec 1970 Munich aged 66); All That's Interesting 2023 (26.10.1943, wax key impressions in bath, von Papen 'Cicero' eloquence, Moscow/Tehran/Cairo, Overlord, too good -> fakes, Kapp Jan 1944 for OSS, ~£300,000, as many as half forged by Sachsenhausen inmates, pension denied, night watchman Munich, died 21.12.1970 penniless); La Libre Belgique 03.05.2026 (26.10.1943, £20,000, eloquence, von Papen feared a trap, British strengthened security, fled with £300,000, fake notes found, ruined, sued Germany without success, died 1970). Left out (single source/disputed): exact camera, number of photos (52/112/400), hotel, Kapp month, Kolbe details, plant theory, Sofia raids."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "СЛУГА|С КЛЮЧОМ",
+   "subtitle": "АНКАРА · 1943–1944",
+   "bg": "map",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "У немцев — тайное имя высадки в Нормандии.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm",
+     "s": 0.7,
+     "dir": 1,
+     "pose": "walk",
+     "x": 0.35,
+     "move": 30
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Анкара, сорок третий: слуга посла продаёт его тайны.",
+     "Анкара, 1943-й: слуга посла {продаёт его тайны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "OVERLORD",
+    "label": "КОДОВОЕ СЛОВО",
+    "y": 0.28
+   },
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "На его снимке — слово «Оверлорд».",
+     "На его снимке — слово {«Оверлорд»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": null,
+   "props": [],
+   "stamp": "СОВ. СЕКРЕТНО",
+   "stamp_at": 0.4,
+   "mood": "danger",
+   "parts": [
+    [
+     "Так союзники называют высадку во Франции.",
+     "Так союзники называют {высадку во Франции}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Досмотри: главная угроза для шпиона — не британцы.",
+     "Досмотри: главная угроза для шпиона — {не британцы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "sticker": "1. ДНЁМ",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm",
+     "s": 0.85,
+     "dir": 1,
+     "pose": "stand",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "music",
+     "x": 0.6,
+     "y": 0.5,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Днём посол играет на пианино.",
+     "Днём посол играет на [пианино]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "parts": [
+    [
+     "А слуга поёт ему немецкие песни.",
+     "А слуга поёт ему [немецкие песни]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НОЧЬЮ",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.66,
+     "y": 0.86,
+     "s": 0.85
+    },
+    {
+     "k": "key",
+     "x": 0.4,
+     "y": 0.6,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm",
+     "s": 0.85,
+     "dir": 1,
+     "pose": "crouch",
+     "x": 0.3
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "А ночью снова открывает сейф.",
+     "А ночью снова {открывает сейф}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "list",
+    "items": [
+     "МОСКВА",
+     "ТЕГЕРАН",
+     "КАИР"
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Он снимает тайны встреч союзников.",
+     "Он снимает тайны [встреч союзников]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "А тем временем Лондон бьёт тревогу.",
+     "А тем временем {Лондон бьёт тревогу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "fx": [],
+   "sticker": "3. УТЕЧКА",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.28,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Британцы узнают: в Анкаре утечка.",
+     "Британцы узнают: в Анкаре {утечка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.7,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.7,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "В посольство приезжают проверяющие.",
+     "В посольство приезжают [проверяющие]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm",
+     "s": 0.85,
+     "dir": 1,
+     "pose": "stand",
+     "x": 0.45
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "parts": [
+    [
+     "Но на слугу никто не смотрит.",
+     "Но на слугу [никто не смотрит]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Опасность ждёт его у самих немцев.",
+     "Опасность ждёт его {у самих немцев}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "4. СЕКРЕТАРША",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1944",
+    "label": "ЯНВАРЬ",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Январь сорок четвёртого. У куратора — новая секретарша.",
+     "1944-й. У куратора — [новая секретарша]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "film",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Она рядом со всеми делами Цицерона.",
+     "Она рядом со всеми делами [Цицерона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Но у неё своя тайна.",
+     "Но у неё {своя тайна}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1,
+     "text": "USA"
+    }
+   ],
+   "stamp": "АГЕНТ США",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Она работает на американцев.",
+     "Она работает на {американцев}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "run",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red",
+     "move": 140
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И однажды она исчезает.",
+     "И однажды она {исчезает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.6,
+     "text": "ЦИЦЕРОН"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А она знает про Цицерона.",
+     "А она знает {про Цицерона}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "bg": "mansion",
+   "sfx": "riser",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "rim": "red",
+     "s": 0.75,
+     "dir": 1,
+     "pose": "stand",
+     "x": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "Петля вокруг слуги затягивается…",
+     "Петля вокруг слуги {затягивается}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

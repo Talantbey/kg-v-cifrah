@@ -1,0 +1,468 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Слуга с ключом",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Слуга с ключом — часть 3 из 3\nЦицерон уходит с горой британских фунтов, и его так и не ловят. Но после войны выясняется, что с этими деньгами не так, и чем закончилась жизнь самого успешного слуги-шпиона.\nКто кого перехитрил: шпион или Германия? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #цицерон #анкара #история",
+ "package": {
+  "title": "Слуга с ключом — часть 3",
+  "source": "Wikipedia 'Elyesa Bazna' (valet to Sir Hughe Knatchbull-Hugessen, British ambassador in Ankara, 1943; 26.10.1943 approach to German embassy via Jenke's wife and SD officer L. C. Moyzisch; £20,000 for two rolls; impressions/copies of key to document box and safe; photographed while ambassador slept/bathed/played piano, sang German Lieder; codename Cicero from von Papen for eloquence; Moscow/Tehran/Cairo conferences, 'until Overlord is launched'; German FO doubted reliability, Ribbentrop wary, showed prints to Hitler; MI5/Kolbe-Dulles warning, British security men, alarm; Cornelia (Nele) Kapp hired Jan 1944, spied for Americans; left embassy spring 1944 without trouble, identified only after war; about half paid in counterfeit notes (Operation Bernhard); night watchman in Munich, died 21.12.1970 Munich; disputed whether under British control); Hansard HC Deb 18.10.1950 vol 478 cc2023-4 (Bevin: valet photographed highly secret documents and sold films to the Germans, no documents stolen); CIA Historical Review, D. Heatts 'Footnote to Cicero' (paid in English pound notes, counterfeit money, Nele Kapp escape to Americans via Cyprus/Cairo, 'Cicero himself was never brought to book', poor man in Ankara); Warfare History Network, K. Bell 2005 (wax impressions while drawing bath, £20,000 first two rolls then £15,000, Moscow conference, Overlord, German scepticism, British search and new locks, resigned and vanished into Ankara, notes counterfeit exposed by bank, hotel collapsed, sued West Germany for pension - dismissed, night watchman in Munich, died Dec 1970 Munich aged 66); All That's Interesting 2023 (26.10.1943, wax key impressions in bath, von Papen 'Cicero' eloquence, Moscow/Tehran/Cairo, Overlord, too good -> fakes, Kapp Jan 1944 for OSS, ~£300,000, as many as half forged by Sachsenhausen inmates, pension denied, night watchman Munich, died 21.12.1970 penniless); La Libre Belgique 03.05.2026 (26.10.1943, £20,000, eloquence, von Papen feared a trap, British strengthened security, fled with £300,000, fake notes found, ruined, sued Germany without success, died 1970). Left out (single source/disputed): exact camera, number of photos (52/112/400), hotel, Kapp month, Kolbe details, plant theory, Sofia raids."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "СЛУГА|С КЛЮЧОМ",
+   "subtitle": "АНКАРА · 1943–1944",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "s": 0.85,
+     "dir": 1,
+     "pose": "walk",
+     "x": 0.3,
+     "move": 40
+    }
+   ],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.72,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Шпион исчезает с горой британских фунтов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Анкара: слуга британского посла продавал немцам его тайны.",
+     "Анкара: слуга британского посла продавал {немцам} его тайны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "£300 000",
+    "label": "ПО ДАННЫМ ИСТОРИКОВ",
+    "y": 0.27
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "n": 6
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Ему заплатили около трёхсот тысяч фунтов.",
+     "Ему заплатили около [300 000 фунтов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Досмотри: главный обман этой истории — впереди.",
+     "Досмотри: {главный обман} — впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "mood": "night",
+   "sticker": "1. УХОД",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "s": 0.7,
+     "dir": 1,
+     "pose": "walk",
+     "x": 0.4,
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Весной сорок четвёртого слуга уходит.",
+     "Весной 1944-го слуга [уходит]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": "НЕ ПОЙМАН",
+   "stamp_at": 0.35,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Британцы так его и не поймали.",
+     "Британцы так его {и не поймали}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3,
+     "n": 6
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Он богат. Он свободен. Почти.",
+     "Он [богат]. Он [свободен]. {Почти}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "sticker": "2. ДЕНЬГИ",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "s": 0.8,
+     "dir": 1,
+     "pose": "stand",
+     "x": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "После войны он начинает тратить фунты.",
+     "После войны он начинает [тратить фунты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "n": 3
+    },
+    {
+     "k": "magnifier",
+     "x": 0.55,
+     "y": 0.64,
+     "s": 0.9,
+     "in": 0.2
+    }
+   ],
+   "parts": [
+    [
+     "Купюры берут на проверку.",
+     "Купюры берут [на проверку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Они фальшивые.",
+     "Они {фальшивые}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "50%",
+    "label": "ПОДДЕЛКА",
+    "y": 0.3
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "Почти половина его денег — подделка.",
+     "Почти половина его денег — {подделка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Их печатали узники нацистского концлагеря.",
+     "Их печатали узники {нацистского концлагеря}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.6,
+     "text": "ЦИЦЕРОН"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Германия обманула своего лучшего шпиона.",
+     "Германия {обманула} своего лучшего шпиона."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "council",
+   "sticker": "3. ПРИЗНАНИЕ",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "tie"
+     ],
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "В пятидесятом министр Британии признаёт в парламенте:",
+     "В [1950-м] министр Британии признаёт:"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.7,
+     "text": "СЛУГА ПОСЛА"
+    }
+   ],
+   "parts": [
+    [
+     "да, слуга посла продавал снимки немцам.",
+     "да, слуга посла {продавал снимки} немцам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": "4. ФИНАЛ",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "coat"
+     ],
+     "rim": "warm",
+     "s": 0.8,
+     "dir": 1,
+     "pose": "point",
+     "x": 0.35
+    }
+   ],
+   "parts": [
+    [
+     "Цицерон требует у Германии пенсию.",
+     "Цицерон требует у Германии [пенсию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "parts": [
+    [
+     "Ему отказывают.",
+     "Ему {отказывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "night",
+   "fx": [
+    "snow"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "cap",
+      "coat"
+     ],
+     "rim": "cool",
+     "s": 0.8,
+     "dir": 1,
+     "pose": "stand",
+     "x": 0.45
+    }
+   ],
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.7,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Он становится ночным сторожем в Мюнхене.",
+     "Он становится [ночным сторожем] в Мюнхене."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1970",
+    "label": "МЮНХЕН",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "И умирает там в семидесятом. Бедным.",
+     "И умирает там в 1970-м. {Бедным}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Кто кого перехитрил? Пиши: шпион или Германия.",
+     "Кто кого перехитрил? Пиши: [шпион] или [Германия]."
+    ]
+   ]
+  }
+ ]
+}
