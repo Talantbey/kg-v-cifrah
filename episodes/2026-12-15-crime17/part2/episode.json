@@ -1,0 +1,544 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Охотник на самого себя",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Охотник на самого себя — часть 2 из 3\nПеребежчик в Стамбуле исчезает, а Филби остаётся вне подозрений. В 1951-м двое британских дипломатов бегут в СССР, и все ищут, кто их предупредил. Парламент Филби оправдывает, он уезжает журналистом в Бейрут. Но в январе 1963-го туда прилетает его старый друг из разведки.\nВаша версия — признается он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна #филби #кембриджскаяпятёрка #история",
+ "package": {
+  "title": "Охотник на самого себя — часть 2",
+  "source": "Kim Philby, cross-checked: History Hit '10 Facts About Kim Philby' (2023: MI6 1940 via Burgess; head of counter-Soviet intelligence by end of war; First Secretary/MI6 rep in Washington 1949; warning let Burgess and Maclean escape 1951; resigned 1951; cleared by Macmillan 1955; Aug 1956 Beirut, Observer and Economist, renewed MI6 work; vanished 23.01.1963, thought to be on a Soviet ship; confirmed 01.07.1963, asylum 30.07.1963; some believe MI6 let him escape to avoid a trial; died 1988); EBSCO Research Starters 'Kim Philby' (recruited June 1934; Franco medal 1938; 1944 head of new SIS section on Soviet counterintelligence; Sept 1945 Soviet diplomat in Turkey, Philby alerted the KGB, Volkov shipped back to Moscow; 1949 Washington liaison; asked to resign; cleared 1955; Beirut; partial admission 1963; buried with KGB honours 1988); The Week 2022 (recruited 1934; MI6 liaison with CIA/FBI; press conference in his mother's flat 1955; died Moscow 1988); UK National Archives blog 'Confessions from the Cambridge Five' (spied 1934-46; Volkov and wife executed; old friend Nicholas Elliott, Beirut, partial confession 11.01.1963); Wikipedia 'Konstantin Volkov' (NKVD vice consul Istanbul, 04.09.1945, offered names of Soviet agents in Britain incl. head of a counter-espionage organisation in London (Reed's recollection), Philby stalled ~3 weeks, Volkov hustled onto a Soviet plane); Spartacus Educational (Section IX Sept 1944; Philby arrived Turkey 26.09.1945, 22 days); LRB, Tom Carver 'Diary' 2012 (Elliott 10.01.1963, immunity offer for full confession, partial confession, Elliott back to London; 23.01.1963 rainstorm, 'back around six' for a dinner party, phone call 'meet you there at eight', wife alone, home around midnight; not tailed; Soviet freighter Dolmatova left that night; Macmillan 'no reason to conclude...'; press conference 'last time I spoke to a communist... 1934'); Carnegie 'Requiem for a spy' 2021 (ship bound for Odessa; many think MI6 let him escape, Hanning thinks not deliberate); Moscow Times 2014 (died May 1988, Kuntsevo; KGB distrust). Left out: Spanish Civil War shell, exact Commons date, Albania, 'Volkov bandaged', Elliott's '24-hour start' (anecdote), KGB rank, stamp."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АГЕНТ МОСКВЫ|В МИ-6",
+   "subtitle": "ЛОНДОН · БЕЙРУТ · 1934–1963",
+   "bg": "airport",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "move": 40
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "cap",
+      "coat"
+     ],
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Перебежчика уводят к самолёту на Москву.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "mood": "night",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Британский разведчик Ким Филби — агент Москвы.",
+     "Британский разведчик [Ким Филби] — {агент Москвы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "stamp": "ИСЧЕЗ",
+   "stamp_at": 0.55,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Через три недели он в Стамбуле. Перебежчика нет.",
+     "Через [3 недели] он в Стамбуле. Перебежчика {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Москву предупредил сам Филби.",
+     "Москву предупредил {сам Филби}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: всё решит разговор со старым другом.",
+     "Досмотри: всё решит разговор {со старым другом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ВАШИНГТОН",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.75,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.25,
+      0.34,
+      "ВАШИНГТОН"
+     ]
+    ],
+    "icon": "plane"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Сорок девятый. Он в Вашингтоне.",
+     "1949-й. Он в [Вашингтоне]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Он — связной с ЦРУ и ФБР.",
+     "Он — связной с [ЦРУ] и [ФБР]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Американцы ищут агента в британском МИДе.",
+     "Американцы ищут {агента} в британском МИДе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.4,
+     "text": "БЕГИТЕ"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Это его товарищ. Филби подаёт сигнал.",
+     "Это его товарищ. Филби {подаёт сигнал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat",
+      "bag"
+     ],
+     "rim": "cool",
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "stamp": "СБЕЖАЛИ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Пятьдесят первый. Два дипломата бегут в СССР.",
+     "1951-й. Два дипломата {бегут в СССР}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.75,
+     "text": "ТРЕТИЙ ЧЕЛОВЕК?"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто их предупредил?",
+     "{Кто их предупредил?}"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ],
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Под подозрением Филби. Он уходит из разведки.",
+     "Под подозрением [Филби]. Он уходит {из разведки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "council",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "sticker": "2. ПАРЛАМЕНТ",
+   "stamp": "ОПРАВДАН",
+   "stamp_at": 0.6,
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Пятьдесят пятый. Парламент его оправдывает.",
+     "1955-й. Парламент его {оправдывает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "parts": [
+    [
+     "Филби созывает журналистов.",
+     "Филби созывает [журналистов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Последний раз с коммунистом я говорил в тридцать четвёртом.",
+     "«Последний раз с коммунистом я говорил в [1934-м]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "1934",
+    "label": "ГОД ВЕРБОВКИ",
+    "y": 0.3
+   },
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "В тот самый год его завербовали.",
+     "В тот самый год {его завербовали}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "sticker": "3. БЕЙРУТ",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.78,
+      0.38,
+      "БЕЙРУТ"
+     ]
+    ],
+    "icon": "plane"
+   },
+   "parts": [
+    [
+     "Он уезжает журналистом в Бейрут.",
+     "Он уезжает журналистом [в Бейрут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в Лондоне появляются новые улики.",
+     "Но в Лондоне появляются {новые улики}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ],
+     "rim": "cool",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Шестьдесят третий. Прилетает старый друг.",
+     "1963-й. Прилетает [старый друг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.8,
+     "dir": -1,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Друг смотрит ему в глаза. И говорит…",
+     "Друг смотрит ему в глаза. {И говорит…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

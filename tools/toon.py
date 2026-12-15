@@ -4287,3 +4287,48 @@ def bg_borderx(ctx, t, cam, sc):
 
 BGS.update(spytunnel=bg_spytunnel, borderx=bg_borderx)
 GROUND.update(spytunnel=1560, borderx=760)
+
+
+# ---- night freighter (crime17 2026-12-15, Philby's escape from Beirut)
+
+def pr_ship(c, x, y, s, t, o):
+    """Night cargo ship in side view: long dark hull, bridge house with lit windows, a funnel with drifting smoke, cargo
+    cranes, a red mast light; y = water line; o.move = px/s drift (to the right with dir 1), o.dir = 1|-1."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x + o.get("move", 0) * t * d, y + 4 * math.sin(t * 1.1)); c.scale(s * d, s)
+    src(c, "#05080F")
+    c.move_to(-520, -150); c.line_to(470, -150); c.line_to(540, -210); c.line_to(560, -210)
+    c.line_to(480, 0); c.line_to(-470, 0); c.line_to(-540, -170); c.close_path(); c.fill()        # hull
+    src(c, "#0B1426"); c.rectangle(-500, -150, 980, 14); c.fill()                                   # deck line
+    src(c, "#070C18"); c.rectangle(-420, -330, 250, 180); c.fill(); c.rectangle(-390, -400, 190, 70); c.fill()   # bridge
+    src(c, "#070C18"); c.move_to(-130, -150); c.line_to(-110, -420); c.line_to(-40, -420); c.line_to(-30, -150); c.close_path(); c.fill()  # funnel
+    src(c, C["red"], 0.85); c.rectangle(-112, -400, 74, 22); c.fill()
+    for i in range(6):                                                                                # smoke
+        ph = (t * 0.35 + i / 6) % 1
+        xx = -75 - 220 * ph; yy = -440 - 200 * ph
+        g = cairo.RadialGradient(xx, yy, 0, xx, yy, 50 + 90 * ph)
+        g.add_color_stop_rgba(0, 0.55, 0.6, 0.7, 0.35 * (1 - ph)); g.add_color_stop_rgba(1, 0.55, 0.6, 0.7, 0)
+        c.set_source(g); c.arc(xx, yy, 50 + 90 * ph, 0, 6.3); c.fill()
+    c.set_line_width(10); src(c, "#070C18")
+    for mx in (80, 300):                                                                              # cranes
+        c.move_to(mx, -150); c.line_to(mx, -470); c.stroke()
+        c.move_to(mx, -440); c.line_to(mx + 150, -260); c.stroke()
+    c.set_line_width(3)
+    for mx in (80, 300):
+        c.move_to(mx + 150, -260); c.line_to(mx + 150, -170); c.stroke()
+    for i in range(5):                                                                                # lit windows
+        src(c, C["yel"], 0.85); c.rectangle(-405 + i * 46, -300, 26, 22); c.fill()
+    for i in range(3):
+        src(c, C["yel"], 0.75); c.rectangle(-370 + i * 52, -385, 30, 20); c.fill()
+    for i in range(9):                                                                                # portholes
+        src(c, C["warm"], 0.55 + 0.3 * ((i * 7) % 3 == 0)); c.arc(-380 + i * 95, -85, 11, 0, 6.3); c.fill()
+    glow(c, 300, -480, 40, C["red"], 0.65 if (t * 1.2) % 1 < 0.5 else 0.2)
+    glow(c, -300, -330, 160, C["warm"], 0.15)
+    src(c, "#E9F0FA", 0.4)                                                                            # foam
+    for i in range(8):
+        xx = -500 + i * 140 + 20 * math.sin(t * 3 + i)
+        c.save(); c.translate(xx, -4); c.scale(1, 0.25); c.arc(0, 0, 40 + 10 * math.sin(t * 4 + i), 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+PROPS.update(ship=pr_ship)
