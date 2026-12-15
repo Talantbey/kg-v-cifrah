@@ -1,0 +1,713 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Большая игра",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Большая игра — часть 2 из 3\nТреппера берут прямо в кресле дантиста. Немцы не расстреливают его — его рации продолжат работать на Москву, только тексты теперь пишут они. Треппер соглашается или делает вид — и тайно отправляет в Москву отчёт. А потом его ведут в аптеку, у которой есть второй выход.\nВаша версия — уйдёт он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #краснаякапелла #треппер #история #париж",
+ "package": {
+  "title": "Большая игра — часть 2",
+  "source": "Wikipedia 'Leopold Trepper' (b. 23.02.1904 Nowy Targ; Soviet military intelligence network in Belgium/France; cover firms Foreign Excellent Raincoat Co. Brussels 1938, Simexco/Simex; Funkabwehr located 101 rue des Atrébates 30.11.1941, Abwehr raid 12.12.1941; Wenzel cipher keys -> back traffic deciphered; arrested 24/25.11.1942 by Giering at the dentist's address; held 11 rue des Saussaies; 'Trepper agreed to work with the Germans', Funkspiel 'Eiffel', he called it his greatest victory; report via PCF transmitted 7 and 10 July 1943; warning claims partly disputed; walks with two guards; escaped 13.09.1943 at Pharmacie Baillie near St Lazare; hid Le Vésinet/Suresnes; returned to USSR, imprisoned ~10 years, released 1955; Poland; Israel 1974; died 19.01.1982 Jerusalem); Wikipedia 'Sonderkommando Rote Kapelle' (DF teams Brussels 30.11.1941, raid 12.12.1941, transmitter found, operators Makarov and Danilov arrested; Vauck decrypted ~200 messages; arrested 24.11.1942 by Giering 'while he was sitting in a dentist's chair'; offered to collaborate, insisted contact with Moscow be kept; treated leniently); The Spectator 16.12.1972 M. Short 'Espionage' (Grand Chef; import-export businesses cover; captured in a dentist's chair in Paris; indulged in the Germans' radio game, claimed to gain time; told Moscow by another route the Funkspiel was played; escaped through the back entrance of a chemist's shop near Gare St Lazare 1943; hid until Liberation; beginning of 1945 flew to Moscow: ten years without trial in the Lubianka; released after Stalin's death, fully rehabilitated); Encyclopaedia Judaica via JVL/encyclopedia.com (Nowy Targ 1904; captured Nov 1942 in Paris by German counter-intelligence and Gestapo; pretended to respond; report smuggled to Moscow by underground Communist channels; escaped less than a year later; 1945 recalled to Moscow, arrested on arrival, ten years in prison, released 1955, rehabilitated; Warsaw; Israel 1974; died early 1982, buried Jerusalem); Spartacus Educational (b. 1904; returned to Moscow January 1945, arrested, prison until 1955; Poland); jewage.org biography (arrested from a dentist's chair Nov 1942; escaped 1943, underground; Lubyanka; prison until 1955; Jerusalem 1974, died 1982); zn.ua 26.05.2000 A. Shlaen (Simexco Brussels/Simex Paris; informed Moscow of the radio game; escaped arrest). Left out (single source/disputed): exact arrest day (16/24/25 Nov), 'Grand Chef' nickname, number of agents (300), number of decrypted messages, guard Willy Berg, two-exit details beyond 'back entrance', sentence length (10 vs 15 years), reasons for Soviet imprisonment."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "БОЛЬШАЯ|ИГРА",
+   "subtitle": "БРЮССЕЛЬ · ПАРИЖ · 1941–1945",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "point",
+     "x": 0.22,
+     "s": 0.85,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "dchair",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Шпиона берут прямо в кресле дантиста.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1,
+     "move": 20
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.8,
+     "dir": 1,
+     "move": 20
+    }
+   ],
+   "props": [],
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.5,
+   "mood": "night",
+   "parts": [
+    [
+     "Париж, сорок второй. Пойман советский резидент.",
+     "Париж, 1942-й. Пойман {советский резидент}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но немцы его не расстреливают.",
+     "Но немцы его {не расстреливают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "1. ИГРА",
+   "figs": [],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Рации сети продолжат работать на Москву.",
+     "Рации сети продолжат работать [на Москву]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.65,
+     "y": 0.84,
+     "s": 0.9,
+     "on": true
+    },
+    {
+     "k": "telegram",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Только тексты теперь пишут немцы.",
+     "Только тексты теперь пишут {немцы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "props": [],
+   "mood": "night",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Это называют «радиоигрой».",
+     "Это называют [«радиоигрой»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.26,
+      "ПАРИЖ"
+     ],
+     [
+      0.78,
+      0.12,
+      "МОСКВА"
+     ]
+    ],
+    "label": "ЛОЖНЫЕ ШИФРОВКИ"
+   },
+   "parts": [
+    [
+     "Цель — кормить Москву ложью.",
+     "Цель — кормить Москву {ложью}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "И Треппер соглашается. Или делает вид.",
+     "И Треппер [соглашается]. Или {делает вид}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Позже он скажет: я тянул время.",
+     "Позже он скажет: [я тянул время]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри. У него есть одна лазейка.",
+     "Досмотри. У него есть [одна лазейка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ОТЧЁТ",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.68,
+     "y": 0.6,
+     "s": 0.8,
+     "text": "МОСКВЕ"
+    }
+   ],
+   "parts": [
+    [
+     "Он тайно пишет отчёт.",
+     "Он тайно пишет [отчёт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.26,
+      "ПАРИЖ"
+     ],
+     [
+      0.78,
+      0.12,
+      "МОСКВА"
+     ]
+    ],
+    "label": "ТАЙНЫЙ ОТЧЁТ"
+   },
+   "parts": [
+    [
+     "Через подпольщиков отчёт уходит в Москву.",
+     "Через [подпольщиков] отчёт уходит в Москву."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "on": true
+    }
+   ],
+   "stamp": "ИГРА",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Москва узнаёт об игре.",
+     "Москва узнаёт {об игре}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "move": 30
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "move": 30
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Его даже выводят в город. Под охраной.",
+     "Его даже выводят [в город]. {Под охраной}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "Он ждёт один шанс. Всего один.",
+     "Он ждёт [один шанс]. Всего один."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "3. ШАНС",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "1943",
+    "label": "СЕНТЯБРЬ · ПАРИЖ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Сентябрь сорок третьего.",
+     "Сентябрь 1943-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "pharmacy",
+     "x": 0.55,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.65,
+     "dir": 1,
+     "move": 30
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "walk",
+     "x": 0.1,
+     "s": 0.65,
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Его ведут в аптеку у вокзала Сен-Лазар.",
+     "Его ведут в [аптеку] у вокзала Сен-Лазар."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "pharmacy",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6,
+     "back": true
+    }
+   ],
+   "figs": [],
+   "frame": "close",
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "А у этой аптеки есть второй выход.",
+     "А у этой аптеки есть [второй выход]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "pharmacy",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6,
+     "back": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.62,
+     "dir": 1,
+     "move": 20
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.65,
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "Он заходит внутрь.",
+     "Он заходит [внутрь]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.7,
+     "dir": 1
+    }
+   ],
+   "mood": "danger",
+   "info": {
+    "k": "timer",
+    "from": "00:15",
+    "to": "00:00",
+    "label": "СЕКУНДЫ"
+   },
+   "props": [
+    {
+     "k": "pharmacy",
+     "x": 0.55,
+     "y": 0.88,
+     "s": 0.6,
+     "back": true
+    }
+   ],
+   "parts": [
+    [
+     "Охрана совсем рядом.",
+     "Охрана {совсем рядом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "open": 0.5
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "move": 40
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Шаг ко второй двери.",
+     "Шаг ко {второй двери}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.8,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "point",
+     "x": 0.1,
+     "s": 0.8,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 1.0,
+     "open": 0.5
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "parts": [
+    [
+     "Рука ложится на ручку…",
+     "Рука ложится {на ручку}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

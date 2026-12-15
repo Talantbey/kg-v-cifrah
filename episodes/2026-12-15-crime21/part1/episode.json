@@ -1,0 +1,673 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Большая игра",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Большая игра — часть 1 из 3\nВторая мировая. Из Брюсселя в Москву каждую ночь уходят шифровки советской сети Леопольда Треппера. Немецкие пеленгаторы находят рацию, радистов берут прямо у передатчика — и аресты идут один за другим. А Треппер в Париже садится в кресло дантиста.\nКак думаете, кто стоит в дверях? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #краснаякапелла #треппер #история #париж",
+ "package": {
+  "title": "Большая игра — часть 1",
+  "source": "Wikipedia 'Leopold Trepper' (b. 23.02.1904 Nowy Targ; Soviet military intelligence network in Belgium/France; cover firms Foreign Excellent Raincoat Co. Brussels 1938, Simexco/Simex; Funkabwehr located 101 rue des Atrébates 30.11.1941, Abwehr raid 12.12.1941; Wenzel cipher keys -> back traffic deciphered; arrested 24/25.11.1942 by Giering at the dentist's address; held 11 rue des Saussaies; 'Trepper agreed to work with the Germans', Funkspiel 'Eiffel', he called it his greatest victory; report via PCF transmitted 7 and 10 July 1943; warning claims partly disputed; walks with two guards; escaped 13.09.1943 at Pharmacie Baillie near St Lazare; hid Le Vésinet/Suresnes; returned to USSR, imprisoned ~10 years, released 1955; Poland; Israel 1974; died 19.01.1982 Jerusalem); Wikipedia 'Sonderkommando Rote Kapelle' (DF teams Brussels 30.11.1941, raid 12.12.1941, transmitter found, operators Makarov and Danilov arrested; Vauck decrypted ~200 messages; arrested 24.11.1942 by Giering 'while he was sitting in a dentist's chair'; offered to collaborate, insisted contact with Moscow be kept; treated leniently); The Spectator 16.12.1972 M. Short 'Espionage' (Grand Chef; import-export businesses cover; captured in a dentist's chair in Paris; indulged in the Germans' radio game, claimed to gain time; told Moscow by another route the Funkspiel was played; escaped through the back entrance of a chemist's shop near Gare St Lazare 1943; hid until Liberation; beginning of 1945 flew to Moscow: ten years without trial in the Lubianka; released after Stalin's death, fully rehabilitated); Encyclopaedia Judaica via JVL/encyclopedia.com (Nowy Targ 1904; captured Nov 1942 in Paris by German counter-intelligence and Gestapo; pretended to respond; report smuggled to Moscow by underground Communist channels; escaped less than a year later; 1945 recalled to Moscow, arrested on arrival, ten years in prison, released 1955, rehabilitated; Warsaw; Israel 1974; died early 1982, buried Jerusalem); Spartacus Educational (b. 1904; returned to Moscow January 1945, arrested, prison until 1955; Poland); jewage.org biography (arrested from a dentist's chair Nov 1942; escaped 1943, underground; Lubyanka; prison until 1955; Jerusalem 1974, died 1982); zn.ua 26.05.2000 A. Shlaen (Simexco Brussels/Simex Paris; informed Moscow of the radio game; escaped arrest). Left out (single source/disputed): exact arrest day (16/24/25 Nov), 'Grand Chef' nickname, number of agents (300), number of decrypted messages, guard Willy Berg, two-exit details beyond 'back entrance', sentence length (10 vs 15 years), reasons for Soviet imprisonment."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "БОЛЬШАЯ|ИГРА",
+   "subtitle": "БРЮССЕЛЬ · ПАРИЖ · 1941–1945",
+   "bg": "city",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.32,
+     "s": 0.85,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.66,
+     "y": 0.8,
+     "s": 0.9,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Каждую ночь из Брюсселя в Москву уходят шифровки.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "radio",
+     "x": 0.75,
+     "y": 0.82,
+     "s": 0.8
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А немцы слушают каждое слово.",
+     "А немцы {слушают} каждое слово."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри. Самое страшное ждёт его после победы.",
+     "Досмотри. {Самое страшное} ждёт его [после победы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "sticker": "1. СЕТЬ",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.9,
+     "dir": 1
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Хозяин сети — советский разведчик Леопольд Треппер.",
+     "Хозяин сети — советский разведчик [Леопольд Треппер]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.8
+    },
+    {
+     "k": "money",
+     "x": 0.68,
+     "y": 0.7,
+     "s": 0.7,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Прикрытие — торговые фирмы.",
+     "Прикрытие — [торговые фирмы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.8,
+     "on": true
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Днём — бизнесмен. Ночью — шпион.",
+     "Днём — [бизнесмен]. Ночью — {шпион}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.62,
+      0.13,
+      "БРЮССЕЛЬ"
+     ],
+     [
+      0.4,
+      0.27,
+      "ПАРИЖ"
+     ]
+    ],
+    "label": "СЕТЬ ТРЕППЕРА"
+   },
+   "parts": [
+    [
+     "Его люди — в Брюсселе и Париже.",
+     "Его люди — в [Брюсселе] и [Париже]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.2,
+     "on": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но рация — это голос. Его можно найти.",
+     "Но рация — это голос. {Его можно найти}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "2. ПЕЛЕНГ",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "radius",
+    "x": 0.5,
+    "yy": 0.22,
+    "label": "СИГНАЛ"
+   },
+   "parts": [
+    [
+     "Немецкие пеленгаторы ищут сигнал.",
+     "Немецкие {пеленгаторы} ищут [сигнал]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "d": 12,
+    "m": "ДЕКАБРЯ",
+    "year": 1941,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "on": true
+    }
+   ],
+   "parts": [
+    [
+     "Декабрь сорок первого.",
+     "Декабрь 1941-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "police",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.75,
+     "dir": -1
+    }
+   ],
+   "stamp": "ОБЛАВА",
+   "stamp_at": 0.4,
+   "cam": "shake",
+   "parts": [
+    [
+     "Дом с рацией окружён.",
+     "Дом с рацией {окружён}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "spyradio",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.8,
+     "on": true
+    },
+    {
+     "k": "handcuffs",
+     "x": 0.35,
+     "y": 0.6,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "point",
+     "x": 0.8,
+     "s": 0.8,
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Радистов берут прямо у передатчика.",
+     "Радистов берут прямо {у передатчика}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "А шифр немцы со временем взламывают.",
+     "А [шифр] немцы со временем {взламывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Каждая шифровка — это имя. И адрес.",
+     "Каждая шифровка — это {имя}. И {адрес}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 8,
+    "label": "СЕТЬ",
+    "hl": [
+     1,
+     3,
+     4,
+     6
+    ],
+    "missing": true
+   },
+   "parts": [
+    [
+     "Аресты идут один за другим.",
+     "Аресты идут {один за другим}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "move": 40
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "walk",
+     "x": 0.85,
+     "s": 0.7,
+     "dir": -1,
+     "move": 30
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Кольцо вокруг Треппера сжимается.",
+     "Кольцо вокруг Треппера {сжимается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "1942",
+    "label": "НОЯБРЬ · ПАРИЖ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "move": 40
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Париж. Ноябрь сорок второго.",
+     "Париж. Ноябрь 1942-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.85,
+     "dir": 1,
+     "move": 50
+    }
+   ],
+   "props": [
+    {
+     "k": "dchair",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Треппер идёт к зубному врачу.",
+     "Треппер идёт к [зубному врачу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "dchair",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Садится в кресло. Закрывает глаза.",
+     "Садится в кресло. Закрывает глаза."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dchair",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "door",
+     "x": 0.16,
+     "y": 0.86,
+     "s": 0.8,
+     "open": 0.4
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "За спиной тихо скрипит дверь.",
+     "За спиной {тихо скрипит дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "stand",
+     "x": 0.16,
+     "s": 0.85,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "dchair",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "door",
+     "x": 0.16,
+     "y": 0.86,
+     "s": 0.8,
+     "open": 0.6
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "frame": "close",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "parts": [
+    [
+     "В дверях кто-то стоит…",
+     "В дверях {кто-то стоит}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

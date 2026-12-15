@@ -1,0 +1,558 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Большая игра",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Большая игра — часть 3 из 3\nТреппер уходит от охраны через чёрный ход аптеки и прячется до освобождения Парижа. Казалось бы, победа. Но в Москве его ждёт совсем не то, на что он рассчитывал — что случилось с разведчиком дальше, в финале.\nКто был к нему жёстче: враги или свои? 👇 Начало — в части 1.\nОтправь тому, кто любит шпионские истории.\n\n#шпионы #разведка #реальныеистории #шпионскиеистории #втораямировая #краснаякапелла #треппер #история #париж",
+ "package": {
+  "title": "Большая игра — часть 3",
+  "source": "Wikipedia 'Leopold Trepper' (b. 23.02.1904 Nowy Targ; Soviet military intelligence network in Belgium/France; cover firms Foreign Excellent Raincoat Co. Brussels 1938, Simexco/Simex; Funkabwehr located 101 rue des Atrébates 30.11.1941, Abwehr raid 12.12.1941; Wenzel cipher keys -> back traffic deciphered; arrested 24/25.11.1942 by Giering at the dentist's address; held 11 rue des Saussaies; 'Trepper agreed to work with the Germans', Funkspiel 'Eiffel', he called it his greatest victory; report via PCF transmitted 7 and 10 July 1943; warning claims partly disputed; walks with two guards; escaped 13.09.1943 at Pharmacie Baillie near St Lazare; hid Le Vésinet/Suresnes; returned to USSR, imprisoned ~10 years, released 1955; Poland; Israel 1974; died 19.01.1982 Jerusalem); Wikipedia 'Sonderkommando Rote Kapelle' (DF teams Brussels 30.11.1941, raid 12.12.1941, transmitter found, operators Makarov and Danilov arrested; Vauck decrypted ~200 messages; arrested 24.11.1942 by Giering 'while he was sitting in a dentist's chair'; offered to collaborate, insisted contact with Moscow be kept; treated leniently); The Spectator 16.12.1972 M. Short 'Espionage' (Grand Chef; import-export businesses cover; captured in a dentist's chair in Paris; indulged in the Germans' radio game, claimed to gain time; told Moscow by another route the Funkspiel was played; escaped through the back entrance of a chemist's shop near Gare St Lazare 1943; hid until Liberation; beginning of 1945 flew to Moscow: ten years without trial in the Lubianka; released after Stalin's death, fully rehabilitated); Encyclopaedia Judaica via JVL/encyclopedia.com (Nowy Targ 1904; captured Nov 1942 in Paris by German counter-intelligence and Gestapo; pretended to respond; report smuggled to Moscow by underground Communist channels; escaped less than a year later; 1945 recalled to Moscow, arrested on arrival, ten years in prison, released 1955, rehabilitated; Warsaw; Israel 1974; died early 1982, buried Jerusalem); Spartacus Educational (b. 1904; returned to Moscow January 1945, arrested, prison until 1955; Poland); jewage.org biography (arrested from a dentist's chair Nov 1942; escaped 1943, underground; Lubyanka; prison until 1955; Jerusalem 1974, died 1982); zn.ua 26.05.2000 A. Shlaen (Simexco Brussels/Simex Paris; informed Moscow of the radio game; escaped arrest). Left out (single source/disputed): exact arrest day (16/24/25 Nov), 'Grand Chef' nickname, number of agents (300), number of decrypted messages, guard Willy Berg, two-exit details beyond 'back entrance', sentence length (10 vs 15 years), reasons for Soviet imprisonment."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "БОЛЬШАЯ|ИГРА",
+   "subtitle": "БРЮССЕЛЬ · ПАРИЖ · 1941–1945",
+   "bg": "street",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "run",
+     "x": 0.72,
+     "s": 0.65,
+     "dir": 1,
+     "move": 60
+    }
+   ],
+   "props": [
+    {
+     "k": "pharmacy",
+     "x": 0.4,
+     "y": 0.88,
+     "s": 0.6,
+     "back": true,
+     "open": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Пленник гестапо уходит через чёрный ход аптеки.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.75,
+     "dir": 1,
+     "move": 80
+    }
+   ],
+   "props": [],
+   "stamp": "ПОБЕГ",
+   "stamp_at": 0.5,
+   "mood": "night",
+   "parts": [
+    [
+     "Париж, сорок третий. Сбегает советский шпион Треппер.",
+     "Париж, 1943-й. Сбегает советский шпион [Треппер]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "run",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "move": 60
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "run",
+     "x": 0.7,
+     "s": 0.75,
+     "dir": -1,
+     "move": 50
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Немцы начинают охоту.",
+     "Немцы начинают {охоту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ПОДПОЛЬЕ",
+   "bg": "city",
+   "fx": [],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.75,
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Но он уходит в подполье.",
+     "Но он уходит [в подполье]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "1944",
+    "label": "ПАРИЖ СВОБОДЕН",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "И дожидается освобождения Парижа.",
+     "И дожидается [освобождения Парижа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "parts": [
+    [
+     "Казалось бы — победа.",
+     "Казалось бы — [победа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но самое страшное ещё впереди.",
+     "Но {самое страшное} ещё впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. МОСКВА",
+   "bg": "sky",
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.9
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Январь сорок пятого. Он летит в Москву.",
+     "Январь 1945-го. Он летит [в Москву]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.26,
+      "ПАРИЖ"
+     ],
+     [
+      0.78,
+      0.12,
+      "МОСКВА"
+     ]
+    ],
+    "label": "ЯНВАРЬ 1945"
+   },
+   "parts": [
+    [
+     "К своим.",
+     "К своим."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "pose": "point",
+     "x": 0.8,
+     "s": 0.8,
+     "dir": -1
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "cam": "shake",
+   "parts": [
+    [
+     "А по прилёте его арестовывают.",
+     "А по прилёте его {арестовывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Свои же.",
+     "{Свои же}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Тюрьма на Лубянке.",
+     "Тюрьма на [Лубянке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 10,
+    "suf": " ЛЕТ",
+    "label": "В ТЮРЬМЕ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Почти десять лет за решёткой.",
+     "Почти [10 лет] за решёткой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "За что? Точного ответа нет до сих пор.",
+     "За что? {Точного ответа нет} до сих пор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "open": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "parts": [
+    [
+     "Выходит он только после смерти Сталина.",
+     "Выходит он только после [смерти Сталина]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "stamp": "ОПРАВДАН",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "И его полностью оправдывают.",
+     "И его [полностью оправдывают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ФИНАЛ",
+   "bg": "rail",
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.7,
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Он уезжает в Польшу.",
+     "Он уезжает [в Польшу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "figs": [],
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "В семьдесят четвёртом — в Израиль.",
+     "В [1974-м] — в Израиль."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1982",
+    "label": "ИЕРУСАЛИМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Умирает в Иерусалиме в восемьдесят втором.",
+     "Умирает в Иерусалиме [в 1982-м]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "dir": 1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он пережил гестапо. И Лубянку.",
+     "Он пережил [гестапо]. И [Лубянку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "warm",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.7,
+     "dir": 1
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Кто был к нему жёстче: враги или свои? Пиши в комментариях.",
+     "Кто был к нему жёстче: [враги] или [свои]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

@@ -4332,3 +4332,65 @@ def pr_ship(c, x, y, s, t, o):
 
 
 PROPS.update(ship=pr_ship)
+
+
+# ---- dentist chair and Paris pharmacy (crime21 2026-12-15, Leopold Trepper)
+
+def pr_dchair(c, x, y, s, t, o):
+    """Old dentist's chair in side view (facing right with dir 1): reclining red leather back, headrest, leg rest,
+    chrome pedestal, a round overhead lamp on an arm and an instrument tray; y = floor. o.lamp = False hides the lamp."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x, y); c.scale(s * d, s)
+    if o.get("lamp", True):
+        glow(c, 60, -560, 380, C["warm"], 0.28)
+        c.set_line_width(16); src(c, "#6F84AD")
+        c.move_to(-360, 0); c.line_to(-360, -980); c.line_to(40, -900); c.stroke()
+        src(c, "#8FA3CA"); c.save(); c.translate(70, -860); c.rotate(0.5); c.scale(1, 0.6)
+        c.arc(0, 0, 90, 0, 6.3); c.restore(); c.fill()
+        src(c, C["win"]); c.save(); c.translate(84, -836); c.rotate(0.5); c.scale(1, 0.45)
+        c.arc(0, 0, 64, 0, 6.3); c.restore(); c.fill()
+        g = cairo.LinearGradient(0, -830, 0, -300); g.add_color_stop_rgba(0, *rgb(C["win"], 0.35)); g.add_color_stop_rgba(1, *rgb(C["win"], 0))
+        c.set_source(g); c.move_to(30, -840); c.line_to(140, -820); c.line_to(260, -300); c.line_to(-180, -300); c.close_path(); c.fill()
+    src(c, "#5A6E96")
+    c.move_to(-60, 0); c.line_to(60, 0); c.line_to(30, -260); c.line_to(-30, -260); c.close_path(); c.fill()  # pedestal
+    rrect(c, -140, -16, 280, 20, 8); c.fill()
+    src(c, "#9A3348")
+    c.move_to(-170, -300); c.line_to(150, -300); c.line_to(150, -240); c.line_to(-170, -240); c.close_path(); c.fill()  # seat
+    c.move_to(-170, -280); c.line_to(-270, -600); c.line_to(-200, -620); c.line_to(-105, -290); c.close_path(); c.fill()  # back
+    rrect(c, -315, -705, 110, 86, 28); c.fill()                                                          # headrest
+    c.move_to(150, -300); c.line_to(310, -130); c.line_to(255, -95); c.line_to(110, -250); c.close_path(); c.fill()  # leg rest
+    src(c, "#C9566C", 0.9); c.rectangle(-165, -300, 310, 10); c.fill()
+    c.set_line_width(8); src(c, "#6F84AD"); c.move_to(250, -320); c.line_to(250, -500); c.stroke()          # tray arm
+    src(c, "#B8C7E4"); rrect(c, 170, -520, 170, 24, 6); c.fill()
+    c.set_line_width(4); src(c, "#FFFFFF")
+    for i in range(3):
+        c.move_to(190 + i * 45, -526); c.line_to(222 + i * 45, -534); c.stroke()
+    c.restore()
+
+
+def pr_pharmacy(c, x, y, s, t, o):
+    """Paris pharmacy front at night (y = pavement): dark shop with a lit window, a blinking green cross sign, the word
+    PHARMACIE, the main door in front; o.back = True draws a second, half-open back door on the right (lit gap)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#0C1528"); c.rectangle(-420, -760, 840, 760); c.fill()
+    src(c, "#14203A"); c.rectangle(-440, -800, 880, 60); c.fill()
+    label(c, "PHARMACIE", 0, -760, 50, "#7CE3A2", HEADF, shadow=False)
+    on = 0.95 if (t * 1.3) % 1 < 0.75 else 0.45
+    glow(c, -330, -900, 140, "#3FD47A", 0.35 * on)
+    src(c, "#3FD47A", on); c.rectangle(-360, -960, 60, 160); c.fill(); c.rectangle(-410, -910, 160, 60); c.fill()
+    g = cairo.LinearGradient(0, -640, 0, -200); g.add_color_stop_rgba(0, *rgb(C["win"], 0.85)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.55))
+    c.set_source(g); c.rectangle(-380, -640, 360, 420); c.fill()
+    src(c, "#0C1528"); c.rectangle(-206, -640, 12, 420); c.fill(); c.rectangle(-380, -440, 360, 10); c.fill()
+    for i in range(4):                                                                       # jars on the shelves
+        src(c, ["#3FD47A", "#E5262A", "#86B6FF", "#FFC83D"][i], 0.8)
+        c.arc(-340 + i * 90, -470, 22, 0, 6.3); c.fill(); c.arc(-330 + i * 90, -260, 22, 0, 6.3); c.fill()
+    src(c, "#060B16"); c.rectangle(40, -560, 200, 560); c.fill()                              # main door
+    src(c, C["warm"], 0.55); c.rectangle(60, -540, 160, 200); c.fill()
+    if o.get("back"):
+        src(c, "#060B16"); c.rectangle(300, -520, 110, 520); c.fill()
+        op = o.get("open", 0.35 + 0.1 * math.sin(t * 2))
+        src(c, C["warm"], 0.85); c.rectangle(305, -510, 100 * op, 510); c.fill()
+    c.restore()
+
+
+PROPS.update(dchair=pr_dchair, pharmacy=pr_pharmacy)
