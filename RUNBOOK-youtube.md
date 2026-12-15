@@ -65,6 +65,10 @@ After pushing the videos and waiting for GitHub Pages (as in RUNBOOK.md), for ea
   and no `publish_at`.
 - Keep the files under 100 MB (our 45–60 s videos are ~10–20 MB).
 - If an upload fails, retry once after 2 minutes; then continue with the next video and report the failure.
+  If it fails with «publish_at must be in the future» (the slot time passed while you were working), upload it
+  again right away with `privacy_status: "public"` and no `publish_at`.
+- Upload each video as soon as it is ready (don't wait to finish all three): a slow or stuck call must not make the
+  others miss their times.
 
 Log one row per video in `episodes-youtube.md`: date | slot | title | video path | YouTube video id | publish time.
 Then pull --rebase, commit, push, and send the user a short message in Kyrgyz: the three titles with their times and
