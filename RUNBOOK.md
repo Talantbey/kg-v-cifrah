@@ -1,8 +1,9 @@
-# Daily spy stories — runbook (night.mare.share)
+# Daily crime stories 2025–2026 — runbook (night.mare.share)
 
-**Topic since 2026-12-07 (user's wish): real STATE-LEVEL ESPIONAGE stories** — spies, double agents, defectors,
-intelligence operations and spy exchanges between states. (Before that the topic was general true crime; everything
-else in this runbook — format, look, schedule, publishing — stays the same.)
+**Topic since 2026-12-16 (user's wish): real CRIME STORIES OF 2025–2026** — recent heists, thefts, frauds and scams,
+crypto and cyber crime, smuggling, escapes, unusual police operations and arrests. (History: true crime of the past
+until 2026-12-06, state-level espionage 2026-12-07…15; everything else in this runbook — format, look, schedule,
+publishing — stays the same.)
 
 **Two real, documented criminal cases per day**, each told in **3 Reels of 45–60 s** (parts 1, 2, 3) as **2D animation**
 (flat night illustration, faceless silhouettes, infographics, stickers, stamps — theme `toon`, tools/toon.py), with a
@@ -28,32 +29,32 @@ The user's wishes (keep them):
 
 Videos are hosted on GitHub Pages: `https://talantbey.github.io/kg-v-cifrah/videos/<file>.mp4`.
 
-## Choosing a case (strict) — state-level espionage
+## Choosing a case (strict) — crime stories of 2025–2026
 
 - Before choosing, `git pull --rebase` and read `episodes.md` AND the folder names in `episodes/` (the other slot of the
-  same day may already have taken a case). Never repeat a case. Make the two cases of a day different in era and country
-  (e.g. WWII at 17:00, Cold War at 21:00; a Soviet agent in the West one day, a Western agent in the USSR the next).
-- **What fits**: spies working for a state, double agents, moles inside intelligence services, defectors and their
-  escapes, famous intelligence operations and deceptions, spy swaps, atomic espionage. Examples of the kind (check they
-  are not in episodes.md): Рихард Зорге; Кембриджская пятёрка / Ким Филби; Олег Пеньковский; бегство Олега Гордиевского
-  (операция «Пимлико»); Олдрич Эймс; Роберт Ханссен; Клаус Фукс; Рудольф Абель и обмен на мосту Глинике; операция
-  «Фарш» (Mincemeat); двойной агент Хуан Пухоль «Гарбо»; Мата Хари; «Дело Розенбергов»; Джордж Блейк и его побег;
-  туннель в Берлине (операция «Золото»); «Нелегалы» Анны Чапман 2010 года (обмен в Вене).
-- **Real and well documented**: at least 15 years old, and either decided in court, officially acknowledged by the
-  governments/services involved, or documented in declassified archives and serious histories. Many spy stories have
-  legends — tell only what at least **two reliable sources** confirm (official/declassified records, court records,
-  Britannica, major media, serious history sites); say «по данным…» / «позже выяснилось…» for anything disputed, and
-  leave out what can't be confirmed. Keep the sources in `package.source` (internal, never published).
-- **Neutral**: tell it as a story of people and an operation, not as propaganda for any country. No judgments about
-  today's states or politics, no current conflicts, no cases of the last 15 years, no living people who were never
-  convicted or officially acknowledged.
-- **Names**: convicted spies and officially acknowledged agents/officers may be named; private people (relatives,
-  colleagues, victims) by role only. Executions and deaths: briefly and neutrally, no graphic details.
-- **No tradecraft manual**: describe methods only at the level of the story (тайник, микроплёнка, шифр, радиопередатчик);
-  never step-by-step how to recruit, hide, communicate secretly or beat a polygraph.
+  same day may already have taken a case). Never repeat a case. Also look at the last 7 days of `episodes-youtube.md`
+  (the YouTube channel tells recent crime news too) and prefer a story that was not on YouTube this week.
+  Make the two cases of a day different in kind and country.
+- **What fits**: crimes that happened (or were solved / came to court) in **2025 or 2026**, with enough reliable detail
+  for three parts: heists and robberies, museum and jewel thefts, big frauds and scams, crypto thefts and cybercrime,
+  smuggling, forgeries, prison escapes, unusual police operations and arrests, strange or absurd crimes.
+  Pick stories with a twist, big numbers and a clear chain of events.
+- **Never**: crimes against children, sexual crimes, terrorism, mass shootings or massacres, suicides, torture, hate
+  crimes, graphic violence; stories about private people that are only gossip; anything that teaches how to commit
+  a crime (no step-by-step methods); anything political or about current wars.
+- **Recent cases need extra care (presumption of innocence)**:
+  - Facts only from official statements (police, prosecutors, courts, the company/museum) and reliable media; every
+    fact confirmed by **at least two reliable sources** found today. Keep sources in `package.source` (internal, never
+    published).
+  - Say clearly what is proven and what is not: «подозреваемый», «обвиняемый», «по версии следствия», «вину не
+    признаёт», «приговора пока нет». Never call an unconvicted person a criminal.
+  - **No names** of suspects or defendants unless they are convicted, or the person is a public figure and the charge is
+    widely reported — even then use «обвиняется». No names of victims, witnesses or relatives (roles only).
+  - Part 3 ends with the current status (arrested / charged / on trial / convicted / still wanted / money not found)
+    as of the latest reliable report, with month and year («на ноябрь 2026-го…»), then the either-or question.
 - All characters are faceless silhouettes; never try to portray a real face.
 
-## Script rules (the user's 20 rules + lessons from the statistics, 2026-12-02; apply them to spy stories)
+## Script rules (the user's 20 rules + lessons from the statistics, 2026-12-02)
 
 What the numbers showed (first 9 Reels, all views from non-followers): viewers leave at 17–26 s on average; a concrete
 creepy image in the first line was skipped least («В тюремной кровати лежит голова без тела.» — 25 % skip,
@@ -64,8 +65,8 @@ who never saw part 1. Nobody commented. Hence:
 1. **Hook formula (first 3 s, the `cover` shot)** — ONE concrete, visual, creepy or impossible detail, stated as a fact:
    «В тюремной кровати лежит голова без тела.», «Пассажир в костюме протягивает записку: у меня бомба.»,
    «Сейф открыт. Денег нет. А охрана ничего не слышала.»
-   Spy examples: «Полковник КГБ двадцать лет работает на британцев.», «В пачке сигарет — микроплёнка с планами ракет.»,
-   «Его меняют на мосту. Посередине — белая линия.»
+   Recent-crime examples: «Воры уносят корону императрицы — и роняют её на бегу.», «За двадцать минут с биржи
+   уходят шесть миллиардов долларов.»
    - NOT: «Представь: ты…», a date, a place, a name, a question to the viewer, a greeting, or ANY spoiler of how it ends.
    - Shot 2 raises the stakes at once: a number, a danger or a riddle («И это — лучшая тюрьма Америки.»).
    - Parts 2 and 3 open the same way with the most gripping image of THAT part (not a recap, not a part number).
@@ -181,7 +182,7 @@ is 20–28 shots / 45–60 s with the rules above.)
    part 3: the same either-or question as in the voice («Выжил ли Купер? Да или нет 👇») + «Начало — в части 1.»>
   <one line asking to share: «Отправь тому, кто любит загадки.»>
 
-  #шпионы #разведка #реальныеистории #шпионскиеистории #холоднаявойна … (5–8 hashtags, fit the case)
+  #криминал #реальныеистории #truecrime #ограбление #новости … (5–8 hashtags, fit the case)
   ```
 
 ## Steps (S = your slot, 17 or 21)
