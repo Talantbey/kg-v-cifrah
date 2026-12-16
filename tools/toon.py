@@ -4394,3 +4394,34 @@ def pr_pharmacy(c, x, y, s, t, o):
 
 
 PROPS.update(dchair=pr_dchair, pharmacy=pr_pharmacy)
+
+
+def pr_goldbars(c, x, y, s, t, o):
+    """Pyramid stack of shiny gold ingots (trapezoid bars) with a sweeping glint; y = bottom; o.n = bottom-row count
+    (default 4); o.stamp = text engraved on the top bar (e.g. "999.9")."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 4)); bw, bh = 150, 58
+    glow(c, 0, -bh * n / 2, 120 + 60 * n, C["yel"], 0.16)
+    rows = [(r, n - r) for r in range(n)]
+    for r, k in rows:
+        y0 = -r * (bh - 6)
+        for i in range(k):
+            cx = (i - (k - 1) / 2) * (bw + 8)
+            c.move_to(cx - bw / 2, y0); c.line_to(cx + bw / 2, y0)
+            c.line_to(cx + bw / 2 - 22, y0 - bh); c.line_to(cx - bw / 2 + 22, y0 - bh); c.close_path()
+            g = cairo.LinearGradient(0, y0 - bh, 0, y0)
+            g.add_color_stop_rgba(0, *rgb("#FFE38A")); g.add_color_stop_rgba(0.5, *rgb("#E7B53A")); g.add_color_stop_rgba(1, *rgb("#9C6E14"))
+            c.set_source(g); c.fill()
+            src(c, "#FFF4C8", 0.8); c.rectangle(cx - bw / 2 + 26, y0 - bh + 6, bw - 52, 6); c.fill()
+    if o.get("stamp"):
+        top = -(n - 1) * (bh - 6)
+        label(c, o["stamp"], 0, top - bh / 2 + 10, 24, "#7A5410", HEADF, shadow=False)
+    gx = ((t * 0.6) % 1.6 - 0.3) * (bw + 8) * n
+    c.save(); c.rectangle(-(bw + 8) * n / 2, -bh * n, (bw + 8) * n, bh * n + 4); c.clip()
+    src(c, "#FFFFFF", 0.22); c.move_to(gx - (bw + 8) * n / 2, 0); c.line_to(gx - (bw + 8) * n / 2 + 40, 0)
+    c.line_to(gx - (bw + 8) * n / 2 + 120, -bh * n); c.line_to(gx - (bw + 8) * n / 2 + 80, -bh * n); c.close_path(); c.fill()
+    c.restore()
+    c.restore()
+
+
+PROPS.update(goldbars=pr_goldbars)
