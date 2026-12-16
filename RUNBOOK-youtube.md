@@ -4,6 +4,8 @@ User's wish (2026-12-15): on YouTube, **6 videos a day** about **real crime news
 each **one Short of 45–60 s** (a complete story, no parts), in the same 2D animated look as Instagram
 (`theme: toon`, tools/toon.py; read RUNBOOK.md for the format, script rules, look and tools — this file only lists
 what is different).
+The «crime skin» (case-file cover, police tape, evidence tags — see RUNBOOK.md, Visual rules) applies here too;
+set the cover `"status"` to the case's current status and write the cover `subtitle` as «place · DD.MM.YYYY».
 
 - Channel: the YouTube channel connected in Windsor.ai (connector `youtube`, account id **`144664`**, channel
   «TechNews AI», UCgSbuiojhUCrQfJbIrI19Bw — the user may rename it; the id stays).
