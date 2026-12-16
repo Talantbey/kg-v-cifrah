@@ -1,0 +1,427 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Слишком легко",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Слишком легко — часть 3 из 3\nАтланта, октябрь 2025-го. Спецназ, газ, служебная собака — и последнего беглеца находят под полом дома. За помощь беглецам задержаны больше десяти человек. А сантехник, с которого всё началось, признаёт только халатность и получает 2,5 года. Суд над беглецами — впереди.\nСантехник — сообщник или козёл отпущения? Пишите 👇 Начало — в части 1.\nОтправь тому, кто любит истории про побеги.\n\n#криминал #реальныеистории #truecrime #побег #тюрьма #суд #сша #новости",
+ "package": {
+  "title": "Слишком легко — часть 3",
+  "source": "New Orleans (Orleans Parish Justice Center) jail escape, 16.05.2025, cross-checked 2026-12-16: CBS News timeline (lockdown 22:30; no deputy in pod, civilian monitor away for food; ~00:22 sliding cell door forced; sink-toilet removed, bars behind sawed; ~01:00 loading dock; ~01:19 fence with blankets over barbed wire; crossed I-10, traffic camera; discovered at 8:30 headcount; maintenance worker told to shut off water, says threatened to be shanked; charges 10 counts principal to simple escape + malfeasance; 1st capture French Quarter ~11:30 under a car in hotel garage; 3 caught on day 1; >200 officers; sheriff: locks defective for years); NPR 20.05.2025 (\"To easy LoL\" graffiti, arrow; water turned off; 'no way to get out without help'; up to $20,000 reward each; nine awaiting trial); PBS/AP 17.05.2025 (10 escaped through hole behind toilet, 'To Easy LoL' with arrow, lone guard away getting food, discovered >7 hours later, blankets on barbed wire, sprinting across interstate, Project NOLA face-recognition cameras found two in French Quarter); ABC7/AP and WABE/AP 08.10.2025 (last escapee, convicted of second-degree murder, captured in Atlanta hiding in a crawl space under a house next to a film studio after a Crimestoppers tip; SWAT, gas several times, police dog; pistol found; $50,000 reward; other nine recaptured within six weeks, two in Texas after a chase; at least 16 people arrested for helping — food, cash, transport, shelter; his girlfriend, a former jail employee, accused of helping coordinate; all 10 pleaded not guilty to escape in July); AP via NY1 15.10.2026 and LiveNOW/FOX6 16.10.2026 (maintenance worker pleaded guilty to one count of malfeasance in office, 10 escape counts dropped, sentenced 15.10.2026 to 2.5 years + 2.5 suspended + 3 years probation; lawyer: failed to follow protocol, no work order, did not knowingly help; all 10 recaptured, face aggravated escape charges, jury trial scheduled in April; at least 14 others arrested for aiding). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "СЛИШКОМ|ЛЕГКО",
+   "subtitle": "НОВЫЙ ОРЛЕАН, США · 16.05.2025",
+   "status": "СУД",
+   "bg": "street",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "dog",
+     "x": 0.6,
+     "y": 0.92,
+     "s": 1.0,
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "Под домом — узкий лаз. Туда пускают собаку.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "hole": true,
+   "graffiti": "TO EASY LOL",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "parts": [
+    [
+     "Новый Орлеан, май двадцать пятого. Побег десяти.",
+     "[Новый Орлеан, май 2025-го]. Побег {10}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "people",
+    "n": 10,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "label": "ПОЙМАНЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Девять пойманы. Последний — уже пятый месяц в бегах.",
+     "Последний в бегах [5-й месяц]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "sticker": "1. АТЛАНТА",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.36,
+      "НОВЫЙ ОРЛЕАН"
+     ],
+     [
+      0.72,
+      0.2,
+      "АТЛАНТА"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Атланта. Восьмое октября.",
+     "[Атланта]. 8 октября."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "parts": [
+    [
+     "Кирпичный дом рядом с киностудией.",
+     "Дом рядом [с киностудией]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool",
+     "move": 80
+    },
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.8,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Спецназ окружает дом.",
+     "Спецназ {окружает дом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "smoke",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2
+    }
+   ],
+   "figs": [],
+   "sfx": "boom",
+   "parts": [
+    [
+     "В дом и подвал несколько раз пускают газ.",
+     "В подвал пускают {газ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.1,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Тогда под дом идёт собака.",
+     "Под дом идёт [собака]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.85
+   ],
+   "cam": "shake",
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Беглец лежит в подполе.",
+     "Беглец лежит {в подполе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но история на нём не закончилась.",
+     "Но история {не закончилась}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПОМОЩНИКИ",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "parts": [
+    [
+     "Задержаны больше десяти помощников.",
+     "Задержаны [больше 10 помощников]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ЕДА",
+     "ДЕНЬГИ",
+     "МАШИНЫ",
+     "УКРЫТИЕ"
+    ],
+    "done": 0,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Еда, деньги, машины, укрытие.",
+     "[Еда, деньги, машины, укрытие]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его подруга раньше работала в этой тюрьме.",
+     "Подруга {работала в этой тюрьме}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "По версии следствия, она помогала готовить побег.",
+     "По версии следствия, {помогала}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ИТОГ",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "А сантехник? Обвинения в побеге сняты.",
+     "Сантехник: обвинения в побеге [сняты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Он признал одно: халатность на службе.",
+     "Признал: {халатность на службе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "2,5 ГОДА",
+    "label": "СРОК",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Октябрь двадцать шестого: два с половиной года тюрьмы.",
+     "Октябрь 2026-го: [2,5 года] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Адвокат: о плане побега он не знал.",
+     "Адвокат: {о плане не знал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "mood": "night",
+   "parts": [
+    [
+     "На октябрь двадцать шестого все десять ждут суда за побег.",
+     "На октябрь 2026-го все [10] ждут суда."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "toilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Сантехник — сообщник или козёл отпущения? Пиши.",
+     "[Сообщник] или [козёл отпущения]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

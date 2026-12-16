@@ -4555,3 +4555,85 @@ def pr_vitrine(c, x, y, s, t, o):
 
 
 PROPS.update(helmet=pr_helmet, bracelet=pr_bracelet, vitrine=pr_vitrine)
+
+
+# ============================================================ crime21 2026-12-16 (New Orleans jail escape, 2025): a jail cell
+# with a steel sink-toilet combo, the hole behind it, graffiti on the wall; a steel combo prop
+
+def _combo(c, x, base, s=1.0, tilt=0.0):
+    """Stainless sink-toilet combo unit (front view), bottom-centre at (x, base)."""
+    c.save(); c.translate(x, base); c.rotate(math.radians(tilt)); c.scale(s, s)
+    g = cairo.LinearGradient(-130, 0, 130, 0)
+    g.add_color_stop_rgb(0, *hexc("#6F7C93")[:3]); g.add_color_stop_rgb(0.45, *hexc("#C9D3E3")[:3])
+    g.add_color_stop_rgb(1, *hexc("#56627A")[:3])
+    c.set_source(g); rrect(c, -130, -470, 260, 470, 18); c.fill()
+    src(c, "#2B3447"); rrect(c, -95, -430, 190, 70, 30); c.fill()          # sink bowl
+    src(c, "#D9E2F0"); c.rectangle(-8, -462, 16, 36); c.fill()             # tap
+    src(c, "#2B3447"); c.arc(0, -150, 92, math.pi, 2 * math.pi); c.fill()    # toilet bowl opening
+    src(c, "#3E4A62"); c.rectangle(-110, -150, 220, 14); c.fill()
+    src(c, "#9AA7C0", 0.6); c.rectangle(-122, -300, 6, 250); c.fill()
+    c.restore()
+
+
+def bg_cell(ctx, t, cam, sc):
+    """Jail cell interior: cinder-block wall, steel bunk on the left, sink-toilet combo (x≈620) against the back wall,
+    bars of the sliding door on the right (ground 1660). sc.hole -> combo pulled off, a dark hole with cut bars behind;
+    sc.graffiti = text sprayed above the hole with an arrow down; sc.door_open -> the sliding door is pushed aside."""
+    hole = sc.get("hole", False); gtxt = sc.get("graffiti", ""); dopen = sc.get("door_open", False)
+    with Layer(ctx, cam, 0.0) as c:
+        src(c, "#2A3346"); c.rectangle(-400, -400, W + 800, 2100); c.fill()
+        for r, yy in enumerate(range(-400, 1660, 90)):
+            off = 0 if r % 2 else 90
+            for xx in range(-400 + off, W + 400, 180):
+                src(c, "#323C52"); c.rectangle(xx + 4, yy + 4, 172, 82); c.fill()
+        glow(c, 540, 300, 900, "#9FB6DA", 0.10)
+    with Layer(ctx, cam, 0.4) as c:
+        # bunk
+        src(c, "#1B2233"); c.rectangle(40, 1250, 420, 40); c.fill(); c.rectangle(60, 1290, 20, 370); c.fill(); c.rectangle(420, 1290, 20, 370); c.fill()
+        src(c, "#E7742B", 0.85); rrect(c, 50, 1200, 400, 56, 18); c.fill()   # orange blanket
+        cx, base = 640, 1660
+        if hole:
+            src(c, "#05070C"); c.move_to(cx - 120, 1580)
+            for k, (dx, dy) in enumerate(((-130, 1380), (-90, 1250), (0, 1215), (95, 1245), (135, 1390), (120, 1580))):
+                c.line_to(cx + dx, dy)
+            c.close_path(); c.fill()
+            glow(c, cx, 1420, 220, "#000000", 0.5)
+            c.set_line_width(14); src(c, "#7D8AA3")
+            for k, bx in enumerate((-70, -20, 30, 80)):
+                if k in (1, 2):   # cut bars: stubs only
+                    c.move_to(cx + bx, 1230); c.line_to(cx + bx, 1290); c.stroke(); c.move_to(cx + bx, 1530); c.line_to(cx + bx, 1580); c.stroke()
+                    src(c, C["yel"], 0.9); c.arc(cx + bx, 1292, 6, 0, 6.3); c.fill(); src(c, "#7D8AA3")
+                else:
+                    c.move_to(cx + bx, 1235); c.line_to(cx + bx, 1580); c.stroke()
+            src(c, "#9AA7C0", 0.5)
+            for k in range(9):
+                rr = random.Random(k)
+                c.rectangle(cx - 200 + rr.uniform(0, 400), 1610 + rr.uniform(0, 40), rr.uniform(12, 30), rr.uniform(8, 18)); c.fill()
+            _combo(c, cx + 300, 1665, 0.55, 78)
+        else:
+            _combo(c, cx, base, 0.8)
+        if gtxt:
+            c.save(); c.translate(cx - 40, 860); c.rotate(math.radians(-7))
+            label(c, gtxt, 0, 0, 84, "#E8F0FF", HEADF, a=0.92, shadow=False)
+            c.restore()
+            c.set_line_width(12); src(c, "#E8F0FF", 0.92); c.set_line_cap(cairo.LINE_CAP_ROUND)
+            c.move_to(cx + 190, 900); c.curve_to(cx + 260, 1000, cx + 200, 1120, cx + 110, 1170); c.stroke()
+            c.move_to(cx + 110, 1170); c.line_to(cx + 165, 1165); c.stroke(); c.move_to(cx + 110, 1170); c.line_to(cx + 135, 1120); c.stroke()
+    with Layer(ctx, cam, 0.8) as c:
+        ground(c, 1660, "#0A0F1A", "#1E2638")
+        shift = 300 * sm(dopen if isinstance(dopen, (int, float)) and not isinstance(dopen, bool) else (1 if dopen else 0))
+        c.set_line_width(22); src(c, "#4E5A72")
+        for k in range(5):
+            bx = 900 + k * 60 + shift
+            c.move_to(bx, -300); c.line_to(bx, 1700); c.stroke()
+        src(c, "#3A4459"); c.rectangle(880 + shift, 700, 300, 26); c.fill(); c.rectangle(880 + shift, 1100, 300, 26); c.fill()
+
+
+def pr_toilet(c, x, y, s, t, o):
+    """Steel sink-toilet combo, y = bottom; o.tilt degrees."""
+    _combo(c, x, y, s, o.get("tilt", 0))
+
+
+PROPS.update(toilet=pr_toilet)
+BGS.update(cell=bg_cell)
+GROUND.update(cell=1660)
