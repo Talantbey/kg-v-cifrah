@@ -4425,3 +4425,36 @@ def pr_goldbars(c, x, y, s, t, o):
 
 
 PROPS.update(goldbars=pr_goldbars)
+
+
+def pr_cheese(c, x, y, s, t, o):
+    """Pyramid stack of clothbound cheddar wheels (side view: cylinders with cloth texture); y = bottom;
+    o.n = bottom-row count (default 3); o.cut = draw a cut-out wedge on the top wheel."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 3)); ww, wh, eh = 170, 96, 22
+    glow(c, 0, -wh * n / 2, 120 + 60 * n, C["warm"], 0.14)
+    for r in range(n):
+        k = n - r; y0 = -r * (wh + eh - 4)
+        for i in range(k):
+            cx = (i - (k - 1) / 2) * (ww + 10)
+            # body
+            g = cairo.LinearGradient(cx - ww / 2, 0, cx + ww / 2, 0)
+            g.add_color_stop_rgba(0, *rgb("#B5761C")); g.add_color_stop_rgba(0.45, *rgb("#F2C14E")); g.add_color_stop_rgba(1, *rgb("#9A6114"))
+            c.set_source(g); c.rectangle(cx - ww / 2, y0 - wh, ww, wh); c.fill()
+            c.save(); c.translate(cx, y0); c.scale(1, eh / (ww / 2)); c.arc(0, 0, ww / 2, 0, math.pi); c.restore()
+            c.set_source(g); c.fill()
+            # cloth lines
+            src(c, "#6B4E25", 0.35); c.set_line_width(2)
+            for j in range(1, 6):
+                yy = y0 - wh * j / 6; c.move_to(cx - ww / 2 + 4, yy); c.line_to(cx + ww / 2 - 4, yy); c.stroke()
+            # top
+            c.save(); c.translate(cx, y0 - wh); c.scale(1, eh / (ww / 2)); c.arc(0, 0, ww / 2, 0, 2 * math.pi); c.restore()
+            src(c, "#FFE9A8"); c.fill()
+            if o.get("cut") and r == n - 1:
+                c.save(); c.translate(cx, y0 - wh); c.scale(1, eh / (ww / 2))
+                c.move_to(0, 0); c.arc(0, 0, ww / 2, -0.2, 0.9); c.close_path(); c.restore()
+                src(c, "#F6D16A"); c.fill()
+    c.restore()
+
+
+PROPS.update(cheese=pr_cheese)
