@@ -65,6 +65,9 @@ After pushing the videos and waiting for GitHub Pages (as in RUNBOOK.md), for ea
 - `privacy_status`: `"private"` and `publish_at`: the slot time with the offset, e.g. `"2026-12-15T13:00:00+06:00"`
   (YouTube publishes it at that time). If a slot time has already passed, upload with `privacy_status: "public"`
   and no `publish_at`.
+- **Upload limit (found 2026-12-16):** the user's Windsor.ai plan allows only **1 YouTube upload a day** (counter resets at
+  00:00 Pacific = 14:00 Bishkek). If an upload fails with «daily YouTube upload limit», don't retry until the reset; keep
+  the rendered video in videos/, log it as not uploaded and tell the user (Basic plan = up to 100 uploads a day).
 - Keep the files under 100 MB (our 45–60 s videos are ~10–20 MB).
 - If an upload fails, retry once after 2 minutes; then continue with the next video and report the failure.
   If it fails with «publish_at must be in the future» (the slot time passed while you were working), upload it
