@@ -16,6 +16,7 @@ import fruits  # noqa: F401  (registers fresh/fruit scenes)
 import splash  # noqa: F401  (registers the light «splash» theme)
 import horror  # noqa: F401  (registers the horror story theme)
 import toon  # noqa: F401  (registers the 2D animated true-crime theme)
+import crimeskin  # noqa: F401  (police-tape / case-file skin over toon, default on)
 
 _VD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 VOICE = os.environ.get("KG_VOICE") or next((os.path.join(_VD, f) for f in ("ru_RU-ruslan-medium.onnx", "ru-irinia-medium.onnx")

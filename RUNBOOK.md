@@ -104,6 +104,14 @@ who never saw part 1. Nobody commented. Hence:
 
 ## Visual rules
 
+**Crime skin (user's choice 2026-12-16, Instagram and YouTube; tools/crimeskin.py, on by default):** the cover is a case
+file — folder «ДЕЛО № YYYY-MMDD» (taken from the date in the cover `subtitle`, so always write it as «place · DD.MM.YYYY»),
+a polaroid with the cover illustration, typed lines and a red status stamp from the cover field `"status"`
+(«РАССЛЕДУЕТСЯ» by default; use «АРЕСТ», «СУД», «ПРИГОВОР», «В РОЗЫСКЕ», «НЕ РАСКРЫТО» to match the case);
+every shot has the yellow police tape and the typed case line; chapter `sticker`s are drawn as evidence tags
+(«1. БИЛЕТ» → «ЭПИЗОД / №1 · БИЛЕТ»); `mood: "danger"` adds red/blue police lights. Nothing else to do in the JSON.
+
+
 9. **Each shot 1–2 s** (one short sentence). No still frames: every shot has a camera move (auto), shots longer than
    2.6 s get an automatic punch-in cut. Change background, framing (`frame: close`) or the infographic often.
 10. **Colour = emotion**: dark blue/black night by default; warm yellow/orange for safety, money, light; red (`mood: danger`)
