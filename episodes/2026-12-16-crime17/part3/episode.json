@@ -1,0 +1,475 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Взрыв в музее",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Взрыв в музее — часть 3 из 3\nШлем возвращается — со свежей вмятиной, но его можно спасти. Браслетов только два. Суд выносит приговор, а третий браслет до сих пор не найден.\nПочти 4 года за шлем — мало или достаточно? 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #музей #золото #приговор #новости",
+ "package": {
+  "title": "Взрыв в музее — часть 3",
+  "source": "Drents Museum heist (Assen, NL), cross-checked 2026-12-16: Euronews/AP 02.04.2026 (Jan 2025 theft of the ~2,500-year-old Helmet of Cotofenesti and 3 gold bracelets; video: three people open a museum door with a crowbar, then an explosion; sledgehammer; helmet slightly dented, no permanent damage; bracelets perfect; one bracelet missing); Urgent Matter 07.06.2026 (court: 25.01.2025, explosion, emergency door, sledgehammer on cases, insured value EUR 5.7m, agreements 19 and 27.03.2026, transfer 01.04.2026, 47 months each, third bracelet still missing); The Art Newspaper 02.04.2026 (recovered 01.04.2026 via suspects' lawyers under a deal, new dent, can be fully restored, Netherlands paid EUR 5.7m compensation, bracelet missing); Radio Romania International 22.04.2026 (three arrested after a few days, two made a deal, third denied involvement, exhibition 'Dacia', items back at the National Museum of Romanian History, part of the insurance money to be returned); SpotMedia 02.04.2026 (several arrested, compensation to be returned after expertise); Romania Insider 08.06.2026/upd. 12.08.2026 (47 months each, theft and destruction, third bracelet still missing); AFP via 24NewsHD 05.06.2026 (47 months each, helmet back in Bucharest); Drents Museum statement 05.06.2026 (verdict, limited damage, appeal for the missing bracelet). Names of convicts not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ВЗРЫВ|В МУЗЕЕ",
+   "subtitle": "АССЕН, НИДЕРЛАНДЫ · 25.01.2025",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.2,
+     "dent": true
+    }
+   ],
+   "parts": [
+    [
+     "На золотом шлеме — свежая вмятина.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "mood": "night",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Больше года назад его украли из музея в Нидерландах.",
+     "Больше года назад его {украли} из музея в Нидерландах."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.6,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "helmet",
+     "broken": true
+    },
+    {
+     "k": "mallet",
+     "x": 0.4,
+     "y": 0.5,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "После взрыва и ударов кувалдой.",
+     "После {взрыва} и ударов кувалдой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: одной вещи нет до сих пор.",
+     "Досмотри: одной вещи {нет до сих пор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. НАХОДКА",
+   "mood": "night",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "dent": true
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "АПРЕЛЬ",
+    "year": 2026,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Первое апреля двадцать шестого. Шлем вернулся.",
+     "[1 апреля 2026-го]. Шлем {вернулся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Его отдали по сделке подозреваемые.",
+     "Его отдали по {сделке} подозреваемые."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.5,
+     "dent": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "На шлеме вмятина.",
+     "На шлеме {вмятина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    },
+    {
+     "k": "magnifier",
+     "x": 0.75,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Но реставраторы обещают: его спасут.",
+     "Но реставраторы обещают: [его спасут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.3,
+     "y": 0.8,
+     "s": 0.9
+    },
+    {
+     "k": "bracelet",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.9,
+     "in": 0.2
+    }
+   ],
+   "parts": [
+    [
+     "Браслеты — в идеальном состоянии.",
+     "Браслеты — в [идеальном состоянии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.22,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "bracelet",
+     "x": 0.78,
+     "y": 0.8,
+     "s": 0.8,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но браслетов только два.",
+     "Но браслетов {только два}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3,
+     "missing": true
+    }
+   ],
+   "frame": "close",
+   "stamp": "НЕ НАЙДЕН",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Третий так и не нашли.",
+     "Третий {так и не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "props": [],
+   "sticker": "2. ДОМОЙ",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.28,
+      0.12,
+      "АССЕН"
+     ],
+     [
+      0.72,
+      0.3,
+      "БУХАРЕСТ"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "В апреле шлем снова в Бухаресте.",
+     "В апреле шлем снова в [Бухаресте]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А Румыния должна вернуть часть компенсации.",
+     "А Румыния должна {вернуть часть компенсации}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": "3. СУД",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 5,
+    "m": "ИЮНЬ",
+    "year": 2026,
+    "y": 0.3
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Июнь двадцать шестого. Суд в Ассене.",
+     "Июнь 2026-го. {Суд} в Ассене."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ВИНОВНЫ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Все трое виновны в краже.",
+     "Все трое {виновны} в краже."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "47 МЕС.",
+    "label": "КАЖДОМУ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Каждому — сорок семь месяцев тюрьмы.",
+     "Каждому — [47 месяцев] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Это почти четыре года.",
+     "Это почти [4 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "На август двадцать шестого третий браслет так и не найден.",
+     "На август 2026-го {третий браслет} не найден."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "mood": "night",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": false
+    }
+   ],
+   "parts": [
+    [
+     "Музей просит всех помочь его вернуть.",
+     "Музей просит всех {помочь его вернуть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "dent": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Почти четыре года за шлем — мало или достаточно? Пиши.",
+     "Почти 4 года — [мало] или [достаточно]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

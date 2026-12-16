@@ -4458,3 +4458,100 @@ def pr_cheese(c, x, y, s, t, o):
 
 
 PROPS.update(cheese=pr_cheese)
+
+
+# ---- golden Dacian helmet, gold spiral bracelet, glass museum case (crime17 2026-12-16, Drents Museum heist)
+
+def _goldgrad(x0, x1):
+    g = cairo.LinearGradient(x0, 0, x1, 0)
+    g.add_color_stop_rgba(0, *rgb("#9C6E14")); g.add_color_stop_rgba(0.45, *rgb("#FFE38A")); g.add_color_stop_rgba(1, *rgb("#8A5E10"))
+    return g
+
+
+def pr_helmet(c, x, y, s, t, o):
+    """Ancient golden helmet (rounded dome, two big eyes on the front, ornamental bands, cheek guards); y = bottom.
+    o.dent -> a dark dent mark; o.glow (default True)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("glow", True):
+        glow(c, 0, -170, 300, C["yel"], 0.30 + 0.06 * math.sin(t * 3))
+    g = _goldgrad(-170, 170)
+    # cheek guards
+    for sx in (-1, 1):
+        c.set_source(g); c.move_to(sx * 150, -120); c.line_to(sx * 175, 40); c.line_to(sx * 95, 30); c.line_to(sx * 100, -110); c.close_path(); c.fill()
+        src(c, "#7A5410", 0.5); c.set_line_width(4); c.move_to(sx * 140, -80); c.line_to(sx * 160, 20); c.stroke()
+    # dome
+    c.set_source(g); c.move_to(-160, -40); c.line_to(-160, -200); c.curve_to(-160, -360, 160, -360, 160, -200); c.line_to(160, -40)
+    c.curve_to(60, -20, -60, -20, -160, -40); c.close_path(); c.fill()
+    # bands
+    src(c, "#7A5410", 0.7); c.set_line_width(6)
+    for yy in (-70, -110):
+        c.move_to(-160, yy); c.curve_to(-60, yy + 14, 60, yy + 14, 160, yy); c.stroke()
+    src(c, "#7A5410", 0.55); c.set_line_width(3)
+    for i in range(9):
+        xx = -140 + i * 35
+        c.arc(xx, -90, 9, 0, 6.3); c.stroke()
+    # eyes
+    for sx in (-1, 1):
+        cx_, cy_ = sx * 62, -190
+        src(c, "#FFF1B8"); c.save(); c.translate(cx_, cy_); c.scale(1, 0.55); c.arc(0, 0, 46, 0, 6.3); c.restore(); c.fill()
+        src(c, "#7A5410"); c.set_line_width(5); c.save(); c.translate(cx_, cy_); c.scale(1, 0.55); c.arc(0, 0, 46, 0, 6.3); c.restore(); c.stroke()
+        src(c, "#5A3A08"); c.arc(cx_, cy_, 15, 0, 6.3); c.fill()
+        c.set_line_width(4)
+        for k in range(5):
+            a = math.pi + 0.35 + k * 0.6
+            c.move_to(cx_ + 50 * math.cos(a), cy_ + 30 * math.sin(a)); c.line_to(cx_ + 66 * math.cos(a), cy_ + 42 * math.sin(a)); c.stroke()
+    # shine
+    src(c, "#FFFFFF", 0.35); c.move_to(-110, -260); c.curve_to(-80, -310, -20, -320, 20, -318); c.set_line_width(10); c.stroke()
+    if o.get("dent"):
+        src(c, "#5A3A08", 0.75); c.save(); c.translate(100, -270); c.rotate(0.5); c.scale(1, 0.45); c.arc(0, 0, 34, 0, 6.3); c.restore(); c.fill()
+        src(c, "#FFE38A", 0.6); c.set_line_width(3); c.save(); c.translate(100, -270); c.rotate(0.5); c.scale(1, 0.45); c.arc(0, 0, 34, 3.4, 5.9); c.restore(); c.stroke()
+    c.restore()
+
+
+def pr_bracelet(c, x, y, s, t, o):
+    """Gold spiral bracelet (coil seen from the side, snake-head ends); y = bottom; o.missing -> dashed outline + «?»."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("missing"):
+        c.set_dash([14, 10]); src(c, "#FFFFFF", 0.7); c.set_line_width(5)
+        c.save(); c.translate(0, -90); c.scale(1, 0.55); c.arc(0, 0, 120, 0, 6.3); c.restore(); c.stroke(); c.set_dash([])
+        label(c, "?", 0, -60, 120, C["red"], HEADF, shadow=False)
+        c.restore(); return
+    glow(c, 0, -90, 200, C["yel"], 0.25)
+    g = _goldgrad(-130, 130)
+    for i in range(6):
+        yy = -30 - i * 24
+        c.save(); c.translate(0, yy); c.scale(1, 0.32); c.arc(0, 0, 120, 0, 6.3); c.restore()
+        c.set_source(g); c.set_line_width(16); c.stroke()
+    for sx, yy in ((-1, -20), (1, -160)):
+        c.set_source(g); c.save(); c.translate(sx * 128, yy); c.scale(1.3, 0.8); c.arc(0, 0, 18, 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_vitrine(c, x, y, s, t, o):
+    """Museum glass case on a pedestal; y = bottom; o.item = helmet|bracelet|none; o.broken -> cracked/shattered glass."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#1A2440"); c.rectangle(-170, -360, 340, 360); c.fill()
+    src(c, "#26335A"); c.rectangle(-170, -360, 340, 24); c.fill()
+    item = o.get("item", "helmet")
+    if item == "helmet":
+        pr_helmet(c, 0, -370, 0.6, t, {"glow": True})
+    elif item == "bracelet":
+        for i, xx in enumerate((-90, 0, 90)):
+            pr_bracelet(c, xx, -380, 0.32, t, {})
+    # glass box
+    src(c, "#BFE3FF", 0.10); c.rectangle(-190, -720, 380, 360); c.fill()
+    src(c, "#DFF2FF", 0.55); c.set_line_width(4); c.rectangle(-190, -720, 380, 360); c.stroke()
+    if o.get("broken"):
+        src(c, "#FFFFFF", 0.85); c.set_line_width(3)
+        cx_, cy_ = 30, -560; rnd = random.Random(9)
+        for k in range(11):
+            a = k * 0.57 + rnd.uniform(-0.2, 0.2); r = rnd.uniform(90, 200)
+            c.move_to(cx_, cy_); c.line_to(cx_ + r * math.cos(a), cy_ + r * math.sin(a)); c.stroke()
+        for k in range(14):
+            src(c, "#DFF2FF", 0.8); xx = rnd.uniform(-180, 180); c.move_to(xx, -4); c.line_to(xx + 16, -12); c.line_to(xx + 6, -22); c.close_path(); c.fill()
+    else:
+        src(c, "#FFFFFF", 0.25); c.move_to(-160, -700); c.line_to(-110, -700); c.line_to(-180, -560); c.line_to(-180, -620); c.close_path(); c.fill()
+    c.restore()
+
+
+PROPS.update(helmet=pr_helmet, bracelet=pr_bracelet, vitrine=pr_vitrine)

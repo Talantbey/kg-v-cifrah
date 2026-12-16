@@ -1,0 +1,514 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Взрыв в музее",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Взрыв в музее — часть 2 из 3\nТрое подозреваемых за решёткой, но молчат. Румыния получает 5,7 млн евро компенсации — а шлема нет уже больше года. Тогда прокуратура предлагает сделку, и передача назначена на 1 апреля. Это не шутка.\nВаша версия — шлем цел или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #музей #золото #новости #сделка",
+ "package": {
+  "title": "Взрыв в музее — часть 2",
+  "source": "Drents Museum heist (Assen, NL), cross-checked 2026-12-16: Euronews/AP 02.04.2026 (Jan 2025 theft of the ~2,500-year-old Helmet of Cotofenesti and 3 gold bracelets; video: three people open a museum door with a crowbar, then an explosion; sledgehammer; helmet slightly dented, no permanent damage; bracelets perfect; one bracelet missing); Urgent Matter 07.06.2026 (court: 25.01.2025, explosion, emergency door, sledgehammer on cases, insured value EUR 5.7m, agreements 19 and 27.03.2026, transfer 01.04.2026, 47 months each, third bracelet still missing); The Art Newspaper 02.04.2026 (recovered 01.04.2026 via suspects' lawyers under a deal, new dent, can be fully restored, Netherlands paid EUR 5.7m compensation, bracelet missing); Radio Romania International 22.04.2026 (three arrested after a few days, two made a deal, third denied involvement, exhibition 'Dacia', items back at the National Museum of Romanian History, part of the insurance money to be returned); SpotMedia 02.04.2026 (several arrested, compensation to be returned after expertise); Romania Insider 08.06.2026/upd. 12.08.2026 (47 months each, theft and destruction, third bracelet still missing); AFP via 24NewsHD 05.06.2026 (47 months each, helmet back in Bucharest); Drents Museum statement 05.06.2026 (verdict, limited damage, appeal for the missing bracelet). Names of convicts not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ВЗРЫВ|В МУЗЕЕ",
+   "subtitle": "АССЕН, НИДЕРЛАНДЫ · 25.01.2025",
+   "status": "АРЕСТ",
+   "bg": "museum",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "parts": [
+    [
+     "Золото на миллионы евро будто испарилось.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "fx": [
+    "dust"
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Январь двадцать пятого. Взрыв в музее Нидерландов.",
+     "Январь 2025-го. {Взрыв} в музее Нидерландов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "fx": [],
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.2
+    }
+   ],
+   "parts": [
+    [
+     "Унесли золотой шлем и три браслета.",
+     "Унесли [золотой шлем] и [3 браслета]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Трое подозреваемых уже за решёткой.",
+     "{Трое подозреваемых} уже за решёткой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: развязка выпадет на самый странный день.",
+     "Досмотри: развязка выпадет на {самый странный день}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "1. МОЛЧАНИЕ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.72,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Но задержанные молчат.",
+     "Но задержанные {молчат}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "parts": [
+    [
+     "Один отрицает, что вообще там был.",
+     "Один отрицает, что {вообще там был}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 3
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Страшно одно: вдруг золото переплавили?",
+     "Страшно одно: вдруг золото {переплавили}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "glow": false
+    }
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Тогда шлем исчезнет навсегда.",
+     "Тогда шлем исчезнет {навсегда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "2. ДЕНЬГИ",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "€5,7 МЛН",
+    "label": "КОМПЕНСАЦИЯ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Румыния получает компенсацию.",
+     "Румыния получает [компенсацию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но деньги — не шлем.",
+     "Но деньги — {не шлем}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "14 МЕСЯЦЕВ",
+    "label": "ПОИСКИ",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Проходят месяцы. Ни следа.",
+     "Проходят месяцы. {Ни следа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "3. СДЕЛКА",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Тогда прокуратура делает ход.",
+     "Тогда {прокуратура} делает ход."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.72,
+     "y": 0.8,
+     "s": 1.0,
+     "text": "ВЕРНИТЕ ШЛЕМ"
+    }
+   ],
+   "parts": [
+    [
+     "Условие одно: верните сокровища.",
+     "Условие одно: {верните сокровища}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Это учтут в суде.",
+     "Это [учтут в суде]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "d": 27,
+    "m": "МАРТ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "text": "СДЕЛКА"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Март двадцать шестого. Двое соглашаются.",
+     "Март 2026-го. [Двое] соглашаются."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Третий — нет.",
+     "Третий — {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "АПРЕЛЬ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Передача назначена на первое апреля.",
+     "Передача — [1 апреля]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "День дураков. Но это не шутка.",
+     "День дураков. Но это {не шутка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.28,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.74,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Адвокаты передают следователям груз.",
+     "Адвокаты передают следователям {груз}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Внутри должен быть шлем.",
+     "Внутри должен быть {шлем}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в каком он виде?",
+     "Но в каком он {виде}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.3
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его открывают. А там…",
+     "Его открывают. {А там…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
