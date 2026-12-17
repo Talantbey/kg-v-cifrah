@@ -979,6 +979,21 @@ def pr_safe(c, x, y, s, t, o):
 
 def pr_phone(c, x, y, s, t, o):
     c.save(); c.translate(x, y + (3 * math.sin(t * 40) if o.get("ring") else 0)); c.scale(s, s)
+    if o.get("style") == "smart":
+        # smartphone (encrypted chat): dark body, glowing screen with message bubbles and a lock; y = bottom
+        glow(c, 0, -170, 230, C["cool"], 0.18)
+        src(c, "#0A0F1C"); rrect(c, -95, -340, 190, 340, 28); c.fill()
+        src(c, "#33415F"); c.set_line_width(4); rrect(c, -95, -340, 190, 340, 28); c.stroke()
+        src(c, "#13233F"); rrect(c, -80, -318, 160, 290, 14); c.fill()
+        for i, (bx, bw, col) in enumerate(((-62, 100, "#2F7BFF"), (-20, 92, "#3FCB7A"), (-62, 84, "#2F7BFF"), (-30, 102, "#3FCB7A"))):
+            if (t * 2.2) % 5 < i:
+                break
+            src(c, col, 0.9); rrect(c, bx, -298 + i * 52, bw, 36, 12); c.fill()
+        src(c, C["yel"]); c.set_line_width(6); c.arc(0, -78, 16, 3.14, 6.28); c.stroke()
+        rrect(c, -22, -78, 44, 34, 6); c.fill()
+        if o.get("text"):
+            label(c, o["text"], 0, 50, 40, C["yel"], HEADF, shadow=False)
+        c.restore(); return
     src(c, "#0A0F1C"); c.move_to(-120, 0); c.line_to(-90, -110); c.line_to(90, -110); c.line_to(120, 0); c.close_path(); c.fill()
     rrect(c, -130, -170, 260, 50, 24); c.fill()
     src(c, "#2C416B"); c.arc(0, -55, 42, 0, 6.3); c.fill()
