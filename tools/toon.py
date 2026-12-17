@@ -4566,6 +4566,10 @@ def pr_vitrine(c, x, y, s, t, o):
     elif item == "bracelet":
         for i, xx in enumerate((-90, 0, 90)):
             pr_bracelet(c, xx, -380, 0.32, t, {})
+    elif item == "nugget":
+        pr_nugget(c, 0, -372, 0.85, t, {})
+    elif item == "nuggets":
+        pr_nugget(c, 0, -372, 0.55, t, {"n": 3})
     # glass box
     src(c, "#BFE3FF", 0.10); c.rectangle(-190, -720, 380, 360); c.fill()
     src(c, "#DFF2FF", 0.55); c.set_line_width(4); c.rectangle(-190, -720, 380, 360); c.stroke()
@@ -4665,3 +4669,136 @@ def pr_toilet(c, x, y, s, t, o):
 PROPS.update(toilet=pr_toilet)
 BGS.update(cell=bg_cell)
 GROUND.update(cell=1660)
+
+
+# ============================================================ YouTube 2026-12-17 batch B: gold nugget (Paris museum theft),
+# tarantula (Lima airport smuggling), heart (fake-celebrity romance scam)
+
+def _nugget_shape(c, rnd, r):
+    pts = []
+    k = 11
+    for i in range(k):
+        a = 2 * math.pi * i / k
+        rr = r * rnd.uniform(0.72, 1.08)
+        pts.append((rr * math.cos(a) * 1.25, rr * math.sin(a) * 0.85))
+    c.move_to((pts[-1][0] + pts[0][0]) / 2, (pts[-1][1] + pts[0][1]) / 2)
+    for i in range(k):
+        p, q = pts[i], pts[(i + 1) % k]
+        c.curve_to(p[0], p[1], p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
+    c.close_path()
+
+
+def pr_nugget(c, x, y, s, t, o):
+    """Lumpy native-gold nuggets with a sweeping glint; y = bottom; o.n = count (1 = one big nugget, default 1);
+    o.melted -> flat, poured gold blobs instead; o.missing -> dashed outline + «?»."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 1))
+    if o.get("missing"):
+        c.set_dash([14, 10]); src(c, "#FFFFFF", 0.7); c.set_line_width(5)
+        _nugget_shape(c, random.Random(3), 120); c.stroke(); c.set_dash([])
+        label(c, "?", 0, -10, 130, C["red"], HEADF, shadow=False)
+        c.restore(); return
+    glow(c, 0, -80, 220 + 40 * n, C["yel"], 0.20)
+    rnd = random.Random(int(o.get("seed", 7)))
+    if n == 1:
+        spots = [(0, -110, 130)]
+    else:
+        spots = []
+        for i in range(n):
+            cx = (i - (n - 1) / 2) * 150 + rnd.uniform(-20, 20)
+            spots.append((cx, -60 - rnd.uniform(0, 30), rnd.uniform(55, 80)))
+    for (cx, cy, r) in spots:
+        c.save(); c.translate(cx, cy)
+        if o.get("melted"):
+            c.scale(1.4, 0.45)
+        g = cairo.RadialGradient(-r * 0.35, -r * 0.4, r * 0.1, 0, 0, r * 1.3)
+        g.add_color_stop_rgba(0, *rgb("#FFF1B0")); g.add_color_stop_rgba(0.35, *rgb("#F2C14E"))
+        g.add_color_stop_rgba(0.8, *rgb("#B5821E")); g.add_color_stop_rgba(1, *rgb("#7A5210"))
+        _nugget_shape(c, rnd, r); c.set_source(g); c.fill_preserve()
+        src(c, "#5C3D0A", 0.6); c.set_line_width(3); c.stroke()
+        # pits / dents
+        for j in range(5):
+            src(c, "#8A5E14", 0.55)
+            c.arc(rnd.uniform(-r * 0.7, r * 0.7), rnd.uniform(-r * 0.4, r * 0.4), rnd.uniform(5, 12), 0, 6.3); c.fill()
+        # glint
+        gx = ((t * 0.7 + cx * 0.001) % 1.6 - 0.3) * r * 2 - r
+        src(c, "#FFFFFF", 0.55); c.arc(gx * 0.5, -r * 0.35, r * 0.12, 0, 6.3); c.fill()
+        c.restore()
+    c.restore()
+
+
+def pr_spider(c, x, y, s, t, o):
+    """Hairy tarantula seen from above, legs twitching; y = centre; o.bag -> inside a small taped plastic bag;
+    o.n -> a grid of n small bagged spiders (packets)."""
+    n = int(o.get("n", 1))
+    if n > 1:
+        cols = min(n, 4); rows = (n + cols - 1) // cols
+        for i in range(n):
+            cx = x + (i % cols - (cols - 1) / 2) * 190 * s
+            cy = y + (i // cols - (rows - 1) / 2) * 190 * s
+            pr_spider(c, cx, cy, s * 0.42, t + i * 0.37, {"bag": True})
+        return
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("bag"):
+        src(c, "#DFF2FF", 0.16); rrect(c, -210, -210, 420, 420, 30); c.fill()
+        src(c, "#DFF2FF", 0.55); c.set_line_width(5); rrect(c, -210, -210, 420, 420, 30); c.stroke()
+        src(c, "#E9D9A6", 0.85); c.rectangle(-210, -228, 420, 34); c.fill()           # tape
+    leg_col = "#2A1A12"; hair = "#6B4A2F"
+    for side in (-1, 1):
+        for k in range(4):
+            a0 = math.radians(-60 + k * 38) + 0.06 * math.sin(t * 9 + k * 1.7 + side)
+            bx, by = 0, -20 + k * 14
+            kx = bx + side * 120 * math.cos(a0); ky = by + 120 * math.sin(a0) - 30
+            fx = kx + side * 90 * math.cos(a0 + 0.5); fy = ky + 110 * math.sin(a0 + 0.5) + 40
+            src(c, leg_col); c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND)
+            c.move_to(bx, by); c.line_to(kx, ky); c.line_to(fx, fy); c.stroke()
+            src(c, hair, 0.7); c.set_line_width(4)
+            for j in range(6):
+                u = j / 6; px = bx + (kx - bx) * u; py = by + (ky - by) * u
+                c.move_to(px, py); c.line_to(px + side * 10, py - 14); c.stroke()
+    # abdomen
+    g = cairo.RadialGradient(0, 90, 10, 0, 90, 110)
+    g.add_color_stop_rgba(0, *rgb("#8A5A34")); g.add_color_stop_rgba(1, *rgb("#2A1A12"))
+    c.save(); c.translate(0, 90); c.scale(1, 1.15); c.arc(0, 0, 95, 0, 6.3); c.restore(); c.set_source(g); c.fill()
+    # cephalothorax
+    src(c, "#3B2618"); c.save(); c.translate(0, -40); c.scale(1, 0.9); c.arc(0, 0, 72, 0, 6.3); c.restore(); c.fill()
+    src(c, "#C9A37A", 0.5); c.arc(0, -40, 22, 0, 6.3); c.fill()
+    for ex in (-12, 12):
+        src(c, "#E5262A", 0.9); c.arc(ex, -92, 7, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_heart(c, x, y, s, t, o):
+    """Big glossy red heart, pulsing; y = centre; o.broken -> cracked in two halves drifting apart."""
+    c.save(); c.translate(x, y)
+    p = 1 + 0.06 * max(0, math.sin(t * 7)) if not o.get("broken") else 1
+    c.scale(s * p, s * p)
+    glow(c, 0, 0, 300, C["red"], 0.22)
+
+    def half(side, dx):
+        c.save(); c.translate(dx * side, 0)
+        c.move_to(0, -90)
+        if side < 0:
+            c.curve_to(-40, -170, -190, -160, -180, -40); c.curve_to(-170, 50, -60, 120, 0, 190)
+        else:
+            c.curve_to(40, -170, 190, -160, 180, -40); c.curve_to(170, 50, 60, 120, 0, 190)
+        c.line_to(side * 18, 120); c.line_to(-side * 10, 60); c.line_to(side * 16, 0); c.line_to(-side * 6, -60)
+        c.close_path()
+        g = cairo.LinearGradient(0, -170, 0, 190)
+        g.add_color_stop_rgba(0, *rgb("#FF5A5F")); g.add_color_stop_rgba(1, *rgb("#9E0F14"))
+        c.set_source(g); c.fill()
+        c.restore()
+    if o.get("broken"):
+        d = 10 + 40 * min(1, t / 0.8)
+        half(-1, d); half(1, d)
+    else:
+        c.move_to(0, -90); c.curve_to(40, -170, 190, -160, 180, -40); c.curve_to(170, 50, 60, 120, 0, 190)
+        c.curve_to(-60, 120, -170, 50, -180, -40); c.curve_to(-190, -160, -40, -170, 0, -90); c.close_path()
+        g = cairo.LinearGradient(0, -170, 0, 190)
+        g.add_color_stop_rgba(0, *rgb("#FF5A5F")); g.add_color_stop_rgba(1, *rgb("#9E0F14"))
+        c.set_source(g); c.fill()
+        src(c, "#FFFFFF", 0.45); c.save(); c.translate(-90, -80); c.rotate(-0.6); c.scale(1, 0.55); c.arc(0, 0, 34, 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+PROPS.update(nugget=pr_nugget, spider=pr_spider, heart=pr_heart)
