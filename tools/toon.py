@@ -4920,3 +4920,129 @@ def pr_pants(c, x, y, s, t, o):
 
 
 PROPS.update(goldtoilet=pr_goldtoilet, sledge=pr_sledge, burstpipe=pr_burstpipe, pants=pr_pants)
+
+
+# ============================================================ nightclub / supercar / watch / handbag (crime21 2026-12-17)
+
+def bg_club(ctx, t, cam, sc):
+    """Nightclub at night: dark hall, sweeping coloured laser beams from the ceiling, a mirror disco ball, a DJ booth with
+    a glowing LED front (sc.club_text) in the middle, a dance floor with tiles that light up (ground 1660)."""
+    txt = sc.get("club_text", "")
+    with Layer(ctx, cam, 0.0) as c:
+        g = cairo.LinearGradient(0, 0, 0, 1700)
+        g.add_color_stop_rgb(0, *hexc("#0B0618")[:3]); g.add_color_stop_rgb(1, *hexc("#1C0B2E")[:3])
+        c.set_source(g); c.rectangle(-400, -400, W + 800, 2200); c.fill()
+        glow(c, 540, 1300, 700, "#B03CFF", 0.16)
+        cols = ["#FF3CAC", "#3CE0FF", "#B03CFF", "#38E07B", "#FFD23C"]
+        for k in range(10):
+            ox = 60 + k * 110
+            ang = math.radians(90 + 38 * math.sin(t * (0.9 + 0.13 * k) + k * 1.3))
+            ex, ey = ox + math.cos(ang) * 2300, -60 + math.sin(ang) * 2300
+            c.set_line_width(5); src(c, cols[k % len(cols)], 0.38)
+            c.move_to(ox, -60); c.line_to(ex, ey); c.stroke()
+            glow(c, ox, -40, 24, cols[k % len(cols)], 0.8)
+    with Layer(ctx, cam, 0.25) as c:
+        bx, by, r = 540, 260, 95
+        c.set_line_width(3); src(c, "#9AA7C0", 0.7); c.move_to(bx, -100); c.line_to(bx, by - r); c.stroke()
+        src(c, "#AFB8CC"); c.arc(bx, by, r, 0, 6.3); c.fill()
+        rnd = random.Random(5)
+        for i in range(60):
+            a_ = rnd.uniform(0, 6.3); rr = rnd.uniform(0, r - 8)
+            tw_ = 0.5 + 0.5 * math.sin(t * 7 + i)
+            src(c, "#FFFFFF", 0.3 + 0.7 * tw_); c.rectangle(bx + math.cos(a_) * rr - 5, by + math.sin(a_) * rr - 5, 10, 10); c.fill()
+        glow(c, bx, by, 220, "#FFFFFF", 0.12 + 0.08 * math.sin(t * 5))
+    with Layer(ctx, cam, 0.5) as c:
+        # DJ booth
+        src(c, "#07040F"); rrect(c, 250, 1180, 580, 300, 18); c.fill()
+        g = cairo.LinearGradient(250, 0, 830, 0)
+        ph = (t * 0.6) % 1
+        for i, col in enumerate(["#FF3CAC", "#B03CFF", "#3CE0FF", "#FF3CAC"]):
+            g.add_color_stop_rgb(min(1, i / 3), *hexc(col)[:3])
+        c.set_source(g); rrect(c, 270, 1230, 540, 120, 12); c.fill()
+        src(c, "#000000", 0.35 + 0.25 * math.sin(t * 6)); rrect(c, 270, 1230, 540, 120, 12); c.fill()
+        if txt:
+            label(c, txt, 540, 1312, 64, "#FFFFFF", HEADF, shadow=False)
+        src(c, "#1A1430"); c.rectangle(330, 1150, 120, 30); c.fill(); c.rectangle(630, 1150, 120, 30); c.fill()
+    with Layer(ctx, cam, 0.8) as c:
+        ground(c, 1660, "#05030A", "#140A22")
+        cols = ["#FF3CAC", "#3CE0FF", "#B03CFF", "#FFD23C"]
+        for i in range(12):
+            for j in range(3):
+                on = math.sin(t * 4 + i * 1.7 + j * 2.3) > 0.35
+                x0 = -200 + i * 130 + j * 40; y0 = 1680 + j * 80
+                src(c, cols[(i + j) % 4], 0.35 if on else 0.06); c.rectangle(x0, y0, 120, 70); c.fill()
+
+
+def pr_supercar(c, x, y, s, t, o):
+    """Low wedge-shaped supercar, side view; y = ground; o.col body colour (default yellow), o.dir, o.shine."""
+    col = o.get("col", "#F2C21B")
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 330, 0, 6.3); c.restore(); c.fill()
+    g = cairo.LinearGradient(0, -170, 0, -20)
+    g.add_color_stop_rgb(0, *mix(col, "#FFFFFF", 0.35)); g.add_color_stop_rgb(1, *mix(col, "#000000", 0.35))
+    c.set_source(g)
+    c.move_to(-320, -40); c.line_to(-315, -95); c.line_to(-250, -120); c.line_to(-110, -150); c.line_to(-30, -185)
+    c.line_to(80, -180); c.line_to(170, -125); c.line_to(320, -95); c.line_to(335, -55); c.line_to(325, -30); c.close_path(); c.fill()
+    src(c, "#0B1426"); c.move_to(-90, -150); c.line_to(-25, -176); c.line_to(70, -172); c.line_to(140, -128); c.close_path(); c.fill()
+    src(c, "#FFFFFF", 0.25); c.move_to(-60, -152); c.line_to(-20, -168); c.line_to(10, -168); c.line_to(-20, -150); c.close_path(); c.fill()
+    src(c, mix(col, "#000000", 0.5)); c.move_to(-40, -95); c.line_to(60, -100); c.line_to(40, -70); c.line_to(-30, -70); c.close_path(); c.fill()
+    for wx in (-205, 205):
+        src(c, "#000000"); c.arc(wx, -38, 60, 0, 6.3); c.fill()
+        src(c, "#5A6680"); c.arc(wx, -38, 34, 0, 6.3); c.fill()
+        c.save(); c.translate(wx, -38); c.rotate(t * 8 * (1 if o.get("move") else 0))
+        src(c, "#2A3346"); c.set_line_width(6)
+        for k in range(5):
+            a_ = k * 1.2566; c.move_to(0, 0); c.line_to(math.cos(a_) * 32, math.sin(a_) * 32)
+        c.stroke(); c.restore()
+    glow(c, 322, -70, 34, "#FFF3C4", 0.9); glow(c, -312, -80, 26, C["red"], 0.9)
+    if o.get("shine", True):
+        sx = -300 + ((t * 420) % 900)
+        src(c, "#FFFFFF", 0.35); c.move_to(sx, -170); c.line_to(sx + 30, -170); c.line_to(sx - 20, -40); c.line_to(sx - 50, -40); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_watch(c, x, y, s, t, o):
+    """Big gold wristwatch with a ticking second hand and diamond sparkles; y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 300, C["yel"], 0.22)
+    src(c, "#8A5A10"); rrect(c, -70, -330, 140, 220, 20); c.fill(); rrect(c, -70, 110, 140, 220, 20); c.fill()
+    src(c, "#D9A22A")
+    for k in range(6):
+        c.rectangle(-60, -320 + k * 36, 120, 26); c.fill(); c.rectangle(-60, 124 + k * 36, 120, 26); c.fill()
+    g = cairo.RadialGradient(-50, -50, 10, 0, 0, 170)
+    g.add_color_stop_rgb(0, *hexc("#FFE28A")[:3]); g.add_color_stop_rgb(1, *hexc("#C98A16")[:3])
+    c.set_source(g); c.arc(0, 0, 165, 0, 6.3); c.fill()
+    src(c, "#0B1426"); c.arc(0, 0, 130, 0, 6.3); c.fill()
+    for k in range(12):
+        a_ = k * math.pi / 6
+        src(c, "#FFFFFF" if k % 3 else C["yel"]); c.arc(math.cos(a_) * 108, math.sin(a_) * 108, 9 if k % 3 else 13, 0, 6.3); c.fill()
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    src(c, "#FFE28A"); c.set_line_width(12); c.move_to(0, 0); c.line_to(math.cos(-1.2) * 60, math.sin(-1.2) * 60); c.stroke()
+    c.set_line_width(8); c.move_to(0, 0); c.line_to(math.cos(0.4) * 92, math.sin(0.4) * 92); c.stroke()
+    sa = -math.pi / 2 + int(t * 1) * math.pi / 30
+    src(c, C["red"]); c.set_line_width(4); c.move_to(0, 0); c.line_to(math.cos(sa) * 110, math.sin(sa) * 110); c.stroke()
+    src(c, "#FFE28A"); c.arc(0, 0, 12, 0, 6.3); c.fill()
+    for i, (sx, sy) in enumerate(((-120, -120), (130, -90), (110, 130))):
+        tw_ = max(0, math.sin(t * 4 + i * 2))
+        src(c, "#FFFFFF", tw_); c.set_line_width(5)
+        c.move_to(sx - 26 * tw_, sy); c.line_to(sx + 26 * tw_, sy); c.move_to(sx, sy - 26 * tw_); c.line_to(sx, sy + 26 * tw_); c.stroke()
+    c.restore()
+
+
+def pr_handbag(c, x, y, s, t, o):
+    """Luxury handbag (trapezoid with a flap and a gold clasp), swinging; y = bottom; o.col colour (default orange)."""
+    col = o.get("col", "#E8792B")
+    c.save(); c.translate(x, y); c.rotate(math.radians(6 * math.sin(t * 2.5))); c.scale(s, s)
+    src(c, mix(col, "#000000", 0.35)); c.set_line_width(22); c.arc(0, -300, 110, math.pi, 2 * math.pi); c.stroke()
+    g = cairo.LinearGradient(0, -310, 0, 0)
+    g.add_color_stop_rgb(0, *mix(col, "#FFFFFF", 0.2)); g.add_color_stop_rgb(1, *mix(col, "#000000", 0.3))
+    c.set_source(g); c.move_to(-170, -300); c.line_to(170, -300); c.line_to(210, 0); c.line_to(-210, 0); c.close_path(); c.fill()
+    src(c, mix(col, "#000000", 0.25)); c.move_to(-175, -300); c.line_to(175, -300); c.line_to(150, -170); c.line_to(-150, -170); c.close_path(); c.fill()
+    glow(c, 0, -175, 60, C["yel"], 0.5)
+    src(c, "#F2C21B"); rrect(c, -36, -200, 72, 52, 10); c.fill()
+    src(c, "#8A5A10"); c.arc(0, -174, 10, 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(supercar=pr_supercar, watch=pr_watch, handbag=pr_handbag)
+BGS.update(club=bg_club)

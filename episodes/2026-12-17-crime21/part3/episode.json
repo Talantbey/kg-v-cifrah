@@ -1,0 +1,467 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок на 240 миллионов",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок на 240 миллионов — часть 3 из 3\nПогоня за фургоном, арест главаря в особняке в Майами, 36 миллионов у другого участника — и ставка в 200 000 долларов, проигранная за девять минут. Обвинения — у 18 человек, 11 признали вину. На декабрь 2026-го главарю грозит до 20 лет, приговора пока нет.\n20 лет — это много или мало? Пиши: много или мало 👇 Начало — в части 1.\nОтправь тому, кто верит «звонкам из банка».\n\n#криминал #реальныеистории #truecrime #биткоин #крипта #мошенничество #киберпреступность #сша",
+ "package": {
+  "title": "Звонок на 240 миллионов — часть 3",
+  "source": "$243M Bitcoin social-engineering theft from a Washington DC crypto investor (Genesis creditor), cross-checked 2026-12-17: DOJ USAO-DC 18.11.2025 (Mehta plea), 08.12.2025 (Tangeman plea, superseding indictment), 08.09.2026 (ringleader plea); AP 07.09.2026 via Fortune/ClickOnDetroit; Krebs on Security 09.10.2024; Cointelegraph explainer; The Block (bond revoked after new $2M theft); Greek Reporter 11.09.2026; The Record 08.09.2026; Hawaii News Now/WTOC (AP) 11.09.2026. Facts: 18.08.2024 calls posing as Google support, then Gemini exchange; spoofed numbers; remote screen share leaked keys; >4,100 BTC, >$240M (DOJ $245-263M); private recording 'Bro, I'm going to spaz out'; a participant's real name visible in a Discord screen share (Krebs, Cointelegraph), ZachXBT published; spending: nightclubs up to $500k per evening (DOJ) / $569k one night (AP), handbags tossed to women in clubs, watches $100k-500k+, at least 28 / over 30 exotic cars, mansions LA/Hamptons/Miami, private jets, security guards; 25.08.2024 Danbury CT: parents of a participant in a Lamborghini (gift from son) rear-ended, forced into a van, police chase, van crashed, couple found inside, six suspects arrested (Krebs, AP); ringleader (22, Singapore citizen, eighth-grade dropout) arrested 18.09.2024 at Miami rental home; $37M crypto found at another participant's apartment 09.09.2024 (AP; Cointelegraph >$36M); that participant released on bond, alleged new ~$2M theft, $200k gambled and lost in one bet 9 minutes later (judge), bond revoked; 18 charged, ringleader 11th to plead guilty (AP), RICO conspiracy plea 08.09.2026, up to 20 years (Greek Reporter, The Record), status hearing 08.12.2026, no sentence reported as of 17.12.2026. No names used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|НА $240 МЛН",
+   "subtitle": "ВАШИНГТОН, США · 18.08.2024",
+   "status": "СУД",
+   "bg": "street",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "van",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "parts": [
+    [
+     "Супругов заталкивают в чужой фургон.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$240 МЛН",
+    "label": "В БИТКОИНАХ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Их сын участвовал в краже 240 миллионов.",
+     "Их сын участвовал в краже [$240 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "По версии следствия, нападавшим нужна его доля.",
+     "Нападавшим нужна {его доля}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "van",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.7,
+     "move": 120
+    },
+    {
+     "k": "police",
+     "x": -0.1,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 150
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "За фургоном мчится полиция.",
+     "За фургоном мчится {полиция}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "van",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "fx": [
+    "siren",
+    "dust"
+   ],
+   "parts": [
+    [
+     "Фургон разбивается и встаёт.",
+     "Фургон {разбивается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "mood": "night",
+   "fx": [
+    "siren"
+   ],
+   "stamp": "СПАСЕНЫ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Родителей находят внутри. Живыми.",
+     "Родителей находят. [Живыми]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "sticker": "1. ФБР",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А ФБР уже знает имена воров.",
+     "А [ФБР] уже знает имена."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "parts": [
+    [
+     "Главаря арестовывают в особняке в Майами.",
+     "Главаря {арестовывают} в [Майами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 36,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "НАЙДЕНО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "У другого участника находят 36 миллионов.",
+     "У другого находят [$36 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЗАЛОГ",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут — самый дерзкий поворот.",
+     "И тут — {самый дерзкий} поворот."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 50,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Его выпускают под залог.",
+     "Его выпускают [под залог]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "$2 000 000"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "По версии обвинения, он снова крадёт.",
+     "По версии обвинения, он {снова крадёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "club",
+   "club_text": "BET",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "parts": [
+    [
+     "Двести тысяч ставит в одну ставку.",
+     "[$200 000] — в одну ставку."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "00:00",
+    "to": "09:00",
+    "label": "ДО ПРОИГРЫША",
+    "y": 0.3
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "И через девять минут всё проигрывает.",
+     "Через [9 минут] — {всё проиграно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Судья отправляет его обратно за решётку.",
+     "Судья — {обратно за решётку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "3. СУД",
+   "info": {
+    "k": "people",
+    "n": 18,
+    "label": "ОБВИНЯЕМЫЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Всего обвинения — у восемнадцати человек.",
+     "Обвинения — у [18 человек]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 18,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "label": "ПРИЗНАЛИ ВИНУ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Одиннадцать уже признали вину.",
+     "[11] уже признали вину."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "stamp": "ПРИЗНАЛ",
+   "stamp_at": 0.4,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Среди них — и главарь.",
+     "Среди них — и [главарь]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ДО 20 ЛЕТ",
+    "label": "СРОК",
+    "y": 0.24
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Ему грозит до двадцати лет.",
+     "Ему грозит до {20 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "stamp": "СУД",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На декабрь 2026-го приговора пока нет.",
+     "На декабрь 2026-го приговора {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Двадцать лет — это много или мало? Пиши!",
+     "20 лет — это [много] или [мало]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

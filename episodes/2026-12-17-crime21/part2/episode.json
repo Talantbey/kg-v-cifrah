@@ -1,0 +1,505 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок на 240 миллионов",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок на 240 миллионов — часть 2 из 3\nОшибка длиной в секунду попадает к сетевому сыщику. А похитители биткоинов гуляют: до полумиллиона долларов за ночь в клубах, около 30 спорткаров, часы и особняки. Через неделю после кражи у дома в Коннектикуте останавливается новенький Ламборгини — и из фургона выскакивают люди в масках.\nВаша версия — чем это закончится? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про крипту.\n\n#криминал #реальныеистории #truecrime #биткоин #крипта #мошенничество #киберпреступность #сша",
+ "package": {
+  "title": "Звонок на 240 миллионов — часть 2",
+  "source": "$243M Bitcoin social-engineering theft from a Washington DC crypto investor (Genesis creditor), cross-checked 2026-12-17: DOJ USAO-DC 18.11.2025 (Mehta plea), 08.12.2025 (Tangeman plea, superseding indictment), 08.09.2026 (ringleader plea); AP 07.09.2026 via Fortune/ClickOnDetroit; Krebs on Security 09.10.2024; Cointelegraph explainer; The Block (bond revoked after new $2M theft); Greek Reporter 11.09.2026; The Record 08.09.2026; Hawaii News Now/WTOC (AP) 11.09.2026. Facts: 18.08.2024 calls posing as Google support, then Gemini exchange; spoofed numbers; remote screen share leaked keys; >4,100 BTC, >$240M (DOJ $245-263M); private recording 'Bro, I'm going to spaz out'; a participant's real name visible in a Discord screen share (Krebs, Cointelegraph), ZachXBT published; spending: nightclubs up to $500k per evening (DOJ) / $569k one night (AP), handbags tossed to women in clubs, watches $100k-500k+, at least 28 / over 30 exotic cars, mansions LA/Hamptons/Miami, private jets, security guards; 25.08.2024 Danbury CT: parents of a participant in a Lamborghini (gift from son) rear-ended, forced into a van, police chase, van crashed, couple found inside, six suspects arrested (Krebs, AP); ringleader (22, Singapore citizen, eighth-grade dropout) arrested 18.09.2024 at Miami rental home; $37M crypto found at another participant's apartment 09.09.2024 (AP; Cointelegraph >$36M); that participant released on bond, alleged new ~$2M theft, $200k gambled and lost in one bet 9 minutes later (judge), bond revoked; 18 charged, ringleader 11th to plead guilty (AP), RICO conspiracy plea 08.09.2026, up to 20 years (Greek Reporter, The Record), status hearing 08.12.2026, no sentence reported as of 17.12.2026. No names used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|НА $240 МЛН",
+   "subtitle": "ВАШИНГТОН, США · 18.08.2024",
+   "status": "СУД",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "mode": "alert",
+     "text": "ИМЯ: ???????"
+    }
+   ],
+   "parts": [
+    [
+     "На экране вора всплывает его настоящее имя.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "4100 BTC",
+    "label": "ОДИН ЗВОНОК",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Звонок «из Google» стоил инвестору двести сорок миллионов.",
+     "Звонок «из Google» стоил инвестору [$240 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.95,
+     "mode": "alert",
+     "text": "ИМЯ: ???????"
+    }
+   ],
+   "mood": "danger",
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Ошибка длиной в одну секунду.",
+     "Ошибка длиной {в 1 секунду}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "sticker": "1. СЫЩИК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Запись попадает к сетевому сыщику.",
+     "Запись попадает к [сетевому сыщику]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Он разбирает её кадр за кадром.",
+     "Он разбирает её {кадр за кадром}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.18,
+      "КОШЕЛЁК"
+     ],
+     [
+      0.55,
+      0.3,
+      "БИРЖА"
+     ],
+     [
+      0.78,
+      0.2,
+      "МАЙАМИ"
+     ]
+    ],
+    "label": "СЛЕД ДЕНЕГ"
+   },
+   "parts": [
+    [
+     "И идёт по следу биткоинов.",
+     "И идёт по [следу биткоинов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А воры пока даже не прячутся.",
+     "А воры {даже не прячутся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "club",
+   "club_text": "VIP",
+   "mood": "night",
+   "sticker": "2. ГУЛЯНКА",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Ночные клубы Лос-Анджелеса и Майами.",
+     "Клубы [Лос-Анджелеса] и [Майами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 500000,
+    "pre": "$",
+    "label": "ЗА ОДНУ НОЧЬ",
+    "y": 0.26
+   },
+   "figs": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "До полумиллиона долларов за одну ночь.",
+     "До [$500 000] за одну ночь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handbag",
+     "x": 0.33,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "handbag",
+     "x": 0.7,
+     "y": 0.84,
+     "s": 0.65,
+     "col": "#C0283E"
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Девушкам раздают сумки за десятки тысяч.",
+     "Девушкам раздают [сумки] за десятки тысяч."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 30,
+    "label": "СПОРТКАРОВ",
+    "y": 0.26
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Около тридцати спорткаров.",
+     "Около [30 спорткаров]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "watch",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Часы — по полмиллиона долларов.",
+     "Часы — по [$500 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "props": [],
+   "parts": [
+    [
+     "Особняки, частные самолёты, охрана.",
+     "Особняки, [частные самолёты], охрана."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "fx": [
+    "fog"
+   ],
+   "parts": [
+    [
+     "Но деньги манят не только полицию.",
+     "Но деньги манят {не только полицию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "fx": [],
+   "sticker": "3. ФУРГОН",
+   "info": {
+    "k": "date",
+    "d": 25,
+    "m": "АВГУСТ",
+    "year": 2024,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Неделя после кражи. Штат Коннектикут.",
+     "Неделя после кражи. [Коннектикут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.1,
+     "y": 0.86,
+     "s": 0.85,
+     "move": 160
+    }
+   ],
+   "parts": [
+    [
+     "К дому подъезжает новенький Ламборгини.",
+     "Подъезжает новенький [Ламборгини]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "parts": [
+    [
+     "В нём — родители одного из воров.",
+     "В нём — {родители} одного из воров."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95
+    },
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.8
+    }
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "parts": [
+    [
+     "Машина — подарок сына.",
+     "Машина — [подарок сына]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.85
+    },
+    {
+     "k": "car",
+     "x": 0.05,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сзади в них врезается другая машина.",
+     "Сзади {врезается} другая машина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "van",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 3,
+     "x": 0.65,
+     "s": 0.5,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Из фургона выскакивают люди в масках.",
+     "Из фургона — {люди в масках}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.45,
+     "s": 0.65,
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И бегут прямо к родителям…",
+     "И бегут {прямо к родителям}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

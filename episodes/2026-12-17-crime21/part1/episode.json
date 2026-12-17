@@ -1,0 +1,505 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок на 240 миллионов",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок на 240 миллионов — часть 1 из 3\nВашингтон, август 2024-го. Криптоинвестору звонит «поддержка Google», потом «криптобиржа». Один разговор — и к утру с его кошелька уходят 4100 биткоинов, больше $240 млн. А воры записывают свою радость на видео — и не замечают одну секунду, которая их выдаст.\nКак думаете, что всплыло на экране? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто верит «звонкам из банка».\n\n#криминал #реальныеистории #truecrime #биткоин #крипта #мошенничество #киберпреступность #сша",
+ "package": {
+  "title": "Звонок на 240 миллионов — часть 1",
+  "source": "$243M Bitcoin social-engineering theft from a Washington DC crypto investor (Genesis creditor), cross-checked 2026-12-17: DOJ USAO-DC 18.11.2025 (Mehta plea), 08.12.2025 (Tangeman plea, superseding indictment), 08.09.2026 (ringleader plea); AP 07.09.2026 via Fortune/ClickOnDetroit; Krebs on Security 09.10.2024; Cointelegraph explainer; The Block (bond revoked after new $2M theft); Greek Reporter 11.09.2026; The Record 08.09.2026; Hawaii News Now/WTOC (AP) 11.09.2026. Facts: 18.08.2024 calls posing as Google support, then Gemini exchange; spoofed numbers; remote screen share leaked keys; >4,100 BTC, >$240M (DOJ $245-263M); private recording 'Bro, I'm going to spaz out'; a participant's real name visible in a Discord screen share (Krebs, Cointelegraph), ZachXBT published; spending: nightclubs up to $500k per evening (DOJ) / $569k one night (AP), handbags tossed to women in clubs, watches $100k-500k+, at least 28 / over 30 exotic cars, mansions LA/Hamptons/Miami, private jets, security guards; 25.08.2024 Danbury CT: parents of a participant in a Lamborghini (gift from son) rear-ended, forced into a van, police chase, van crashed, couple found inside, six suspects arrested (Krebs, AP); ringleader (22, Singapore citizen, eighth-grade dropout) arrested 18.09.2024 at Miami rental home; $37M crypto found at another participant's apartment 09.09.2024 (AP; Cointelegraph >$36M); that participant released on bond, alleged new ~$2M theft, $200k gambled and lost in one bet 9 minutes later (judge), bond revoked; 18 charged, ringleader 11th to plead guilty (AP), RICO conspiracy plea 08.09.2026, up to 20 years (Greek Reporter, The Record), status hearing 08.12.2026, no sentence reported as of 17.12.2026. No names used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|НА $240 МЛН",
+   "subtitle": "ВАШИНГТОН, США · 18.08.2024",
+   "status": "СУД",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.68,
+     "y": 0.7,
+     "s": 0.5,
+     "style": "smart",
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Мужчина берёт трубку — и теряет 4100 биткоинов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$240 МЛН",
+    "label": "ПОХИЩЕНО",
+    "y": 0.24
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Это больше двухсот сорока миллионов долларов.",
+     "Это больше [$240 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: воров выдаст одна секунда видео.",
+     "Досмотри: воров выдаст {1 секунда} видео."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ЗВОНОК",
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "АВГУСТ",
+    "year": 2024,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Вашингтон, август.",
+     "Вашингтон, [август 2024-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.55,
+     "mode": "ok",
+     "text": "₿"
+    }
+   ],
+   "parts": [
+    [
+     "Дома сидит давний криптоинвестор.",
+     "Дома сидит давний [криптоинвестор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.68,
+     "y": 0.7,
+     "s": 0.5,
+     "style": "smart",
+     "ring": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Звонит телефон. «Поддержка Google».",
+     "Звонит телефон. «Поддержка [Google]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ваш аккаунт пытаются взломать.",
+     "Ваш аккаунт {пытаются взломать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.65,
+     "style": "smart",
+     "ring": true
+    }
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Потом звонят будто бы с криптобиржи.",
+     "Потом звонят будто бы {с криптобиржи}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9,
+     "style": "smart",
+     "text": "GOOGLE"
+    }
+   ],
+   "parts": [
+    [
+     "Номера на экране выглядят настоящими.",
+     "Номера выглядят [настоящими]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9,
+     "style": "smart",
+     "text": "???"
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ОБМАН",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Но на том конце — совсем не поддержка.",
+     "Но на том конце — {не поддержка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "2. ЭКРАН",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.55,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Его уговаривают показать свой экран.",
+     "Его уговаривают [показать экран]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.95,
+     "mode": "alert",
+     "text": "ДОСТУП"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "И доступ к кошельку уходит чужим.",
+     "И доступ к кошельку {уходит чужим}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 4100,
+    "to": 0,
+    "label": "BTC НА СЧЕТУ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "mood": "night",
+   "parts": [
+    [
+     "Биткоины уходят перевод за переводом.",
+     "Биткоины уходят {перевод за переводом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "open": true
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "К утру кошелёк пуст.",
+     "К утру кошелёк {пуст}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "3. ЗАПИСЬ",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 3,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.5,
+     "mode": "ok",
+     "text": "REC"
+    }
+   ],
+   "parts": [
+    [
+     "А воры в это время — в видеозвонке.",
+     "А воры — в [видеозвонке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.95,
+     "mode": "ok",
+     "text": "+4100 BTC"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "И они записывают свою победу.",
+     "Они {записывают} свою победу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "club",
+   "club_text": "4100 BTC",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.45
+    }
+   ],
+   "props": [],
+   "sfx": "boom",
+   "parts": [
+    [
+     "«Бро, я сейчас с ума сойду!»",
+     "«Бро, я сейчас [с ума сойду]!»"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 3,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "20+",
+    "label": "ВОЗРАСТ",
+    "y": 0.24
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Им едва за двадцать. Они миллионеры.",
+     "Им едва за 20. Они [миллионеры]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "code"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но одна запись переживёт эту ночь.",
+     "Но одна запись {переживёт ночь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.58
+   ],
+   "parts": [
+    [
+     "Один из них делится экраном.",
+     "Один из них {делится экраном}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.95,
+     "mode": "alert",
+     "text": "???"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И на секунду там всплывает…",
+     "И на секунду там {всплывает}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
