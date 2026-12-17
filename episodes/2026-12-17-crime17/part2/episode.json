@@ -1,0 +1,504 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золотой унитаз",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золотой унитаз — часть 2 из 3\nНа полу дворца — кувалда со следами ДНК. Золото, по версии следствия, переплавили за считанные часы, а в переписке его называли «машинами». Дома у подозреваемого находят штаны в крупинках золота. Через шесть лет дело доходит до суда.\nВаша версия — что скажут присяжные «туристу»? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #золото #англия #искусство",
+ "package": {
+  "title": "Золотой унитаз — часть 2",
+  "source": "Blenheim Palace gold toilet 'America' (Maurizio Cattelan), cross-checked 2026-12-17: NPR 20.03.2025; CBS News 03.2025; Express & Star 18.03.2025; Spokesman-Review/NYT 18.03.2025; Artnet 16-17.06.2025; The Art Newspaper 20.05.2025, 16.06.2025, 19.11.2025; Reuters via RNZ 14.06.2025; heat/Hello Rayo 06.2025; Mothership 06.2025; GMA/ABC 19.11.2025; Newser 11.2025; LBC 03.05.2019; Gazette 2019. Facts: theft before dawn 14.09.2019, gang of five, two stolen vehicles through locked gates, sledgehammers/crowbars, <=5.5 min; working toilet plumbed in, visitors could book it; ~98 kg toilet, value GBP 4.75-4.8m; flooding; Guggenheim 2016, 100,000+ users; one convict visited the day before, used it ('splendid'), photographed room; DNA on sledgehammer left at scene and in stolen truck; hundreds of gold fragments on sweatpants; gold called 'cars', GBP 26,000 each; gold never recovered, believed melted within hours; trial Oxford Crown Court Feb-Mar 2025; organiser pleaded guilty, +4 years on top of 19y4m (cash machine attacks, museum burglary, fraud); 'tourist' guilty of burglary 18.03.2025, 27 months, judge not sure he was present; middle man 21 months suspended; fourth man acquitted; sentencing 19.05 and 13.06.2025. Second edition sold at Sotheby's NY 18.11.2025, start = gold value ~$10m, $12.1m with fees, buyer Ripley's Believe It or Not. Names of convicts not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТОЙ|УНИТАЗ",
+   "subtitle": "ДВОРЕЦ БЛЕНХЕЙМ, АНГЛИЯ · 14.09.2019",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "palace",
+   "throne": 0,
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "r": 80
+    }
+   ],
+   "parts": [
+    [
+     "На полу разгромленного дворца лежит кувалда.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Англия, девятнадцатый год. Украден золотой унитаз.",
+     "Англия, 2019. Украден [золотой унитаз]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sticker": "1. ДНК",
+   "sfx": "heart",
+   "parts": [
+    [
+     "На кувалде находят ДНК.",
+     "На кувалде находят [ДНК]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "И ещё — в угнанном грузовике.",
+     "И ещё — в {угнанном грузовике}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "След ведёт к одному мужчине.",
+     "След ведёт к {одному мужчине}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Досмотри: у него за плечами банкоматы и музей.",
+     "Досмотри: за ним {банкоматы и музей}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "sticker": "2. ЗОЛОТО",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но где само золото?",
+     "Но где само [золото]?"
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "98 КГ",
+    "label": "ВЕС УНИТАЗА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Унитаз весит почти сто килограммов.",
+     "Унитаз весит почти [98 кг]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "melted": true,
+     "n": 3
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "По версии следствия, его переплавили за считанные часы.",
+     "По версии следствия, {переплавили за часы}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "3. «МАШИНЫ»",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "style": "smart",
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "В переписке золото называют «машинами».",
+     "В переписке золото — «[машины]»."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 26000,
+    "pre": "£",
+    "label": "ЗА «МАШИНУ»",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двадцать шесть тысяч фунтов за «машину».",
+     "[£26 000] за «машину»."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 40,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Сбыть золото помогает посредник.",
+     "Сбыть золото помогает {посредник}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.6,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.72,
+     "y": 0.84,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Он ищет покупателей среди ювелиров.",
+     "Он ищет покупателей среди [ювелиров]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "pants",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.95
+    }
+   ],
+   "sticker": "4. УЛИКА",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Дома у главного подозреваемого — штаны.",
+     "Дома у подозреваемого — [штаны]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "pants",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.0
+    },
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.62,
+     "s": 0.8
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На них — сотни крупинок золота.",
+     "На них — [сотни крупинок] золота."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "6 ЛЕТ",
+    "label": "2019 → 2025",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Суд — только через шесть лет.",
+     "Суд — только через {6 лет}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Главный подозреваемый вину признаёт.",
+     "Главный подозреваемый [вину признаёт]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 3,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "parts": [
+    [
+     "Ещё трое — вину отрицают.",
+     "Ещё трое — вину {отрицают}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.65,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Среди них — тот самый «турист».",
+     "Среди них — тот самый «{турист}»."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Март. Присяжные возвращаются в зал.",
+     "[Март 2025]. Присяжные возвращаются."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.7,
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Старшина встаёт.",
+     "Старшина {встаёт}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И произносит…",
+     "И {произносит}…"
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

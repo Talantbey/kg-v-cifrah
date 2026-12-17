@@ -1,0 +1,457 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золотой унитаз",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золотой унитаз — часть 3 из 3\nПриговоры по делу о золотом унитазе: «турист», посредник и организатор — каждому своё. Украденное золото, по версии следствия, переплавили. А в ноябре 2025-го второй такой же унитаз уходит с молотка за $12,1 млн.\nИскусство или просто золото? Пиши: искусство или золото 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #золото #англия #искусство",
+ "package": {
+  "title": "Золотой унитаз — часть 3",
+  "source": "Blenheim Palace gold toilet 'America' (Maurizio Cattelan), cross-checked 2026-12-17: NPR 20.03.2025; CBS News 03.2025; Express & Star 18.03.2025; Spokesman-Review/NYT 18.03.2025; Artnet 16-17.06.2025; The Art Newspaper 20.05.2025, 16.06.2025, 19.11.2025; Reuters via RNZ 14.06.2025; heat/Hello Rayo 06.2025; Mothership 06.2025; GMA/ABC 19.11.2025; Newser 11.2025; LBC 03.05.2019; Gazette 2019. Facts: theft before dawn 14.09.2019, gang of five, two stolen vehicles through locked gates, sledgehammers/crowbars, <=5.5 min; working toilet plumbed in, visitors could book it; ~98 kg toilet, value GBP 4.75-4.8m; flooding; Guggenheim 2016, 100,000+ users; one convict visited the day before, used it ('splendid'), photographed room; DNA on sledgehammer left at scene and in stolen truck; hundreds of gold fragments on sweatpants; gold called 'cars', GBP 26,000 each; gold never recovered, believed melted within hours; trial Oxford Crown Court Feb-Mar 2025; organiser pleaded guilty, +4 years on top of 19y4m (cash machine attacks, museum burglary, fraud); 'tourist' guilty of burglary 18.03.2025, 27 months, judge not sure he was present; middle man 21 months suspended; fourth man acquitted; sentencing 19.05 and 13.06.2025. Second edition sold at Sotheby's NY 18.11.2025, start = gold value ~$10m, $12.1m with fees, buyer Ripley's Believe It or Not. Names of convicts not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТОЙ|УНИТАЗ",
+   "subtitle": "ДВОРЕЦ БЛЕНХЕЙМ, АНГЛИЯ · 14.09.2019",
+   "status": "ПРИГОВОР",
+   "bg": "court",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Подсудимый называет золотой унитаз «великолепным».",
+     ""
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Англия. Суд о золотом унитазе.",
+     "Англия. Суд о [золотом унитазе]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Накануне кражи он им правда пользовался.",
+     "Накануне кражи он им {пользовался}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.25,
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Присяжные: виновен в краже.",
+     "Присяжные: {виновен}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Хотя судья не уверен, был ли он там ночью.",
+     "Судья не уверен, был ли он там {ночью}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "27 МЕС.",
+    "label": "ТЮРЬМА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Приговор — двадцать семь месяцев тюрьмы.",
+     "Приговор — [27 месяцев] тюрьмы."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": "2. ПОСРЕДНИК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Посредник тоже виновен.",
+     "Посредник тоже {виновен}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 60,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Но срок у него — условный.",
+     "Но срок — [условный]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Ещё одного подсудимого оправдывают.",
+     "Ещё одного [оправдывают]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "sticker": "3. ГЛАВНЫЙ",
+   "sfx": "riser",
+   "mood": "danger",
+   "parts": [
+    [
+     "А главный к тому моменту уже сидит.",
+     "А главный {уже сидит}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "19 ЛЕТ",
+    "label": "ПРЕЖНИЙ СРОК",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Девятнадцать лет — за банкоматы и музей.",
+     "[19 лет] — за банкоматы и музей."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "info": {
+    "k": "big",
+    "text": "+4 ГОДА",
+    "label": "ЗА УНИТАЗ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Плюс четыре года за унитаз.",
+     "Плюс [4 года] за унитаз."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "А потом — неожиданный поворот.",
+     "А потом — {неожиданный поворот}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.6,
+     "missing": true
+    },
+    {
+     "k": "goldtoilet",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Но есть второй такой же унитаз.",
+     "Но есть [второй] такой же унитаз."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.75,
+     "y": 0.45,
+     "s": 0.6,
+     "swing": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Ноябрь двадцать пятого. Аукцион в Нью-Йорке.",
+     "Ноябрь [2025]. Аукцион в Нью-Йорке."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Стартовая цена — стоимость золота.",
+     "Старт — [цена золота]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$12,1 МЛН",
+    "label": "С КОМИССИЕЙ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Цена — двенадцать миллионов долларов.",
+     "Продан за [$12,1 млн]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Покупатель — музей диковинок Рипли.",
+     "Покупатель — музей диковинок [Рипли]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "melted": true,
+     "n": 3
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "А первый, по версии следствия, переплавлен.",
+     "Первый, по версии следствия, {переплавлен}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "stamp": "НЕ НАЙДЕН",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "На ноябрь двадцать пятого его так и не нашли.",
+     "На ноябрь [2025] его {не нашли}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Это искусство или просто золото? Пиши в комментариях.",
+     "[Искусство] или [золото]? Пиши в комментариях."
+    ]
+   ],
+   "throne": 0
+  }
+ ]
+}

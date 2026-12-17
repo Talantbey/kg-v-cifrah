@@ -4802,3 +4802,121 @@ def pr_heart(c, x, y, s, t, o):
 
 
 PROPS.update(nugget=pr_nugget, spider=pr_spider, heart=pr_heart)
+
+
+# ---- solid-gold toilet, sledgehammer, burst pipe, sweatpants with gold dust (crime17 2026-12-17, Blenheim gold toilet)
+
+def _gtoilet_path(c):
+    # bowl seen in 3/4 front view: tank on top, seat, bowl, pedestal
+    c.new_path()
+    rrect(c, -130, -470, 260, 170, 22)                       # tank
+    c.new_sub_path(); c.save(); c.translate(0, -250); c.scale(1, 0.36); c.arc(0, 0, 175, 0, 6.3); c.restore()  # seat rim
+    c.new_sub_path(); c.move_to(-170, -250); c.curve_to(-165, -120, -90, -70, -70, -40); c.line_to(-95, 0); c.line_to(95, 0)
+    c.line_to(70, -40); c.curve_to(90, -70, 165, -120, 170, -250); c.close_path()
+
+
+def pr_goldtoilet(c, x, y, s, t, o):
+    """Solid-gold toilet (tank, open lid, seat, bowl, pedestal) with a sweeping glint; y = floor.
+    o.missing -> only a dashed outline + red «?»; o.pipe -> a wall pipe behind it; o.glow (default True)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("missing"):
+        c.set_dash([16, 12]); src(c, "#FFFFFF", 0.75); c.set_line_width(6); _gtoilet_path(c); c.stroke(); c.set_dash([])
+        label(c, "?", 0, -200, 170, C["red"], HEADF, shadow=False)
+        c.restore(); return
+    if o.get("glow", True):
+        glow(c, 0, -240, 360, C["yel"], 0.28 + 0.06 * math.sin(t * 3))
+    if o.get("pipe"):
+        src(c, "#8A8F99"); c.rectangle(-18, -720, 36, 260); c.fill()
+    g = _goldgrad(-180, 180)
+    # tank + lid (lid standing up behind the seat)
+    c.set_source(g); rrect(c, -130, -470, 260, 170, 22); c.fill()
+    src(c, "#7A5410", 0.6); c.set_line_width(4); rrect(c, -130, -470, 260, 170, 22); c.stroke()
+    c.set_source(g); rrect(c, -150, -500, 300, 40, 14); c.fill()
+    src(c, "#FFF1B8"); rrect(c, 70, -440, 40, 16, 8); c.fill()        # flush lever
+    # pedestal + bowl
+    c.set_source(g); c.move_to(-170, -250); c.curve_to(-165, -120, -90, -70, -70, -40); c.line_to(-95, 0); c.line_to(95, 0)
+    c.line_to(70, -40); c.curve_to(90, -70, 165, -120, 170, -250); c.close_path(); c.fill()
+    src(c, "#7A5410", 0.55); c.set_line_width(4); c.move_to(-120, -150); c.curve_to(-60, -110, 60, -110, 120, -150); c.stroke()
+    # seat ring + dark hole
+    c.save(); c.translate(0, -250); c.scale(1, 0.36)
+    c.set_source(g); c.arc(0, 0, 178, 0, 6.3); c.fill()
+    src(c, "#5A3A08"); c.arc(0, 0, 120, 0, 6.3); c.fill()
+    g2 = cairo.RadialGradient(0, 30, 10, 0, 0, 120); g2.add_color_stop_rgba(0, *rgb("#C8962C")); g2.add_color_stop_rgba(1, *rgb("#3A2606"))
+    c.set_source(g2); c.arc(0, 0, 112, 0, 6.3); c.fill()
+    c.restore()
+    # glint sweeping across
+    ph = (t * 0.6) % 1.6 - 0.3
+    c.save(); _gtoilet_path(c); c.clip()
+    gx = -260 + ph * 520
+    gl = cairo.LinearGradient(gx - 60, -500, gx + 60, 0)
+    gl.add_color_stop_rgba(0, 1, 1, 1, 0); gl.add_color_stop_rgba(0.5, 1, 1, 1, 0.55); gl.add_color_stop_rgba(1, 1, 1, 1, 0)
+    c.set_source(gl); c.rectangle(-300, -520, 600, 540); c.fill()
+    c.restore()
+    src(c, "#FFFFFF", 0.35); c.set_line_width(8); c.move_to(-100, -455); c.line_to(-100, -330); c.stroke()
+    c.restore()
+
+
+def pr_sledge(c, x, y, s, t, o):
+    """Sledgehammer (steel head, long handle); o.swing -> swings repeatedly; o.r angle; y = head centre."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    a = -60 + 70 * abs(math.sin(t * 5)) if o.get("swing") else o.get("r", -20)
+    c.rotate(math.radians(a))
+    src(c, "#6B4A2A"); rrect(c, -12, -10, 24, 520, 10); c.fill()
+    src(c, "#3A2A1C"); rrect(c, -15, 420, 30, 100, 10); c.fill()
+    g = cairo.LinearGradient(0, -60, 0, 60); g.add_color_stop_rgba(0, *rgb("#C9D1DE")); g.add_color_stop_rgba(1, *rgb("#4A5263"))
+    c.set_source(g); rrect(c, -120, -55, 240, 110, 12); c.fill()
+    src(c, "#2A2F3A"); c.rectangle(-120, -55, 18, 110); c.fill(); c.rectangle(102, -55, 18, 110); c.fill()
+    c.restore()
+
+
+def pr_burstpipe(c, x, y, s, t, o):
+    """A torn-off pipe sticking out of a wall, water gushing down and a spreading puddle; y = floor; x = pipe."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#8A8F99"); c.rectangle(-22, -620, 44, 300); c.fill()
+    src(c, "#5A606B"); c.rectangle(-30, -330, 60, 26); c.fill()
+    # jagged torn end
+    src(c, "#5A606B"); c.move_to(-22, -304); c.line_to(-10, -288); c.line_to(2, -300); c.line_to(12, -284); c.line_to(22, -304); c.close_path(); c.fill()
+    # water stream
+    rnd = random.Random(5)
+    for i in range(26):
+        ph = (t * 1.8 + i / 26.0) % 1
+        yy = -290 + ph * 290
+        xx = rnd.uniform(-26, 26) + ph * 40 * (1 if i % 2 else -1)
+        src(c, "#9FD3FF", 0.75 * (1 - ph * 0.4)); c.arc(xx, yy, rnd.uniform(5, 11), 0, 6.3); c.fill()
+    src(c, "#BFE4FF", 0.55); c.set_line_width(18); c.move_to(0, -290); c.curve_to(6, -200, -4, -100, 0, -10); c.stroke()
+    # puddle grows
+    r = 160 + 140 * min(1, t / 2.5)
+    c.save(); c.translate(0, 0); c.scale(1, 0.18)
+    g = cairo.RadialGradient(0, 0, 10, 0, 0, r); g.add_color_stop_rgba(0, *rgb("#7FB8F0", 0.65)); g.add_color_stop_rgba(1, *rgb("#7FB8F0", 0.0))
+    c.set_source(g); c.arc(0, 0, r, 0, 6.3); c.fill(); c.restore()
+    for k in range(3):
+        ph = (t * 0.9 + k / 3) % 1
+        src(c, "#DFF1FF", 0.5 * (1 - ph)); c.set_line_width(3)
+        c.save(); c.scale(1, 0.18); c.arc(0, 0, 40 + ph * 220, 0, 6.3); c.restore(); c.stroke()
+    c.restore()
+
+
+def pr_pants(c, x, y, s, t, o):
+    """Dark tracksuit trousers laid flat, sprinkled with twinkling gold specks; y = bottom; o.zoom -> magnifier ring."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#1E2433")
+    c.move_to(-150, -560); c.line_to(150, -560); c.line_to(185, 0); c.line_to(35, 0); c.line_to(0, -300)
+    c.line_to(-35, 0); c.line_to(-185, 0); c.close_path(); c.fill()
+    src(c, "#FFFFFF", 0.85); c.set_line_width(10)
+    for sx in (-1, 1):
+        c.move_to(sx * 158, -540); c.line_to(sx * 178, -10); c.stroke()
+    src(c, "#2C3448"); c.rectangle(-150, -580, 300, 40); c.fill()
+    src(c, "#FFFFFF", 0.7); c.set_line_width(4); c.move_to(-20, -560); c.line_to(-30, -500); c.move_to(20, -560); c.line_to(30, -500); c.stroke()
+    rnd = random.Random(11)
+    for i in range(140):
+        px = rnd.uniform(-170, 170); py = rnd.uniform(-540, -20)
+        if abs(px) < 20 + (py + 300) * -0.12 and py > -300:
+            continue
+        tw_ = 0.5 + 0.5 * math.sin(t * 6 + i)
+        src(c, "#FFD95A", 0.45 + 0.55 * tw_); c.arc(px, py, rnd.uniform(2.5, 6), 0, 6.3); c.fill()
+        if i % 9 == 0:
+            glow(c, px, py, 18, "#FFE38A", 0.6 * tw_)
+    c.restore()
+
+
+PROPS.update(goldtoilet=pr_goldtoilet, sledge=pr_sledge, burstpipe=pr_burstpipe, pants=pr_pants)

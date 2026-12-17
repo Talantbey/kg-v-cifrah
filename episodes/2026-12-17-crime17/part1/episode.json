@@ -1,0 +1,544 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золотой унитаз",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золотой унитаз — часть 1 из 3\nАнглийский дворец, где родился Черчилль. В нём стоит работающий унитаз из золота — им может воспользоваться любой посетитель. Накануне кражи туда приходит один «турист». А ночью пятеро с кувалдами вырывают унитаз прямо из труб — меньше чем за пять минут.\nКак думаете, что воры забыли на полу? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #золото #англия #искусство",
+ "package": {
+  "title": "Золотой унитаз — часть 1",
+  "source": "Blenheim Palace gold toilet 'America' (Maurizio Cattelan), cross-checked 2026-12-17: NPR 20.03.2025; CBS News 03.2025; Express & Star 18.03.2025; Spokesman-Review/NYT 18.03.2025; Artnet 16-17.06.2025; The Art Newspaper 20.05.2025, 16.06.2025, 19.11.2025; Reuters via RNZ 14.06.2025; heat/Hello Rayo 06.2025; Mothership 06.2025; GMA/ABC 19.11.2025; Newser 11.2025; LBC 03.05.2019; Gazette 2019. Facts: theft before dawn 14.09.2019, gang of five, two stolen vehicles through locked gates, sledgehammers/crowbars, <=5.5 min; working toilet plumbed in, visitors could book it; ~98 kg toilet, value GBP 4.75-4.8m; flooding; Guggenheim 2016, 100,000+ users; one convict visited the day before, used it ('splendid'), photographed room; DNA on sledgehammer left at scene and in stolen truck; hundreds of gold fragments on sweatpants; gold called 'cars', GBP 26,000 each; gold never recovered, believed melted within hours; trial Oxford Crown Court Feb-Mar 2025; organiser pleaded guilty, +4 years on top of 19y4m (cash machine attacks, museum burglary, fraud); 'tourist' guilty of burglary 18.03.2025, 27 months, judge not sure he was present; middle man 21 months suspended; fourth man acquitted; sentencing 19.05 and 13.06.2025. Second edition sold at Sotheby's NY 18.11.2025, start = gold value ~$10m, $12.1m with fees, buyer Ripley's Believe It or Not. Names of convicts not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТОЙ|УНИТАЗ",
+   "subtitle": "ДВОРЕЦ БЛЕНХЕЙМ, АНГЛИЯ · 14.09.2019",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "palace",
+   "throne": 0,
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Воры вырывают из дворца золотой унитаз.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "£4,8 МЛН",
+    "label": "СТОИМОСТЬ",
+    "y": 0.24
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он стоит почти пять миллионов фунтов.",
+     "Он стоит почти [£4,8 млн]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: один из них до кражи им пользовался.",
+     "Досмотри: один из них до кражи {им пользовался}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "1. УНИТАЗ",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Это арт-объект под названием «Америка».",
+     "Это арт-объект «[Америка]»."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Итальянский художник отлил его из золота.",
+     "Итальянский художник отлил его из [золота]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 100000,
+    "label": "ПОСЕТИТЕЛЕЙ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "В Нью-Йорке им пользовались сто тысяч человек.",
+     "В Нью-Йорке им пользовались 100 000 человек."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Потом его везут во дворец, где родился Черчилль.",
+     "Потом — дворец, где родился [Черчилль]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "pipe": true
+    }
+   ],
+   "parts": [
+    [
+     "Он подключён к трубам и работает.",
+     "Подключён к трубам и [работает]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "throne": 0,
+   "bg": "palace",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.55,
+     "move": 40
+    }
+   ],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Любой посетитель может записаться.",
+     "Любой посетитель может [записаться]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "sticker": "2. ТУРИСТ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.6,
+     "move": 50,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Накануне кражи приходит один такой турист.",
+     "Накануне кражи приходит {один турист}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.6,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.6
+    },
+    {
+     "k": "phone",
+     "x": 0.42,
+     "y": 0.72,
+     "s": 0.35,
+     "style": "smart"
+    }
+   ],
+   "parts": [
+    [
+     "Он фотографирует унитаз и комнату.",
+     "Он [фотографирует] унитаз и комнату."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "И даже пользуется им сам.",
+     "И даже {пользуется им} сам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "sticker": "3. НОЧЬ",
+   "info": {
+    "k": "date",
+    "d": 14,
+    "m": "СЕНТЯБРЬ",
+    "year": 2019,
+    "y": 0.26
+   },
+   "fx": [
+    "fog"
+   ],
+   "parts": [
+    [
+     "Ночь на четырнадцатое сентября.",
+     "Ночь на [14 сентября]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.15,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 260
+    },
+    {
+     "k": "car",
+     "x": -0.25,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 260
+    }
+   ],
+   "sfx": "whoosh",
+   "fx": [],
+   "parts": [
+    [
+     "К дворцу мчатся две угнанные машины.",
+     "К дворцу мчатся {2 угнанные машины}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Они проламывают запертые ворота.",
+     "Они {проламывают} ворота."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.82,
+     "y": 0.5,
+     "s": 0.6,
+     "swing": true
+    }
+   ],
+   "parts": [
+    [
+     "Пятеро бегут внутрь с кувалдами.",
+     "{5 человек} бегут внутрь с кувалдами."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "05:00",
+    "to": "04:40",
+    "label": "ДО ОТХОДА",
+    "y": 0.3
+   },
+   "mood": "danger",
+   "sfx": "tick",
+   "parts": [
+    [
+     "На всё — около пяти минут.",
+     "На всё — около [5 минут]."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.55,
+     "y": 0.72,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Кувалды крушат всё на пути.",
+     "Кувалды {крушат всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "burstpipe",
+     "x": 0.3,
+     "y": 0.87,
+     "s": 0.9
+    },
+    {
+     "k": "goldtoilet",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Унитаз вырывают прямо из труб.",
+     "Унитаз вырывают {прямо из труб}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "burstpipe",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "stamp": "УКРАДЕН",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Вода заливает старинный дворец.",
+     "Вода заливает {старинный дворец}."
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "throne": 0,
+   "mood": "danger",
+   "fx": [],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но кое-что воры оставили на полу.",
+     "Но кое-что воры {оставили на полу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Полиция наклоняется ближе…",
+     "Полиция наклоняется {ближе}…"
+    ]
+   ],
+   "throne": 0
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
