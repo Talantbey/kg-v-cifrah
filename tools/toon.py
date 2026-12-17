@@ -4518,6 +4518,19 @@ def pr_bracelet(c, x, y, s, t, o):
         c.restore(); return
     glow(c, 0, -90, 200, C["yel"], 0.25)
     g = _goldgrad(-130, 130)
+    if o.get("style") == "band":
+        # solid gold band (Egyptian, 21st dynasty) with spherical lapis lazuli beads on the front
+        for yy in (-60, -110):
+            c.save(); c.translate(0, yy); c.scale(1, 0.38); c.arc(0, 0, 125, 0, 6.3); c.restore()
+            c.set_source(g); c.set_line_width(30); c.stroke()
+        c.set_source(g); c.rectangle(-125, -110, 250, 50); c.fill()
+        c.save(); c.translate(0, -60); c.scale(1, 0.38); c.arc(0, 0, 125, 0, 3.15); c.restore(); c.set_source(g); c.fill()
+        for i, bx in enumerate((-70, 0, 70)):
+            by = -62 + (8 if i != 1 else 18)
+            src(c, "#1B3FA8"); c.arc(bx, by, 22, 0, 6.3); c.fill()
+            src(c, "#6F95FF", 0.8); c.arc(bx - 7, by - 7, 7, 0, 6.3); c.fill()
+            src(c, "#E8C25A", 0.9); c.set_line_width(3); c.arc(bx, by, 22, 0, 6.3); c.stroke()
+        c.restore(); return
     for i in range(6):
         yy = -30 - i * 24
         c.save(); c.translate(0, yy); c.scale(1, 0.32); c.arc(0, 0, 120, 0, 6.3); c.restore()
