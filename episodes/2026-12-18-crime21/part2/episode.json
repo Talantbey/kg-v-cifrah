@@ -1,0 +1,504 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королева биткоинов",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королева биткоинов — часть 2 из 3\nЛондон, 2018-й. При обыске находят 61 000 биткоинов — крупнейшую такую находку в истории Британии. Но хозяйка называет чужое имя и исчезает на долгие годы, а в её бумагах — мечта стать королевой.\nПоймают её или нет? Ваша версия 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про аферы.\n\n#криминал #реальныеистории #truecrime #мошенничество #биткоин #криптовалюта #лондон #афера",
+ "package": {
+  "title": "Королева биткоинов — часть 2",
+  "source": "Qian Zhimin (Yadi Zhang) bitcoin laundering case, cross-checked 2026-12-18: Al Jazeera 12.11.2025; The Register 12.11.2025; Fortune/AP 11.11.2025; PA via Rayo/Downtown 11.11.2025; Protos 11.11.2025; CTV 11.2025; Bloomberg (fast-food worker who helped launder); The Block 13/19.10.2026; Cointelegraph 13.10.2026; CoinTurk 21.10.2026; Cryptopolitan via CoinStats 10.2026. Facts: Lantian Gerui Ponzi/pyramid scheme in China 2014-2017, >128,000 victims (~£4.6bn per judge); fled China 2017 under false identity, UK Sept 2017; rented Hampstead home for £17,333/month (Rayo; Fortune 'over 17,000'); assistant Jian Wen, former takeaway worker, arrested 05.2021, convicted 2024, 6y8m; 2018 attempted London property purchases failed money-laundering/KYC checks (AJ, Rayo); Met search Oct 2018 (Block: Oct-Nov 2018), laptops/devices with bitcoin, >61,000 BTC, largest crypto seizure in UK; gave name Yadi Zhang, no arrest, fled UK, ~6 years on the run moving between countries; diaries: monarch of Liberland (Fortune, Rayo, Protos); arrested 04.2024 in York with Seng Hok Ling, laptop with crypto wallet (£62m per AJ); guilty plea Sept 2025; sentenced 11.11.2025 Southwark Crown Court to 11y8m; Ling 4y11m. BTC held by UK government, >$5bn (Cointelegraph, Block). High Court (Turner J) 12.10.2026: Chinese law governs victims' claims, ownership not decided, victims likely limited to principal + interest, UK could keep gains; ~16,000 victims in UK proceedings; 16.10.2026 victims allowed to challenge/appeal; no later ruling found as of 18.12.2026. Qian and Ling are convicted (names allowed); the video names only Qian; assistant by role."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВА|БИТКОИНОВ",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 11.11.2025",
+   "status": "ПРИГОВОР",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "₿ 61 000"
+    }
+   ],
+   "parts": [
+    [
+     "В руках полиции — миллиарды. А хозяйку не арестовали.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "cool",
+     "move": 50
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Лондон, восемнадцатый год. Обыск.",
+     "Лондон, [2018]. {Обыск}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "text": "ЧУЖОЕ ИМЯ"
+    }
+   ],
+   "figs": [],
+   "fx": [],
+   "parts": [
+    [
+     "Она называет чужое имя.",
+     "Она называет {чужое имя}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Полиция ещё не знает, кто она.",
+     "Полиция не знает, {кто она}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "1. НАХОДКА",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95,
+     "mode": "ok",
+     "text": "₿ КОШЕЛЁК"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Зато в ноутбуках — криптокошельки.",
+     "В ноутбуках — [криптокошельки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 61000,
+    "label": "БИТКОИНОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Шестьдесят одна тысяча биткоинов.",
+     "[61 000] биткоинов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "stamp": "РЕКОРД",
+   "stamp_at": 0.4,
+   "bg": "vault",
+   "parts": [
+    [
+     "Крупнейшая такая находка в истории Британии.",
+     "Крупнейшая находка в истории [Британии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "coat",
+      "bag"
+     ],
+     "move": 130
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но пока считают биткоины, хозяйка исчезает.",
+     "Пока считают — хозяйка {исчезает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "figs": [],
+   "stamp": "ИСЧЕЗЛА",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Её снова нет.",
+     "Её снова {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "sticker": "2. БЕГЛЯНКА",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.3,
+      "ЛОНДОН"
+     ],
+     [
+      0.5,
+      0.18,
+      "ЕВРОПА"
+     ],
+     [
+      0.75,
+      0.34,
+      "?"
+     ]
+    ],
+    "label": "МАРШРУТ"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Она переезжает из страны в страну.",
+     "Из страны {в страну}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.85,
+     "text": "В РОЗЫСКЕ"
+    }
+   ],
+   "parts": [
+    [
+     "Её ищут годами.",
+     "Её ищут {годами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А помощницу арестовывают в двадцать первом.",
+     "Помощницу берут в [2021] году."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.62,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "parts": [
+    [
+     "Её осуждают за отмывание денег.",
+     "Осуждена за {отмывание денег}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "6 ЛЕТ 8 МЕС",
+    "label": "ПОМОЩНИЦЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Шесть лет и восемь месяцев тюрьмы.",
+     "[6 лет и 8 месяцев] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "coat",
+      "bag"
+     ],
+     "move": 60
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А главная — всё ещё на свободе.",
+     "А главная — всё ещё {на свободе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "mood": "night",
+   "figs": [],
+   "sticker": "3. ДНЕВНИК",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "МОИ ПЛАНЫ"
+    }
+   ],
+   "parts": [
+    [
+     "В её бумагах — странные планы.",
+     "В её бумагах — {странные планы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Она мечтает стать королевой.",
+     "Она мечтает стать [королевой]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "throne",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    },
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Королевой Либерленда.",
+     "Королевой [Либерленда]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "props": [],
+   "stamp": "НЕ ПРИЗНАНА",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Это непризнанная страна на Дунае.",
+     "{Непризнанная} страна на Дунае."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "АПРЕЛЬ",
+    "year": 2024,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Апрель двадцать четвёртого. Город Йорк.",
+     "Апрель [2024]. Йорк."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Полиция подходит к обычному дому.",
+     "Полиция у {обычного дома}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Стук. Дверь открывается…",
+     "Стук. Дверь {открывается}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

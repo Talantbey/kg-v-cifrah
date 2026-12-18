@@ -1,0 +1,545 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королева биткоинов",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королева биткоинов — часть 1 из 3\nВ Китае пирамида собирает деньги 128 000 человек — и рушится. Её хозяйка с чужим паспортом бежит в Лондон, снимает особняк за £17 000 в месяц и пытается превратить биткоины в дом. И тут в дверь стучит полиция.\nКак думаете, что найдут в особняке? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто следит за биткоином.\n\n#криминал #реальныеистории #truecrime #мошенничество #биткоин #криптовалюта #лондон #афера",
+ "package": {
+  "title": "Королева биткоинов — часть 1",
+  "source": "Qian Zhimin (Yadi Zhang) bitcoin laundering case, cross-checked 2026-12-18: Al Jazeera 12.11.2025; The Register 12.11.2025; Fortune/AP 11.11.2025; PA via Rayo/Downtown 11.11.2025; Protos 11.11.2025; CTV 11.2025; Bloomberg (fast-food worker who helped launder); The Block 13/19.10.2026; Cointelegraph 13.10.2026; CoinTurk 21.10.2026; Cryptopolitan via CoinStats 10.2026. Facts: Lantian Gerui Ponzi/pyramid scheme in China 2014-2017, >128,000 victims (~£4.6bn per judge); fled China 2017 under false identity, UK Sept 2017; rented Hampstead home for £17,333/month (Rayo; Fortune 'over 17,000'); assistant Jian Wen, former takeaway worker, arrested 05.2021, convicted 2024, 6y8m; 2018 attempted London property purchases failed money-laundering/KYC checks (AJ, Rayo); Met search Oct 2018 (Block: Oct-Nov 2018), laptops/devices with bitcoin, >61,000 BTC, largest crypto seizure in UK; gave name Yadi Zhang, no arrest, fled UK, ~6 years on the run moving between countries; diaries: monarch of Liberland (Fortune, Rayo, Protos); arrested 04.2024 in York with Seng Hok Ling, laptop with crypto wallet (£62m per AJ); guilty plea Sept 2025; sentenced 11.11.2025 Southwark Crown Court to 11y8m; Ling 4y11m. BTC held by UK government, >$5bn (Cointelegraph, Block). High Court (Turner J) 12.10.2026: Chinese law governs victims' claims, ownership not decided, victims likely limited to principal + interest, UK could keep gains; ~16,000 victims in UK proceedings; 16.10.2026 victims allowed to challenge/appeal; no later ruling found as of 18.12.2026. Qian and Ling are convicted (names allowed); the video names only Qian; assistant by role."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВА|БИТКОИНОВ",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 11.11.2025",
+   "status": "ПРИГОВОР",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0,
+     "mode": "code",
+     "text": "₿ 61 000"
+    }
+   ],
+   "parts": [
+    [
+     "В обычном ноутбуке спрятаны миллиарды долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.85,
+     "text": "В РОЗЫСКЕ"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А хозяйка ноутбука — в бегах.",
+     "А хозяйка — {в бегах}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: её выдала одна покупка.",
+     "Досмотри: её выдала {одна покупка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ПИРАМИДА",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Китай. Две тысячи четырнадцатый год.",
+     "Китай. [2014] год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "bag"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Женщина открывает фирму.",
+     "Женщина открывает [инвестфирму]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Обещает огромную прибыль.",
+     "Обещает [огромную прибыль]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 128000,
+    "label": "ВКЛАДЧИКОВ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Деньги несут сто двадцать восемь тысяч человек.",
+     "Деньги несут [128 000] человек."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "stamp": "ПИРАМИДА",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Это пирамида.",
+     "Это {пирамида}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.35,
+     "y": 0.68,
+     "s": 0.8
+    },
+    {
+     "k": "coin",
+     "x": 0.65,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Миллиарды она превращает в биткоины.",
+     "Миллиарды — в [биткоины]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "В семнадцатом году пирамида рушится.",
+     "В [2017] пирамида {рушится}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "bag"
+     ],
+     "move": 120
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А хозяйка исчезает.",
+     "А хозяйка {исчезает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "2. ПОБЕГ",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0,
+     "text": "ЧУЖОЕ ИМЯ"
+    }
+   ],
+   "parts": [
+    [
+     "У неё чужой паспорт и чужое имя.",
+     "Чужой {паспорт}. Чужое {имя}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "bag"
+     ],
+     "move": 40
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 1,
+    "m": "СЕНТЯБРЬ",
+    "year": 2017,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Сентябрь семнадцатого. Лондон.",
+     "Сентябрь [2017]. [Лондон]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "bag"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Снимает особняк в богатом районе.",
+     "Снимает {особняк} в Хэмпстеде."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "to": 17000,
+    "pre": "£",
+    "label": "АРЕНДА В МЕСЯЦ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Семнадцать тысяч фунтов в месяц.",
+     "[£17 000] в месяц."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "ПРОВЕРКА"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но биткоины трудно потратить незаметно.",
+     "Но их трудно {потратить незаметно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "sticker": "3. ПОМОЩНИЦА",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "coat",
+      "bag"
+     ]
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Она нанимает помощницу.",
+     "Она нанимает [помощницу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.68,
+    0.6
+   ],
+   "parts": [
+    [
+     "Бывшую работницу закусочной.",
+     "Бывшую работницу {закусочной}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Она хочет купить дом за миллионы.",
+     "Купить дом за [миллионы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но сделку проверяют на отмывание денег.",
+     "Сделку проверяют на {отмывание}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Октябрь восемнадцатого. Стук в дверь.",
+     "Октябрь [2018]. {Стук в дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.55,
+     "rim": "red"
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "На пороге — полиция.",
+     "На пороге — {полиция}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "mode": "code"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А ноутбуки всё ещё в доме…",
+     "А ноутбуки — {в доме}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королева биткоинов",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королева биткоинов — часть 3 из 3\nАрест в Йорке, признание вины и приговор: 11 лет и 8 месяцев. Но кому достанутся миллиарды в биткоинах, суд не решил до сих пор.\nКому отдать миллиарды: вкладчикам или Британии? Пиши 👇 Начало — в части 1.\nОтправь тому, кто держит биткоин.\n\n#криминал #реальныеистории #truecrime #мошенничество #биткоин #криптовалюта #суд #афера",
+ "package": {
+  "title": "Королева биткоинов — часть 3",
+  "source": "Qian Zhimin (Yadi Zhang) bitcoin laundering case, cross-checked 2026-12-18: Al Jazeera 12.11.2025; The Register 12.11.2025; Fortune/AP 11.11.2025; PA via Rayo/Downtown 11.11.2025; Protos 11.11.2025; CTV 11.2025; Bloomberg (fast-food worker who helped launder); The Block 13/19.10.2026; Cointelegraph 13.10.2026; CoinTurk 21.10.2026; Cryptopolitan via CoinStats 10.2026. Facts: Lantian Gerui Ponzi/pyramid scheme in China 2014-2017, >128,000 victims (~£4.6bn per judge); fled China 2017 under false identity, UK Sept 2017; rented Hampstead home for £17,333/month (Rayo; Fortune 'over 17,000'); assistant Jian Wen, former takeaway worker, arrested 05.2021, convicted 2024, 6y8m; 2018 attempted London property purchases failed money-laundering/KYC checks (AJ, Rayo); Met search Oct 2018 (Block: Oct-Nov 2018), laptops/devices with bitcoin, >61,000 BTC, largest crypto seizure in UK; gave name Yadi Zhang, no arrest, fled UK, ~6 years on the run moving between countries; diaries: monarch of Liberland (Fortune, Rayo, Protos); arrested 04.2024 in York with Seng Hok Ling, laptop with crypto wallet (£62m per AJ); guilty plea Sept 2025; sentenced 11.11.2025 Southwark Crown Court to 11y8m; Ling 4y11m. BTC held by UK government, >$5bn (Cointelegraph, Block). High Court (Turner J) 12.10.2026: Chinese law governs victims' claims, ownership not decided, victims likely limited to principal + interest, UK could keep gains; ~16,000 victims in UK proceedings; 16.10.2026 victims allowed to challenge/appeal; no later ruling found as of 18.12.2026. Qian and Ling are convicted (names allowed); the video names only Qian; assistant by role."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВА|БИТКОИНОВ",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 11.11.2025",
+   "status": "ПРИГОВОР",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "coat",
+      "bag"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Дверь открывается. За ней — королева биткоинов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 128000,
+    "label": "ОБМАНУТЫХ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Она обманула сто двадцать восемь тысяч человек в Китае.",
+     "Обманула [128 000] человек в Китае."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.85,
+     "text": "В РОЗЫСКЕ"
+    }
+   ],
+   "parts": [
+    [
+     "И почти шесть лет пряталась.",
+     "И почти [6 лет] пряталась."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Апрель двадцать четвёртого. Арест.",
+     "Апрель [2024]. {Арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "fx": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.95,
+     "mode": "alert",
+     "text": "₿ КОШЕЛЁК"
+    }
+   ],
+   "parts": [
+    [
+     "При ней — ноутбук с криптокошельком.",
+     "При ней — ноутбук с [криптокошельком]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: судьба миллиардов не решена.",
+     "Судьба миллиардов {не решена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": "1. СУД",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "coat",
+      "bag"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Сентябрь двадцать пятого. Суд в Лондоне.",
+     "Сентябрь [2025]. Суд."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Она признаёт вину.",
+     "Она {признаёт вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.62,
+     "s": 0.85,
+     "swing": true
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 11,
+    "m": "НОЯБРЬ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Одиннадцатое ноября. Приговор.",
+     "[11 ноября]. {Приговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "11 ЛЕТ 8 МЕС",
+    "label": "ПРИГОВОР",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Одиннадцать лет и восемь месяцев тюрьмы.",
+     "[11 лет и 8 месяцев] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "figs": [],
+   "info": null,
+   "sticker": "2. МИЛЛИАРДЫ",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Но где теперь шестьдесят одна тысяча биткоинов?",
+     "Где теперь [61 000] биткоинов?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Они — у британского государства.",
+     "Они — у [Британии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$5 МЛРД+",
+    "label": "СТОИМОСТЬ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Это больше пяти миллиардов долларов.",
+     "Это больше [$5 миллиардов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут начинается новая битва.",
+     "И тут — {новая битва}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "people",
+    "n": 12,
+    "label": "16 000 ИСТЦОВ",
+    "hl": [
+     3,
+     7
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Шестнадцать тысяч обманутых судятся.",
+     "[16 000] обманутых {судятся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.62,
+     "s": 0.85,
+     "swing": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "В октябре двадцать шестого суд решает.",
+     "Октябрь [2026]. Суд решает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "tokyo",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "ЗАКОН КИТАЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Решать будут по законам Китая.",
+     "Решать будут {по законам Китая}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.6,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Тогда им вернут лишь вложенное.",
+     "Им вернут {лишь вложенное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А рост биткоина может достаться Британии.",
+     "А рост биткоина — {Британии}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "parts": [
+    [
+     "Вкладчики оспаривают решение.",
+     "Вкладчики {оспаривают} решение."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": "НЕ РЕШЕНО",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На декабрь двадцать шестого спор не решён.",
+     "Декабрь [2026]: спор {не решён}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кому отдать миллиарды: вкладчикам или Британии? Пиши.",
+     "Кому? [Вкладчикам] или [Британии]?"
+    ]
+   ]
+  }
+ ]
+}
