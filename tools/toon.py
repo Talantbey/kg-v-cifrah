@@ -5046,3 +5046,77 @@ def pr_handbag(c, x, y, s, t, o):
 
 PROPS.update(supercar=pr_supercar, watch=pr_watch, handbag=pr_handbag)
 BGS.update(club=bg_club)
+
+
+# ---- ants (Kenya ant smuggling, YouTube 2026-12-18 y21) ----
+def pr_ant(c, x, y, s, t, o):
+    """Red harvester ant seen from above (head up), legs scuttling; y = centre; o.n -> a loose swarm of n ants;
+    o.rot -> rotation in degrees."""
+    n = int(o.get("n", 1))
+    if n > 1:
+        import random
+        rnd = random.Random(7)
+        for i in range(n):
+            ax = x + (rnd.random() - 0.5) * 520 * s; ay = y + (rnd.random() - 0.5) * 300 * s
+            ax += 14 * s * math.sin(t * 2.3 + i)
+            pr_ant(c, ax, ay, s * 0.32, t + i * 0.41, {"rot": rnd.uniform(-180, 180)})
+        return
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("rot", 0))); c.scale(s, s)
+    body = "#8E2A16"; dark = "#3A120A"
+    src(c, dark); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for side in (-1, 1):
+        for k in range(3):
+            w = 0.25 * math.sin(t * 14 + k * 2.1 + (side + 1))
+            bx, by = 0, -10 + k * 22
+            kx = bx + side * 70; ky = by + (-40 + k * 40) * 0.6 + w * 40
+            fx = kx + side * 50; fy = ky + (-40 + k * 50) * 0.7 + w * 30
+            c.set_line_width(9); c.move_to(bx, by); c.line_to(kx, ky); c.line_to(fx, fy); c.stroke()
+    # antennae
+    c.set_line_width(7)
+    for side in (-1, 1):
+        a = 0.15 * math.sin(t * 6 + side)
+        c.move_to(side * 14, -98); c.line_to(side * (40 + 10 * a), -150); c.line_to(side * (70 + 20 * a), -175); c.stroke()
+    # gaster, petiole, thorax, head
+    for (cy, rx, ry, col) in ((95, 52, 64, body), (38, 14, 12, dark), (8, 24, 36, body), (-78, 46, 40, body)):
+        g = cairo.RadialGradient(-rx * 0.3, cy - ry * 0.3, 2, 0, cy, max(rx, ry))
+        g.add_color_stop_rgba(0, *rgb("#D2553A")); g.add_color_stop_rgba(1, *rgb(col))
+        c.save(); c.translate(0, cy); c.scale(rx / 50.0, ry / 50.0); c.arc(0, 0, 50, 0, 6.3); c.restore()
+        c.set_source(g); c.fill()
+    # mandibles
+    src(c, dark); c.set_line_width(10)
+    for side in (-1, 1):
+        c.move_to(side * 18, -112); c.line_to(side * 6, -130); c.stroke()
+    for ex in (-26, 26):
+        src(c, "#1A0703"); c.arc(ex, -86, 7, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_tubes(c, x, y, s, t, o):
+    """A rack of glass test tubes, each with a cotton-wool plug and an ant inside; y = bottom of the rack;
+    o.n -> number of tubes (default 7); o.rows -> rows of racks (default 1)."""
+    n = int(o.get("n", 7)); rows = int(o.get("rows", 1))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for r in range(rows):
+        oy = -r * 150; sc = 1 - r * 0.12
+        c.save(); c.translate(0, oy); c.scale(sc, sc)
+        w = n * 70 + 40
+        for i in range(n):
+            tx = -w / 2 + 40 + i * 70 + 15
+            # glass
+            src(c, "#DDEEFF", 0.18); rrect(c, tx - 22, -330, 44, 300, 22); c.fill()
+            src(c, "#DDEEFF", 0.7); c.set_line_width(4); rrect(c, tx - 22, -330, 44, 300, 22); c.stroke()
+            src(c, "#FFFFFF", 0.35); c.rectangle(tx - 14, -320, 6, 270); c.fill()
+            # cotton plug
+            src(c, "#F4F1EA"); rrect(c, tx - 24, -350, 48, 60, 18); c.fill()
+            src(c, "#D9D3C4"); c.arc(tx - 8, -330, 10, 0, 6.3); c.fill()
+            # the ant
+            pr_ant(c, tx, -150 + 30 * math.sin(t * 1.5 + i * 1.3), 0.26, t + i * 0.5, {"rot": 180 * (i % 2) + 10 * math.sin(t + i)})
+        # rack
+        src(c, "#6B4A2F"); rrect(c, -w / 2, -120, w, 28, 6); c.fill()
+        src(c, "#4A3220"); rrect(c, -w / 2, -10, w, 24, 6); c.fill()
+        src(c, "#3A2618"); c.rectangle(-w / 2 + 6, -120, 14, 120); c.fill(); c.rectangle(w / 2 - 20, -120, 14, 120); c.fill()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(ant=pr_ant, tubes=pr_tubes)
