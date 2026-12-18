@@ -1,0 +1,488 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Ван Гог в пакете",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "В день рождения Ван Гога его картину украли из закрытого музея 🖼️\n30 марта 2020 года, когда музей Сингер Ларен в Нидерландах был закрыт из-за пандемии, вор разбил стеклянную дверь и унёс «Пасторский сад в Нюэнене» (1884). Через год по ДНК задержали 58-летнего мужчину, суд дал ему 8 лет — но картины у него не было. В сентябре 2023-го её вернули арт-детективу в синем пакете из ИКЕА; после реставрации она снова в музее.\n8 лет за Ван Гога — много или мало? 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #вангог #кражакартины #искусство #нидерланды",
+ "youtube": {
+  "title": "Ван Гога украли в его день рождения — а вернули в пакете 🖼️ #shorts",
+  "tags": [
+   "Ван Гог",
+   "кража картины",
+   "Нидерланды",
+   "музей",
+   "арт-детектив",
+   "ИКЕА",
+   "ограбление музея",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража картины Ван Гога «Пасторский сад в Нюэнене весной» из Singer Laren, 30.03.2020; возврат 09.2023 (YouTube y13)",
+  "source": "The Art Newspaper 12.09.2023 (30.03.2020 3:15 am, glass door broken, loan from Groninger Museum, painted March 1884, arrest April 2021, 8 years, recovered with Dutch police by Arthur Brand); Artnet 12.09.2023 (Van Gogh's birthday, closed due to pandemic, 58-year-old suspect, hostage-style photo with then-current New York Times and biography of a master art thief by June 2020, old pillowcase, Ikea bag, 'has suffered' but good condition); Smithsonian 14.09.2023 (closed due to Covid, Hals stolen from Leerdam museum Aug 2020, DNA on broken picture frame linked suspect to both, 8 years, tipster delivered bubble-wrapped painting in Ikea bag to Brand); Artnet 2026 (back on public display at Groninger Museum after months-long restoration)"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ВАН ГОГ|В ПАКЕТЕ",
+   "subtitle": "Ларен · 30.03.2020",
+   "status": "ПРИГОВОР",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "empty": true
+    }
+   ],
+   "parts": [
+    [
+     "В день рождения Ван Гога его картину крадут.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.8,
+     "empty": false
+    }
+   ],
+   "sfx": "boom",
+   "info": {
+    "k": "big",
+    "text": "1884",
+    "label": "ГОД КАРТИНЫ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Картине сто тридцать шесть лет.",
+     "Картине [136 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "info": null,
+   "parts": [
+    [
+     "Досмотри — как она вернётся, не поверишь.",
+     "Досмотри — {как она вернётся}, не поверишь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [],
+   "sticker": "1. НОЧЬ",
+   "sfx": "tick",
+   "info": {
+    "k": "date",
+    "d": 30,
+    "m": "МАРТА",
+    "year": 2020,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тридцатое марта двадцатого года.",
+     "[30 марта 2020]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": {
+    "k": "clock",
+    "time": "03:15",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Три пятнадцать ночи. Нидерланды.",
+     "[3:15] ночи. Нидерланды."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Музей закрыт из-за пандемии.",
+     "Музей {закрыт} из-за пандемии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.4,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Вор разбивает стеклянную дверь.",
+     "Вор {разбивает} стеклянную дверь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "empty": true
+    }
+   ],
+   "stamp": "УКРАДЕНА",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "И уносит «Пасторский сад в Нюэнене».",
+     "И уносит [«Пасторский сад в Нюэнене»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sticker": "2. ФОТО",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Через пару месяцев всплывает снимок.",
+     "Через пару месяцев всплывает {снимок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0,
+     "text": "NEW YORK TIMES"
+    }
+   ],
+   "parts": [
+    [
+     "Картина — рядом со свежей газетой.",
+     "Картина — рядом со {свежей газетой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.68
+    }
+   ],
+   "parts": [
+    [
+     "И с книгой о знаменитом воре картин.",
+     "И с книгой о {знаменитом воре} картин."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "empty": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А в августе из другого музея пропадает Франс Хальс.",
+     "А в [августе] пропадает {Франс Хальс}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "sticker": "3. ОХОТА",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "ДНК на разбитой раме выдаёт мужчину.",
+     "{ДНК} на разбитой раме выдаёт мужчину."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": null,
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "info": {
+    "k": "big",
+    "text": "2021",
+    "label": "АПРЕЛЬ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Апрель двадцать первого. Арест.",
+     "[Апрель 2021]. {Арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "fx": [],
+   "mood": "night",
+   "info": null,
+   "stamp": "8 ЛЕТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Суд даёт ему восемь лет.",
+     "Суд даёт ему [8 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "empty": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но картины у него нет.",
+     "Но {картины у него нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "2023",
+    "label": "СЕНТЯБРЬ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Сентябрь двадцать третьего.",
+     "[Сентябрь 2023]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.42,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 0.6,
+     "col": "#1F5FAF"
+    }
+   ],
+   "parts": [
+    [
+     "Арт-детективу Артуру Бранду приносят пакет.",
+     "Арт-детективу [Артуру Бранду] приносят пакет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "frame": "close",
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "col": "#1F5FAF"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Синий пакет из ИКЕА.",
+     "Синий пакет из [ИКЕА]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "empty": false
+    }
+   ],
+   "stamp": "НАЙДЕНА",
+   "stamp_at": 0.45,
+   "parts": [
+    [
+     "Внутри — Ван Гог в старой наволочке.",
+     "Внутри — [Ван Гог] в старой наволочке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "stamp": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.5,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "После реставрации она снова в музее.",
+     "После реставрации она {снова в музее}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Восемь лет за Ван Гога — много или мало? Пиши.",
+     "[8 лет] — [много] или {мало}? Пиши."
+    ]
+   ]
+  }
+ ]
+}
