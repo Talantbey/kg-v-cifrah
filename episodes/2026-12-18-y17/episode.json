@@ -1,0 +1,534 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Выкуп за 20 миллионов",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Вымогатели потребовали у Coinbase $20 млн — биржа назначила за них такую же награду 💰\nВ мае 2025 года криптобиржа Coinbase сообщила: преступники подкупили агентов поддержки в Индии и получили данные почти 70 000 клиентов, а потом потребовали $20 млн выкупа. Биржа отказалась платить и объявила $20 млн за помощь в поимке вымогателей. В декабре 2025-го в Хайдарабаде задержали бывшего агента поддержки; приговоров по делу пока не было.\nНайдут ли вымогателей? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #хакеры #криптовалюта #мошенники #coinbase",
+ "youtube": {
+  "title": "Хакеры потребовали $20 млн — биржа ответила тем же 💰 #shorts",
+  "tags": [
+   "Coinbase",
+   "криптобиржа",
+   "вымогатели",
+   "утечка данных",
+   "хакеры",
+   "взятка",
+   "криптовалюта",
+   "мошенничество",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Утечка данных Coinbase через подкупленных агентов поддержки, выкуп $20 млн и награда $20 млн, май 2025; арест в Хайдарабаде, декабрь 2025 (YouTube y17)",
+  "source": "NBC News 15.05.2025 (SEC filing Wed 14.05, ransom email Sunday, bribed overseas support contractors, <1% MTU, names/addresses/ID/last 4 SSN, $180–400M, Armstrong: 'we will prosecute you'); CyberScoop 16.05.2025 (refused 'We said no', $20M reward for info leading to arrest and conviction, data list incl. masked bank, ID images, balances, fired insiders, reimburse customers, impersonating Coinbase); Banking Dive 16.05.2025 (ransom email Sunday, $180–400M, 'no passwords or private keys or funds'); Infosecurity Magazine (TaskUs India-based support, almost 70,000 customers); The Block 27.12.2025 (69,461 users per Maine AG filing; Hyderabad police arrested a former Coinbase customer service agent, Armstrong on X: 'Another one down and more still to come'; first arrest; no convictions reported); Bloomberg Law 'Coinbase Says Former Agent Arrested In India Over Exchange Hack'"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "$20 МЛН|ВЫКУП",
+   "subtitle": "США · 15.05.2025",
+   "status": "АРЕСТ",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "alert",
+     "text": "ПЛАТИ $20 МЛН"
+    }
+   ],
+   "parts": [
+    [
+     "Хакеры требуют у биржи двадцать миллионов долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 3
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А данные им продали её же сотрудники.",
+     "А данные им продали {её же сотрудники}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "bg": "black",
+   "parts": [
+    [
+     "Досмотри — ответ биржи тебя удивит.",
+     "Досмотри — [ответ биржи] тебя удивит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "1. ВЗЯТКИ",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 15,
+    "m": "МАЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Май двадцать пятого. Криптобиржа Коинбейс.",
+     "Май [2025]. Криптобиржа [Coinbase]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "sticker": null,
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.2,
+      0.2,
+      "США"
+     ],
+     [
+      0.72,
+      0.24,
+      "ИНДИЯ"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Поддержка клиентов работает из Индии.",
+     "Поддержка клиентов работает [из Индии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.7,
+     "y": 0.82,
+     "n": 2
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Преступники подкупают нескольких агентов.",
+     "Преступники {подкупают} нескольких агентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "code",
+     "text": "ЭКСПОРТ..."
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Те выгружают данные клиентов.",
+     "Те {выгружают} данные клиентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "frame": null,
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 69461,
+    "label": "КЛИЕНТОВ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Почти семьдесят тысяч человек.",
+     "Почти [70 000] человек."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ИМЕНА",
+     "АДРЕСА",
+     "ТЕЛЕФОНЫ",
+     "ФОТО ДОКУМЕНТОВ"
+    ],
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.74,
+     "text": "ID"
+    }
+   ],
+   "parts": [
+    [
+     "Адреса, телефоны, фото паспортов.",
+     "Адреса, телефоны, {фото паспортов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 0.9,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но и этого хватает для обмана.",
+     "Но и этого {хватает для обмана}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.3,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Звонок: «Это поддержка Коинбейс».",
+     "Звонок: «Это {поддержка} [Coinbase]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "alert",
+     "text": "ПЕРЕВОД"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "И люди сами отправляют крипту мошенникам.",
+     "И люди {сами отправляют} крипту мошенникам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "sticker": "2. ПИСЬМО",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 11,
+    "m": "МАЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Одиннадцатого мая бирже приходит письмо.",
+     "[11 мая] бирже приходит {письмо}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.6,
+     "text": "$20 000 000"
+    }
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Плати двадцать миллионов — или всё сольём.",
+     "Плати [$20 млн] — {или всё сольём}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "ok",
+     "text": "НЕТ"
+    }
+   ],
+   "stamp": "НЕТ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Биржа отвечает: нет.",
+     "Биржа отвечает: {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$20 МЛН",
+    "label": "НАГРАДА ЗА ВЫМОГАТЕЛЕЙ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "И объявляет награду — тоже двадцать миллионов.",
+     "И объявляет награду — тоже [$20 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 180,
+    "to": 400,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ОЦЕНКА УЩЕРБА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Ущерб — до четырёхсот миллионов долларов.",
+     "Ущерб — до [$400 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86
+    }
+   ],
+   "parts": [
+    [
+     "А в декабре — новость из Индии.",
+     "А в [декабре 2025] — {новость из Индии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": "3. АРЕСТ",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.9
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.62,
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "В Индии арестован бывший агент поддержки.",
+     "В [Индии] арестован {бывший агент} поддержки."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "stamp": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "ok",
+     "text": "+1 АРЕСТ"
+    }
+   ],
+   "parts": [
+    [
+     "Глава биржи: «Будут ещё».",
+     "Глава биржи: «Будут {ещё}»."
+    ]
+   ],
+   "sticker": null
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "parts": [
+    [
+     "Приговоров по делу пока не было.",
+     "Приговоров по делу {пока не было}."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "0",
+    "label": "ПРИГОВОРОВ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Найдут ли вымогателей? Пиши: да или нет.",
+     "Найдут вымогателей? Пиши: [да] или {нет}."
+    ]
+   ],
+   "info": null
+  }
+ ]
+}
