@@ -1,0 +1,448 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "12 тонн KitKat",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Фура с 413 793 шоколадками KitKat выехала из Италии — и исчезла 🍫\nВ конце марта 2026 года Nestlé сообщила, что по пути из центральной Италии в Польшу пропал грузовик с 12 тоннами шоколада новой линейки. Компания пошутила о «вкусе преступников», но призвала проверять номера партий на упаковке: краденый шоколад может уйти на чёрный рынок. На апрель 2026-го ни фуру, ни груз не нашли, об арестах не сообщалось.\nНайдут ли 12 тонн KitKat? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #kitkat #шоколад #италия",
+ "youtube": {
+  "title": "Угнали фуру с 413 793 шоколадками KitKat 🍫 #shorts",
+  "tags": [
+   "KitKat",
+   "кража шоколада",
+   "Nestlé",
+   "Италия",
+   "Польша",
+   "фура",
+   "кража груза",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража 12 тонн KitKat (413 793 батончика) по пути из Италии в Польшу, март 2026 (YouTube y15)",
+  "source": "AP via ABC13 29.03.2026 (Nestlé statement Friday: 413,793 bars, ~12 tons, left production site in Italy, to be distributed throughout Europe, 'Whilst we appreciate the criminals' exceptional taste...cargo theft is an escalating issue', on-pack batch numbers can identify stolen product, match → instructions to alert company, could enter unofficial sales channels, vehicle and load still nowhere to be found); AFP via SCMP 28.03.2026 (413,793 units of new chocolate range, ~12 tonnes, left central Italy for Poland, spokesman: 'We've always encouraged people to have a break with KitKat... thieves have taken the message too literally', shortage ahead of Easter possible); PPC Land 02.04.2026 (theft 26.03.2026, tracker 01.04.2026, 8-digit batch code on wrapper, truck and cargo not located, Nestlé working with authorities); Foodworldnews 03.04.2026 ('Nestle still has no idea where they are')"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "12 ТОНН|KITKAT",
+   "subtitle": "Италия · 27.03.2026",
+   "status": "В РОЗЫСКЕ",
+   "bg": "road",
+   "figs": [],
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "color": "#B3262E"
+    }
+   ],
+   "parts": [
+    [
+     "Фура с шоколадом выезжает из Италии — и исчезает.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "choco",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1
+    }
+   ],
+   "sfx": "boom",
+   "info": {
+    "k": "counter",
+    "to": 413793,
+    "label": "ШОКОЛАДНЫХ БАТОНЧИКОВ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Внутри — четыреста тринадцать тысяч батончиков КитКат.",
+     "Внутри — [413 793] батончика [KitKat]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Досмотри — как их ищут, тебя удивит.",
+     "Досмотри — {как их ищут}, тебя удивит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sticker": "1. РЕЙС",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.42,
+      0.36,
+      "ИТАЛИЯ"
+     ],
+     [
+      0.62,
+      0.12,
+      "ПОЛЬША"
+     ]
+    ],
+    "label": "МАРТ 2026"
+   },
+   "parts": [
+    [
+     "Маршрут: центр Италии — Польша.",
+     "Маршрут: [центр Италии] — [Польша]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "color": "#B3262E"
+    }
+   ],
+   "parts": [
+    [
+     "Двенадцать тонн новой линейки шоколада.",
+     "[12 тонн] новой линейки шоколада."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.7,
+     "color": "#B3262E",
+     "lights": false
+    }
+   ],
+   "parts": [
+    [
+     "Но до Польши фура не доезжает.",
+     "Но до Польши фура {не доезжает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "props": [],
+   "stamp": "ПРОПАЛА",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Ни машины, ни груза.",
+     "Ни машины, {ни груза}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "stamp": null,
+   "sticker": "2. ЗАЯВЛЕНИЕ",
+   "sfx": "tick",
+   "info": {
+    "k": "date",
+    "d": 27,
+    "m": "МАРТА",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать седьмого марта Нестле сообщает о краже.",
+     "[27 марта] [Nestlé] сообщает о {краже}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "alert",
+     "text": "УКРАДЕНО"
+    }
+   ],
+   "parts": [
+    [
+     "И отвечает ворам шуткой.",
+     "И отвечает ворам {шуткой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.6,
+     "text": "«ЦЕНИМ ВАШ ВКУС»"
+    }
+   ],
+   "parts": [
+    [
+     "«Ценим исключительный вкус преступников».",
+     "«Ценим [исключительный вкус] преступников»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "choco",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "r": 8
+    }
+   ],
+   "parts": [
+    [
+     "Мы всегда звали сделать перерыв с КитКат.",
+     "Мы всегда звали {сделать перерыв}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "color": "#B3262E"
+    }
+   ],
+   "bg": "road",
+   "parts": [
+    [
+     "Но воры поняли это слишком буквально.",
+     "Но воры поняли это {слишком буквально}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "info": {
+    "k": "big",
+    "text": "ПАСХА",
+    "label": "ЧЕРЕЗ НЕСКОЛЬКО ДНЕЙ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "А до Пасхи — считанные дни.",
+     "А до {Пасхи} — считанные дни."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "info": null,
+   "sticker": "3. ОХОТА",
+   "props": [
+    {
+     "k": "choco",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "На каждой упаковке есть номер партии.",
+     "На каждой упаковке есть {номер партии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "code",
+     "text": "КОД ПАРТИИ"
+    }
+   ],
+   "parts": [
+    [
+     "Покупатель вводит код — и видит, краденая ли.",
+     "Вводишь код — и видишь, {краденая ли}."
+    ]
+   ],
+   "bg": "office"
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "mode": "alert",
+     "text": "СОВПАДЕНИЕ!"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Совпало — сообщи компании.",
+     "Совпало — {сообщи компании}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.5,
+     "y": 0.84
+    }
+   ],
+   "parts": [
+    [
+     "Шоколад может уйти на чёрный рынок.",
+     "Шоколад может уйти {на чёрный рынок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.68
+    }
+   ],
+   "parts": [
+    [
+     "В Нестле говорят: кражи грузов только растут.",
+     "[Nestlé]: кражи грузов {только растут}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "0",
+    "label": "ФУР НАЙДЕНО",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "На апрель двадцать шестого фуру не нашли.",
+     "На [апрель 2026] фуру {не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "color": "#B3262E",
+     "lights": false
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Об арестах не сообщалось.",
+     "Об арестах {не сообщалось}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Найдут ли двенадцать тонн КитКат? Пиши: да или нет.",
+     "Найдут [12 тонн]? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
