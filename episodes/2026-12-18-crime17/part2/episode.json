@@ -1,0 +1,480 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дом Элвиса с молотка",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дом Элвиса с молотка — часть 2 из 3\nНотариус клянётся, что никогда не заверяла эти бумаги, и судья останавливает торги. Но «кредитор» шлёт журналистам письма — и обвиняет во всём банду из Нигерии. За дело берутся ФБР и почтовая инспекция.\nВаша версия — кто стоит за аферой? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #элвис #грейсленд #сша",
+ "package": {
+  "title": "Дом Элвиса с молотка — часть 2",
+  "source": "Graceland foreclosure fraud, cross-checked 2026-12-18: NPR 21-22.05.2024; Fortune/AP 22.05.2024 and 16.08.2024; ABC/AP 16.08.2024; DOJ OPA press release 16.08.2024 (charges, aliases Lisa Holden, Lisa Howell, Gregory Naussany, Kurt Naussany, Lisa Jeanine Sullins, Carolyn Williams; forged signatures of Lisa Marie Presley and a Florida notary; $2.85M settlement demand; Nigerian identity thief claim; USPIS + FBI Memphis); Artnet 26.02.2025 (guilty plea mail fraud, ID theft count dismissed, max 20 years); DOJ WDTN press release 09.2025 (57 months + 3 years supervised release, Judge Fowlkes); AP via WOWT 23-24.09.2025 ('highly sophisticated scheme', 'travesty of justice', defense asked 3 years, no money loss, bad checks history, May 25 Spanish email 'Nigerian fraud ring' targeting old and dead people); The Real Deal 23.09.2025 (Kurt Naussany, romance/bank scams, 'come find us in Nigeria'). Facts: notice in The Commercial Appeal, auction 23.05.2024 outside Shelby County courthouse to highest bidder; Naussany Investments & Private Lending; claimed $3.8M loan 2018, Graceland as collateral; Lisa Marie Presley died 01.2023; notary Kimberly Philbrick 'never met Lisa Marie Presley'; Chancellor JoeDae Jenkins injunction after hearing Wed 22.05.2024; >500,000 visitors/yr; TN AG passed case to federal authorities 06.2024; arrest 16.08.2024 (47th anniversary of Elvis's death), Kimberling City, Missouri, age 53. Convicted woman's name not used in the video (roles only); heir and late daughter by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДОМ ЭЛВИСА|С МОЛОТКА",
+   "subtitle": "МЕМФИС, США · 23.05.2024",
+   "status": "СУД",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 2.2,
+     "text": "НИКОГДА|НЕ ВИДЕЛА"
+    }
+   ],
+   "parts": [
+    [
+     "Нотариус клянётся: я никогда её не видела.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.75,
+     "text": "ГРЕЙСЛЕНД НА ТОРГАХ"
+    }
+   ],
+   "parts": [
+    [
+     "Мемфис, двадцать четвёртый. Дом Элвиса — на торгах.",
+     "Мемфис, [2024]-й. Дом Элвиса — {на торгах}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "$3,8 МЛН",
+    "label": "ДОЛГ",
+    "y": 0.26
+   },
+   "props": [],
+   "parts": [
+    [
+     "Якобы за долг его дочери.",
+     "Якобы за {долг} его дочери."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "1. ПЕЧАТЬ",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Но нотариус из Флориды говорит:",
+     "Но нотариус из [Флориды] говорит:"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "ДОГОВОР ЗАЙМА",
+     "text": "ПОДДЕЛКА",
+     "at": 0.4
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Я не заверяла ни одной её бумаги.",
+     "«Я {не заверяла} ни одной её бумаги»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.72,
+     "y": 0.78,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Подпись под большим вопросом, говорит судья.",
+     "Подпись — {под вопросом}, говорит судья."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.55,
+     "y": 0.6,
+     "s": 0.9,
+     "swing": true
+    }
+   ],
+   "stamp": "СТОП",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "И запрещает торги. За день до продажи.",
+     "Торги {запрещены}. За [1 день] до продажи."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "props": [],
+   "sticker": "2. ПИСЬМА",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но фирма-кредитор не исчезает.",
+     "Но фирма-кредитор {не исчезает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "НОВОЕ ПИСЬМО"
+    }
+   ],
+   "parts": [
+    [
+     "Она пишет журналистам: мы отступаем.",
+     "Она пишет [журналистам]: {мы отступаем}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0,
+     "text": "¡ATENCIÓN!"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А потом — письмо на испанском.",
+     "А потом — письмо {на испанском}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.2,
+      "МЕМФИС"
+     ],
+     [
+      0.6,
+      0.34,
+      "НИГЕРИЯ"
+     ]
+    ],
+    "label": "",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "За всем, мол, стоит банда из Нигерии.",
+     "За всем стоит {банда из Нигерии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Она охотится на стариков и умерших.",
+     "Охотится на {стариков и умерших}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Звучит убедительно. Но есть проблема.",
+     "Звучит убедительно. Но есть {проблема}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "props": [],
+   "sticker": "3. СЛЕД",
+   "info": {
+    "k": "list",
+    "items": [
+     "ФБР",
+     "ПОЧТОВАЯ ИНСПЕКЦИЯ"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Берутся ФБР и почтовая инспекция.",
+     "Берутся [ФБР] и {почтовая инспекция}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "NAUSSANY INVESTMENTS",
+     "text": "ФИКЦИЯ",
+     "at": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Фирмы-кредитора не существует.",
+     "Фирмы-кредитора {не существует}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ОТ ФИРМЫ ПИШУТ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "А в письмах — три разных человека.",
+     "В письмах — {3 разных человека}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Только след ведёт совсем не в Африку.",
+     "След ведёт {не в Африку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.62,
+      0.32,
+      "МЕМФИС"
+     ],
+     [
+      0.32,
+      0.18,
+      "МИССУРИ"
+     ]
+    ],
+    "label": "",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Он ведёт в соседний штат Миссури.",
+     "Он ведёт в штат {Миссури}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "АВГУСТ",
+    "year": 2024,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Шестнадцатое августа. Утро.",
+     "[16 августа]. Утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.6
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.65,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Агенты стучат в дверь.",
+     "Агенты {стучат в дверь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "frame": "close",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.2,
+     "open": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Дверь открывается. А на пороге…",
+     "Дверь открывается. {А на пороге…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

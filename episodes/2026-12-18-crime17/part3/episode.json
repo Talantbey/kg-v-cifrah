@@ -1,0 +1,475 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дом Элвиса с молотка",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дом Элвиса с молотка — часть 3 из 3\nЗа «фирмой», «нотариусом» и «нигерийской бандой» стояла одна женщина из Миссури с семью именами. Арест, признание вины и приговор в сентябре 2025-го.\nГениальная афера или глупая? Пиши: гениальная или глупая 👇 Начало — в части 1.\nОтправь тому, кто любит истории про аферы.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #элвис #грейсленд #сша",
+ "package": {
+  "title": "Дом Элвиса с молотка — часть 3",
+  "source": "Graceland foreclosure fraud, cross-checked 2026-12-18: NPR 21-22.05.2024; Fortune/AP 22.05.2024 and 16.08.2024; ABC/AP 16.08.2024; DOJ OPA press release 16.08.2024 (charges, aliases Lisa Holden, Lisa Howell, Gregory Naussany, Kurt Naussany, Lisa Jeanine Sullins, Carolyn Williams; forged signatures of Lisa Marie Presley and a Florida notary; $2.85M settlement demand; Nigerian identity thief claim; USPIS + FBI Memphis); Artnet 26.02.2025 (guilty plea mail fraud, ID theft count dismissed, max 20 years); DOJ WDTN press release 09.2025 (57 months + 3 years supervised release, Judge Fowlkes); AP via WOWT 23-24.09.2025 ('highly sophisticated scheme', 'travesty of justice', defense asked 3 years, no money loss, bad checks history, May 25 Spanish email 'Nigerian fraud ring' targeting old and dead people); The Real Deal 23.09.2025 (Kurt Naussany, romance/bank scams, 'come find us in Nigeria'). Facts: notice in The Commercial Appeal, auction 23.05.2024 outside Shelby County courthouse to highest bidder; Naussany Investments & Private Lending; claimed $3.8M loan 2018, Graceland as collateral; Lisa Marie Presley died 01.2023; notary Kimberly Philbrick 'never met Lisa Marie Presley'; Chancellor JoeDae Jenkins injunction after hearing Wed 22.05.2024; >500,000 visitors/yr; TN AG passed case to federal authorities 06.2024; arrest 16.08.2024 (47th anniversary of Elvis's death), Kimberling City, Missouri, age 53. Convicted woman's name not used in the video (roles only); heir and late daughter by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДОМ ЭЛВИСА|С МОЛОТКА",
+   "subtitle": "МЕМФИС, США · 23.05.2024",
+   "status": "ПРИГОВОР",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.2,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Дверь открывает женщина. У неё семь имён.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.75,
+     "text": "ГРЕЙСЛЕНД НА ТОРГАХ"
+    }
+   ],
+   "parts": [
+    [
+     "Мемфис, двадцать четвёртый. Афера с домом Элвиса.",
+     "Мемфис, [2024]-й. Афера с {домом Элвиса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "sticker": "1. ИМЕНА",
+   "parts": [
+    [
+     "Ей пятьдесят три. Она из Миссури.",
+     "Ей [53]. Она из {Миссури}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "КУРТ НАССАНИ",
+     "ГРЕГОРИ НАССАНИ",
+     "КЭРОЛИН УИЛЬЯМС",
+     "ЛИЗА ХОУЭЛЛ"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Курт Нассани. Грегори Нассани.",
+     "{Курт Нассани}. {Грегори Нассани}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Это она писала от имени фирмы.",
+     "Это она писала {от имени фирмы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "ДОГОВОР ЗАЙМА",
+     "text": "ПОДДЕЛКА",
+     "at": 0.4
+    }
+   ],
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Она же подделала подписи.",
+     "Она же {подделала подписи}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "text": "ЧЕК",
+     "sub": "$$$"
+    }
+   ],
+   "parts": [
+    [
+     "А раньше попадалась на фальшивых чеках.",
+     "Раньше — {фальшивые чеки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Но ей был нужен не дом.",
+     "Но ей был нужен {не дом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "$2,85 МЛН",
+    "label": "ОТСТУПНЫЕ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "Ей нужны были отступные от семьи.",
+     "Ей нужны были [отступные]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sticker": "2. АРЕСТ",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Арест — в день смерти Элвиса.",
+     "Арест — в {день смерти Элвиса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "МОШЕННИЧЕСТВО",
+     "КРАЖА ЛИЧНОСТИ"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Обвинения: мошенничество и кража личности.",
+     "{Мошенничество} и {кража личности}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": {
+    "k": "big",
+    "text": "20 ЛЕТ",
+    "label": "МАКСИМУМ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Грозит до двадцати лет тюрьмы.",
+     "Грозит до [20 лет] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут она делает неожиданный ход.",
+     "И тут — {неожиданный ход}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "ФЕВ 2025",
+    "label": "ПРИЗНАНИЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "В феврале двадцать пятого она признаёт вину.",
+     "В феврале [2025]-го — {признаёт вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "ОБВИНЕНИЕ",
+     "text": "СНЯТО",
+     "at": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Второе обвинение снимают.",
+     "Второе обвинение [снимают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "sticker": "3. ПРИГОВОР",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Адвокат просит три года.",
+     "Адвокат просит [3 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "$0",
+    "label": "УЩЕРБ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Семья ведь не потеряла ни доллара.",
+     "Семья не потеряла {ни доллара}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.72,
+     "y": 0.72,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Судья: очень изощрённая схема.",
+     "Судья: {очень изощрённая схема}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "parts": [
+    [
+     "Сентябрь двадцать пятого: пятьдесят семь месяцев тюрьмы.",
+     "Сентябрь [2025]-го: {57 месяцев} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "music",
+     "x": 0.6,
+     "y": 0.5,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "А Грейсленд по-прежнему у семьи Элвиса.",
+     "Грейсленд — у [семьи Элвиса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Гениальная афера или глупая? Пиши в комментариях.",
+     "[Гениальная] или [глупая]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

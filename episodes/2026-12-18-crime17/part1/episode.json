@@ -1,0 +1,495 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дом Элвиса с молотка",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дом Элвиса с молотка — часть 1 из 3\nВ мемфисской газете — объявление: Грейсленд, дом Элвиса, продают с торгов. Частная фирма уверяет: дочь Элвиса заняла у неё $3,8 млн и оставила дом в залог. Внучке предлагают откупиться — или дом уйдёт с молотка. До торгов остаётся один день.\nКак думаете, что ответит нотариус? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит Элвиса и истории про аферы.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #элвис #грейсленд #сша",
+ "package": {
+  "title": "Дом Элвиса с молотка — часть 1",
+  "source": "Graceland foreclosure fraud, cross-checked 2026-12-18: NPR 21-22.05.2024; Fortune/AP 22.05.2024 and 16.08.2024; ABC/AP 16.08.2024; DOJ OPA press release 16.08.2024 (charges, aliases Lisa Holden, Lisa Howell, Gregory Naussany, Kurt Naussany, Lisa Jeanine Sullins, Carolyn Williams; forged signatures of Lisa Marie Presley and a Florida notary; $2.85M settlement demand; Nigerian identity thief claim; USPIS + FBI Memphis); Artnet 26.02.2025 (guilty plea mail fraud, ID theft count dismissed, max 20 years); DOJ WDTN press release 09.2025 (57 months + 3 years supervised release, Judge Fowlkes); AP via WOWT 23-24.09.2025 ('highly sophisticated scheme', 'travesty of justice', defense asked 3 years, no money loss, bad checks history, May 25 Spanish email 'Nigerian fraud ring' targeting old and dead people); The Real Deal 23.09.2025 (Kurt Naussany, romance/bank scams, 'come find us in Nigeria'). Facts: notice in The Commercial Appeal, auction 23.05.2024 outside Shelby County courthouse to highest bidder; Naussany Investments & Private Lending; claimed $3.8M loan 2018, Graceland as collateral; Lisa Marie Presley died 01.2023; notary Kimberly Philbrick 'never met Lisa Marie Presley'; Chancellor JoeDae Jenkins injunction after hearing Wed 22.05.2024; >500,000 visitors/yr; TN AG passed case to federal authorities 06.2024; arrest 16.08.2024 (47th anniversary of Elvis's death), Kimberling City, Missouri, age 53. Convicted woman's name not used in the video (roles only); heir and late daughter by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДОМ ЭЛВИСА|С МОЛОТКА",
+   "subtitle": "МЕМФИС, США · 23.05.2024",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.9,
+     "text": "ГРЕЙСЛЕНД НА ТОРГАХ"
+    }
+   ],
+   "parts": [
+    [
+     "В газете объявление: дом Элвиса уходит с молотка.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 500000,
+    "label": "ГОСТЕЙ В ГОД",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Сюда едут полмиллиона туристов в год.",
+     "Сюда едут [500 000] туристов в год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: всё выдала одна подпись.",
+     "Досмотри: всё выдала {одна подпись}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "sticker": "1. ОБЪЯВЛЕНИЕ",
+   "sfx": "whoosh",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 23,
+    "m": "МАЙ",
+    "year": 2024,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Торги — двадцать третьего мая, у здания суда.",
+     "Торги — [23 мая], у здания суда."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.8,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Дом получит тот, кто больше заплатит.",
+     "Дом получит тот, кто [больше заплатит]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.75,
+     "text": "ПРОДАЖА ЗА ДОЛГИ"
+    }
+   ],
+   "sticker": "2. ДОЛГ",
+   "parts": [
+    [
+     "Объявление дала фирма-кредитор.",
+     "Объявление дала {фирма-кредитор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$3,8 МЛН",
+    "label": "ДОЛГ",
+    "y": 0.26
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Она говорит: ей должны три миллиона восемьсот тысяч.",
+     "Ей якобы должны [$3,8 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "music",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "В восемнадцатом году их будто бы заняла дочь Элвиса.",
+     "В [2018]-м их будто бы заняла {дочь Элвиса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "frame": "close",
+   "figs": [],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ЗАЛОГ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "А в залог оставила Грейсленд.",
+     "А в залог оставила [Грейсленд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 12,
+    "m": "ЯНВАРЬ",
+    "year": 2023,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Но в январе двадцать третьего она умерла.",
+     "В январе [2023]-го {она умерла}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Спросить её уже нельзя.",
+     "{Спросить её} уже нельзя."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "ДОГОВОР ЗАЙМА",
+     "text": "ПОДПИСЬ",
+     "at": 0.4
+    }
+   ],
+   "sticker": "3. БУМАГИ",
+   "parts": [
+    [
+     "У фирмы есть бумаги с её подписью.",
+     "У фирмы — бумаги с её {подписью}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "telegram",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "head": "ДОГОВОР ЗАЙМА",
+     "text": "ПЕЧАТЬ",
+     "at": 0.4
+    }
+   ],
+   "frame": "close",
+   "stamp": "ЗАВЕРЕНО",
+   "stamp_at": 0.45,
+   "parts": [
+    [
+     "И печать нотариуса из Флориды.",
+     "И печать [нотариуса] из Флориды."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Дом теперь принадлежит внучке Элвиса.",
+     "Дом теперь у {внучки Элвиса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sfx": "tick",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Ей предлагают откупиться.",
+     "Ей предлагают [откупиться]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 2850000,
+    "pre": "$",
+    "label": "ОТСТУПНЫЕ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Два миллиона восемьсот пятьдесят тысяч.",
+     "[$2 850 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.6,
+     "s": 0.9,
+     "swing": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Не заплатит — дом уйдёт с торгов.",
+     "Не заплатит — дом {уйдёт с торгов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ],
+     "move": 60
+    }
+   ],
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но внучка не платит. Она идёт в суд.",
+     "Она не платит. Она идёт [в суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "timer",
+    "from": "24:00",
+    "to": "23:40",
+    "label": "ДО ТОРГОВ",
+    "y": 0.3
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "До торгов остаётся один день.",
+     "До торгов — [1 день]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Судья смотрит на подпись дочери Элвиса.",
+     "Судья смотрит на {подпись}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "ring": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Нотариусу задают один вопрос…",
+     "Нотариусу задают {один вопрос}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
