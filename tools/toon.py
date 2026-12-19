@@ -5174,3 +5174,49 @@ def pr_duffel(c, x, y, s, t, o):
 
 
 PROPS.update(duffel=pr_duffel)
+
+
+def pr_shopfront(c, x, y, s, t, o):
+    """Small one-storey shop turned into a bank office: lit glass front with a counter, a monitor and a ceiling lamp,
+    a big sign band on top (o.text, o.col = band colour), a small banner (o.banner); y = ground. o.closed: shutter
+    down; o.fake: a red diagonal crack/strike across the sign."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    W2 = 380
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 440, 0, 6.3); c.fill(); c.restore()
+    src(c, "#1E2C47"); c.rectangle(-W2, -620, 2 * W2, 620); c.fill()                     # wall
+    src(c, "#2A3B5E"); c.rectangle(-W2 - 20, -640, 2 * W2 + 40, 30); c.fill()            # roof edge
+    # glass front
+    gx, gy, gw, gh = -W2 + 40, -400, 2 * W2 - 80, 400
+    if o.get("closed"):
+        src(c, "#4A5468"); c.rectangle(gx, gy, gw, gh); c.fill()
+        c.set_line_width(4); src(c, "#323A4A")
+        for k in range(1, 20):
+            c.move_to(gx, gy + k * 20); c.line_to(gx + gw, gy + k * 20); c.stroke()
+    else:
+        glow(c, 0, -200, 420, C["warm"], 0.28)
+        g = cairo.LinearGradient(0, gy, 0, 0); g.add_color_stop_rgb(0, *rgb("#FFD98A")[:3]); g.add_color_stop_rgb(1, *rgb("#C98A3A")[:3])
+        c.set_source(g); c.rectangle(gx, gy, gw, gh); c.fill()
+        src(c, "#FFF4D6", 0.8 + 0.2 * math.sin(t * 7)); c.rectangle(-60, gy + 14, 120, 10); c.fill()   # lamp
+        src(c, "#6B3F1E"); c.rectangle(gx + 20, -150, gw - 40, 150); c.fill()           # counter
+        src(c, "#8A5A2E"); c.rectangle(gx + 20, -160, gw - 40, 16); c.fill()
+        for mx in (-170, 170):
+            src(c, "#10141C"); rrect(c, mx - 60, -270, 120, 80, 6); c.fill()              # monitors
+            src(c, "#86B6FF", 0.8); c.rectangle(mx - 52, -262, 104, 64); c.fill()
+            src(c, "#10141C"); c.rectangle(mx - 8, -190, 16, 30); c.fill()
+        for k in range(1, 4):
+            src(c, "#FFFFFF", 0.18); c.rectangle(gx + k * gw / 4 - 3, gy, 6, gh); c.fill()  # mullions
+    # sign band
+    col = o.get("col", "#1F5FBF")
+    src(c, col); rrect(c, -W2 - 10, -600, 2 * W2 + 20, 170, 10); c.fill()
+    src(c, "#FFFFFF", 0.9); c.set_line_width(6); rrect(c, -W2 + 5, -585, 2 * W2 - 10, 140, 8); c.stroke()
+    label(c, o.get("text", "БАНК"), 0, -515, 96, "#FFFFFF", shadow=False)
+    if o.get("banner"):
+        src(c, C["paper"]); c.rectangle(W2 - 230, -420, 200, 56); c.fill()
+        label(c, o["banner"], W2 - 130, -392, 30, C["ink"], shadow=False)
+    if o.get("fake"):
+        c.set_line_width(22); src(c, C["red"], 0.9)
+        c.move_to(-W2 + 20, -440); c.line_to(W2 - 20, -590); c.stroke()
+    c.restore()
+
+
+PROPS.update(shopfront=pr_shopfront)
