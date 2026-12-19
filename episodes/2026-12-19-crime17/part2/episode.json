@@ -1,0 +1,492 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "25 миллионов за 12 секунд",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "25 миллионов за 12 секунд — часть 2 из 3\nЗа 12 секунд 25 миллионов долларов уходят от торговых роботов. Пострадавшие просят вернуть деньги — отказ. А в поиске у братьев — криптоюристы, экстрадиция и биржи без проверок. Через год — арест в Бостоне и Нью-Йорке, суд и присяжные.\nВаша версия — какой вердикт вынесут присяжные? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто разбирается в крипте.\n\n#криминал #реальныеистории #truecrime #криптовалюта #эфириум #суд #мошенничество #сша",
+ "package": {
+  "title": "25 миллионов за 12 секунд — часть 2",
+  "source": "Peraire-Bueno MEV case (U.S. v. Peraire-Bueno, 24-cr-293, SDNY), cross-checked 2026-12-19: DOJ SDNY press release 15.05.2024 (arrests 14.05.2024 Boston and New York; ~12 seconds; ~$25M; planned over several months; learned trading behaviors of victim traders; rejected requests to return; shell companies, multiple addresses, foreign exchanges; searched for attorneys with crypto expertise, extradition procedures, exchanges with limited KYC; 3 counts, max 20 years each; ages 24 and 28); BleepingComputer 17.11.2026 (bait transactions, MEV-Boost relay flaw released block contents early, reordering; former MIT students; arrested May 2024; acquittal; quote 'not whether ... right or moral'); Reuters via Yahoo 07-08.11.2025 (openings 15.10.2025; months of plotting; MEV-Boost used by most validators; prosecutor 'high-speed bait-and-switch'; studied computer science at MIT; mistrial, Judge Jessica Clarke); The Block 08.11.2025 (April 2023; 12 seconds; mistrial; 4-week trial) and 11.11.2025 (US Attorney asks retrial late Feb/early March 2026); Decrypt 26.08.2025 (searches 'top crypto lawyers', 'wire fraud statute of limitations'); Cointelegraph 17.11.2026 (Judge Clarke acquitted 16.11.2026; no material misrepresentations; cites 2025 Eisenberg/Mango Markets ruling); GSM Global News 16.11.2026 (acquittal, money-laundering count falls with fraud, spared retrial); Bloomberg Gov 'avoid retrial'. Names not used (never convicted; acquitted). Ethereum block every 12 s (protocol fact)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "25 МИЛЛИОНОВ|ЗА 12 СЕКУНД",
+   "subtitle": "НЬЮ-ЙОРК, США · 14.05.2024",
+   "status": "СУД",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ЛУЧШИЕ КРИПТОЮРИСТЫ"
+    }
+   ],
+   "parts": [
+    [
+     "Миллионы ушли. А в поиске у них: лучшие криптоюристы.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.36,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Братья, по версии обвинения, заманили роботов в ловушку.",
+     "Братья, по версии обвинения, заманили {роботов} в ловушку."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: обвинение найдёт все их запросы.",
+     "Досмотри: обвинение найдёт [все их запросы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.95,
+     "mode": "code",
+     "text": "BUY"
+    }
+   ],
+   "sticker": "1. 12 СЕКУНД",
+   "info": {
+    "k": "timer",
+    "from": "00:12",
+    "to": "00:08",
+    "label": "ОТСЧЁТ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Роботы покупают по наживке.",
+     "Роботы покупают по [наживке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "frame": "close",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Лазейка заранее показывает им блок.",
+     "Лазейка заранее показывает им [блок]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "rail",
+   "props": [],
+   "mood": "danger",
+   "info": {
+    "k": "timer",
+    "from": "00:06",
+    "to": "00:01",
+    "label": "ОТСЧЁТ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Они переставляют сделки местами.",
+     "Они {переставляют} сделки местами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "cam": "shake",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 25000000,
+    "pre": "$",
+    "label": "ЗА 12 СЕКУНД",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двадцать пять миллионов — к ним.",
+     "[$25 млн] — к ним."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [],
+   "mood": "night",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но взять — это только половина.",
+     "Но взять — это только {половина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "ring": true
+    }
+   ],
+   "sticker": "2. СЛЕДЫ",
+   "parts": [
+    [
+     "Пострадавшие просят вернуть деньги.",
+     "Пострадавшие просят [вернуть] деньги."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Ответ — отказ.",
+     "Ответ — {отказ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.2,
+      0.28,
+      "США"
+     ],
+     [
+      0.5,
+      0.14,
+      "БИРЖА"
+     ],
+     [
+      0.8,
+      0.3,
+      "ФИРМА"
+     ]
+    ]
+   },
+   "parts": [
+    [
+     "Обвинение: деньги прятали через фирмы-пустышки.",
+     "Обвинение: деньги прятали через {фирмы-пустышки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "sticker": "3. ЗАПРОСЫ",
+   "sfx": "tick",
+   "info": {
+    "k": "list",
+    "items": [
+     "КРИПТОЮРИСТЫ",
+     "ЭКСТРАДИЦИЯ",
+     "БИРЖИ БЕЗ ПРОВЕРОК"
+    ],
+    "active": 1,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А в поиске первое — лучшие криптоюристы.",
+     "А в поиске: лучшие [криптоюристы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "КРИПТОЮРИСТЫ",
+     "ЭКСТРАДИЦИЯ",
+     "БИРЖИ БЕЗ ПРОВЕРОК"
+    ],
+    "active": 2,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Второе — как выдают другим странам.",
+     "Второе — как {выдают} другим странам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "КРИПТОЮРИСТЫ",
+     "ЭКСТРАДИЦИЯ",
+     "БИРЖИ БЕЗ ПРОВЕРОК"
+    ],
+    "active": 3,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Третье — биржи без проверок.",
+     "Третье — биржи [без проверок]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "mood": "night",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Больше года — тишина.",
+     "[Больше года] — тишина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 14,
+    "m": "МАЙ",
+    "year": 2024,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Май двадцать четвёртого.",
+     "Май [2024]-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.55,
+     "dir": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Братьев задерживают в Бостоне и Нью-Йорке.",
+     "Братьев задерживают в [Бостоне] и [Нью-Йорке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "20 ЛЕТ",
+    "label": "ЗА КАЖДУЮ СТАТЬЮ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "До двадцати лет за каждую статью.",
+     "До {20 лет} за каждую статью."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "info": null,
+   "mood": "night",
+   "parts": [
+    [
+     "Осень двадцать пятого. Суд.",
+     "Осень [2025]-го. {Суд}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Прокурор: это скоростная подмена.",
+     "Прокурор: это {скоростная подмена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Защита: они просто перехитрили роботов.",
+     "Защита: они [перехитрили роботов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И вот присяжные возвращаются в зал…",
+     "И вот присяжные {возвращаются в зал}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "25 миллионов за 12 секунд",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "25 миллионов за 12 секунд — часть 3 из 3\nПрисяжные не могут договориться, прокуроры требуют новый суд. Но последнее слово остаётся за федеральным судьёй — и её решение в ноябре 2026-го переворачивает всё дело.\nГениальный ход или кража? Пиши: ход или кража 👇 Начало — в части 1.\nОтправь тому, кто разбирается в крипте.\n\n#криминал #реальныеистории #truecrime #криптовалюта #эфириум #суд #оправдание #сша",
+ "package": {
+  "title": "25 миллионов за 12 секунд — часть 3",
+  "source": "Peraire-Bueno MEV case (U.S. v. Peraire-Bueno, 24-cr-293, SDNY), cross-checked 2026-12-19: DOJ SDNY press release 15.05.2024 (arrests 14.05.2024 Boston and New York; ~12 seconds; ~$25M; planned over several months; learned trading behaviors of victim traders; rejected requests to return; shell companies, multiple addresses, foreign exchanges; searched for attorneys with crypto expertise, extradition procedures, exchanges with limited KYC; 3 counts, max 20 years each; ages 24 and 28); BleepingComputer 17.11.2026 (bait transactions, MEV-Boost relay flaw released block contents early, reordering; former MIT students; arrested May 2024; acquittal; quote 'not whether ... right or moral'); Reuters via Yahoo 07-08.11.2025 (openings 15.10.2025; months of plotting; MEV-Boost used by most validators; prosecutor 'high-speed bait-and-switch'; studied computer science at MIT; mistrial, Judge Jessica Clarke); The Block 08.11.2025 (April 2023; 12 seconds; mistrial; 4-week trial) and 11.11.2025 (US Attorney asks retrial late Feb/early March 2026); Decrypt 26.08.2025 (searches 'top crypto lawyers', 'wire fraud statute of limitations'); Cointelegraph 17.11.2026 (Judge Clarke acquitted 16.11.2026; no material misrepresentations; cites 2025 Eisenberg/Mango Markets ruling); GSM Global News 16.11.2026 (acquittal, money-laundering count falls with fraud, spared retrial); Bloomberg Gov 'avoid retrial'. Names not used (never convicted; acquitted). Ethereum block every 12 s (protocol fact)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "25 МИЛЛИОНОВ|ЗА 12 СЕКУНД",
+   "subtitle": "НЬЮ-ЙОРК, США · 14.05.2024",
+   "status": "СУД",
+   "bg": "court",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Двенадцать присяжных так и не могут договориться.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.36,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Братьев из Эм-Ай-Ти обвиняют в краже двадцати пяти миллионов.",
+     "Братьев из [MIT] обвиняют в краже [$25 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "НОЯБРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sticker": "1. ТУПИК",
+   "parts": [
+    [
+     "Ноябрь двадцать пятого. Присяжных распускают.",
+     "Ноябрь [2025]-го. Присяжных {распускают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "stamp": "НЕТ ВЕРДИКТА",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Процесс признан несостоявшимся.",
+     "Процесс {не состоялся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: последнее слово скажет не присяжный.",
+     "Досмотри: последнее слово скажет [не присяжный]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "sticker": "2. ВТОРОЙ РАУНД",
+   "parts": [
+    [
+     "Прокуроры требуют новый суд — уже весной.",
+     "Прокуроры требуют {новый суд} — уже весной."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Защита просит другое: оправдать.",
+     "Защита просит другое: [оправдать]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "А решать будет один человек — судья.",
+     "А решать будет [один человек] — судья."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Проходит почти год.",
+     "Проходит {почти год}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "НОЯБРЬ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Шестнадцатое ноября двадцать шестого.",
+     "[16 ноября 2026]-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.72,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "stamp": "ОПРАВДАНЫ",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "parts": [
+    [
+     "Судья оправдывает обоих братьев.",
+     "Судья [оправдывает] обоих братьев."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sticker": "3. ПОЧЕМУ",
+   "parts": [
+    [
+     "Обвинение не доказало ни одной лжи.",
+     "Обвинение не доказало {ни одной лжи}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "0",
+    "label": "ДОКАЗАННОЙ ЛЖИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "А без обмана нет мошенничества.",
+     "Без обмана — [нет мошенничества]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Вслед рухнуло и обвинение в отмывании.",
+     "Рухнуло и обвинение в {отмывании}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главная фраза — другая.",
+     "Но главная фраза — {другая}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "НЕ ВОПРОС МОРАЛИ"
+    }
+   ],
+   "parts": [
+    [
+     "Вопрос не в том, правильно ли это или морально.",
+     "«Вопрос не в том, [правильно] ли это или [морально]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "В двадцать пятом так же отменили приговор другому трейдеру.",
+     "В [2025]-м так же [отменили приговор] другому трейдеру."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.36,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "На декабрь двадцать шестого братья оправданы.",
+     "На декабрь [2026]-го братья [оправданы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "stamp": "ЗАКРЫТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Повторного суда не будет.",
+     "Повторного суда {не будет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Гениальный ход или кража? Пиши: ход или кража.",
+     "[Гениальный ход] или {кража}? Пиши: [ход] или [кража]."
+    ]
+   ]
+  }
+ ]
+}
