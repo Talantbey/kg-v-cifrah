@@ -1,0 +1,439 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "13 тонн в бананах",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "За бананами в контейнере нашли 13 тонн кокаина 🍌\nОктябрь 2024 года, порт Альхесирас в Испании. В контейнере с бананами из Эквадора таможня нашла 13 062 кг кокаина — рекорд за всю историю страны: спереди стояли настоящие коробки с бананами, за ними — такие же коробки с наркотиком. Совладелицу фирмы-получателя задержали в Толедо, двух управляющих на ноябрь 2024-го объявили в розыск.\nНайдут ли их? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #испания #контрабанда #таможня #бананы",
+ "youtube": {
+  "title": "За бананами в контейнере нашли 13 тонн кокаина 🍌 #shorts",
+  "tags": [
+   "кокаин",
+   "бананы",
+   "Испания",
+   "Альхесирас",
+   "Эквадор",
+   "контрабанда",
+   "таможня",
+   "рекорд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Рекордная партия кокаина (13 062 кг) в бананах из Эквадора, Альхесирас, 14.10.2024 (YouTube y21)",
+  "source": "Agencia Tributaria press release 06.11.2024 (13,062 kg, container from Guayaquil, front screen of banana boxes and identical boxes with cocaine behind, Medusa scanner, Ecuadorian police intelligence, importer in Valencian Community, woman partner arrested in Toledo, two managers wanted, previous records 9.4 t 2023 and 8.7 t 2018, largest in Spain's history); EFE/elDiario.es 06.11.2024 (13,062 kg, first screen of banana boxes, boxes of same appearance, Medusa scanner mid-October, woman arrested in Toledo, two wanted, 9.4 t 2023); CBS News 06.11.2024 (record haul, Ecuador intelligence, intercepted 14 Oct, woman arrested, 2 at large); Euronews 07.11.2024 (13 t, woman arrested in Toledo, two on the run, previous 9.4 t); Maritime Executive (13,062 kg, national record). Later 2026 report (Greek City Times 18.07.2026) on a linked investigation — single secondary source, not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "13 ТОНН|В БАНАНАХ",
+   "subtitle": "Альхесирас · 14.10.2024",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.85,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Контейнер с бананами. А за бананами — тринадцать тонн кокаина.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bricks",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "stamp": "РЕКОРД",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это рекорд за всю историю Испании.",
+     "[Рекорд] за всю историю Испании."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Досмотри — подсказка пришла из-за океана.",
+     "Досмотри — подсказка пришла {из-за океана}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "move": 20
+    }
+   ],
+   "sticker": "1. ГРУЗ",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Порт Гуаякиль, Эквадор. Отплывает контейнеровоз.",
+     "Порт [Гуаякиль], Эквадор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "closed": true,
+     "text": "BANANAS"
+    }
+   ],
+   "parts": [
+    [
+     "Груз — бананы для испанского импортёра.",
+     "Груз — [бананы] для испанской фирмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "m": "14 ОКТЯБРЯ",
+    "d": "2024",
+    "year": "",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.6,
+     "closed": true,
+     "text": "BANANAS"
+    }
+   ],
+   "parts": [
+    [
+     "Октябрь двадцать четвёртого. Порт Альхесирас.",
+     "Октябрь 2024. Порт [Альхесирас]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "2. СКАНЕР",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "closed": true,
+     "text": "BANANAS",
+     "scan": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Таможня просвечивает контейнер сканером.",
+     "Таможня просвечивает {сканером}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "mood": "danger",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "parts": [
+    [
+     "Снимки не совпадают с декларацией.",
+     "Снимки {не совпадают} с декларацией."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Двери открывают.",
+     "Двери [открывают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "parts": [
+    [
+     "Спереди — обычные коробки с бананами.",
+     "Спереди — обычные коробки с [бананами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "xray": true
+    }
+   ],
+   "stamp": "КОКАИН",
+   "stamp_at": 0.5,
+   "cam": "shake",
+   "parts": [
+    [
+     "А за ними — такие же коробки. Но с кокаином.",
+     "За ними — такие же. Но {с кокаином}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "bricks",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 13062,
+    "pre": "",
+    "suf": " КГ",
+    "label": "КОКАИНА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тринадцать тысяч шестьдесят два килограмма.",
+     "[13 062] килограмма."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "9,4 Т",
+    "label": "РЕКОРД 2023 ГОДА",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "bricks",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "n": 2
+    }
+   ],
+   "parts": [
+    [
+     "Прошлый рекорд — девять и четыре десятых тонны.",
+     "Прошлый рекорд — [9,4 тонны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.72,
+     "ring": true
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Подсказку дала полиция Эквадора.",
+     "Подсказку дала [полиция Эквадора]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "sticker": "3. ОХОТА",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Следователи идут к получателю груза.",
+     "Следователи идут к {получателю}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": null,
+   "props": [
+    {
+     "k": "police",
+     "x": 0.6,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "cool",
+     "dir": 1
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "ЗАДЕРЖАНА",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Совладелицу фирмы задерживают в Толедо.",
+     "Совладелицу фирмы задерживают в [Толедо]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "fx": [],
+   "figs": [],
+   "stamp": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.35,
+     "y": 0.76,
+     "s": 0.5,
+     "text": "УПРАВЛЯЮЩИЙ"
+    },
+    {
+     "k": "wanted",
+     "x": 0.68,
+     "y": 0.78,
+     "s": 0.5,
+     "text": "УПРАВЛЯЮЩИЙ",
+     "r": 4
+    }
+   ],
+   "parts": [
+    [
+     "Двоих управляющих компании ищут.",
+     "Двоих управляющих {ищут}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "На ноябрь двадцать четвёртого они в розыске.",
+     "На [ноябрь 2024] — {в розыске}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "stamp": null,
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "move": 20
+    }
+   ],
+   "parts": [
+    [
+     "Найдут ли их? Пиши: да или нет.",
+     "Найдут? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

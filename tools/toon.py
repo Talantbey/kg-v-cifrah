@@ -5220,3 +5220,77 @@ def pr_shopfront(c, x, y, s, t, o):
 
 
 PROPS.update(shopfront=pr_shopfront)
+
+
+def pr_container(c, x, y, s, t, o):
+    """Shipping container seen from the back with both doors swung open, stacked banana boxes inside; y = ground.
+    o.closed: doors shut (o.text on the side); o.xray: the boxes turn see-through and the back rows show white drug
+    bricks with a red glow; o.scan: a green scanner line sweeps across; o.col = container colour."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col = o.get("col", "#B4472B")
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 520, 0, 6.3); c.fill(); c.restore()
+    W2, H = 330, 640
+    src(c, col); c.rectangle(-W2, -H, 2 * W2, H); c.fill()
+    src(c, "#000000", 0.25); c.rectangle(-W2, -H, 2 * W2, 26); c.fill()
+    if o.get("closed"):
+        c.set_line_width(5); src(c, "#000000", 0.3)
+        for k in range(-W2 + 40, W2, 44):
+            c.move_to(k, -H + 30); c.line_to(k, -10); c.stroke()
+        c.set_line_width(8); src(c, "#000000", 0.45); c.move_to(0, -H + 26); c.line_to(0, 0); c.stroke()
+        for bx in (-60, 60):
+            src(c, "#C9CED8"); c.rectangle(bx - 6, -H + 60, 12, H - 100); c.fill()
+        if o.get("text"):
+            label(c, o["text"], 0, -H + 90, 54, "#FFFFFF", shadow=False)
+    else:
+        src(c, "#0A0D14"); c.rectangle(-W2 + 24, -H + 34, 2 * W2 - 48, H - 50); c.fill()
+        xr = o.get("xray", False)
+        bw, bh = 120, 74
+        rows = int((H - 70) // bh)
+        for r in range(rows):
+            for k in range(5):
+                bx = -W2 + 34 + k * (bw + 4); by = -20 - (r + 1) * bh
+                if xr:
+                    src(c, "#C98A3A", 0.25); c.rectangle(bx, by, bw, bh - 4); c.fill()
+                    src(c, C["red"], 0.16); c.rectangle(bx, by, bw, bh - 4); c.fill()
+                    for q in range(2):
+                        src(c, "#F4F1EA"); rrect(c, bx + 8 + q * 56, by + 14, 48, bh - 32, 6); c.fill()
+                        src(c, "#BFC5CF"); c.rectangle(bx + 8 + q * 56, by + 30, 48, 5); c.fill()
+                else:
+                    src(c, "#C98A3A"); c.rectangle(bx, by, bw, bh - 4); c.fill()
+                    src(c, "#8A5A22"); c.rectangle(bx, by + bh - 16, bw, 6); c.fill()
+                    src(c, "#FFD83D"); c.arc(bx + bw / 2, by + 30, 13, 3.4, 6.0); c.set_line_width(9); c.stroke()
+        if xr:
+            glow(c, 0, -H / 2, 420, C["red"], 0.25)
+        # open doors
+        for side in (-1, 1):
+            src(c, mix(col, "#000000", 0.25))
+            c.move_to(side * W2, -H); c.line_to(side * (W2 + 150), -H + 40); c.line_to(side * (W2 + 150), 30); c.line_to(side * W2, 0); c.close_path(); c.fill()
+            c.set_line_width(5); src(c, "#000000", 0.3)
+            for k in (40, 80, 120):
+                c.move_to(side * (W2 + k), -H + 14 + k * 0.27); c.line_to(side * (W2 + k), 10 + k * 0.13); c.stroke()
+    if o.get("scan"):
+        sx = -W2 - 40 + ((t * 0.9) % 1.0) * (2 * W2 + 80)
+        glow(c, sx, -H / 2, 180, "#3DFF7A", 0.35)
+        src(c, "#3DFF7A", 0.9); c.rectangle(sx - 5, -H - 40, 10, H + 60); c.fill()
+    c.restore()
+
+
+def pr_bricks(c, x, y, s, t, o):
+    """Pile of wrapped white bricks (packets) on a pallet, tape bands; o.n rows (default 3); y = bottom."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -120, 320, C["cool"], 0.16)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.14); c.arc(0, 0, 300, 0, 6.3); c.fill(); c.restore()
+    src(c, C["wood"]); c.rectangle(-280, -40, 560, 40); c.fill()
+    n = int(o.get("n", 3))
+    for r in range(n):
+        cnt = 5 - (r % 2)
+        w = cnt * 104
+        for k in range(cnt):
+            bx = -w / 2 + k * 104; by = -40 - (r + 1) * 62
+            src(c, "#EDEBE4"); rrect(c, bx + 2, by, 100, 58, 8); c.fill()
+            src(c, "#B9BEC8"); c.rectangle(bx + 2, by + 24, 100, 8); c.fill()
+            src(c, "#FFFFFF", 0.5); c.rectangle(bx + 10, by + 6, 40, 6); c.fill()
+    c.restore()
+
+
+PROPS.update(container=pr_container, bricks=pr_bricks)
