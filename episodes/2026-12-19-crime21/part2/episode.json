@@ -1,0 +1,475 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дедушки-грабители",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дедушки-грабители — часть 2 из 3\nЗвезда освобождается, а у грабителя на велосипеде спускает шина и рвётся сумка. В водостоке остаётся крестик с бриллиантами, на стяжках — ДНК. Облава, 17 задержанных — и большинству за 60. Почти 9 лет спустя звезда входит в зал суда, а главарь пишет ей письмо.\nЧто бы вы ответили главарю на её месте? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #бриллианты #суд",
+ "package": {
+  "title": "Дедушки-грабители — часть 2",
+  "source": "Paris 'grandpa robbers' case (robbery of a US reality/social-media star at Hôtel de Pourtalès, Paris, 02.10.2016), cross-checked 2026-12-19: NPR 29.04.2025 (trial; gang disguised as police, came on foot and by bicycle; ring known via Instagram; 20-carat ring; flat tire, bag ripped, jewels in street; $24,000 diamond cross in gutter, passerby wore it then turned it in; caught within 4 months; ring never found; ~$10M); NPR/KPBS 23.05.2025 (verdict: 8 guilty, 2 acquitted, 3-8 years, ringleader 69 8 yrs/5 suspended, most in their 60s, 'grandpa robbers', ring never recovered, one wrote a book); ABC7/AP 23.05.2025 (zip-tied, marble bathroom, DNA on bands, wiretaps, testimony 13.05.2025 'I absolutely did think I was going to die', 'I do appreciate the letter, I forgive you', no one returns to prison, 9-year delay, cross only item recovered); AOL/People 2025 (five men dressed as police, concierge handcuffed at gunpoint, tape and zip ties, bathtub, items: Cartier bracelets, necklace, earrings, Rolex; $4M ring; 17 arrested by Jan 2017, 12 charged, 10 tried; trial opened 28.04.2025; book by Abbas 2021); Euronews FR 24.05.2025 (sentences, 'mille pardons', pretrial detention counts, nobody serves new prison term); AP via ABC7 16.09.2026 + Canadian Lawyer 16.09.2026 (ruling 15.09.2026: star and stylist asked for and got 1 euro each; former receptionist 109,516 euros; hotel 50,000 euros; nobody appealed; >$6M jewelry; robbery 02.10.2016). Victim not named (rule: no victim names); convicted defendants not named in video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДЕДУШКИ-|ГРАБИТЕЛИ",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 02.10.2016",
+   "status": "ПРИГОВОР",
+   "bg": "street",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9,
+     "rider": true,
+     "flat": true,
+     "bag": true,
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Грабитель крутит педали, а из сумки сыплются бриллианты.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "waves": false,
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 2,
+    "m": 10,
+    "year": 2016,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Париж, шестнадцатый год. Звезду ограбили.",
+     "Париж, 2016-й. Звезду {ограбили}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9,
+     "rider": true,
+     "flat": true,
+     "bag": true
+    },
+    {
+     "k": "diamonds",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.35
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Шина спущена. Сумка порвалась.",
+     "{Шина спущена}. {Сумка порвалась}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.5,
+     "pose": "crouch"
+    }
+   ],
+   "sticker": "1. ПОБЕГ",
+   "parts": [
+    [
+     "А в номере звезда сдирает скотч о раковину.",
+     "А в номере звезда сдирает {скотч} о раковину."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.4,
+     "pose": "run",
+     "move": 80
+    },
+    {
+     "k": "woman",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool",
+     "move": 80
+    }
+   ],
+   "parts": [
+    [
+     "Со стилисткой они бегут босиком.",
+     "Со стилисткой они бегут [босиком]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кое-что грабители оставили на улице.",
+     "Но кое-что они [оставили] на улице."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "diamonds",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.5
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "В водостоке лежит крестик с бриллиантами.",
+     "В водостоке — [крестик с бриллиантами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$24 000",
+    "label": "КРЕСТИК",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Цена двадцать четыре тысячи долларов.",
+     "Цена — [24 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Прохожий подберёт его и будет носить.",
+     "[Прохожий] подберёт его и будет {носить}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sticker": "2. УЛИКА",
+   "parts": [
+    [
+     "Главная улика осталась на стяжках.",
+     "Главная улика — на [стяжках]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "ДНК ведёт к ветерану преступного мира.",
+     "[ДНК] ведёт к ветерану преступного мира."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ОБЛАВА",
+   "stamp_at": 0.3,
+   "sfx": "siren",
+   "parts": [
+    [
+     "Январь семнадцатого. Облава.",
+     "Январь 2017-го. {Облава}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 17,
+    "label": "ЗАДЕРЖАНЫ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Задержаны семнадцать человек.",
+     "Задержаны [17 человек]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут следователи удивляются.",
+     "И тут следователи {удивляются}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "60+",
+    "label": "ВОЗРАСТ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Большинству подозреваемых за шестьдесят.",
+     "Большинству — [за 60]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": "ДЕДУШКИ",
+   "parts": [
+    [
+     "Пресса зовёт их дедушки-грабители.",
+     "Пресса зовёт их [«дедушки-грабители»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А кольцо за миллионы пропало.",
+     "А [кольцо] за миллионы {пропало}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "9 ЛЕТ",
+    "label": "ДО СУДА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Суда ждут почти девять лет.",
+     "Суда ждут почти [9 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.5,
+     "pose": "walk",
+     "move": 40
+    }
+   ],
+   "sticker": "3. СУД",
+   "parts": [
+    [
+     "Весна двадцать пятого. Суд.",
+     "Весна 2025-го. [Суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 2.2,
+     "text": "ПРОСТИТЕ"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Главарь написал ей письмо.",
+     "Главарь написал ей [письмо]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.65,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.5,
+     "pose": "stand"
+    }
+   ],
+   "props": [],
+   "frame": "close",
+   "mood": "danger",
+   "parts": [
+    [
+     "Она читает. Поднимает глаза.",
+     "Она читает. Поднимает глаза."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И говорит ему…",
+     "И говорит ему…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

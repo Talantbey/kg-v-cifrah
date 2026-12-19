@@ -1,0 +1,551 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дедушки-грабители",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дедушки-грабители — часть 1 из 3\nПариж, неделя моды, октябрь 2016-го. Ночью в номер американской звезды входят люди в полицейской форме — но это не полиция. Портье в наручниках, звезду связывают, кольцо в 20 карат исчезает в сумке, а её запирают в ванной.\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #бриллианты #налёт",
+ "package": {
+  "title": "Дедушки-грабители — часть 1",
+  "source": "Paris 'grandpa robbers' case (robbery of a US reality/social-media star at Hôtel de Pourtalès, Paris, 02.10.2016), cross-checked 2026-12-19: NPR 29.04.2025 (trial; gang disguised as police, came on foot and by bicycle; ring known via Instagram; 20-carat ring; flat tire, bag ripped, jewels in street; $24,000 diamond cross in gutter, passerby wore it then turned it in; caught within 4 months; ring never found; ~$10M); NPR/KPBS 23.05.2025 (verdict: 8 guilty, 2 acquitted, 3-8 years, ringleader 69 8 yrs/5 suspended, most in their 60s, 'grandpa robbers', ring never recovered, one wrote a book); ABC7/AP 23.05.2025 (zip-tied, marble bathroom, DNA on bands, wiretaps, testimony 13.05.2025 'I absolutely did think I was going to die', 'I do appreciate the letter, I forgive you', no one returns to prison, 9-year delay, cross only item recovered); AOL/People 2025 (five men dressed as police, concierge handcuffed at gunpoint, tape and zip ties, bathtub, items: Cartier bracelets, necklace, earrings, Rolex; $4M ring; 17 arrested by Jan 2017, 12 charged, 10 tried; trial opened 28.04.2025; book by Abbas 2021); Euronews FR 24.05.2025 (sentences, 'mille pardons', pretrial detention counts, nobody serves new prison term); AP via ABC7 16.09.2026 + Canadian Lawyer 16.09.2026 (ruling 15.09.2026: star and stylist asked for and got 1 euro each; former receptionist 109,516 euros; hotel 50,000 euros; nobody appealed; >$6M jewelry; robbery 02.10.2016). Victim not named (rule: no victim names); convicted defendants not named in video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДЕДУШКИ-|ГРАБИТЕЛИ",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 02.10.2016",
+   "status": "ПРИГОВОР",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.38,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "В номер к звезде врываются люди в полицейской форме.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "mood": "danger",
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.25,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Но это не полиция.",
+     "Но это {не полиция}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "jewels",
+   "mood": "night",
+   "props": [
+    {
+     "k": "diamonds",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 6000000,
+    "pre": "$",
+    "label": "ДРАГОЦЕННОСТИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Драгоценностей — на шесть миллионов долларов.",
+     "Драгоценностей — на [6 млн $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри до конца: финал удивил всех.",
+     "Досмотри: [финал] удивил всех."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "waves": false,
+   "props": [],
+   "sticker": "1. ПАРИЖ",
+   "info": {
+    "k": "date",
+    "d": 2,
+    "m": 10,
+    "year": 2016,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Париж. Неделя моды. Октябрь шестнадцатого.",
+     "Париж. Неделя моды. Октябрь 2016-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.5,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.78,
+     "y": 0.7,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Одна из них американская звезда соцсетей.",
+     "Одна из них — [американская звезда] соцсетей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "20 КАРАТ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "На пальце кольцо в двадцать карат.",
+     "На пальце — кольцо в [20 карат]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "heart",
+     "x": 0.35,
+     "y": 0.7,
+     "s": 0.7
+    },
+    {
+     "k": "heart",
+     "x": 0.65,
+     "y": 0.62,
+     "s": 0.5,
+     "in": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Его видели миллионы подписчиков.",
+     "Его видели [миллионы] подписчиков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [],
+   "sticker": "2. НОЧЬ",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Ночь. Охраны рядом нет.",
+     "Ночь. {Охраны рядом нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "move": 60
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "К дверям подходят двое в полицейской форме.",
+     "К дверям подходят двое в {полицейской форме}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.4,
+     "y": 0.9,
+     "s": 0.8,
+     "rider": true,
+     "move": 80
+    }
+   ],
+   "parts": [
+    [
+     "Сообщники подъехали на велосипедах.",
+     "Сообщники подъехали на [велосипедах]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.72,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.35,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.6,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Портье надевают наручники.",
+     "Портье надевают {наручники}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "pistol",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Под пистолетом он ведёт их наверх.",
+     "Под {пистолетом} он ведёт их наверх."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Стук в дверь номера.",
+     "Стук в [дверь] номера."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "x": 0.5,
+     "pose": "kneel"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.25,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.75,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "stamp": "НАЛЁТ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Её хватают и связывают.",
+     "Её хватают и {связывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Стяжки на ногах. Скотч на руках и рту.",
+     "{Стяжки} на ногах. {Скотч} на руках и рту."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.4,
+     "y": 0.66,
+     "s": 0.7
+    },
+    {
+     "k": "bag",
+     "x": 0.7,
+     "y": 0.82,
+     "s": 0.8
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Кольцо исчезает в сумке.",
+     "[Кольцо] исчезает в сумке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.3,
+     "y": 0.7,
+     "s": 0.6
+    },
+    {
+     "k": "watch",
+     "x": 0.7,
+     "y": 0.7,
+     "s": 0.6
+    }
+   ],
+   "info": {
+    "k": "list",
+    "items": [
+     "БРАСЛЕТЫ",
+     "КОЛЬЕ",
+     "СЕРЬГИ",
+     "ЧАСЫ"
+    ],
+    "active": 4,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Браслеты. Колье. Серьги. Часы.",
+     "[Браслеты]. [Колье]. [Серьги]. [Часы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "x": 0.5,
+     "pose": "kneel"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Её тащат в мраморную ванную.",
+     "Её тащат в мраморную {ванную}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "Она уверена: сейчас её убьют.",
+     "Она уверена: сейчас её {убьют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Дверь закрывается.",
+     "Дверь {закрывается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Тишина.",
+     "Тишина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Они ушли? Или стоят за дверью?",
+     "Они ушли? Или {стоят за дверью}?"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

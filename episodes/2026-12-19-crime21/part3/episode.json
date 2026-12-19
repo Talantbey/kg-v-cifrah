@@ -1,0 +1,454 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Дедушки-грабители",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Дедушки-грабители — часть 3 из 3\nГлаварь просит «тысячу прощений», звезда отвечает. Вердикт 2025 года, неожиданная развязка для «дедушек-грабителей», компенсация в 1 евро в сентябре 2026-го — и кольцо, которое так и не нашли.\nНаказание честное или слишком мягкое? Пиши: честно или мягко 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #суд #приговор",
+ "package": {
+  "title": "Дедушки-грабители — часть 3",
+  "source": "Paris 'grandpa robbers' case (robbery of a US reality/social-media star at Hôtel de Pourtalès, Paris, 02.10.2016), cross-checked 2026-12-19: NPR 29.04.2025 (trial; gang disguised as police, came on foot and by bicycle; ring known via Instagram; 20-carat ring; flat tire, bag ripped, jewels in street; $24,000 diamond cross in gutter, passerby wore it then turned it in; caught within 4 months; ring never found; ~$10M); NPR/KPBS 23.05.2025 (verdict: 8 guilty, 2 acquitted, 3-8 years, ringleader 69 8 yrs/5 suspended, most in their 60s, 'grandpa robbers', ring never recovered, one wrote a book); ABC7/AP 23.05.2025 (zip-tied, marble bathroom, DNA on bands, wiretaps, testimony 13.05.2025 'I absolutely did think I was going to die', 'I do appreciate the letter, I forgive you', no one returns to prison, 9-year delay, cross only item recovered); AOL/People 2025 (five men dressed as police, concierge handcuffed at gunpoint, tape and zip ties, bathtub, items: Cartier bracelets, necklace, earrings, Rolex; $4M ring; 17 arrested by Jan 2017, 12 charged, 10 tried; trial opened 28.04.2025; book by Abbas 2021); Euronews FR 24.05.2025 (sentences, 'mille pardons', pretrial detention counts, nobody serves new prison term); AP via ABC7 16.09.2026 + Canadian Lawyer 16.09.2026 (ruling 15.09.2026: star and stylist asked for and got 1 euro each; former receptionist 109,516 euros; hotel 50,000 euros; nobody appealed; >$6M jewelry; robbery 02.10.2016). Victim not named (rule: no victim names); convicted defendants not named in video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ДЕДУШКИ-|ГРАБИТЕЛИ",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 02.10.2016",
+   "status": "ПРИГОВОР",
+   "bg": "court",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Главарь налёта просит у жертвы тысячу прощений.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "waves": false,
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 2,
+    "m": 10,
+    "year": 2016,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Париж, шестнадцатый год. Ограбление звезды.",
+     "Париж, 2016-й. Ограбление [звезды]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "69",
+    "label": "ЛЕТ ГЛАВАРЮ",
+    "y": 0.28
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Главарю шестьдесят девять лет.",
+     "Главарю — [69 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "woman",
+     "s": 0.62,
+     "dir": 1,
+     "rim": "warm",
+     "x": 0.5,
+     "pose": "stand"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Звезда говорит: я думала, что умру.",
+     "Звезда: «Я думала, что {умру}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.74,
+     "y": 0.74,
+     "s": 1.3,
+     "text": "ПРОСТИТЕ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А потом: я ценю письмо. Я вас прощаю.",
+     "«Я ценю письмо. Я [вас прощаю]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но прощение — это не приговор.",
+     "Но прощение — {не приговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "sticker": "1. ВЕРДИКТ",
+   "info": {
+    "k": "date",
+    "d": 23,
+    "m": 5,
+    "year": 2025,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Май двадцать пятого. Вердикт.",
+     "Май 2025-го. [Вердикт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "people",
+    "n": 10,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "label": "ВИНОВНЫ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Из десяти подсудимых виновны восемь.",
+     "Из 10 подсудимых {виновны 8}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "warm",
+     "move": 60
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "warm",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Двоих оправдывают.",
+     "Двоих [оправдывают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "8 ЛЕТ",
+    "label": "ГЛАВАРЮ",
+    "y": 0.28
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Главарю дают восемь лет.",
+     "Главарю — {8 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "3 ГОДА — РЕАЛЬНО",
+     "5 ЛЕТ — УСЛОВНО"
+    ],
+    "active": 2,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Из них пять условно.",
+     "Из них [5 — условно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А дальше то, что удивило всех.",
+     "А дальше — то, что {удивило всех}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "mood": "danger",
+   "stamp": "СВОБОДНЫ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "В тюрьму не вернётся никто.",
+     "В тюрьму {не вернётся никто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Годы под стражей до суда уже засчитаны.",
+     "Годы под стражей [уже засчитаны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "text": "КНИГА О НАЛЁТЕ"
+    }
+   ],
+   "parts": [
+    [
+     "Один даже написал о налёте книгу.",
+     "Один даже написал о налёте [книгу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "sticker": "2. КОМПЕНСАЦИЯ",
+   "info": {
+    "k": "date",
+    "d": 15,
+    "m": 9,
+    "year": 2026,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Сентябрь двадцать шестого. Иск.",
+     "Сентябрь 2026-го. [Иск]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1 €",
+    "label": "КОМПЕНСАЦИЯ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Звезда просит один евро. И получает его.",
+     "Звезда просит [1 евро]. И получает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 109516,
+    "suf": " €",
+    "label": "ПОРТЬЕ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Портье отеля сто девять тысяч евро.",
+     "Портье отеля — [109 516 €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "parts": [
+    [
+     "Обжаловать не стал никто.",
+     "Обжаловать не стал {никто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На сентябрь двадцать шестого приговор окончательный.",
+     "На сентябрь 2026-го приговор [окончательный]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А кольцо в двадцать карат так и не нашли.",
+     "А кольцо в [20 карат] {так и не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Это честное наказание или слишком мягкое? Пиши: честно или мягко.",
+     "[Честно] или [мягко]? Пиши в комментариях!"
+    ]
+   ]
+  }
+ ]
+}

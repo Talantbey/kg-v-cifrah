@@ -5294,3 +5294,79 @@ def pr_bricks(c, x, y, s, t, o):
 
 
 PROPS.update(container=pr_container, bricks=pr_bricks)
+
+
+# ============================================================ bicycle + diamond ring (Paris "grandpa robbers", 2026-12-19)
+
+def pr_bike(c, x, y, s, t, o):
+    """Bicycle side view, y = ground. `rider`: faceless rider silhouette pedalling; `flat`: rear tyre flat
+    (wobble); `bag`: sack on the handlebar; `dir`: 1|-1 facing; motion via `move` (px/s)."""
+    d = o.get("dir", 1); flat = o.get("flat", False)
+    c.save(); c.translate(x, y + (3 * math.sin(t * 22) if flat else 0)); c.scale(s * d, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 300, 0, 6.3); c.fill(); c.restore()
+    R = 105; rx, fx, wy = -170, 170, -R
+    for wx, fl in ((rx, flat), (fx, False)):
+        c.save(); c.translate(wx, wy + (18 if fl else 0)); c.scale(1, 0.82 if fl else 1)
+        c.set_line_width(16); src(c, "#111827"); c.arc(0, 0, R, 0, 6.3); c.stroke()
+        c.set_line_width(4); src(c, "#9AA6BD")
+        for k in range(8):
+            a = k * 0.785 + t * (2 if fl else 9)
+            c.move_to(0, 0); c.line_to(math.cos(a) * (R - 8), math.sin(a) * (R - 8)); c.stroke()
+        src(c, "#C9D2E3"); c.arc(0, 0, 10, 0, 6.3); c.fill()
+        c.restore()
+    c.set_line_width(13); src(c, "#C8312E")
+    bb = (-20, wy); seat = (-60, wy - 165); head = (120, wy - 170)
+    c.move_to(rx, wy); c.line_to(*bb); c.line_to(*seat); c.close_path(); c.stroke()
+    c.move_to(*seat); c.line_to(*head); c.line_to(*bb); c.stroke()
+    c.move_to(*head); c.line_to(fx, wy); c.stroke()
+    src(c, "#111827"); rrect(c, seat[0] - 40, seat[1] - 22, 80, 18, 8); c.fill()
+    c.set_line_width(10); c.move_to(head[0] - 10, head[1] - 30); c.line_to(head[0] + 40, head[1] - 40); c.stroke()
+    c.set_line_width(8); src(c, "#9AA6BD")
+    pa = t * 9
+    c.move_to(bb[0] + math.cos(pa) * 34, bb[1] + math.sin(pa) * 34); c.line_to(bb[0] - math.cos(pa) * 34, bb[1] - math.sin(pa) * 34); c.stroke()
+    if o.get("bag"):
+        src(c, "#6B5233"); c.save(); c.translate(head[0] + 30, head[1] + 30)
+        c.move_to(-40, 0); c.curve_to(-60, 90, 60, 90, 40, 0); c.close_path(); c.fill()
+        src(c, C["yel"]); label(c, "$", 0, 50, 46, C["yel"], HEADF, shadow=False); c.restore()
+    if o.get("rider"):
+        col = "#0B1020"
+        hip = (seat[0], seat[1] - 20); sh = (hip[0] + 70, hip[1] - 175)
+        src(c, col); c.set_line_width(46); c.set_line_cap(1)
+        c.move_to(*hip); c.line_to(*sh); c.stroke()
+        c.set_line_width(26)
+        c.move_to(sh[0], sh[1] + 20); c.line_to(head[0] + 30, head[1] - 36); c.stroke()
+        for sgn in (1, -1):
+            px, py = bb[0] + sgn * math.cos(pa) * 34, bb[1] + sgn * math.sin(pa) * 34
+            kx, ky = (hip[0] + px) / 2 + 40, (hip[1] + py) / 2 - 20
+            c.set_line_width(30); c.move_to(*hip); c.line_to(kx, ky); c.line_to(px, py); c.stroke()
+        c.arc(sh[0] + 30, sh[1] - 50, 44, 0, 6.3); c.fill()
+        rim = {"warm": C["yel"], "red": C["red"]}.get(o.get("rim"), "#7FA6E8")
+        c.set_line_width(5); src(c, rim, 0.8); c.arc(sh[0] + 30, sh[1] - 50, 46, 3.6, 5.6); c.stroke()
+        c.set_line_cap(0)
+    c.restore()
+
+
+def pr_ring(c, x, y, s, t, o):
+    """Huge diamond engagement ring, sparkling; y = centre. `text`: tag under it."""
+    c.save(); c.translate(x, y + 6 * math.sin(t * 1.6)); c.scale(s, s)
+    glow(c, 0, -60, 360, "#CFE3FF", 0.28)
+    c.set_line_width(34); src(c, "#E8EDF5"); c.save(); c.scale(1, 0.55); c.arc(0, 150, 170, 0, 6.3); c.stroke(); c.restore()
+    c.set_line_width(10); src(c, "#FFFFFF", 0.7); c.save(); c.scale(1, 0.55); c.arc(0, 150, 186, 3.4, 5.0); c.stroke(); c.restore()
+    src(c, "#C9D2E3"); c.move_to(-60, 0); c.line_to(-40, -40); c.line_to(40, -40); c.line_to(60, 0); c.close_path(); c.fill()
+    r = 120; cy = -110
+    src(c, "#DDEBFF"); c.move_to(-r, cy); c.line_to(-r * 0.6, cy - r * 0.55); c.line_to(r * 0.6, cy - r * 0.55); c.line_to(r, cy)
+    c.line_to(0, cy + r * 0.9); c.close_path(); c.fill()
+    src(c, "#9FC3F5"); c.move_to(-r, cy); c.line_to(r, cy); c.line_to(0, cy + r * 0.9); c.close_path(); c.fill()
+    src(c, "#7FA6E8"); c.move_to(0, cy); c.line_to(r, cy); c.line_to(0, cy + r * 0.9); c.close_path(); c.fill()
+    src(c, "#FFFFFF", 0.85); c.move_to(-r * 0.6, cy - r * 0.55); c.line_to(-r * 0.15, cy); c.line_to(-r, cy); c.close_path(); c.fill()
+    for i, (sx, sy) in enumerate(((-90, -200), (110, -150), (30, -250), (-140, -90))):
+        tw = 0.5 + 0.5 * math.sin(t * 5 + i * 1.9)
+        if tw > 0.55:
+            L = 40 * tw; c.set_line_width(6); src(c, "#FFFFFF", tw)
+            c.move_to(sx - L, sy); c.line_to(sx + L, sy); c.stroke(); c.move_to(sx, sy - L); c.line_to(sx, sy + L); c.stroke()
+    if o.get("text"):
+        label(c, o["text"], 0, 300, 64, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(bike=pr_bike, ring=pr_ring)
