@@ -5120,3 +5120,57 @@ def pr_tubes(c, x, y, s, t, o):
 
 
 PROPS.update(ant=pr_ant, tubes=pr_tubes)
+
+
+def pr_duffel(c, x, y, s, t, o):
+    """Big zipped canvas laundry bag strapped on a four-wheel luggage trolley; y = ground. o.xray: the canvas turns
+    see-through and shows a curled-up hidden man inside (red glow); o.roll: wheels turn and the bag bobs; o.dir."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    roll = o.get("roll", False)
+    bob = 4 * math.sin(t * 9) if roll else 0
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.14); c.arc(0, 0, 300, 0, 6.3); c.fill(); c.restore()
+    # trolley: base plate, handle, wheels
+    src(c, "#5B6577"); rrect(c, -250, -70, 500, 22, 6); c.fill()
+    c.set_line_width(14); c.move_to(-235, -60); c.line_to(-280, -520); c.stroke()
+    c.set_line_width(18); c.move_to(-300, -520); c.line_to(-250, -525); c.stroke()
+    for wx in (-200, -70, 70, 200):
+        src(c, "#0B0E14"); c.arc(wx, -26, 26, 0, 6.3); c.fill()
+        src(c, "#8C96A8"); c.arc(wx, -26, 9, 0, 6.3); c.fill()
+        a = t * 8 if roll else 0
+        c.set_line_width(4); src(c, "#3A4250"); c.move_to(wx, -26); c.line_to(wx + 22 * math.cos(a), -26 + 22 * math.sin(a)); c.stroke()
+    c.translate(0, bob)
+    xr = o.get("xray", False)
+    # bag body
+    if xr:
+        glow(c, 0, -230, 300, C["red"], 0.35)
+        src(c, "#1B3157", 0.55)
+    else:
+        glow(c, 0, -230, 300, C["cool"], 0.12)
+        src(c, "#2C4A7A")
+    c.move_to(-230, -80); c.curve_to(-262, -200, -250, -330, -200, -380); c.curve_to(-80, -410, 80, -410, 200, -380)
+    c.curve_to(250, -330, 262, -200, 230, -80); c.close_path(); c.fill()
+    if xr:
+        # curled-up hidden figure
+        src(c, "#05070C"); c.save(); c.translate(0, -215)
+        c.arc(-120, -70, 52, 0, 6.3); c.fill()                                       # head
+        c.move_to(-80, -110); c.curve_to(40, -150, 150, -110, 170, -20); c.curve_to(170, 60, 60, 90, -40, 80)
+        c.curve_to(-120, 70, -140, -20, -80, -110); c.close_path(); c.fill()           # curled back
+        c.move_to(-60, 40); c.curve_to(-160, 40, -180, 120, -90, 125); c.line_to(80, 125); c.curve_to(30, 90, 0, 60, -60, 40); c.fill()  # knees
+        c.restore()
+        c.set_line_width(6); src(c, "#FF6B6E", 0.9)
+        c.move_to(-230, -80); c.curve_to(-262, -200, -250, -330, -200, -380); c.curve_to(-80, -410, 80, -410, 200, -380)
+        c.curve_to(250, -330, 262, -200, 230, -80); c.close_path(); c.stroke()
+    else:
+        c.set_line_width(5); src(c, "#4E6FA6")
+        for k in (-130, 0, 130):
+            c.move_to(k, -390); c.curve_to(k + 15, -280, k - 15, -170, k, -85); c.stroke()
+        src(c, "#B9C5DB", 0.25); c.set_line_width(12); c.move_to(-200, -320); c.curve_to(-225, -250, -222, -170, -200, -110); c.stroke()
+    # zip and straps
+    c.set_line_width(7); src(c, "#C9CED8"); c.move_to(-190, -385); c.curve_to(-60, -408, 60, -408, 190, -385); c.stroke()
+    src(c, "#E6E9EF"); rrect(c, 150, -400, 30, 18, 4); c.fill()
+    c.set_line_width(16); src(c, "#11151D")
+    c.move_to(-60, -400); c.curve_to(-50, -470, 50, -470, 60, -400); c.stroke()
+    c.restore()
+
+
+PROPS.update(duffel=pr_duffel)
