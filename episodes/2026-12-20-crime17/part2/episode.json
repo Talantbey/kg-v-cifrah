@@ -1,0 +1,474 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Охота за Пушкиным",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Охота за Пушкиным — часть 2 из 3\nКражи шли годами, а первый след — ДНК на книге, брошенной в Риге. В вещах задержанного — читательские билеты половины Европы и библиотечные штампы. Европол начинает «Операцию Пушкин», и одна из задержанных признаётся в варшавской краже. Но награды ей не видать.\nВаша версия — что ей сказали? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит книги и загадки.\n\n#криминал #реальныеистории #truecrime #кража #пушкин #библиотека #европол #днк",
+ "package": {
+  "title": "Охота за Пушкиным — часть 2",
+  "source": "Operation Pushkin (rare Russian 19th-c. books stolen from European libraries, 2022–2024), cross-checked 2026-12-20: AFP via Malaymail 13.06.2026 and Dawn 14.06.2026 (Paris verdict night 12–13.06.2026: six Georgians guilty, up to 7 years; organiser (50) 7 years + lifetime ban from France, previously 3y4m in Lithuania; another (49) 4 years on top of 3y6m in Estonia; two in absentia, Georgia doesn't extradite; prosecutor 'massive, organised, planned and executed with meticulousness and cynicism'; near-perfect replicas; BnF, BULAC, ENS Lyon 2023; Litfond listing June 2024; joint team Europol/Eurojust, several arrests 2024; no stolen work recovered; BnF has not given up hope); Euronews 13.06.2026 (18 months suspended to 7 years; Boris Godunov 1825; permanent ban; BnF lawyer 'has not lost hope'); Babel 14.06.2026; Vechernyaya Moskva 13.06.2026 citing Le Monde (Warsaw 16.10.2023 young man and woman, fake reader names, ordered 8 books of Pushkin/Gogol, photographed and measured with rulers, 'went out to smoke', 5 of 8 missing; ~170 books spring 2022–Jan 2024; Dec 2022 Latvia arrest, DNA, reader cards, restoration tools, library stamps, silent about client; Nov 2023 Brussels second arrest; Mar 2024 joint team 'Operation Pushkin'; Apr–May 2024 arrests in Georgia incl. woman 23 who confessed to Warsaw, books to contact in Vienna, refused payment, told her books were fakes; internal rivalry; organiser unknown; none recovered); Guardian (P. Oltermann) via ILAB 07/13.10.2025 (Warsaw 16.10.2023 'cigarette break', 5 of 8 gone, 79 missing in total, high-quality facsimiles; Riga National Library April 2022; Dec 2022 Latvia arrest by DNA on books left behind; cards Munich/Vilnius/Paris/Kyiv/Vienna, stamps, needles, thread; Estonia 3.5 years; Brussels airport Nov 2023; Vilnius trial, June 2025 3y4m; joint team March 2024; Georgia arrests 24.04 and 16.05.2024; woman 23 confessed; sister-in-law said the books were worthless replicas; only travel paid; Warsaw-stamped Pushkin sold at Litfund 22.12.2022; none recovered); LRT/BNS 23.11.2023 (79 books from Warsaw Univ.; 3 from National Library of Latvia; 17 Vilnius; Warsaw book sold at Moscow auction 22.12.2022); Europol 25.04.2024 via Miami Herald/Yahoo and Guardian/Yahoo (at least 170 books, 9 countries, ~€2.5M; 27 searches; 9 arrested; some sold via auction houses in St Petersburg and Moscow, effectively irrecoverable). Names not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПУШКИН|ИСЧЕЗАЕТ",
+   "subtitle": "ВАРШАВА, ПОЛЬША · 16.10.2023",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "dna",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "На брошенной книге — ДНК вора.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75,
+     "text": "ПУШКИН",
+     "fake": true
+    }
+   ],
+   "parts": [
+    [
+     "Европа. Из библиотек исчезает Пушкин.",
+     "Европа. Из библиотек исчезает [Пушкин]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.66,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "ДЕКАБРЬ",
+    "year": 2022,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Варшавскую книгу продали ещё в декабре двадцать второго.",
+     "Варшавскую книгу продали ещё в [декабре 2022-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "stamp": "ЗА ГОД ДО",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Почти за год до того, как хватились.",
+     "Почти за {год} до того, как хватились."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.6,
+      0.23,
+      "РИГА"
+     ]
+    ],
+    "label": "РИГА · 2022",
+    "y": 0.24
+   },
+   "sticker": "1. ДНК",
+   "parts": [
+    [
+     "Первый след — Рига, весна двадцать второго.",
+     "Первый след — [Рига], весна 2022-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "dna",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Часть книг вор бросает. А на них — ДНК.",
+     "Часть книг вор бросает. А на них — {ДНК}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.52,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Декабрь. Полиция Латвии задерживает грузина.",
+     "Декабрь. Полиция Латвии задерживает [грузина]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "В его вещах — странный набор.",
+     "В его вещах — {странный набор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cards",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "items": [
+      "МЮНХЕН",
+      "ВИЛЬНЮС",
+      "ПАРИЖ",
+      "ВЕНА"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Читательские билеты Мюнхена, Вильнюса, Парижа, Вены.",
+     "Читательские билеты Мюнхена, Вильнюса, Парижа, Вены."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.8,
+     "open": true,
+     "stamp": "БИБЛИОТЕКА",
+     "stamp_in": true
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Библиотечные штампы.",
+     "Библиотечные [штампы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.8,
+     "open": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Иглы и нитки.",
+     "Иглы и [нитки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Кто заказчик? Он молчит.",
+     "Кто [заказчик]? Он {молчит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.6,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "sticker": "2. БРЮССЕЛЬ",
+   "parts": [
+    [
+     "Ноябрь двадцать третьего. В Брюсселе задержан второй.",
+     "Ноябрь 2023-го. В [Брюсселе] задержан второй."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.8
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но книги продолжают исчезать.",
+     "Но книги {продолжают исчезать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 0.8,
+     "text": "ОПЕРАЦИЯ «ПУШКИН»"
+    }
+   ],
+   "sticker": "3. ОПЕРАЦИЯ",
+   "parts": [
+    [
+     "Двадцать четвёртый. Европол начинает «Операцию Пушкин».",
+     "2024-й. [Европол] начинает [«Операцию Пушкин»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 27,
+    "label": "ОБЫСКОВ",
+    "y": 0.24
+   },
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Апрель. Двадцать семь обысков, девять арестов.",
+     "Апрель. [27 обысков], [9 арестов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Среди них — девушка двадцати трёх лет.",
+     "Среди них — девушка [23 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПРИЗНАНИЕ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Она признаётся: Варшава — это она.",
+     "Она признаётся: [Варшава] — это она."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.56,
+      0.24,
+      "ВАРШАВА"
+     ],
+     [
+      0.44,
+      0.33,
+      "ВЕНА"
+     ]
+    ],
+    "label": "СВЯЗНОЙ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Книги она отвезла связному в Вену.",
+     "Книги она отвезла связному в [Вену]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но вместо денег — одна фраза.",
+     "Но вместо денег — {одна фраза}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

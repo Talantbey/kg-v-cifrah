@@ -5832,3 +5832,140 @@ PROPS.update(mobile=pr_mobile, sycamore=pr_sycamore, chainsaw=pr_chainsaw, state
              vitrine=pr_vitrine2)
 BGS.update(gap=bg_gap)
 GROUND.update(gap=1700)
+
+
+# --- library book thefts (2026-12-20, «Охота за Пушкиным») ---------------------------------------------------------
+
+def bg_library(ctx, t, cam, sc):
+    """Old university reading room at night: tall bookshelves on both sides, an arched window in the middle,
+    a long reading table with two green lamps in front (ground 1660)."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#1E1812"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        glow(c, 540, 760, 620, C["warm"], 0.08)
+        src(c, "#0A1328"); c.move_to(380, 1050); c.line_to(380, 520); c.arc(540, 520, 160, math.pi, 2 * math.pi)
+        c.line_to(700, 1050); c.close_path(); c.fill()
+        src(c, C["cool"], 0.14); c.move_to(380, 1050); c.line_to(380, 520); c.arc(540, 520, 160, math.pi, 2 * math.pi)
+        c.line_to(700, 1050); c.close_path(); c.fill()
+        src(c, C["moon"], 0.8); c.arc(600, 470, 34, 0, 2 * math.pi); c.fill()
+        c.set_line_width(10); src(c, "#2A2018")
+        c.move_to(540, 360); c.line_to(540, 1050); c.stroke(); c.move_to(380, 760); c.line_to(700, 760); c.stroke()
+        rnd = random.Random(11)
+        for x0, x1 in ((-400, 330), (750, W + 400)):
+            src(c, "#140F0A"); c.rectangle(x0, 120, x1 - x0, 1300); c.fill()
+            for sh in range(7):
+                y0 = 160 + sh * 180
+                src(c, "#4A3222"); c.rectangle(x0, y0 + 150, x1 - x0, 16); c.fill()
+                bx = x0 + 8
+                while bx < x1 - 20:
+                    bw = rnd.randint(18, 34); bh = rnd.randint(95, 145)
+                    src(c, rnd.choice(["#6B2A22", "#2C4A3A", "#3B3F6B", "#7A5A2A", "#4E2E44", "#5A4630"]))
+                    c.rectangle(bx, y0 + 150 - bh, bw, bh); c.fill()
+                    src(c, C["yel"], 0.35); c.rectangle(bx + 3, y0 + 150 - bh + 18, bw - 6, 4); c.fill()
+                    bx += bw + 3
+    with Layer(ctx, cam, 0.7) as c:
+        src(c, "#120C08"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, "#4A2E1A"); c.rectangle(-100, 1420, W + 200, 36); c.fill()            # reading table
+        src(c, "#2E1C10"); c.rectangle(-100, 1456, W + 200, 40); c.fill()
+        for lx in (190, 890):
+            src(c, "#1F6B4F"); c.save(); c.translate(lx, 1330); c.scale(1, 0.5); c.arc(0, 0, 70, math.pi, 2 * math.pi); c.restore(); c.fill()
+            src(c, "#B08A3A"); c.rectangle(lx - 5, 1330, 10, 80); c.fill(); c.rectangle(lx - 40, 1408, 80, 12); c.fill()
+            c.save(); c.translate(lx, 1420); c.scale(1, 0.18); glow(c, 0, 0, 260, C["warm"], 0.55); c.restore()
+
+
+BGS.update(library=bg_library)
+GROUND.update(library=1660)
+
+
+def pr_book(c, x, y, s, t, o):
+    """Old 19th-century book, front cover; y = centre. o.text: title on the cover (e.g. «ПУШКИН»), o.sub: small line
+    (year), o.stamp: round library stamp text (e.g. «БИБЛИОТЕКА»), o.fake: a red «КОПИЯ» band, o.open: shown open,
+    o.col: cover colour, o.r: rotation in degrees."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -4))); c.scale(s, s)
+    glow(c, 0, 0, 380, C["warm"], 0.16)
+    if o.get("open"):
+        src(c, "#3A2016"); rrect(c, -330, -230, 660, 460, 14); c.fill()
+        for sgn in (-1, 1):
+            src(c, "#E9DFC6"); c.move_to(0, -200); c.curve_to(sgn * 120, -225, sgn * 220, -215, sgn * 310, -205)
+            c.line_to(sgn * 310, 205); c.curve_to(sgn * 220, 195, sgn * 120, 200, 0, 215); c.close_path(); c.fill()
+            c.set_line_width(4); src(c, "#7A6A50", 0.6)
+            for k in range(9):
+                yy = -150 + k * 34
+                c.move_to(sgn * 40, yy); c.line_to(sgn * (270 - (k % 3) * 30), yy); c.stroke()
+        src(c, "#8A7A60"); c.rectangle(-3, -205, 6, 420); c.fill()
+        if o.get("text"):
+            label(c, o["text"], 150, -170, 34, C["ink"], HEADF, shadow=False)
+    else:
+        src(c, "#E9DFC6"); rrect(c, -205, -275, 420, 560, 10); c.fill()                     # page block
+        src(c, o.get("col", "#5A1E18")); rrect(c, -220, -290, 420, 560, 12); c.fill()
+        src(c, "#3A120E"); c.rectangle(-220, -290, 46, 560); c.fill()                       # spine
+        c.set_line_width(6); src(c, C["yel"], 0.8); rrect(c, -150, -240, 310, 460, 8); c.stroke()
+        c.set_line_width(3); rrect(c, -132, -222, 274, 424, 6); c.stroke()
+        if o.get("text"):
+            label(c, o["text"], 5, -80, 50 if len(o["text"]) < 9 else 38, C["yel"], HEADF, shadow=False)
+        if o.get("sub"):
+            label(c, o["sub"], 5, 0, 34, C["yel"], LABF, shadow=False)
+        src(c, C["yel"], 0.8); c.move_to(-60, 60); c.line_to(70, 60); c.set_line_width(4); c.stroke()
+    if o.get("stamp"):
+        st = sm(p(t, 0.2, 0.5)) if o.get("stamp_in") else 1
+        c.save(); c.translate(110, 150); c.rotate(-0.25); c.scale(0.6 + 0.4 * st, 0.6 + 0.4 * st)
+        c.set_line_width(7); src(c, "#3D6BD8", 0.85 * st); c.arc(0, 0, 86, 0, 2 * math.pi); c.stroke()
+        c.set_line_width(3); c.arc(0, 0, 66, 0, 2 * math.pi); c.stroke()
+        label(c, o["stamp"], 0, 10, 22, "#3D6BD8", HEADF, a=0.9 * st, shadow=False)
+        c.restore()
+    if o.get("fake"):
+        c.save(); c.rotate(-0.35)
+        src(c, C["red"], 0.9); c.rectangle(-330, -45, 660, 90); c.fill()
+        label(c, o.get("fake_text", "КОПИЯ"), 0, 22, 64, "#FFFFFF", HEADF, shadow=False)
+        c.restore()
+    c.restore()
+
+
+def pr_ruler(c, x, y, s, t, o):
+    """Wooden measuring ruler with cm marks, slightly tilted; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -10))); c.scale(s, s)
+    src(c, "#D9B26A"); rrect(c, -340, -38, 680, 76, 8); c.fill()
+    src(c, "#A88445"); c.rectangle(-340, 22, 680, 16); c.fill()
+    c.set_line_width(3); src(c, C["ink"], 0.85)
+    for i in range(0, 31):
+        xx = -320 + i * 21.3
+        c.move_to(xx, -38); c.line_to(xx, -38 + (26 if i % 5 == 0 else 14)); c.stroke()
+        if i % 5 == 0:
+            label(c, str(i), xx, 14, 20, C["ink"], LABF, shadow=False)
+    c.restore()
+
+
+def pr_dna(c, x, y, s, t, o):
+    """Glowing double helix (DNA), slowly turning; y = centre; o.text: caption under it."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 360, C["cool"], 0.25)
+    for i in range(26):
+        yy = -300 + i * 24
+        ph = i * 0.45 + t * 2.4
+        x1 = 110 * math.sin(ph); x2 = -x1
+        c.set_line_width(5); src(c, "#9FB6DA", 0.5 + 0.4 * abs(math.cos(ph)))
+        c.move_to(x1, yy); c.line_to(x2, yy); c.stroke()
+        src(c, C["cool"]); c.arc(x1, yy, 11, 0, 6.3); c.fill()
+        src(c, C["yel"]); c.arc(x2, yy, 11, 0, 6.3); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 380, 50, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_cards(c, x, y, s, t, o):
+    """Fan of library reader cards from different cities; y = centre; o.items: city names."""
+    items = o.get("items", ["МЮНХЕН", "ВИЛЬНЮС", "ПАРИЖ", "ВЕНА"])
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = len(items)
+    for i, it in enumerate(items):
+        k = sm(p(t, 0.1 + i * 0.12, 0.35 + i * 0.12))
+        c.save(); c.rotate(math.radians((i - (n - 1) / 2) * 14 * k)); c.translate(0, -40)
+        src(c, ["#F3EEE2", "#DCE8F7", "#F7E6C8", "#E3F0DE", "#F2DDE0"][i % 5]); rrect(c, -170, -260, 340, 220, 14); c.fill()
+        src(c, ["#3B5A86", "#7A2A22", "#2C6A4A", "#6B4A1A", "#4E2E64"][i % 5]); c.rectangle(-170, -260, 340, 54); c.fill()
+        label(c, "ЧИТАТЕЛЬ", 0, -222, 26, "#FFFFFF", HEADF, shadow=False)
+        label(c, it, 0, -120, 34, C["ink"], HEADF, shadow=False)
+        src(c, "#9AA7C0"); c.rectangle(-140, -90, 70, 40); c.fill()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(book=pr_book, ruler=pr_ruler, dna=pr_dna, cards=pr_cards)

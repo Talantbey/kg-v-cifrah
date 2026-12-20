@@ -1,0 +1,541 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Охота за Пушкиным",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Охота за Пушкиным — часть 1 из 3\nВаршава, октябрь 2023-го. Парень и девушка заказывают редкие книги Пушкина и Гоголя, фотографируют их, зачем-то меряют линейкой — и «выходят покурить». А потом библиотеки по всей Европе находят на полках идеальные подделки. И на аукционе всплывает книга со штампом Варшавы.\nКак думаете, что не так с датой продажи? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит книги и загадки.\n\n#криминал #реальныеистории #truecrime #кража #пушкин #библиотека #европол #расследование",
+ "package": {
+  "title": "Охота за Пушкиным — часть 1",
+  "source": "Operation Pushkin (rare Russian 19th-c. books stolen from European libraries, 2022–2024), cross-checked 2026-12-20: AFP via Malaymail 13.06.2026 and Dawn 14.06.2026 (Paris verdict night 12–13.06.2026: six Georgians guilty, up to 7 years; organiser (50) 7 years + lifetime ban from France, previously 3y4m in Lithuania; another (49) 4 years on top of 3y6m in Estonia; two in absentia, Georgia doesn't extradite; prosecutor 'massive, organised, planned and executed with meticulousness and cynicism'; near-perfect replicas; BnF, BULAC, ENS Lyon 2023; Litfond listing June 2024; joint team Europol/Eurojust, several arrests 2024; no stolen work recovered; BnF has not given up hope); Euronews 13.06.2026 (18 months suspended to 7 years; Boris Godunov 1825; permanent ban; BnF lawyer 'has not lost hope'); Babel 14.06.2026; Vechernyaya Moskva 13.06.2026 citing Le Monde (Warsaw 16.10.2023 young man and woman, fake reader names, ordered 8 books of Pushkin/Gogol, photographed and measured with rulers, 'went out to smoke', 5 of 8 missing; ~170 books spring 2022–Jan 2024; Dec 2022 Latvia arrest, DNA, reader cards, restoration tools, library stamps, silent about client; Nov 2023 Brussels second arrest; Mar 2024 joint team 'Operation Pushkin'; Apr–May 2024 arrests in Georgia incl. woman 23 who confessed to Warsaw, books to contact in Vienna, refused payment, told her books were fakes; internal rivalry; organiser unknown; none recovered); Guardian (P. Oltermann) via ILAB 07/13.10.2025 (Warsaw 16.10.2023 'cigarette break', 5 of 8 gone, 79 missing in total, high-quality facsimiles; Riga National Library April 2022; Dec 2022 Latvia arrest by DNA on books left behind; cards Munich/Vilnius/Paris/Kyiv/Vienna, stamps, needles, thread; Estonia 3.5 years; Brussels airport Nov 2023; Vilnius trial, June 2025 3y4m; joint team March 2024; Georgia arrests 24.04 and 16.05.2024; woman 23 confessed; sister-in-law said the books were worthless replicas; only travel paid; Warsaw-stamped Pushkin sold at Litfund 22.12.2022; none recovered); LRT/BNS 23.11.2023 (79 books from Warsaw Univ.; 3 from National Library of Latvia; 17 Vilnius; Warsaw book sold at Moscow auction 22.12.2022); Europol 25.04.2024 via Miami Herald/Yahoo and Guardian/Yahoo (at least 170 books, 9 countries, ~€2.5M; 27 searches; 9 arrested; some sold via auction houses in St Petersburg and Moscow, effectively irrecoverable). Names not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПУШКИН|ИСЧЕЗАЕТ",
+   "subtitle": "ВАРШАВА, ПОЛЬША · 16.10.2023",
+   "status": "ПРИГОВОР",
+   "bg": "library",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75,
+     "text": "ПУШКИН",
+     "sub": "XIX ВЕК"
+    }
+   ],
+   "parts": [
+    [
+     "Двое читателей выходят покурить. И не возвращаются.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "5 из 8",
+    "label": "КНИГ ИСЧЕЗЛИ",
+    "y": 0.3
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "С ними исчезают пять книг Пушкина и Гоголя.",
+     "С ними исчезают [5 книг] Пушкина и Гоголя."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.55,
+     "y": 0.62,
+     "s": 0.9,
+     "r": -30
+    },
+    {
+     "k": "question",
+     "x": 0.3,
+     "y": 0.7,
+     "s": 0.6
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: одна улика всплывёт на аукционе.",
+     "Досмотри: одна [улика] всплывёт на аукционе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.36,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.64,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ],
+   "sticker": "1. ЧИТАТЕЛИ",
+   "parts": [
+    [
+     "Варшава. Университетская библиотека.",
+     "Варшава. [Университетская библиотека]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "ОКТЯБРЬ",
+    "year": 2023,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Октябрь двадцать третьего. Парень и девушка.",
+     "Октябрь 2023-го. Парень и девушка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "to": 8,
+    "label": "КНИГ ЗАКАЗАНО",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Заранее заказывают восемь редких книг.",
+     "Заранее заказывают [8 редких книг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.9,
+     "open": true,
+     "text": "ПОЛТАВА"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Пушкин и Гоголь. Девятнадцатый век.",
+     "[Пушкин] и [Гоголь]. XIX век."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "text": "ЧУЖОЕ ИМЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Читательские билеты — на чужие имена.",
+     "Читательские билеты — на {чужие имена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "think",
+     "x": 0.62,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.35,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Они фотографируют книги.",
+     "Они [фотографируют] книги."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75,
+     "open": true
+    },
+    {
+     "k": "ruler",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9
+    }
+   ],
+   "sfx": "tick",
+   "frame": "close",
+   "parts": [
+    [
+     "И зачем-то измеряют их линейкой.",
+     "И зачем-то {измеряют} их линейкой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool",
+     "move": 60
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.55,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Потом выходят покурить. И не возвращаются.",
+     "Потом выходят покурить. И {не возвращаются}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.32,
+     "y": 0.8,
+     "s": 0.3
+    },
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.3,
+     "col": "#2C4A3A"
+    },
+    {
+     "k": "book",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.3,
+     "col": "#3B3F6B"
+    }
+   ],
+   "stamp": "УКРАДЕНО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "На столе — три книги из восьми.",
+     "На столе — [3] книги из [8]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "sticker": "2. ПРОВЕРКА",
+   "info": {
+    "k": "counter",
+    "to": 79,
+    "label": "КНИГ ПРОПАЛО",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Пропали не пять книг. А семьдесят девять.",
+     "Пропали не 5 книг. А {79}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.8,
+     "text": "ПУШКИН",
+     "fake": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А на полках стоят подделки.",
+     "А на полках стоят {подделки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.36,
+     "y": 0.75,
+     "s": 0.6,
+     "text": "ПУШКИН",
+     "r": -8
+    },
+    {
+     "k": "book",
+     "x": 0.66,
+     "y": 0.75,
+     "s": 0.6,
+     "text": "ПУШКИН",
+     "r": 6
+    }
+   ],
+   "parts": [
+    [
+     "Копии почти идеальные.",
+     "Копии почти [идеальные]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.62,
+      0.11,
+      "ХЕЛЬСИНКИ"
+     ],
+     [
+      0.7,
+      0.17,
+      "ТАЛЛИН"
+     ],
+     [
+      0.6,
+      0.23,
+      "РИГА"
+     ],
+     [
+      0.7,
+      0.3,
+      "ВИЛЬНЮС"
+     ],
+     [
+      0.52,
+      0.36,
+      "ВАРШАВА"
+     ],
+     [
+      0.2,
+      0.4,
+      "ПАРИЖ"
+     ]
+    ],
+    "label": "ОДИН ПОЧЕРК",
+    "y": 0.24
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И это не только Варшава.",
+     "И это не только {Варшава}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "to": 170,
+    "label": "КНИГ · 9 СТРАН",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Сто семьдесят книг. Девять стран.",
+     "[170 книг]. [9 стран]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "€2,5 МЛН",
+    "label": "УЩЕРБ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Ущерб — около двух с половиной миллионов евро.",
+     "Ущерб — около [2,5 млн евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.6,
+     "s": 0.9,
+     "swing": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А потом — аукцион в России.",
+     "А потом — [аукцион] в России."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.9,
+     "text": "ПУШКИН",
+     "stamp": "ВАРШАВА",
+     "stamp_in": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "На торгах — Пушкин со штампом Варшавы.",
+     "На торгах — Пушкин со {штампом Варшавы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но дата продажи — невозможная.",
+     "Но дата продажи — {невозможная}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Охота за Пушкиным",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Охота за Пушкиным — часть 3 из 3\nДевушке говорят, что она украла копии. Суды в Эстонии, Литве и Грузии — и главный процесс в Париже в июне 2026-го. Приговоры есть, но где сами книги и кто их заказал?\nКто виноват больше — воры или заказчик? Пиши: воры или заказчик 👇 Начало — в части 1.\nОтправь тому, кто любит книги и загадки.\n\n#криминал #реальныеистории #truecrime #кража #пушкин #библиотека #суд #европол",
+ "package": {
+  "title": "Охота за Пушкиным — часть 3",
+  "source": "Operation Pushkin (rare Russian 19th-c. books stolen from European libraries, 2022–2024), cross-checked 2026-12-20: AFP via Malaymail 13.06.2026 and Dawn 14.06.2026 (Paris verdict night 12–13.06.2026: six Georgians guilty, up to 7 years; organiser (50) 7 years + lifetime ban from France, previously 3y4m in Lithuania; another (49) 4 years on top of 3y6m in Estonia; two in absentia, Georgia doesn't extradite; prosecutor 'massive, organised, planned and executed with meticulousness and cynicism'; near-perfect replicas; BnF, BULAC, ENS Lyon 2023; Litfond listing June 2024; joint team Europol/Eurojust, several arrests 2024; no stolen work recovered; BnF has not given up hope); Euronews 13.06.2026 (18 months suspended to 7 years; Boris Godunov 1825; permanent ban; BnF lawyer 'has not lost hope'); Babel 14.06.2026; Vechernyaya Moskva 13.06.2026 citing Le Monde (Warsaw 16.10.2023 young man and woman, fake reader names, ordered 8 books of Pushkin/Gogol, photographed and measured with rulers, 'went out to smoke', 5 of 8 missing; ~170 books spring 2022–Jan 2024; Dec 2022 Latvia arrest, DNA, reader cards, restoration tools, library stamps, silent about client; Nov 2023 Brussels second arrest; Mar 2024 joint team 'Operation Pushkin'; Apr–May 2024 arrests in Georgia incl. woman 23 who confessed to Warsaw, books to contact in Vienna, refused payment, told her books were fakes; internal rivalry; organiser unknown; none recovered); Guardian (P. Oltermann) via ILAB 07/13.10.2025 (Warsaw 16.10.2023 'cigarette break', 5 of 8 gone, 79 missing in total, high-quality facsimiles; Riga National Library April 2022; Dec 2022 Latvia arrest by DNA on books left behind; cards Munich/Vilnius/Paris/Kyiv/Vienna, stamps, needles, thread; Estonia 3.5 years; Brussels airport Nov 2023; Vilnius trial, June 2025 3y4m; joint team March 2024; Georgia arrests 24.04 and 16.05.2024; woman 23 confessed; sister-in-law said the books were worthless replicas; only travel paid; Warsaw-stamped Pushkin sold at Litfund 22.12.2022; none recovered); LRT/BNS 23.11.2023 (79 books from Warsaw Univ.; 3 from National Library of Latvia; 17 Vilnius; Warsaw book sold at Moscow auction 22.12.2022); Europol 25.04.2024 via Miami Herald/Yahoo and Guardian/Yahoo (at least 170 books, 9 countries, ~€2.5M; 27 searches; 9 arrested; some sold via auction houses in St Petersburg and Moscow, effectively irrecoverable). Names not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПУШКИН|ИСЧЕЗАЕТ",
+   "subtitle": "ВАРШАВА, ПОЛЬША · 16.10.2023",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.8,
+     "text": "ПУШКИН",
+     "fake": true
+    }
+   ],
+   "parts": [
+    [
+     "Она украла Пушкина. А ей говорят: это подделка.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "mood": "night",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75,
+     "text": "ПУШКИН"
+    }
+   ],
+   "parts": [
+    [
+     "Европа. Из библиотек пропали сто семьдесят книг.",
+     "Европа. Из библиотек пропали [170 книг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.38,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "point",
+     "x": 0.64,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Родственница возвращает ей книги: это копии.",
+     "Родственница возвращает ей книги: это {копии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "stamp": "0 ЕВРО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Денег — ноль.",
+     "Денег — {ноль}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "По версии следствия, свои её опередили.",
+     "По версии следствия, свои её {опередили}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Так где настоящие книги? Ответ — в конце.",
+     "Так где [настоящие книги]? Ответ — в конце."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sticker": "1. ПРИГОВОРЫ",
+   "parts": [
+    [
+     "Первого задержанного судят в Эстонии.",
+     "Первого задержанного судят в [Эстонии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "3,5 ГОДА",
+    "label": "ЭСТОНИЯ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Три с половиной года.",
+     "[3,5 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "3 Г. 4 МЕС.",
+    "label": "ЛИТВА · 2025",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Второго — в Литве. Три года и четыре месяца.",
+     "Второго — в Литве. [3 года 4 месяца]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9,
+     "swing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главный суд — впереди.",
+     "Но [главный суд] — впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "mood": "night",
+   "sticker": "2. ПАРИЖ",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 6,
+    "label": "ПОДСУДИМЫХ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Июнь двадцать шестого, Париж. Шесть подсудимых.",
+     "Июнь 2026-го, [Париж]. [6 подсудимых]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Прокурор: масштабно, организованно, цинично.",
+     "Прокурор: масштабно, организованно, {цинично}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "stamp": "ВИНОВНЫ",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Все шестеро виновны.",
+     "Все шестеро {виновны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "1,5–7 ЛЕТ",
+    "label": "ПРИГОВОР",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "От полутора до семи лет.",
+     "От [1,5] до [7 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Организатору — семь лет и запрет на въезд во Францию.",
+     "Организатору — [7 лет] и запрет на въезд во Францию."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [],
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.2,
+      0.28,
+      "ПАРИЖ"
+     ],
+     [
+      0.84,
+      0.3,
+      "ГРУЗИЯ"
+     ]
+    ],
+    "label": "НЕ ВЫДАЁТ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двое — заочно: Грузия своих не выдаёт.",
+     "Двое — {заочно}: Грузия своих не выдаёт."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.6,
+     "s": 0.9,
+     "swing": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А книги? По данным Европола, часть продали в России.",
+     "А книги? По данным [Европола], часть продали в России."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.7,
+     "text": "ПУШКИН"
+    }
+   ],
+   "parts": [
+    [
+     "Вернуть их почти невозможно.",
+     "Вернуть их почти {невозможно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Заказчик неизвестен.",
+     "Заказчик {неизвестен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.8
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНЫ",
+   "stamp_at": 0.4,
+   "mood": "danger",
+   "parts": [
+    [
+     "На июнь двадцать шестого книги так и не вернулись.",
+     "На июнь 2026-го книги так и {не вернулись}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.7,
+     "text": "ПУШКИН"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Кто виноват больше? Пиши: воры или заказчик.",
+     "Кто виноват больше? Пиши: [воры] или [заказчик]."
+    ]
+   ]
+  }
+ ]
+}
