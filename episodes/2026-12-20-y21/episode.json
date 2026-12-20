@@ -1,0 +1,490 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Пилот без лицензии",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Он ни разу не был пилотом — но 245 раз летал бесплатно ✈️\nБывший бортпроводник торонтской авиакомпании (2017–2019) около четырёх лет выдавал себя за пилота и с поддельным служебным пропуском получал бесплатные билеты для экипажей трёх авиакомпаний США. Однажды попросился на откидное место в кабине — ему отказали. В 2025-м его обвинили в мошенничестве, задержали в Панаме и выдали США; в августе 2026-го он признал вину, в декабре суд в Гонолулу дал ему 6 месяцев тюрьмы, после чего ему запрещён въезд в США.\nМягкий приговор? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мошенничество #авиация #пилот #сша",
+ "youtube": {
+  "title": "Ни разу не был пилотом — но летал бесплатно 245 раз ✈️ #shorts",
+  "tags": [
+   "фальшивый пилот",
+   "мошенничество",
+   "бесплатные перелёты",
+   "авиакомпании",
+   "Торонто",
+   "Гонолулу",
+   "бортпроводник",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Бывший бортпроводник из Торонто выдавал себя за пилота ради бесплатных билетов (2020–2024); признание 08.2026; приговор 6 мес., Гонолулу, 08.12.2026 (YouTube y21)",
+  "source": "DOJ USAO Hawaii 20.01.2026 (indicted 02.10.2025 for wire fraud; falsely claimed to be a pilot with fictitious employee ID; hundreds of flights on three airlines over four years; requested cockpit jump seat, not a pilot; arrested in Panama, extradited); AP/CBS/NBC 21–22.01.2026 (flight attendant for a Toronto-based airline 2017–2019; fake employee ID; tickets reserved for pilots and flight attendants on three other airlines; jump seat request; arrested in Panama, extradited; pleaded not guilty 20.01.2026); Hawaii News Now 07.08.2026, Honolulu Star-Advertiser 08.08.2026, CTV 10.08.2026 (pleaded guilty to wire fraud; scheme Jan 2020 – Oct 2024; never a pilot); Hawaii News Now 09.12.2026 and Fox5 Vegas 09.12.2026 (sentenced Tuesday to six months in prison and three years supervised release; banned from the US after serving; 245 free flights; jump seat request denied; restitution >$1,000). Convicted; name not used in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "245 ПОЛЁТОВ|ДАРОМ",
+   "subtitle": "Гонолулу · 08.12.2026",
+   "status": "ПРИГОВОР",
+   "bg": "cabin",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.62,
+     "rim": "warm",
+     "acc": [
+      "cap",
+      "tie"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Пассажир просится в кабину пилотов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но он никогда не был пилотом.",
+     "Но он {никогда не был пилотом}."
+    ]
+   ],
+   "stamp": "НЕ ПИЛОТ",
+   "stamp_at": 0.9,
+   "mood": "danger",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — так он летал годами.",
+     "Досмотри — так он летал [годами]."
+    ]
+   ],
+   "stamp": null,
+   "mood": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Канада, Торонто. Бывший бортпроводник.",
+     "Торонто. Бывший [бортпроводник]."
+    ]
+   ],
+   "sticker": "1. ПРОПУСК",
+   "bg": "airport",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Два года работы в авиакомпании.",
+     "[2017–2019] — работа в авиакомпании."
+    ]
+   ],
+   "sticker": null,
+   "info": {
+    "k": "big",
+    "text": "2017–2019",
+    "label": "БОРТПРОВОДНИК",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Потом работа заканчивается.",
+     "Потом работа {заканчивается}."
+    ]
+   ],
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А пропуск у него — поддельный.",
+     "А пропуск у него — {поддельный}."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "badge",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.85,
+     "text": "CREW",
+     "fake": true,
+     "at": 0.9
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Для экипажей билеты — бесплатно.",
+     "Для экипажей билеты — [бесплатно]."
+    ]
+   ],
+   "sticker": "2. РЕЙСЫ",
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "text": "CREW",
+     "sub": "$0"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Три американские авиакомпании.",
+     "[3] американские авиакомпании."
+    ]
+   ],
+   "sticker": null,
+   "bg": "airport",
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "3",
+    "label": "АВИАКОМПАНИИ США",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он называет себя пилотом.",
+     "Он называет себя [пилотом]."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "uniform",
+     "x": 0.5,
+     "y": 0.52,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двести сорок пять бесплатных перелётов.",
+     "[245] бесплатных перелётов."
+    ]
+   ],
+   "bg": "sky",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 245,
+    "from": 0,
+    "label": "ПЕРЕЛЁТОВ",
+    "y": 0.24
+   },
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Около четырёх лет.",
+     "Около [4 лет]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈ 4 ГОДА",
+    "label": "2020 → 2024",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А однажды он просится в кабину.",
+     "А однажды — {в кабину}."
+    ]
+   ],
+   "info": null,
+   "bg": "cabin",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На откидное место пилотов.",
+     "На {откидное место} пилотов."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ему отказывают.",
+     "Ему {отказывают}."
+    ]
+   ],
+   "frame": null,
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.2,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Октябрь двадцать пятого. Обвинение в мошенничестве.",
+     "Октябрь [2025-го]. Обвинение — {мошенничество}."
+    ]
+   ],
+   "stamp": null,
+   "mood": null,
+   "sticker": "3. АРЕСТ",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "text": "ФАЛЬШИВЫЙ ПИЛОТ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его задерживают в Панаме.",
+     "Его задерживают в [Панаме]."
+    ]
+   ],
+   "sticker": null,
+   "bg": "street",
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И выдают Соединённым Штатам.",
+     "И выдают [США]."
+    ]
+   ],
+   "fx": [],
+   "mood": null,
+   "bg": "sky",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.75,
+      0.38,
+      "ПАНАМА"
+     ],
+     [
+      0.2,
+      0.2,
+      "ГАВАЙИ"
+     ]
+    ],
+    "label": "ЭКСТРАДИЦИЯ"
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Август двадцать шестого. Он признаёт вину.",
+     "Август [2026-го]. Он {признаёт вину}."
+    ]
+   ],
+   "info": null,
+   "bg": "court",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 1.2
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Декабрь. Шесть месяцев тюрьмы.",
+     "Декабрь. [6 месяцев] тюрьмы."
+    ]
+   ],
+   "stamp": null,
+   "bg": "prison",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "6 МЕС.",
+    "label": "ТЮРЬМЫ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А потом — запрет на въезд в США.",
+     "А потом — {запрет на въезд} в США."
+    ]
+   ],
+   "info": null,
+   "stamp": "ЗАПРЕТ",
+   "stamp_at": 0.5,
+   "bg": "airport",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "text": "CANADA"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Мягкий приговор? Пиши: да или нет.",
+     "[Мягкий] приговор? Пиши: [да] или {нет}."
+    ]
+   ],
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.75
+    }
+   ]
+  }
+ ]
+}
