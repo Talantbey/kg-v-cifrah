@@ -1,0 +1,513 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Кельтское золото Манхинга",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "483 золотые монеты исчезли из музея за 9 минут 🪙\nВ ночь на 22 ноября 2022 года в баварском Манхинге воры перерезали кабели связи, оставив округу без интернета и телефонов, взломали музей и унесли 483 кельтские золотые монеты возрастом больше 2000 лет. При аресте у одного нашли 18 комков расплавленного золота. В июле 2025-го суд в Ингольштадте осудил троих за кражу из музея — сроки до 11 лет, осенью 2026-го приговор стал окончательным. Большая часть клада так и не найдена.\nНайдут ли монеты? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #музей #германия #золото",
+ "youtube": {
+  "title": "Из музея за 9 минут исчезли 483 золотые монеты 🪙 #shorts",
+  "tags": [
+   "кража из музея",
+   "кельтское золото",
+   "Манхинг",
+   "Германия",
+   "Бавария",
+   "золотые монеты",
+   "ограбление",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража 483 кельтских золотых монет из музея Kelten Römer Museum Manching, ночь на 22.11.2022; приговор LG Ingolstadt 29.07.2025; BGH 18.08.2026, окончательно (YouTube y19)",
+  "source": "CBS/AP 29.07.2025 (Nov 22 2022; 483 Celtic coins c. 100 BC, found 1999; cables cut at telecoms hub 1:17, door pried 1:26, left 1:35 — nine minutes; region without communications; lumps of melted gold found on one suspect; 3 convicted of gang robbery, 4y9m–11y; 4th acquitted of museum theft, convicted of other thefts; ~20 break-ins in Germany and Austria since 2014; most of the treasure still missing); Euronews 29.07.2025 (483 coins, 1999 dig, nine minutes, cut cables of a telecoms hub, most still missing, 20 break-ins); CoinsWeekly 13.03.2025 (cut fibre cables left thousands of households without internet/phone, alarm could not alert police; crowbars with DNA traces; four arrested July 2023; 18 lumps ≈ 70 coins); Finestre sull'Arte 03.08.2025 (18 small lumps of melted coins; radio cell and DNA results; 11 years for main defendant; appeals announced); beck-aktuell 15.09.2026 and Bund der Steuerzahler/dpa 16.09.2026 (BGH decisions of 18.08.2026 confirm the Ingolstadt verdict, now final for four defendants; most of the loot still missing); fachanwalt.de 21.09.2026 (72 coins melted into 18 lumps; BGH 1 StR 149/26); Nordkurier 18.05.2026 (search near Schwerin found nothing). Convicted men not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "483 МОНЕТЫ|ЗА 9 МИНУТ",
+   "subtitle": "Манхинг · 22.11.2022",
+   "status": "ПРИГОВОР",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "item": "coins"
+    }
+   ],
+   "parts": [
+    [
+     "Ночь. Музей. Золото исчезает за девять минут.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четыреста восемьдесят три кельтские монеты.",
+     "[483] кельтские монеты."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "staters",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "n": 21
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 483,
+    "from": 0,
+    "label": "ЗОЛОТЫЕ МОНЕТЫ",
+    "y": 0.24
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — золото найдут. Но не монетами.",
+     "Досмотри — золото найдут. {Но не монетами}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.75
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Германия, Бавария. Городок Манхинг.",
+     "Германия. [Манхинг]."
+    ]
+   ],
+   "sticker": "1. КЛАД",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "item": "coins"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Монетам больше двух тысяч лет.",
+     "Монетам больше [2000 лет]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "staters",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 15
+    }
+   ],
+   "sticker": null,
+   "info": {
+    "k": "big",
+    "text": "2000+ ЛЕТ",
+    "label": "ВОЗРАСТ",
+    "y": 0.24
+   },
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ноябрь двадцать второго. Час ночи.",
+     "Ноябрь [2022-го]. Час ночи."
+    ]
+   ],
+   "frame": null,
+   "sticker": "2. НОЧЬ",
+   "bg": "street",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "01:17",
+    "y": 0.24
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Неподалёку перерезают кабели связи.",
+     "Перерезают {кабели связи}."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "cablebox",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.78,
+     "cut": true
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вся округа остаётся без связи.",
+     "Вся округа — {без связи}."
+    ]
+   ],
+   "bg": "city",
+   "mood": "night",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "НЕТ СЕТИ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Час двадцать шесть. Взломана дверь.",
+     "01:26. Взломана [дверь]."
+    ]
+   ],
+   "bg": "museum",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "01:26",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.25,
+     "s": 0.5,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Монеты исчезают из витрины.",
+     "Монеты {исчезают} из витрины."
+    ]
+   ],
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "item": "empty",
+     "broken": true
+    }
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Девять минут — и их уже нет.",
+     "[9 минут] — и их уже нет."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "9 МИН",
+    "label": "01:26 → 01:35",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "footprints",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но они оставили следы.",
+     "Но они оставили {следы}."
+    ]
+   ],
+   "info": null,
+   "bg": "board",
+   "mood": null,
+   "props": [],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На брошенных инструментах — ДНК.",
+     "На брошенных инструментах — [ДНК]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    },
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.7,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Июль двадцать третьего. Арестованы четверо.",
+     "Июль [2023-го]. Арестованы {четверо}."
+    ]
+   ],
+   "sticker": "3. ЗОЛОТО",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "red"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "У одного — восемнадцать золотых комков.",
+     "У одного — [18 золотых комков]."
+    ]
+   ],
+   "sticker": null,
+   "bg": "black",
+   "fx": [],
+   "mood": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.7,
+     "n": 3,
+     "melted": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это расплавленные монеты.",
+     "Это {расплавленные монеты}."
+    ]
+   ],
+   "stamp": "РАСПЛАВЛЕНО",
+   "stamp_at": 0.2,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Июль двадцать пятого. Троих осуждают за музей.",
+     "Июль [2025-го]. Троих осуждают {за музей}."
+    ]
+   ],
+   "info": null,
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.5,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.5,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.5,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сроки — до одиннадцати лет.",
+     "Сроки — до [11 лет]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "ДО 11 ЛЕТ",
+    "label": "ТЮРЬМЫ",
+    "y": 0.24
+   },
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В двадцать шестом приговор стал окончательным.",
+     "В [2026-м] приговор — {окончательный}."
+    ]
+   ],
+   "info": null,
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.6,
+   "bg": "prison",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но большая часть клада так и не найдена.",
+     "Но большая часть клада {не найдена}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "museum",
+   "props": [
+    {
+     "k": "staters",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "missing": true
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Найдут ли монеты? Пиши: да или нет.",
+     "Найдут ли [монеты]? Пиши: [да] или {нет}."
+    ]
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.1,
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "item": "empty"
+    }
+   ]
+  }
+ ]
+}
