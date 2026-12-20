@@ -5969,3 +5969,102 @@ def pr_cards(c, x, y, s, t, o):
 
 
 PROPS.update(book=pr_book, ruler=pr_ruler, dna=pr_dna, cards=pr_cards)
+
+
+def bg_garage(ctx, t, cam, sc):
+    """Multi-storey parking garage at night: low concrete ceiling with strip lights, round pillars, a big «P» sign,
+    a stairwell door with a green exit sign on the right (ground 1660). sc.exit = False hides the stairwell door."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#121A2A"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        src(c, "#0A0F1A"); c.rectangle(-400, -400, W + 800, 760); c.fill()                     # ceiling slab
+        src(c, "#1C2538"); c.rectangle(-400, 340, W + 800, 30); c.fill()
+        for i, lx in enumerate((-120, 200, 520, 840, 1160)):
+            fl = 0.55 if (i == 2 and (t * 3) % 1 < 0.12) else 1.0
+            src(c, "#EAF2FF", 0.85 * fl); c.rectangle(lx, 380, 180, 14); c.fill()
+            glow(c, lx + 90, 420, 260, "#BFD3FF", 0.12 * fl)
+        src(c, "#0F1626"); c.rectangle(-400, 1100, W + 800, 560); c.fill()                    # back wall
+        c.set_line_width(4); src(c, "#253048")
+        for k in range(-3, 10):
+            c.move_to(k * 160, 1100); c.line_to(k * 160, 1660); c.stroke()
+        rrect(c, 130, 420, 140, 140, 16); src(c, "#1E5BC6"); c.fill()                       # P sign (above subtitles)
+        label(c, "P", 200, 530, 110, "#FFFFFF", HEADF, shadow=False)
+        if sc.get("exit", True):
+            src(c, "#0A0E18"); c.rectangle(760, 1180, 200, 480); c.fill()                     # stairwell door
+            src(c, "#24304A"); c.rectangle(772, 1192, 176, 468); c.fill()
+            src(c, "#0B1020"); c.rectangle(800, 1230, 120, 150); c.fill()
+            src(c, "#1F9A55"); rrect(c, 780, 1100, 160, 56, 8); c.fill()
+            glow(c, 860, 1128, 180, "#2EE07A", 0.25)
+            label(c, "ВЫХОД", 860, 1142, 30, "#FFFFFF", HEADF, shadow=False)
+    with Layer(ctx, cam, 0.45) as c:
+        for px in (40, 640):
+            g = cairo.LinearGradient(px - 60, 0, px + 60, 0)
+            g.add_color_stop_rgb(0, *hexc("#3A465E")[:3]); g.add_color_stop_rgb(1, *hexc("#161E30")[:3])
+            c.set_source(g); c.rectangle(px - 60, 360, 120, 1300); c.fill()
+            src(c, C["yel"], 0.75)
+            for k in range(4):
+                c.move_to(px - 60, 1500 + k * 40); c.line_to(px + 60, 1480 + k * 40); c.line_to(px + 60, 1500 + k * 40)
+                c.line_to(px - 60, 1520 + k * 40); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.8) as c:
+        src(c, "#0B101C"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        c.set_line_width(8); src(c, "#E9EEF8", 0.5)
+        for k in range(-2, 8):
+            c.move_to(k * 220, 1700); c.line_to(k * 220 - 120, 1900); c.stroke()
+
+
+BGS.update(garage=bg_garage)
+GROUND.update(garage=1660)
+
+
+def pr_hole(c, x, y, s, t, o):
+    """Big round core-drilled hole in a thick brick-and-concrete wall, seen head-on; y = centre. o.glow: gold light
+    from the vault behind (default True); o.dust: falling dust; o.grow: hole opens up during the first 1.2 s."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#3A2A24"); c.rectangle(-560, -520, 1120, 1040); c.fill()
+    c.set_line_width(5); src(c, "#22160F")
+    for row in range(-6, 7):
+        yy = row * 80
+        c.move_to(-560, yy); c.line_to(560, yy); c.stroke()
+        off = 0 if row % 2 else 90
+        for k in range(-4, 5):
+            c.move_to(k * 180 + off, yy); c.line_to(k * 180 + off, yy + 80); c.stroke()
+    gr = sm(p(t, 0, 1.2)) if o.get("grow") else 1
+    R = 300 * (0.15 + 0.85 * gr)
+    src(c, "#9C9488"); c.arc(0, 0, R + 34, 0, 2 * math.pi); c.fill()                         # concrete ring
+    src(c, "#6E675E"); c.arc(0, 0, R + 14, 0, 2 * math.pi); c.fill()
+    src(c, "#05070C"); c.arc(0, 0, R, 0, 2 * math.pi); c.fill()
+    if o.get("glow", True):
+        g = cairo.RadialGradient(0, 40, 10, 0, 0, R)
+        g.add_color_stop_rgba(0, *rgb(C["warm"], 0.75)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.0))
+        c.set_source(g); c.arc(0, 0, R, 0, 2 * math.pi); c.fill()
+        for k in range(3):                                                                    # boxes behind
+            src(c, "#7A5A2A", 0.5); c.rectangle(-R * 0.6 + k * R * 0.42, -R * 0.35, R * 0.34, R * 0.26); c.fill()
+            c.rectangle(-R * 0.6 + k * R * 0.42, R * 0.0, R * 0.34, R * 0.26); c.fill()
+    if o.get("dust", True):
+        rnd = random.Random(5)
+        for i in range(40):
+            ph = rnd.random(); dx = rnd.uniform(-R, R)
+            yy = -R * 0.2 + ((t * 0.35 + ph) % 1) * (R + 520)
+            src(c, "#CFC6B8", 0.45); c.arc(dx, yy, rnd.uniform(2, 6), 0, 2 * math.pi); c.fill()
+    c.restore()
+
+
+def pr_alarm(c, x, y, s, t, o):
+    """Red fire-alarm call box with a flashing beacon on top and pulsing alarm rings; y = centre. o.text: plate text."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    on = (t * 3) % 1 < 0.5
+    for k in range(3):
+        ph = ((t * 1.2) + k / 3) % 1
+        c.set_line_width(10 * (1 - ph) + 2); src(c, C["red"], 0.55 * (1 - ph))
+        c.arc(0, -260, 80 + ph * 360, math.pi * 1.1, math.pi * 1.9); c.stroke()
+    glow(c, 0, -260, 360, C["red"], 0.55 if on else 0.2)
+    src(c, "#3A0C0C"); rrect(c, -70, -300, 140, 70, 20); c.fill()
+    src(c, "#FF3B30" if on else "#9E1F1A"); c.arc(0, -300, 62, math.pi, 2 * math.pi); c.fill()
+    src(c, "#B3171B"); rrect(c, -220, -220, 440, 440, 34); c.fill()
+    src(c, "#7A0E12"); rrect(c, -190, -190, 380, 380, 26); c.fill()
+    src(c, "#F2EEE8"); rrect(c, -140, -140, 280, 200, 14); c.fill()
+    src(c, "#B3171B"); c.arc(0, -40, 62, 0, 2 * math.pi); c.fill()
+    label(c, o.get("text", "ПОЖАР"), 0, 150, 56, "#FFFFFF", HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(hole=pr_hole, alarm=pr_alarm)
