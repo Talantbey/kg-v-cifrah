@@ -1,0 +1,465 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "100 000 яиц",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Украли 100 000 яиц за один вечер 🥚\nФевраль 2025 года, Пенсильвания: из прицепа у фабрики органических яиц вынесли около 100 000 яиц на $40 000 — в разгар яичного кризиса из-за птичьего гриппа. Полиция штата сказала, что такого ещё не видела; на февраль 2025-го подозреваемых нет.\nПоймают ли воров? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #сша #яйца #птичийгрипп",
+ "youtube": {
+  "title": "Из прицепа исчезли 100 000 яиц — за один вечер 🥚 #shorts",
+  "tags": [
+   "кража",
+   "яйца",
+   "100000 яиц",
+   "Пенсильвания",
+   "США",
+   "птичий грипп",
+   "яичный кризис",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража 100 000 яиц у Pete & Gerry's Organics, Гринкасл (Antrim Township), Пенсильвания, 01.02.2025 (YouTube y11)",
+  "source": "ABC News 05.02.2025 (Saturday ~8:40 pm, ~100,000 eggs, ~$40,000, rear of distribution trailer outside Pete & Gerry's Organics, Greencastle, PSP Chambersburg, investigation ongoing, no insight into how); CBS News 05/08.02.2025 (same facts, Franklin County, company statement 'committed to resolving it', police gave no details, eggs +160% 2019–2024, bird flu killed millions of hens in December); AP via Yahoo/TribLive 06.02.2025 (Antrim Township, Trooper Megan Frazer: 'In my career, I've never heard of a hundred thousand eggs being stolen', felony, no leads, avg $4.15/dozen Dec 2024, bird flu); Fortune 05.02 and 06.02.2025 ('police no leads', $40,000). Date 01.02.2025 = the Saturday before the 05.02 reports. No later report of an arrest found today (20.12.2026)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "100 000|ЯИЦ",
+   "subtitle": "Гринкасл · 01.02.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "eggs",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.3,
+     "n": 6,
+     "cols": 2
+    }
+   ],
+   "parts": [
+    [
+     "Сто тысяч яиц исчезли за один вечер.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сорок тысяч долларов. Из одного прицепа.",
+     "[40 000 $]. Из одного прицепа."
+    ]
+   ],
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.9,
+     "s": 0.75,
+     "nocab": true,
+     "open": true,
+     "empty": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 40000,
+    "pre": "$",
+    "suf": "",
+    "label": "УЩЕРБ",
+    "y": 0.24
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — полиция такого ещё не видела.",
+     "Досмотри — полиция {такого} ещё не видела."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пенсильвания, США. Субботний вечер.",
+     "[Пенсильвания], США. Суббота."
+    ]
+   ],
+   "bg": "road",
+   "props": [],
+   "sticker": "1. ПРИЦЕП",
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "У фабрики органических яиц стоит прицеп.",
+     "У фабрики [органических яиц] — прицеп."
+    ]
+   ],
+   "sticker": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "nocab": true,
+     "text": "EGGS"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцать сорок. Кто-то открывает его сзади.",
+     "20:40. Кто-то открывает его {сзади}."
+    ]
+   ],
+   "mood": "danger",
+   "info": {
+    "k": "clock",
+    "time": "20:40",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.18,
+     "s": 0.55,
+     "rim": "red",
+     "dir": 1
+    }
+   ],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И выносит сто тысяч яиц.",
+     "И выносит [100 000] яиц."
+    ]
+   ],
+   "info": null,
+   "cam": "shake",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.88,
+     "s": 0.8,
+     "nocab": true,
+     "open": true,
+     "text": "EGGS"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.15,
+     "s": 0.55,
+     "rim": "red",
+     "dir": -1,
+     "acc": [
+      "bag"
+     ]
+    }
+   ],
+   "stamp": "КРАЖА",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это больше восьми тысяч дюжин.",
+     "Это больше [8 000] дюжин."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "eggs",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.1,
+     "n": 9,
+     "cols": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "8 333",
+    "label": "ДЮЖИН ЯИЦ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но зачем кому-то столько яиц?",
+     "Но {зачем} кому-то столько яиц?"
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Америка как раз в яичном кризисе.",
+     "Америка — в [яичном кризисе]."
+    ]
+   ],
+   "sticker": "2. ДЕФИЦИТ",
+   "bg": "city",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Птичий грипп убивает миллионы кур.",
+     "{Птичий грипп} убивает миллионы кур."
+    ]
+   ],
+   "sticker": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "eggs",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.8,
+     "n": 4,
+     "gone": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дюжина стоит больше четырёх долларов.",
+     "Дюжина — больше [4 долларов]."
+    ]
+   ],
+   "mood": "night",
+   "bg": "black",
+   "props": [
+    {
+     "k": "eggs",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.9,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$4,15",
+    "label": "ДЮЖИНА · ДЕКАБРЬ 2024",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "С девятнадцатого года — плюс сто шестьдесят процентов.",
+     "С 2019-го — плюс [160%]."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 160,
+    "pre": "+",
+    "suf": "%",
+    "label": "ЦЕНА ЯИЦ 2019–2024",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дело берёт полиция штата.",
+     "Дело берёт [полиция штата]."
+    ]
+   ],
+   "info": null,
+   "bg": "office",
+   "props": [],
+   "sticker": "3. ОХОТА",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полицейская: за всю карьеру такого не слышала.",
+     "«За всю карьеру {такого} не слышала»."
+    ]
+   ],
+   "sticker": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Компания обещает помочь раскрыть кражу.",
+     "Компания обещает [помочь следствию]."
+    ]
+   ],
+   "figs": [],
+   "bg": "board",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "text": "100 000 ЯИЦ УКРАДЕНЫ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Как вывезли груз — полиция молчит.",
+     "Как вывезли груз — {полиция молчит}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.78
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На февраль двадцать пятого — подозреваемых нет.",
+     "На [февраль 2025] — {подозреваемых нет}."
+    ]
+   ],
+   "bg": "street",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "nocab": true,
+     "open": true,
+     "empty": true,
+     "text": "EGGS"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Где сто тысяч яиц — неизвестно.",
+     "Где [100 000] яиц — {неизвестно}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "eggs",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.9,
+     "n": 5,
+     "gone": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Поймают ли воров? Пиши: да или нет.",
+     "Поймают? Пиши: [да] или {нет}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -5370,3 +5370,169 @@ def pr_ring(c, x, y, s, t, o):
 
 
 PROPS.update(bike=pr_bike, ring=pr_ring)
+
+
+# ============================================================ eggs, semi-trailer, Street View, camera car, copper gold (YouTube 2026-12-20)
+def pr_eggs(c, x, y, s, t, o):
+    """Stack of open egg trays (6 eggs a row seen at a slight top angle); y = bottom; o.n = trays (default 5);
+    o.cols = stacks side by side (default 1); o.gone: only empty trays (no eggs)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 5)); cols = int(o.get("cols", 1)); tw_, th = 300, 46
+    glow(c, 0, -n * th / 2, 160 + 40 * n, C["warm"], 0.12)
+    for ci in range(cols):
+        cx = (ci - (cols - 1) / 2) * (tw_ + 24)
+        for r in range(n):
+            y0 = -r * th
+            src(c, "#8C7B63"); rrect(c, cx - tw_ / 2, y0 - th + 6, tw_, th - 6, 6); c.fill()
+            src(c, "#A8977C"); c.rectangle(cx - tw_ / 2, y0 - th + 6, tw_, 8); c.fill()
+            if not o.get("gone") and r == n - 1:
+                for k in range(6):
+                    ex = cx - tw_ / 2 + 28 + k * 49
+                    src(c, "#F6EBDD"); c.save(); c.translate(ex, y0 - th - 6); c.scale(1, 1.25); c.arc(0, 0, 21, 0, 6.3); c.restore(); c.fill()
+                    src(c, "#FFFFFF", 0.7); c.arc(ex - 7, y0 - th - 16, 6, 0, 6.3); c.fill()
+            elif not o.get("gone"):
+                for k in range(6):
+                    ex = cx - tw_ / 2 + 28 + k * 49
+                    src(c, "#E9DCC8"); c.arc(ex, y0 - th + 4, 17, 3.3, 6.1); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 70, 54, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_trailer(c, x, y, s, t, o):
+    """Semi-truck: box trailer (o.text on the side) + cab; y = ground; o.dir; o.open: rear doors open showing
+    egg trays inside (o.empty: dark, nothing inside); o.nocab: trailer alone (parked); o.col = trailer colour."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 560, 0, 6.3); c.fill(); c.restore()
+    col = o.get("col", "#DCE3EE")
+    L, R, H = -470, 230, 400
+    src(c, col); rrect(c, L, -H - 70, R - L, H, 8); c.fill()
+    src(c, "#000000", 0.12)
+    for k in range(L + 50, R, 60):
+        c.rectangle(k, -H - 60, 4, H - 20); c.fill()
+    src(c, "#2C3646"); c.rectangle(L, -80, R - L, 12); c.fill()
+    for wx in (L + 70, L + 190):
+        src(c, "#000000"); c.arc(wx, -42, 44, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -42, 16, 0, 6.3); c.fill()
+    if o.get("text"):
+        label(c, o["text"], (L + R) / 2, -H / 2 - 70, 64, "#2A3446", HEADF, shadow=False)
+    if not o.get("nocab"):
+        src(c, "#B3362F"); rrect(c, R + 20, -330, 200, 260, 18); c.fill()
+        src(c, "#1F3159"); c.rectangle(R + 100, -305, 100, 90); c.fill()
+        src(c, "#7A231F"); c.rectangle(R + 20, -110, 220, 40); c.fill()
+        for wx in (R + 70, R + 190):
+            src(c, "#000000"); c.arc(wx, -42, 44, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -42, 16, 0, 6.3); c.fill()
+        glow(c, R + 225, -120, 40, "#FFF3C4", 0.8)
+    else:
+        src(c, "#2C3646"); c.rectangle(R - 60, -70, 14, 70); c.fill()      # landing gear
+    glow(c, L - 2, -110, 26, C["red"], 0.85)
+    if o.get("open"):
+        # rear end view inset: open doors at the left end
+        src(c, "#0A0D14"); c.rectangle(L + 10, -H - 60, 150, H - 20); c.fill()
+        if not o.get("empty"):
+            for r in range(6):
+                for k in range(2):
+                    src(c, "#8C7B63"); c.rectangle(L + 18 + k * 70, -100 - r * 50, 62, 40); c.fill()
+                    src(c, "#F6EBDD"); c.arc(L + 34 + k * 70, -104 - r * 50, 9, 3.2, 6.2); c.fill()
+                    c.arc(L + 64 + k * 70, -104 - r * 50, 9, 3.2, 6.2); c.fill()
+        src(c, mix(col, "#000000", 0.25)); c.move_to(L, -H - 70); c.line_to(L - 110, -H - 40); c.line_to(L - 110, -100); c.line_to(L, -70); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_streetview(c, x, y, s, t, o):
+    """Phone/monitor-style Street View screenshot: a street with a fruit shop (green awning, crates), two pixelated
+    faceless men talking, a yellow pegman and arrows; y = centre. o.zoom: red circle pulses around the left man;
+    o.text: caption bar under the screen; o.blur: the whole picture is blocky (low-res)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    W, H = 760, 520
+    src(c, "#05070D"); rrect(c, -W / 2 - 22, -H / 2 - 22, W + 44, H + 44, 30); c.fill()
+    c.save(); c.rectangle(-W / 2, -H / 2, W, H); c.clip()
+    g = cairo.LinearGradient(0, -H / 2, 0, H / 2); g.add_color_stop_rgb(0, *rgb("#9CC6F0")[:3]); g.add_color_stop_rgb(1, *rgb("#D9E7F5")[:3])
+    c.set_source(g); c.rectangle(-W / 2, -H / 2, W, H); c.fill()
+    src(c, "#E7D9C0"); c.rectangle(-W / 2, -H / 2 + 40, W, 330); c.fill()                 # building
+    src(c, "#C8B79A")
+    for wx in (-300, -120, 60, 240):
+        c.rectangle(wx, -H / 2 + 70, 90, 70); c.fill()
+    for k in range(9):                                                                     # green striped awning
+        src(c, "#2E8B57" if k % 2 == 0 else "#F2F2F2"); c.rectangle(-W / 2 + 40 + k * 76, -H / 2 + 175, 76, 44); c.fill()
+    src(c, "#3B2A1A"); c.rectangle(-W / 2 + 40, -H / 2 + 219, 684, 150); c.fill()       # shop interior
+    for k in range(6):                                                                     # fruit crates
+        bx = -W / 2 + 60 + k * 112
+        src(c, "#A9743F"); c.rectangle(bx, -H / 2 + 300, 96, 60); c.fill()
+        for q in range(4):
+            src(c, ["#E5262A", "#FF8A1F", "#FFC83D", "#4CAF50"][(k + q) % 4]); c.arc(bx + 14 + q * 22, -H / 2 + 300, 12, 0, 6.3); c.fill()
+    src(c, "#8D949E"); c.rectangle(-W / 2, -H / 2 + 370, W, H - 370); c.fill()         # pavement
+    # two men
+    for i, (mx, sc) in enumerate(((-90, 1.0), (60, 0.96))):
+        hy = -H / 2 + 250
+        src(c, "#1B2433"); rrect(c, mx - 38, hy + 40, 76, 150, 20); c.fill()
+        src(c, "#2A3346"); c.rectangle(mx - 30, hy + 180, 22, 90); c.fill(); c.rectangle(mx + 8, hy + 180, 22, 90); c.fill()
+        # pixelated head
+        for a in range(3):
+            for b in range(3):
+                src(c, ["#C9A68A", "#B38C70", "#D4B49A"][(a + b + i) % 3]); c.rectangle(mx - 27 + a * 18, hy - 22 + b * 18, 18, 18); c.fill()
+    if o.get("blur"):
+        for a in range(0, W, 40):
+            for b in range(0, H, 40):
+                src(c, "#FFFFFF", 0.05 * ((a // 40 + b // 40) % 2)); c.rectangle(-W / 2 + a, -H / 2 + b, 40, 40); c.fill()
+    # street view UI: arrows + pegman
+    src(c, "#FFFFFF", 0.85)
+    for ax in (-60, 60):
+        c.move_to(ax - 30, H / 2 - 40); c.line_to(ax, H / 2 - 70); c.line_to(ax + 30, H / 2 - 40); c.close_path(); c.fill()
+    src(c, "#FFC83D"); c.arc(W / 2 - 50, -H / 2 + 45, 14, 0, 6.3); c.fill(); rrect(c, W / 2 - 64, -H / 2 + 62, 28, 44, 8); c.fill()
+    c.restore()
+    if o.get("zoom"):
+        k = 0.5 + 0.5 * math.sin(t * 6)
+        c.set_line_width(10); src(c, C["red"], 0.8 + 0.2 * k); c.arc(-90, -H / 2 + 260, 78 + 8 * k, 0, 6.3); c.stroke()
+    if o.get("text"):
+        label(c, o["text"], 0, H / 2 + 70, 52, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_camcar(c, x, y, s, t, o):
+    """Street-mapping car: a small hatchback with a tall mast and a ball camera on the roof (generic, no logo);
+    y = ground; o.dir; o.flash: the camera flashes."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 300, 0, 6.3); c.restore(); c.fill()
+    src(c, "#E9EEF5")
+    c.move_to(-240, -30); c.line_to(-235, -150); c.line_to(-120, -230); c.line_to(120, -230); c.line_to(200, -130)
+    c.line_to(250, -110); c.line_to(255, -30); c.close_path(); c.fill()
+    src(c, "#1F3159"); c.move_to(-200, -150); c.line_to(-120, -210); c.line_to(-10, -210); c.line_to(-10, -150); c.close_path(); c.fill()
+    c.move_to(10, -210); c.line_to(110, -210); c.line_to(170, -150); c.line_to(10, -150); c.close_path(); c.fill()
+    for wx in (-150, 160):
+        src(c, "#000000"); c.arc(wx, -30, 48, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -30, 18, 0, 6.3); c.fill()
+    src(c, "#3A4250"); c.rectangle(-12, -430, 24, 200); c.fill()
+    src(c, "#1A1F29"); c.arc(0, -470, 52, 0, 6.3); c.fill()
+    for k in range(6):
+        a = k * 1.047 + t * 0.6
+        src(c, "#86B6FF", 0.9); c.arc(math.cos(a) * 30, -470 + math.sin(a) * 30, 9, 0, 6.3); c.fill()
+    if o.get("flash", True) and (t * 1.5) % 1 < 0.15:
+        glow(c, 0, -470, 220, "#FFFFFF", 0.7)
+    glow(c, 252, -80, 36, "#FFF3C4", 0.8)
+    c.restore()
+
+
+def pr_copperbars(c, x, y, s, t, o):
+    """Gold bars like goldbars, but o.reveal (0..1, animated with o.at seconds) scrapes the top bar: a copper-red
+    gash spreads across it, with sparks; o.cut: the front bar is sawn in half showing a copper core."""
+    pr_goldbars(c, x, y, s, t, o)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 4)); bw, bh = 150, 58
+    at = o.get("at", 0.3)
+    k = max(0.0, min(1.0, (t - at) / 0.8)) if o.get("reveal") else 0
+    if k > 0:
+        top = -(n - 1) * (bh - 6)
+        src(c, "#B5562A"); c.move_to(-50 * k, top - bh + 18); c.line_to(55 * k, top - bh + 12); c.line_to(60 * k, top - bh + 30)
+        c.line_to(-45 * k, top - bh + 38); c.close_path(); c.fill()
+        src(c, "#E07A45", 0.9); c.rectangle(-40 * k, top - bh + 20, 80 * k, 5); c.fill()
+        for i in range(6):
+            ph = (t * 2.2 + i / 6) % 1
+            glow(c, 55 * k + ph * 60, top - bh + 20 - ph * 70 + i * 4, 14, C["ora"], 0.9 * (1 - ph))
+    if o.get("cut"):
+        cx = -((n - 1) / 2) * (bw + 8)
+        src(c, "#B5562A"); c.move_to(cx - 4, 0); c.line_to(cx + 4, 0); c.line_to(cx + 14, -bh); c.line_to(cx + 2, -bh); c.close_path(); c.fill()
+        glow(c, cx + 6, -bh / 2, 60, "#E07A45", 0.6)
+        label(c, "Cu", cx, 50, 52, "#E07A45", HEADF)
+    c.restore()
+
+
+PROPS.update(eggs=pr_eggs, trailer=pr_trailer, streetview=pr_streetview, camcar=pr_camcar, copperbars=pr_copperbars)
