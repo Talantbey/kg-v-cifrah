@@ -1,0 +1,492 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Найден на карте",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Беглого мафиози нашли по снимку улицы в онлайн-картах 🗺️\nВ 2002 году осуждённый пожизненно за убийство сицилийский мафиози сбежал из римской тюрьмы Ребиббия во время съёмок фильма. Почти 20 лет спустя следователи увидели на панораме улицы в испанском Галапагаре мужчину у фруктовой лавки, а фото повара в соцсетях подтвердило догадку. 17 декабря 2021 года его арестовали, в феврале 2022-го вернули в Италию.\nУдача или работа сыщиков? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мафия #италия #испания #побег",
+ "youtube": {
+  "title": "Мафиози прятался 20 лет — его выдала онлайн-карта 🗺️ #shorts",
+  "tags": [
+   "мафия",
+   "побег",
+   "Google Street View",
+   "онлайн-карты",
+   "Италия",
+   "Испания",
+   "Галапагар",
+   "арест",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Арест беглого мафиози (Стидда) в Галапагаре по снимку Google Street View, 17.12.2021; экстрадиция 11.02.2022 (YouTube y13)",
+  "source": "Euronews 06.01.2022 (escaped Rome prison 2002, ~20 years on the run, greengrocer and cook, 'How did you find me? I haven't even phoned my family for 10 years', two-year joint Italy–Spain operation, awaiting extradition); ITV 06.01.2022 (escape during film shoot, two men outside fruit shop, pixelated, restaurant listing, chef 'Manuel' by pizza oven, scar on left side of chin, arrest 17.12.2021 Galapagar); The National 06.01.2022 (Rebibbia, life sentence 2003 for murder, fruit shop image, Facebook photo of chef, scar, 'Manuel', Altiero quote); CTV/AP (17.12.2021, Galapagar north of Madrid, life for murder in absentia 2003, produce shop, restaurant under false name); Sky TG24 11.02.2022 (Rebibbia 2002 escape during film scenes, mixed with visitors, landed at Fiumicino from Madrid, DIA + Spanish police, maximum-security prison); ANSA 11.02.2022 (returned to Italy 11.02, arrested Galapagar 17.12, posing as restaurateur); LiveSicilia (26.06.2002 escape during TV shoot, ergastolo for 1989 murder, 'Come avete fatto a trovarmi?', no phone calls to family, chef Manuel on Facebook). Convicted person, but name not used in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "НАЙДЕН|НА КАРТЕ",
+   "subtitle": "Галапагар · 17.12.2021",
+   "status": "АРЕСТ",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "streetview",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "zoom": true
+    }
+   ],
+   "parts": [
+    [
+     "Мафиози скрывался почти двадцать лет. Выдала карта.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Пожизненный срок за убийство — а он на свободе.",
+     "{Пожизненно} за убийство — а он на свободе."
+    ]
+   ],
+   "props": [],
+   "bg": "prison",
+   "stamp": "ПОЖИЗНЕННО",
+   "stamp_at": 0.4,
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — одного снимка оказалось мало.",
+     "Досмотри — одного снимка {было мало}."
+    ]
+   ],
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Рим. Тюрьма Ребиббия.",
+     "Рим. Тюрьма [Ребиббия]."
+    ]
+   ],
+   "props": [],
+   "sticker": "1. ПОБЕГ",
+   "info": {
+    "k": "date",
+    "d": "26",
+    "m": "ИЮНЯ",
+    "year": "2002",
+    "y": 0.3
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В тюрьме как раз снимают кино.",
+     "В тюрьме снимают [кино]."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "lamp",
+     "x": 0.25,
+     "y": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.6,
+     "s": 0.5
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сицилийский мафиози смешивается с посетителями.",
+     "Мафиози смешивается {с посетителями}."
+    ]
+   ],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.45,
+     "s": 0.5
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.62,
+     "s": 0.55,
+     "rim": "red",
+     "dir": 1,
+     "move": 25
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И выходит на свободу.",
+     "И выходит [на свободу]."
+    ]
+   ],
+   "cam": "shake",
+   "stamp": "ПОБЕГ",
+   "stamp_at": 0.3,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.6,
+     "rim": "red",
+     "dir": 1,
+     "move": 90
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И исчезает почти на двадцать лет.",
+     "И исчезает почти на [20 лет]."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "props": [],
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 19,
+    "pre": "",
+    "suf": " ЛЕТ",
+    "label": "В БЕГАХ · 2002–2021",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но в архивах онлайн-карт — улика.",
+     "Но в [онлайн-картах] — улика."
+    ]
+   ],
+   "info": null,
+   "sticker": "2. СНИМОК",
+   "bg": "street",
+   "props": [
+    {
+     "k": "camcar",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9,
+     "dir": 1
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Испания, городок Галапагар под Мадридом.",
+     "Испания, [Галапагар] под Мадридом."
+    ]
+   ],
+   "sticker": null,
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.2,
+      "РИМ"
+     ],
+     [
+      0.72,
+      0.36,
+      "ГАЛАПАГАР"
+     ]
+    ],
+    "label": "2002 → 2021",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Снимок улицы. Двое у фруктовой лавки.",
+     "Снимок улицы. Двое у [фруктовой лавки]."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "streetview",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Лицо размыто. Но фигура знакома.",
+     "Лицо размыто. Но фигура {знакома}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "streetview",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.1,
+     "zoom": true
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Рядом находят маленький ресторан.",
+     "Рядом находят [ресторан]."
+    ]
+   ],
+   "sticker": "3. ПОВАР",
+   "bg": "street",
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "text": "LA COCINA",
+     "col": "#8A3B1E"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В соцсетях — фото его повара.",
+     "В соцсетях — фото [повара]."
+    ]
+   ],
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.1,
+     "mode": "ok",
+     "text": "ЧЕФ МАНУЭЛЬ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Шрам на подбородке. Это он.",
+     "Шрам на подбородке. {Это он}."
+    ]
+   ],
+   "mood": "danger",
+   "stamp": "СОВПАЛО",
+   "stamp_at": 0.45,
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0
+    }
+   ],
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Семнадцатое декабря двадцать первого. Арест.",
+     "17 декабря 2021-го. {Арест}."
+    ]
+   ],
+   "bg": "street",
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.52,
+     "s": 0.6,
+     "dir": -1
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.55
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его первые слова: как вы меня нашли?",
+     "«Как вы меня [нашли]?»"
+    ]
+   ],
+   "stamp": null,
+   "fx": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.65,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.82
+    }
+   ],
+   "bg": "office"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Я десять лет даже семье не звонил.",
+     "«Я [10 лет] даже семье не звонил»."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В феврале двадцать второго — снова Италия.",
+     "Февраль 2022-го — {снова в Италии}."
+    ]
+   ],
+   "frame": null,
+   "bg": "airport",
+   "figs": [],
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Там его ждёт пожизненный срок.",
+     "Его ждёт [пожизненный срок]."
+    ]
+   ],
+   "bg": "prison",
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.35
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Удача или работа сыщиков? Пиши свою версию.",
+     "[Удача] или {работа сыщиков}? Пиши!"
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "streetview",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "zoom": true
+    }
+   ]
+  }
+ ]
+}
