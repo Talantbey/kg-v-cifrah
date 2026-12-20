@@ -1,0 +1,491 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "83 тонны «золота»",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Банки взяли в залог 83 тонны «золота» — а это была медь 🪙\nЮвелирная компания из Уханя с 2015 года брала кредиты под золотые слитки — всего около 20 млрд юаней (≈ $2,8 млрд) у как минимум 14 финансовых организаций. В 2020 году кредиторы проверили залог: под позолотой оказался медный сплав. В мае 2024-го суд в Ухане приговорил основателя компании к пожизненному сроку (приговор первой инстанции) и конфисковал всё его имущество.\nКак банки не заметили? Халатность или подкуп 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мошенничество #китай #золото #банки",
+ "youtube": {
+  "title": "Банки взяли в залог 83 тонны золота — а внутри был сюрприз 🪙 #shorts",
+  "tags": [
+   "мошенничество",
+   "золото",
+   "фальшивое золото",
+   "медь",
+   "Китай",
+   "Ухань",
+   "банки",
+   "кредиты",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Дело Kingold Jewelry (Ухань): 83 т позолоченной меди в залоге, ≈20–25 млрд юаней кредитов; приговор основателю 28.05.2024 (YouTube y15)",
+  "source": "SCMP 2020 (83 tonnes of gold bars as loan collateral turned out to be gilded copper; 20bn yuan / $2.8bn over five years; at least 14 financial institutions; company denies wrongdoing); OCCRP 02.07.2020 (83 t, $2.8bn, over a dozen lenders, Nasdaq-listed, shares fell); Caixin 28.04.2026 (Au999.9 collateral was gilded copper alloy; 25.3bn yuan / $3.7bn from 15 institutions 2015–2020; 2020 default exposed the fraud; PICC P&C insurance; founder sentenced to life in May 2024 for fraud and bribery, assets confiscated — partly from page digest); Sina Finance/Jiemian 29.05.2024 (verdict 28.05.2024 Wuhan Intermediate People's Court: life imprisonment, confiscation of all personal property, contract fraud + bribery; first instance; ~20bn yuan financing from 2015; trusts tested samples in 2020 and found fake gold); ifeng/China Newsweek 11.06.2024 (verdict 28.05.2024, 18 defendants, 25.345bn yuan from 15 institutions, 金包铜, May 2020 inspection, founder detained 09.2020, insurers' liability disputed). Founder convicted (first instance); name not used in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "83 ТОННЫ|«ЗОЛОТА»",
+   "subtitle": "Ухань · 28.05.2024",
+   "status": "ПРИГОВОР",
+   "bg": "vault",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5,
+     "stamp": "999.9"
+    }
+   ],
+   "parts": [
+    [
+     "Восемьдесят три тонны золота. Под него дают миллиарды.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Почти три миллиарда долларов кредитов.",
+     "Почти [2,8 млрд $] кредитов."
+    ]
+   ],
+   "bg": "bank",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$2,8 МЛРД",
+    "label": "КРЕДИТЫ",
+    "y": 0.24
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — внутри слитков сюрприз.",
+     "Досмотри — внутри слитков {сюрприз}."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Китай, город Ухань. Ювелирная компания.",
+     "Китай, [Ухань]. Ювелирная компания."
+    ]
+   ],
+   "sticker": "1. ЗАЛОГ",
+   "bg": "city",
+   "props": [],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Её акции торгуются в Америке.",
+     "Её акции — на [бирже в США]."
+    ]
+   ],
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "ok",
+     "text": "NASDAQ"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "С пятнадцатого года она берёт кредиты.",
+     "С [2015-го] она берёт кредиты."
+    ]
+   ],
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В залог — золотые слитки.",
+     "В залог — [золотые слитки]."
+    ]
+   ],
+   "figs": [],
+   "bg": "vault",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5,
+     "stamp": "999.9"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И слитки ещё и застрахованы.",
+     "И слитки [застрахованы]."
+    ]
+   ],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.2,
+     "n": 4
+    },
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.7,
+     "text": "СТРАХОВКА"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Кредиторов — не меньше четырнадцати.",
+     "Кредиторов — не меньше [14]."
+    ]
+   ],
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 14,
+    "label": "БАНКИ И ТРАСТЫ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но выплаты по кредитам срываются.",
+     "Но выплаты {срываются}."
+    ]
+   ],
+   "info": null,
+   "bg": "bank",
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ПРОСРОЧКА"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двадцатый год. Кредиторы проверяют залог.",
+     "2020-й. Кредиторы [проверяют залог]."
+    ]
+   ],
+   "sticker": "2. ПРОВЕРКА",
+   "mood": "night",
+   "bg": "vault",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5,
+     "stamp": "999.9"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.18,
+     "s": 0.5,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Слиток вскрывают. А под золотом…",
+     "Слиток вскрывают. А под золотом…"
+    ]
+   ],
+   "sticker": null,
+   "figs": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "props": [
+    {
+     "k": "copperbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5,
+     "stamp": "999.9",
+     "reveal": true,
+     "at": 1.7
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Медный сплав.",
+     "{Медный сплав}."
+    ]
+   ],
+   "frame": null,
+   "mood": "danger",
+   "cam": "shake",
+   "stamp": "МЕДЬ",
+   "stamp_at": 0.2,
+   "props": [
+    {
+     "k": "copperbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5,
+     "cut": true,
+     "reveal": true,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Восемьдесят три тонны позолоченной меди.",
+     "[83 тонны] позолоченной меди."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "copperbars",
+     "x": 0.5,
+     "y": 0.94,
+     "s": 1.0,
+     "n": 5,
+     "cut": true
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "83 Т",
+    "label": "«ЗОЛОТА» В ЗАЛОГЕ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Основателя компании арестовывают.",
+     "Основателя компании [арестовывают]."
+    ]
+   ],
+   "info": null,
+   "sticker": "3. ПРИГОВОР",
+   "bg": "street",
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По данным суда — двадцать пять миллиардов юаней.",
+     "По данным суда — [25 млрд юаней]."
+    ]
+   ],
+   "sticker": null,
+   "fx": [],
+   "mood": "night",
+   "bg": "black",
+   "props": [],
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "≈ $3,7 МЛРД",
+    "label": "25,3 МЛРД ЮАНЕЙ · 15 КРЕДИТОРОВ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Май двадцать четвёртого. Суд в Ухане.",
+     "Май [2024-го]. Суд в Ухане."
+    ]
+   ],
+   "info": null,
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Основатель получает пожизненный срок.",
+     "Основатель — {пожизненный срок}."
+    ]
+   ],
+   "stamp": "ПОЖИЗНЕННО",
+   "stamp_at": 0.4,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Всё его имущество конфискуют.",
+     "Всё имущество — [конфисковать]."
+    ]
+   ],
+   "stamp": null,
+   "bg": "vault",
+   "props": [
+    {
+     "k": "copperbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.2,
+     "n": 4,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Одна из крупнейших золотых афер Китая.",
+     "Одна из [крупнейших] афер Китая."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Как банки не заметили? Пиши: халатность или подкуп.",
+     "Пиши: [халатность] или {подкуп}?"
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ]
+  }
+ ]
+}

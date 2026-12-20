@@ -5512,26 +5512,39 @@ def pr_camcar(c, x, y, s, t, o):
 
 
 def pr_copperbars(c, x, y, s, t, o):
-    """Gold bars like goldbars, but o.reveal (0..1, animated with o.at seconds) scrapes the top bar: a copper-red
-    gash spreads across it, with sparks; o.cut: the front bar is sawn in half showing a copper core."""
+    """Gold bars like goldbars, but turning out to be copper: o.reveal wipes a copper colour over every bar from left
+    to right (starting at o.at seconds, 0.9 s long), keeping only thin gold edges, with sparks on the wipe front;
+    o.cut: everything already copper and a big «Cu» tag above the stack."""
     pr_goldbars(c, x, y, s, t, o)
     c.save(); c.translate(x, y); c.scale(s, s)
     n = int(o.get("n", 4)); bw, bh = 150, 58
-    at = o.get("at", 0.3)
-    k = max(0.0, min(1.0, (t - at) / 0.8)) if o.get("reveal") else 0
-    if k > 0:
-        top = -(n - 1) * (bh - 6)
-        src(c, "#B5562A"); c.move_to(-50 * k, top - bh + 18); c.line_to(55 * k, top - bh + 12); c.line_to(60 * k, top - bh + 30)
-        c.line_to(-45 * k, top - bh + 38); c.close_path(); c.fill()
-        src(c, "#E07A45", 0.9); c.rectangle(-40 * k, top - bh + 20, 80 * k, 5); c.fill()
-        for i in range(6):
-            ph = (t * 2.2 + i / 6) % 1
-            glow(c, 55 * k + ph * 60, top - bh + 20 - ph * 70 + i * 4, 14, C["ora"], 0.9 * (1 - ph))
+    W = (bw + 8) * n
     if o.get("cut"):
-        cx = -((n - 1) / 2) * (bw + 8)
-        src(c, "#B5562A"); c.move_to(cx - 4, 0); c.line_to(cx + 4, 0); c.line_to(cx + 14, -bh); c.line_to(cx + 2, -bh); c.close_path(); c.fill()
-        glow(c, cx + 6, -bh / 2, 60, "#E07A45", 0.6)
-        label(c, "Cu", cx, 50, 52, "#E07A45", HEADF)
+        k = 1.0
+    elif o.get("reveal"):
+        k = max(0.0, min(1.0, (t - o.get("at", 0.3)) / 0.9))
+    else:
+        k = 0.0
+    if k > 0:
+        c.save(); c.rectangle(-W / 2 - 10, -bh * n - 10, (W + 20) * k, bh * n + 20); c.clip()
+        for r in range(n):
+            kk = n - r; y0 = -r * (bh - 6)
+            for i in range(kk):
+                cx = (i - (kk - 1) / 2) * (bw + 8)
+                c.move_to(cx - bw / 2 + 8, y0 - 4); c.line_to(cx + bw / 2 - 8, y0 - 4)
+                c.line_to(cx + bw / 2 - 28, y0 - bh + 8); c.line_to(cx - bw / 2 + 28, y0 - bh + 8); c.close_path()
+                g = cairo.LinearGradient(0, y0 - bh, 0, y0)
+                g.add_color_stop_rgba(0, *rgb("#E08A5A")); g.add_color_stop_rgba(0.5, *rgb("#B8582C")); g.add_color_stop_rgba(1, *rgb("#7A3216"))
+                c.set_source(g); c.fill()
+        c.restore()
+        if k < 1:
+            fx = -W / 2 - 10 + (W + 20) * k
+            for i in range(8):
+                ph = (t * 2.4 + i / 8) % 1
+                glow(c, fx + ph * 50, -bh * n * (i / 8) - ph * 60, 18, C["ora"], 0.9 * (1 - ph))
+        glow(c, 0, -bh * n / 2, 140 + 50 * n, "#E07A45", 0.18 * k)
+    if o.get("cut"):
+        label(c, "Cu", 0, -bh * n - 70, 110, "#F08A55", HEADF)
     c.restore()
 
 
