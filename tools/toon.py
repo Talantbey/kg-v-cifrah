@@ -5549,3 +5549,286 @@ def pr_copperbars(c, x, y, s, t, o):
 
 
 PROPS.update(eggs=pr_eggs, trailer=pr_trailer, streetview=pr_streetview, camcar=pr_camcar, copperbars=pr_copperbars)
+
+
+# ============================================================ YouTube 2026-12-20 batch B: Sycamore Gap (lone tree in a dip by
+# a Roman wall, felling animation, chainsaw), Manching (Celtic gold «rainbow cups», telecom cabinet with cut fibres),
+# fake pilot (crew ID badge on a lanyard)
+
+def pr_sycamore(c, x, y, s, t, o):
+    """Lone round-crowned sycamore; y = base of the trunk. o.fall_at: from that second the tree tips over to the right
+    (1.3 s, with a bounce); o.angle: fixed tilt in degrees (90 = lying); o.stump: only the cut stump is left (with fresh
+    pale cut face; o.shoots adds small green shoots); o.glow (default True): moonlit rim."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("stump"):
+        src(c, "#000000", 0.4); c.save(); c.scale(1, 0.16); c.arc(0, 0, 150, 0, 6.3); c.fill(); c.restore()
+        src(c, "#3A2A1E"); c.move_to(-70, 0); c.line_to(-52, -70); c.line_to(52, -70); c.line_to(70, 0); c.close_path(); c.fill()
+        src(c, "#E8C98F"); c.save(); c.translate(0, -70); c.scale(1, 0.32); c.arc(0, 0, 54, 0, 6.3); c.fill(); c.restore()
+        c.set_line_width(3); src(c, "#B08850")
+        for r in (14, 28, 42):
+            c.save(); c.translate(0, -70); c.scale(1, 0.32); c.arc(0, 0, r, 0, 6.3); c.stroke(); c.restore()
+        if o.get("shoots"):
+            for k, (dx, h) in enumerate(((-44, 70), (40, 90), (-10, 55))):
+                sw = 4 * math.sin(t * 2 + k)
+                c.set_line_width(5); src(c, "#4FA35E"); c.move_to(dx, -40); c.curve_to(dx, -40 - h * 0.5, dx + sw, -40 - h * 0.8, dx + sw, -40 - h); c.stroke()
+                src(c, "#6CCB74"); c.save(); c.translate(dx + sw, -40 - h); c.rotate(0.6); c.scale(1, 0.55); c.arc(0, 0, 18, 0, 6.3); c.fill(); c.restore()
+        c.restore(); return
+    ang = o.get("angle", 0)
+    if o.get("fall_at") is not None:
+        k = max(0.0, min(1.0, (t - o["fall_at"]) / 1.3))
+        ang = 62 * (k ** 2.2)
+        if k >= 1:
+            ang = 62 - 4 * math.exp(-(t - o["fall_at"] - 1.3) * 6) * abs(math.sin((t - o["fall_at"] - 1.3) * 18))
+    # stump stays when tilted
+    if ang > 0:
+        src(c, "#3A2A1E"); c.move_to(-46, 0); c.line_to(-40, -40); c.line_to(40, -40); c.line_to(46, 0); c.close_path(); c.fill()
+        src(c, "#E8C98F"); c.save(); c.translate(0, -40); c.scale(1, 0.3); c.arc(0, 0, 38, 0, 6.3); c.fill(); c.restore()
+    src(c, "#000000", 0.35); c.save(); c.scale(1, 0.14); c.arc(0, 0, 260, 0, 6.3); c.fill(); c.restore()
+    c.save()
+    if ang > 0:
+        c.translate(30, -40); c.rotate(math.radians(ang)); c.translate(-30, 40)
+    # trunk + main branches
+    src(c, "#2B1F17")
+    c.move_to(-46, 0); c.curve_to(-40, -150, -30, -260, -26, -380); c.line_to(26, -380); c.curve_to(30, -260, 40, -150, 46, 0)
+    c.close_path(); c.fill()
+    c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for a, l in ((-0.75, 220), (0.7, 230), (-0.2, 240), (0.25, 210)):
+        c.move_to(0, -360); c.line_to(math.sin(a) * l, -360 - math.cos(a) * l); c.stroke()
+    c.set_line_cap(cairo.LINE_CAP_BUTT)
+    # crown: clustered blobs
+    rnd = random.Random(42)
+    blobs = [(rnd.uniform(-260, 260), rnd.uniform(-760, -420), rnd.uniform(90, 150)) for _ in range(26)]
+    sway = 6 * math.sin(t * 1.3)
+    for bx, by, br in blobs:
+        src(c, "#14301F"); c.arc(bx + sway * (by / -700), by, br, 0, 6.3); c.fill()
+    for bx, by, br in blobs:
+        if by < -560 or bx > 80:
+            src(c, "#2C5A3C", 0.9); c.arc(bx + sway * (by / -700) + br * 0.18, by - br * 0.2, br * 0.62, 0, 6.3); c.fill()
+    if o.get("glow", True):
+        for bx, by, br in blobs[:10]:
+            src(c, "#9FC9B0", 0.16); c.arc(bx + br * 0.35, by - br * 0.4, br * 0.35, 0, 6.3); c.fill()
+    c.restore()
+    c.restore()
+
+
+def bg_gap(ctx, t, cam, sc):
+    """Moorland at night: two grassy hills meeting in a dip, an old stone wall running along the crests and down into
+    the dip; a lone sycamore stands in the dip (sc.tree: full (default) | fall (falls at sc.fall_at, default 0.6) |
+    felled (lying across the wall) | stump | shoots | none). Storm clouds; ground for figures 1700."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#050B1C", "#1C2B4A"); stars(c, t, 40, 500); moon(c, 820, 360, 54)
+        for i in range(4):
+            xx = ((i * 330 + t * 25) % (W + 700)) - 350
+            src(c, "#0C1428", 0.75); c.save(); c.translate(xx, 260 + i * 90); c.scale(2.4, 0.5); c.arc(0, 0, 160, 0, 6.3); c.fill(); c.restore()
+    with Layer(ctx, cam, 0.35) as c:
+        src(c, "#0E1A2E"); c.move_to(-400, 1050); c.curve_to(0, 900, 300, 980, W / 2, 1250)
+        c.curve_to(W - 300, 980, W, 880, W + 400, 1020); c.line_to(W + 400, H + 400); c.line_to(-400, H + 400); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.55) as c:
+        # near hills with the dip at (W/2, 1420)
+        def crest(c):
+            c.move_to(-400, 1120); c.curve_to(60, 1080, 300, 1200, W / 2, 1420)
+            c.curve_to(W - 300, 1200, W - 60, 1060, W + 400, 1100)
+        src(c, "#13233A"); crest(c); c.line_to(W + 400, H + 400); c.line_to(-400, H + 400); c.close_path(); c.fill()
+        # stone wall along the crest
+        c.set_line_width(34); src(c, "#5A5F68"); crest(c); c.stroke()
+        c.set_line_width(6); src(c, "#8C93A0", 0.7)
+        c.save(); c.translate(0, -16); crest(c); c.restore(); c.stroke()
+        def bez(p0, p1, p2, p3, u):
+            return tuple((1 - u) ** 3 * p0[i] + 3 * (1 - u) ** 2 * u * p1[i] + 3 * (1 - u) * u * u * p2[i] + u ** 3 * p3[i] for i in (0, 1))
+        c.set_line_width(3); src(c, "#2E333B", 0.9)
+        for seg in (((-400, 1120), (60, 1080), (300, 1200), (W / 2, 1420)), ((W / 2, 1420), (W - 300, 1200), (W - 60, 1060), (W + 400, 1100))):
+            for k in range(1, 24):
+                px, py = bez(*seg, k / 24)
+                c.move_to(px, py - 16); c.line_to(px, py + 16); c.stroke()
+        tree = sc.get("tree", "full")
+        if tree in ("full", "fall"):
+            pr_sycamore(c, W / 2, 1430, 0.72, t, {"fall_at": sc.get("fall_at", 0.6)} if tree == "fall" else {})
+        elif tree == "felled":
+            pr_sycamore(c, W / 2, 1430, 0.72, t, {"angle": 62})
+        elif tree in ("stump", "shoots"):
+            pr_sycamore(c, W / 2, 1430, 0.72, t, {"stump": True, "shoots": tree == "shoots"})
+        fog_band(c, t, 1450, 220, 0.12)
+    with Layer(ctx, cam, 0.9) as c:
+        ground(c, 1700, "#04070F", "#0E1828")
+        rnd = random.Random(8)
+        src(c, "#1B2A3E")
+        for i in range(40):
+            xx = rnd.uniform(-200, W + 200); yy = rnd.uniform(1705, 1760)
+            c.move_to(xx, yy); c.line_to(xx + 6, yy - 30); c.line_to(xx + 12, yy); c.close_path(); c.fill()
+
+
+def pr_chainsaw(c, x, y, s, t, o):
+    """Chainsaw seen from the side, bar pointing right; y = centre. o.on (default True): shakes, chain runs and sawdust
+    flies off the tip; o.dir = -1 flips."""
+    on = o.get("on", True)
+    jx = (math.sin(t * 90) * 3) if on else 0
+    c.save(); c.translate(x + jx, y + (math.cos(t * 77) * 2 if on else 0)); c.scale(s * o.get("dir", 1), s)
+    # bar
+    src(c, "#B8C2D0"); rrect(c, 40, -34, 420, 68, 34); c.fill()
+    src(c, "#7D8899"); rrect(c, 60, -14, 380, 28, 14); c.fill()
+    c.set_line_width(8); c.set_dash([14, 10], (-t * 600) % 24 if on else 0); src(c, "#3A404A"); rrect(c, 40, -34, 420, 68, 34); c.stroke()
+    c.set_dash([])
+    # body
+    src(c, "#E8701E"); rrect(c, -260, -110, 320, 190, 34); c.fill()
+    src(c, "#B34F0F"); rrect(c, -260, 30, 320, 50, 20); c.fill()
+    src(c, "#1C1F25"); rrect(c, -210, -80, 120, 60, 12); c.fill()
+    c.set_line_width(26); src(c, "#1C1F25")
+    c.move_to(-280, -60); c.curve_to(-380, -60, -380, 40, -280, 40); c.stroke()                # rear handle
+    c.move_to(-60, -110); c.curve_to(-60, -200, 40, -200, 40, -110); c.stroke()                  # top handle
+    if on:
+        rnd = random.Random(int(t * 12))
+        for i in range(14):
+            ph = (t * 3 + i / 14) % 1
+            src(c, "#E8C98F", 1 - ph)
+            c.arc(470 + ph * 220 + rnd.uniform(-20, 20), 20 + ph * 160 * rnd.uniform(-0.6, 1.2), 7, 0, 6.3); c.fill()
+        src(c, "#9AA7C0", 0.25); c.arc(-300, -140 - (t * 80) % 120, 30, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_staters(c, x, y, s, t, o):
+    """Pile of small cup-shaped Celtic gold coins (bowl-shaped staters with a simple dotted pattern), glinting;
+    y = bottom; o.n = coin count (default 18); o.missing: dashed empty outline + «?» instead."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("missing"):
+        c.set_line_width(6); c.set_dash([18, 12]); src(c, "#FFFFFF", 0.6)
+        c.save(); c.scale(1, 0.42); c.arc(0, -120, 260, 0, 6.3); c.restore(); c.stroke(); c.set_dash([])
+        label(c, "?", 0, -20, 220, C["yel"], HEADF)
+        c.restore(); return
+    glow(c, 0, -60, 340, C["yel"], 0.25)
+    rnd = random.Random(11); n = int(o.get("n", 18))
+    pts = []
+    for i in range(n):
+        row = int((math.sqrt(8 * i + 1) - 1) / 2)
+        pts.append((rnd.uniform(-240, 240) * (1 - row * 0.12), -20 - row * 26 - rnd.uniform(0, 30), rnd.uniform(-0.5, 0.5)))
+    pts.sort(key=lambda p: p[1])
+    for i, (px, py, rot) in enumerate(pts):
+        c.save(); c.translate(px, py); c.rotate(rot)
+        src(c, "#8A5A10"); c.save(); c.scale(1, 0.55); c.arc(0, 10, 62, 0, 6.3); c.fill(); c.restore()
+        g = cairo.RadialGradient(-18, -10, 4, 0, 0, 64)
+        g.add_color_stop_rgb(0, *hexc("#FFF1A8")[:3]); g.add_color_stop_rgb(0.6, *hexc("#F0B92E")[:3]); g.add_color_stop_rgb(1, *hexc("#B07A16")[:3])
+        c.set_source(g); c.save(); c.scale(1, 0.55); c.arc(0, 0, 60, 0, 6.3); c.fill(); c.restore()
+        src(c, "#9A6A12", 0.8)
+        for k in range(5):
+            a = k * 1.256; c.arc(math.cos(a) * 30, math.sin(a) * 14, 5, 0, 6.3); c.fill()
+        tw = 0.5 + 0.5 * math.sin(t * 4 + i * 1.9)
+        if tw > 0.85:
+            glow(c, -20, -8, 40, "#FFFFFF", 0.8 * tw)
+        c.restore()
+    c.restore()
+
+
+def pr_cablebox(c, x, y, s, t, o):
+    """Grey street telecom cabinet with its door open and bundles of coloured fibre-optic cables inside; y = bottom.
+    o.cut: the bundles are cut in the middle (frayed glowing ends, sparks) and a red «нет сети» blink; o.glow: light
+    pulses run along the fibres (default True when not cut)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 260, 0, 6.3); c.fill(); c.restore()
+    src(c, "#6B7383"); rrect(c, -200, -620, 400, 620, 14); c.fill()
+    src(c, "#1A1F29"); rrect(c, -176, -596, 352, 560, 8); c.fill()
+    # open door to the right
+    src(c, "#575E6C"); c.move_to(200, -620); c.line_to(330, -580); c.line_to(330, -40); c.line_to(200, 0); c.close_path(); c.fill()
+    cols = ["#E5262A", "#FFC83D", "#38E07B", "#4F8DFF", "#FF8A1F", "#E8E8E8", "#B05CFF", "#2ED3D3"]
+    cut = o.get("cut")
+    for i, col in enumerate(cols):
+        xx = -140 + i * 40
+        c.set_line_width(14); src(c, col)
+        if cut:
+            c.move_to(xx, -580); c.curve_to(xx + 6, -500, xx - 6, -420, xx + 4, -360); c.stroke()
+            c.move_to(xx + 8, -260); c.curve_to(xx, -200, xx + 10, -120, xx, -40); c.stroke()
+            glow(c, xx + 4, -360, 26, col, 0.6 + 0.4 * math.sin(t * 20 + i))
+            glow(c, xx + 8, -260, 22, col, 0.5)
+        else:
+            c.move_to(xx, -580); c.curve_to(xx + 6, -400, xx - 6, -220, xx, -40); c.stroke()
+            if o.get("glow", True):
+                ph = (t * 0.9 + i * 0.13) % 1
+                glow(c, xx, -580 + ph * 540, 26, "#FFFFFF", 0.7)
+    if cut:
+        rnd = random.Random(int(t * 15))
+        for k in range(10):
+            src(c, "#FFE28A", rnd.uniform(0.4, 1)); c.arc(rnd.uniform(-150, 150), rnd.uniform(-380, -240), rnd.uniform(3, 7), 0, 6.3); c.fill()
+        if (t * 2) % 1 < 0.6:
+            src(c, C["red"]); rrect(c, -170, -700, 340, 70, 14); c.fill()
+            label(c, o.get("text", "НЕТ СЕТИ"), 0, -650, 46, "#FFFFFF", HEADF, shadow=False)
+    c.restore()
+
+
+def pr_badge(c, x, y, s, t, o):
+    """Airline crew ID badge on a lanyard, swinging slightly: faceless silhouette photo, wings logo, o.text (big
+    line, default «CREW»), o.sub (small line); o.fake: a red diagonal «FAKE» stamp across it."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(4 * math.sin(t * 1.6))); c.scale(s, s)
+    c.set_line_width(18); src(c, "#2E5BBA"); c.move_to(-120, -520); c.line_to(-30, -200); c.move_to(120, -520); c.line_to(30, -200); c.stroke()
+    src(c, "#9AA7C0"); rrect(c, -30, -215, 60, 40, 8); c.fill()
+    glow(c, 0, 0, 380, C["cool"], 0.2)
+    src(c, "#F4F6FA"); rrect(c, -210, -180, 420, 560, 26); c.fill()
+    src(c, "#1F3B7A"); c.rectangle(-210, -150, 420, 100); c.fill()
+    # wings
+    src(c, C["yel"]); c.arc(0, -100, 20, 0, 6.3); c.fill()
+    for d in (-1, 1):
+        for k in range(3):
+            c.move_to(d * 22, -108 + k * 10); c.line_to(d * (120 - k * 22), -118 + k * 12); c.line_to(d * 22, -96 + k * 10); c.close_path(); c.fill()
+    # photo
+    src(c, "#C9D3E6"); rrect(c, -110, -20, 220, 230, 12); c.fill()
+    src(c, "#3A4766"); c.arc(0, 60, 52, 0, 6.3); c.fill()
+    c.move_to(-90, 210); c.curve_to(-90, 120, 90, 120, 90, 210); c.close_path(); c.fill()
+    label(c, o.get("text", "CREW"), 0, 290, 70, "#1F3B7A", HEADF, shadow=False)
+    if o.get("sub"):
+        label(c, o["sub"], 0, 345, 34, "#5B6B8A", LABF, shadow=False)
+    if o.get("fake"):
+        k = pop(t, o.get("at", 0.3))
+        if k > 0:
+            c.save(); c.rotate(-0.4); c.scale(k, k)
+            c.set_line_width(10); src(c, C["red"], 0.9); rrect(c, -200, -60, 400, 120, 14); c.stroke()
+            label(c, "FAKE", 0, 38, 100, C["red"], HEADF, shadow=False)
+            c.restore()
+    c.restore()
+
+
+_old_vitrine = pr_vitrine
+
+
+def pr_vitrine2(c, x, y, s, t, o):
+    """pr_vitrine + o.item = coins (pile of Celtic staters) | empty."""
+    item = o.get("item")
+    if item in ("coins", "empty"):
+        c.save(); c.translate(x, y); c.scale(s, s)
+        if item == "coins":
+            pr_staters(c, 0, -372, 0.55, t, {"n": 15})
+        c.restore()
+        _old_vitrine(c, x, y, s, t, dict(o, item="none"))
+        return
+    _old_vitrine(c, x, y, s, t, o)
+
+
+def pr_mobile(c, x, y, s, t, o):
+    """Modern smartphone held upright; y = centre. Screen shows a dark night video: o.scene = tree (lone tree, default)
+    | none; a red «REC» dot and a play bar; o.text: caption under the phone."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, C["cool"], 0.22)
+    src(c, "#0B0E14"); rrect(c, -190, -380, 380, 760, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -190, -380, 380, 760, 50); c.stroke()
+    c.save(); rrect(c, -170, -350, 340, 700, 32); c.clip()
+    g = cairo.LinearGradient(0, -350, 0, 350); g.add_color_stop_rgb(0, *rgb("#0A1428")[:3]); g.add_color_stop_rgb(1, *rgb("#1E2C46")[:3])
+    c.set_source(g); c.paint()
+    if o.get("scene", "tree") == "tree":
+        src(c, "#2B3D58"); c.move_to(-200, 120); c.curve_to(-60, 110, -40, 190, 0, 200); c.curve_to(40, 190, 60, 110, 200, 120)
+        c.line_to(200, 400); c.line_to(-200, 400); c.close_path(); c.fill()
+        pr_sycamore(c, 0, 205, 0.33, t, {"glow": False})
+        for i in range(30):
+            xx = ((i * 53 + t * 300) % 400) - 200; yy = ((i * 97 + t * 900) % 700) - 350
+            src(c, "#9FB6DA", 0.35); c.move_to(xx, yy); c.line_to(xx - 6, yy + 24); c.set_line_width(2); c.stroke()
+    if (t * 1.5) % 1 < 0.6:
+        src(c, C["red"]); c.arc(-120, -300, 14, 0, 6.3); c.fill()
+    label(c, "REC", -95, -288, 34, "#FFFFFF", HEADF, align="l", shadow=False)
+    src(c, "#FFFFFF", 0.35); c.rectangle(-140, 300, 280, 8); c.fill()
+    src(c, C["red"]); c.rectangle(-140, 300, 280 * ((t * 0.25) % 1), 8); c.fill()
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -368, 100, 22, 11); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 470, 56, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(mobile=pr_mobile, sycamore=pr_sycamore, chainsaw=pr_chainsaw, staters=pr_staters, cablebox=pr_cablebox, badge=pr_badge,
+             vitrine=pr_vitrine2)
+BGS.update(gap=bg_gap)
+GROUND.update(gap=1700)

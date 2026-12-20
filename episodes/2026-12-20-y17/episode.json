@@ -1,0 +1,505 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Платан у римской стены",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Срубили дерево возрастом около 150 лет — за 3 минуты 🌳\nВ ночь на 28 сентября 2023 года в Нортумберленде (Англия) двое мужчин бензопилой спилили знаменитый платан в ложбине у Вала Адриана — объекта ЮНЕСКО, — повредив и саму древнюю стену. Их выдали данные машины и видео в телефоне. В мае 2025-го присяжные признали обоих виновными, в июле суд в Ньюкасле дал каждому 4 года и 3 месяца тюрьмы.\nСправедливый срок? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #вандализм #англия #суд #дерево",
+ "youtube": {
+  "title": "Дереву было 150 лет — его спилили за 3 минуты 🌳 #shorts",
+  "tags": [
+   "платан",
+   "Sycamore Gap",
+   "Вал Адриана",
+   "вандализм",
+   "Англия",
+   "суд",
+   "приговор",
+   "дерево",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Спиленный платан Sycamore Gap у Вала Адриана (Нортумберленд), ночь 27/28.09.2023; приговор 15.07.2025 (YouTube y17)",
+  "source": "CPS North East press release 15.07.2025 (felled late 27/28 Sept 2023 with a chainsaw; tree next to Hadrian's Wall, UNESCO site; featured in 1991 film Robin Hood: Prince of Thieves; 4 years 3 months each; both lying and blaming each other; 49 'Trees of Hope' from seeds); AP/PBS 15–16.07.2025 (stormy night Sept 28 2023; under three minutes; nearly 150 years; phone video with metadata; Range Rover near the tree; two counts of criminal damage — tree and wall; Newcastle Crown Court; Justice Lambert 4y3m); Euronews 15.07.2025 (about 150 years; less than three minutes; jury convicted in May; 'sheer bravado'; digital evidence; car tracked near the tree); NPR 09.05/15.07.2025 (convicted in May of two counts of criminal damage; 'sheer bravado'; seeds and cuttings nurtured, shoots on the stump). Men convicted; names not used in the video. No appeal found in today's sources."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "150 ЛЕТ|ЗА 3 МИНУТЫ",
+   "subtitle": "Нортумберленд · 28.09.2023",
+   "status": "ПРИГОВОР",
+   "bg": "gap",
+   "tree": "full",
+   "figs": [],
+   "props": [],
+   "fx": [
+    "rain"
+   ],
+   "parts": [
+    [
+     "Ночь. Буря. Бензопила валит дерево.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ему около ста пятидесяти лет.",
+     "Ему около [150 лет]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "~150 ЛЕТ",
+    "label": "ВОЗРАСТ ДЕРЕВА",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "fx": [],
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — их выдаст собственное видео.",
+     "Досмотри — их выдаст {собственное видео}."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.66
+    }
+   ],
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Англия. Древняя римская стена.",
+     "Англия. [Вал Адриана]."
+    ]
+   ],
+   "sticker": "1. ДЕРЕВО",
+   "bg": "gap",
+   "tree": "full",
+   "props": [],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Стена под охраной ЮНЕСКО.",
+     "Стена — под охраной [ЮНЕСКО]."
+    ]
+   ],
+   "sticker": null,
+   "frame": "close",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А в ложбине — одинокий платан.",
+     "А в ложбине — одинокий [платан]."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его снимали в фильме о Робин Гуде.",
+     "Его снимали в фильме о [Робин Гуде]."
+    ]
+   ],
+   "frame": null,
+   "info": {
+    "k": "big",
+    "text": "1991",
+    "label": "«РОБИН ГУД»",
+    "y": 0.22
+   },
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сентябрь двадцать третьего. Буря.",
+     "Сентябрь [2023-го]. Буря."
+    ]
+   ],
+   "info": null,
+   "sticker": "2. НОЧЬ",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "sfx": "thunder",
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "К стене подъезжает машина.",
+     "К стене подъезжает [машина]."
+    ]
+   ],
+   "sticker": null,
+   "props": [
+    {
+     "k": "car",
+     "x": 0.3,
+     "y": 0.9,
+     "s": 0.8
+    }
+   ],
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Двое мужчин. Бензопила.",
+     "Двое мужчин. {Бензопила}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "chainsaw",
+     "x": 0.55,
+     "y": 0.72,
+     "s": 0.75
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.55,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.8,
+     "s": 0.55,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Меньше трёх минут…",
+     "Меньше [3 минут]…"
+    ]
+   ],
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "sfx": "heart",
+   "info": {
+    "k": "big",
+    "text": "< 3 МИН",
+    "label": "РАСПИЛ",
+    "y": 0.22
+   },
+   "tree": "full"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И дерево падает.",
+     "И дерево {падает}."
+    ]
+   ],
+   "info": null,
+   "tree": "fall",
+   "fall_at": 0.25,
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ствол бьёт и по древней стене.",
+     "Ствол бьёт и по [древней стене]."
+    ]
+   ],
+   "tree": "felled",
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.62
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Утром — шок по всей стране.",
+     "Утром — {шок} по всей стране."
+    ]
+   ],
+   "frame": null,
+   "mood": null,
+   "fx": [],
+   "stamp": "СРУБЛЕНО",
+   "stamp_at": 0.2,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "text": "ДЕРЕВО СРУБЛЕНО"
+    }
+   ],
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но у полиции есть зацепки.",
+     "Но у полиции — [зацепки]."
+    ]
+   ],
+   "stamp": null,
+   "sticker": "3. УЛИКИ",
+   "bg": "board",
+   "props": [],
+   "sfx": "riser",
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Машина одного из них была рядом.",
+     "Его машина была [рядом с деревом]."
+    ]
+   ],
+   "sticker": null,
+   "bg": "gap",
+   "tree": "felled",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.3,
+     "y": 0.9,
+     "s": 0.8
+    },
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А в телефоне — видео той ночи.",
+     "А в телефоне — {видео той ночи}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.66
+    },
+    {
+     "k": "chainsaw",
+     "x": 0.5,
+     "y": 0.34,
+     "s": 0.35,
+     "in": 0.4
+    }
+   ],
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Оба всё отрицали.",
+     "Оба {всё отрицали}."
+    ]
+   ],
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.55,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Май двадцать пятого. Присяжные: виновны.",
+     "Май [2025-го]. Присяжные: {виновны}."
+    ]
+   ],
+   "stamp": "ВИНОВНЫ",
+   "stamp_at": 0.9,
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Судья: это была чистая бравада.",
+     "Судья: «чистая [бравада]»"
+    ]
+   ],
+   "stamp": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.9
+    }
+   ],
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четыре года и три месяца тюрьмы.",
+     "[4 года и 3 месяца] тюрьмы."
+    ]
+   ],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "4 Г. 3 МЕС.",
+    "label": "КАЖДОМУ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Каждому.",
+     "{Каждому}."
+    ]
+   ],
+   "info": null,
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.1,
+   "bg": "prison",
+   "figs": [],
+   "tree": "felled"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А из его семян растят новые деревья.",
+     "Из его семян растят [новые деревья]."
+    ]
+   ],
+   "stamp": null,
+   "mood": null,
+   "bg": "gap",
+   "tree": "shoots",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.66
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Справедливый срок? Пиши: да или нет.",
+     "[Справедливый] срок? Пиши: [да] или {нет}."
+    ]
+   ],
+   "frame": null,
+   "tree": "stump",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.8
+    }
+   ]
+  }
+ ]
+}
