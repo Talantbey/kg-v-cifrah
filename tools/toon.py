@@ -6092,17 +6092,23 @@ def pr_portrait(c, x, y, s, t, o):
         for j in range(12):
             c.rectangle(-200 + j * 35, 255, 8, 40); c.fill()
         c.restore(); return
+    bw = o.get("bw")
+    fr = ("#2A1E16", "#5A4330", "#2A1E16") if bw else ("#8A6420", "#F2C45C", "#8A6420")
+    bgc = ("#9A9A9A", "#2E2E2E") if bw else ("#6B4A30", "#1E140C")
     src(c, "#000000", 0.35); c.rectangle(-190, -235, 410, 510); c.fill()
     g = cairo.LinearGradient(-210, 0, 210, 0)
-    g.add_color_stop_rgb(0, *hexc("#8A6420")[:3]); g.add_color_stop_rgb(0.5, *hexc("#F2C45C")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+    g.add_color_stop_rgb(0, *hexc(fr[0])[:3]); g.add_color_stop_rgb(0.5, *hexc(fr[1])[:3]); g.add_color_stop_rgb(1, *hexc(fr[2])[:3])
     c.set_source(g); c.rectangle(-210, -260, 420, 520); c.fill()
-    src(c, "#6B4A16"); c.set_line_width(6); c.rectangle(-180, -230, 360, 460); c.stroke()
+    src(c, "#1A120C" if bw else "#6B4A16"); c.set_line_width(6); c.rectangle(-180, -230, 360, 460); c.stroke()
     g2 = cairo.RadialGradient(0, -60, 20, 0, -40, 300)
-    g2.add_color_stop_rgb(0, *hexc("#6B4A30")[:3]); g2.add_color_stop_rgb(1, *hexc("#1E140C")[:3])
+    g2.add_color_stop_rgb(0, *hexc(bgc[0])[:3]); g2.add_color_stop_rgb(1, *hexc(bgc[1])[:3])
     c.set_source(g2); c.rectangle(-170, -220, 340, 440); c.fill()
     c.save(); c.rectangle(-170, -220, 340, 440); c.clip()
-    draw_person(c, 0, 520, 640, "stand", 0.0, 1, (), "woman", col="#120C08", rim="none")
+    draw_person(c, 0, 520, 640, "stand", 0.0, 1, (), o.get("who", "woman"), col="#0E0E0E" if bw else "#120C08", rim="none")
     c.restore()
+    if o.get("text"):
+        src(c, "#F3EAD7"); rrect(c, -150, 280, 300, 70, 8); c.fill()
+        label(c, o["text"], 0, 315, 40, C["ink"], HEADF, shadow=False)
     c.restore()
 
 
