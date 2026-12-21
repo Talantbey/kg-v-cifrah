@@ -6068,3 +6068,59 @@ def pr_alarm(c, x, y, s, t, o):
 
 
 PROPS.update(hole=pr_hole, alarm=pr_alarm)
+
+
+# --- YouTube y13 2026-12-21: looted portrait in a real-estate ad ---
+def pr_portrait(c, x, y, s, t, o):
+    """Old-master portrait of a lady in a thick gold frame (faceless silhouette on a dark warm ground); y = centre.
+    o.tapestry: instead of the portrait, a patterned tapestry hangs there; o.glow: warm glow behind."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("glow", True):
+        glow(c, 0, 0, 420, C["yel"], 0.18)
+    if o.get("tapestry"):
+        src(c, "#000000", 0.35); c.rectangle(-205, -245, 430, 520); c.fill()
+        src(c, "#6E2B2B"); c.rectangle(-210, -255, 420, 510); c.fill()
+        c.set_line_width(10)
+        for k in range(6):
+            src(c, "#C9A24A" if k % 2 == 0 else "#2F5A4A")
+            yy = -210 + k * 80
+            c.move_to(-180, yy); 
+            for j in range(9):
+                c.line_to(-180 + j * 45, yy + (30 if j % 2 else 0))
+            c.stroke()
+        src(c, "#C9A24A")
+        for j in range(12):
+            c.rectangle(-200 + j * 35, 255, 8, 40); c.fill()
+        c.restore(); return
+    src(c, "#000000", 0.35); c.rectangle(-190, -235, 410, 510); c.fill()
+    g = cairo.LinearGradient(-210, 0, 210, 0)
+    g.add_color_stop_rgb(0, *hexc("#8A6420")[:3]); g.add_color_stop_rgb(0.5, *hexc("#F2C45C")[:3]); g.add_color_stop_rgb(1, *hexc("#8A6420")[:3])
+    c.set_source(g); c.rectangle(-210, -260, 420, 520); c.fill()
+    src(c, "#6B4A16"); c.set_line_width(6); c.rectangle(-180, -230, 360, 460); c.stroke()
+    g2 = cairo.RadialGradient(0, -60, 20, 0, -40, 300)
+    g2.add_color_stop_rgb(0, *hexc("#6B4A30")[:3]); g2.add_color_stop_rgb(1, *hexc("#1E140C")[:3])
+    c.set_source(g2); c.rectangle(-170, -220, 340, 440); c.fill()
+    c.save(); c.rectangle(-170, -220, 340, 440); c.clip()
+    draw_person(c, 0, 520, 640, "stand", 0.0, 1, (), "woman", col="#120C08", rim="none")
+    c.restore()
+    c.restore()
+
+
+def pr_sofa(c, x, y, s, t, o):
+    """Green velvet sofa seen from the front; y = floor line. o.col: fabric colour."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col = o.get("col", "#2E6B4A")
+    src(c, "#000000", 0.35); c.save(); c.scale(1, 0.12); c.arc(0, 0, 420, 0, 6.3); c.restore(); c.fill()
+    src(c, "#3A2414"); c.rectangle(-330, -30, 24, 30); c.fill(); c.rectangle(306, -30, 24, 30); c.fill()
+    src(c, col); rrect(c, -340, -300, 680, 200, 40); c.fill()
+    g = cairo.LinearGradient(0, -300, 0, -100)
+    g.add_color_stop_rgba(0, 1, 1, 1, 0.12); g.add_color_stop_rgba(1, 0, 0, 0, 0.15)
+    c.set_source(g); rrect(c, -340, -300, 680, 200, 40); c.fill()
+    src(c, col); rrect(c, -360, -150, 720, 130, 30); c.fill()
+    src(c, "#000000", 0.18); c.rectangle(-2, -150, 4, 120); c.fill()
+    src(c, col); rrect(c, -400, -230, 90, 210, 36); c.fill(); rrect(c, 310, -230, 90, 210, 36); c.fill()
+    src(c, "#000000", 0.15); rrect(c, -400, -230, 90, 210, 36); c.fill()
+    c.restore()
+
+
+PROPS.update(portrait=pr_portrait, sofa=pr_sofa)

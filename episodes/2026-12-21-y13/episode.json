@@ -1,0 +1,561 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шедевр в объявлении",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Пропавший 80 лет портрет нашли на фото в объявлении о продаже дома 🖼️\nВ 1940-м нацисты отобрали галерею еврейского арт-дилера в Амстердаме, а «Портрет дамы» XVIII века увёз нацистский чиновник, бежавший потом в Аргентину. В августе 2025-го нидерландские журналисты увидели картину над диваном в объявлении о продаже дома в Мар-дель-Плате. На обыске портрета не оказалось — его вернул адвокат семьи. В сентябре 2026-го суд решил вернуть картину наследнице владельца, дело против пары приостановлено по соглашению.\nСправедливо или слишком мягко? Пиши в комментариях 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #искусство #аргентина #картина #расследование",
+ "youtube": {
+  "title": "Шедевр искали 80 лет — а он висел в объявлении о продаже дома 🖼️ #shorts",
+  "tags": [
+   "похищенная картина",
+   "портрет дамы",
+   "Аргентина",
+   "Мар-дель-Плата",
+   "объявление",
+   "нацисты",
+   "искусство",
+   "расследование",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "«Портрет дамы» (XVIII в., коллекция Жака Гаудстиккера) найден в объявлении о продаже дома в Мар-дель-Плате, 25.08.2025; передан 03.09.2025; суд 09.2026 — вернуть наследнице (YouTube y13)",
+  "source": "CBS/AP 26–27.08.2025 (Algemeen Dagblad reporters spotted the painting on 25.08.2025 in a real-estate ad, 'hanging above a green velvet sofa'; Goudstikker gallery seized May 1940, inventory to Göring; raid 26.08: painting 'wasn't found in the house', weapons, engravings seized); Euronews 04.09.2025 (missing 80 years, handed over, couple detained on charges of concealment and obstruction); Smithsonian 04.09.2025 (18th-century, Kadgien fled to Argentina, died 1978; listing vanished within hours; handed over 03.09 via the family's lawyer); Yahoo/AP 04.09.2025 (charged with cover-up; tapestry found where it had hung; turned it in after several raids); Última Hora/EFE 14.01.2026 (valued about €250,000; attribution now Ceruti; Goudstikker collection confirmed); The Art Newspaper 07.09.2026 (judge Santiago Inchausti approved an agreement suspending the criminal proceedings; couple relinquished any claim; restitution ordered to heir Marei von Saher; ~€250,000); AP/CTV/BA Times headlines 04.09.2026 ('Argentine court clears return of Nazi-looted portrait to Jewish dealer's heir'). Painter not named in video (attribution disputed). Couple and owner not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШЕДЕВР|В ОБЪЯВЛЕНИИ",
+   "subtitle": "Мар-дель-Плата · 25.08.2025",
+   "status": "НАЙДЕНА",
+   "bg": "study",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.5
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Дом продают. А над диваном — пропавший шедевр.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его искали восемьдесят лет.",
+     "Его искали [80 лет]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.7
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "80 ЛЕТ",
+    "label": "В РОЗЫСКЕ",
+    "y": 0.22
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — картину спрячут снова.",
+     "Досмотри — картину {спрячут снова}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Амстердам, сороковой год.",
+     "Амстердам, [1940]."
+    ]
+   ],
+   "sticker": "1. ПОРТРЕТ",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "year": 1940,
+    "y": 0.24
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Нацисты отбирают галерею у еврейского дилера.",
+     "Нацисты отбирают {галерею} у арт-дилера."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "museum",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.3,
+     "y": 0.55,
+     "s": 0.45
+    },
+    {
+     "k": "frame",
+     "x": 0.7,
+     "y": 0.55,
+     "s": 0.45
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.55,
+     "move": 60,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Среди картин — портрет дамы.",
+     "Среди картин — [портрет дамы]."
+    ]
+   ],
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.65
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "XVIII ВЕК",
+    "label": "ПОРТРЕТ ДАМЫ",
+    "y": 0.2
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Портрет забирает нацистский чиновник.",
+     "Портрет забирает {нацистский чиновник}."
+    ]
+   ],
+   "info": null,
+   "bg": "road",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 70,
+     "rim": "red",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "После войны он уезжает в Аргентину.",
+     "После войны — в [Аргентину]."
+    ]
+   ],
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.55,
+      0.16,
+      "АМСТЕРДАМ"
+     ],
+     [
+      0.38,
+      0.38,
+      "АРГЕНТИНА"
+     ]
+    ],
+    "label": "ПОСЛЕ ВОЙНЫ",
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Август двадцать пятого. Журналисты листают объявления.",
+     "Август [2025-го]. Журналисты листают {объявления}."
+    ]
+   ],
+   "sticker": "2. ОБЪЯВЛЕНИЕ",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "ДОМ ПРОДАЁТСЯ"
+    }
+   ],
+   "figs": [],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Аргентина. Дом наследников чиновника.",
+     "Аргентина. Дом [наследников] чиновника."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "info": null
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Над зелёным диваном — тот самый портрет.",
+     "Над диваном — {тот самый портрет}."
+    ]
+   ],
+   "bg": "study",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.5
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но объявление тут же исчезает.",
+     "Но объявление {тут же исчезает}."
+    ]
+   ],
+   "frame": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "УДАЛЕНО"
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция приходит с обыском.",
+     "Полиция приходит с {обыском}."
+    ]
+   ],
+   "sticker": "3. ОБЫСК",
+   "bg": "street",
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.9,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 60,
+     "rim": "red"
+    }
+   ],
+   "sfx": "siren"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Картины нет. На её месте — гобелен.",
+     "Картины нет. На её месте — {гобелен}."
+    ]
+   ],
+   "sticker": null,
+   "fx": [],
+   "mood": "night",
+   "bg": "study",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.5,
+     "tapestry": true
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.5,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через неделю адвокат приносит её сам.",
+     "Через неделю адвокат [приносит её сам]."
+    ]
+   ],
+   "stamp": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.62,
+     "y": 0.66,
+     "s": 0.5
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "briefcase"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Паре предъявляют обвинение в укрывательстве.",
+     "Паре — обвинение в {укрывательстве}."
+    ]
+   ],
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его оценивают в двести пятьдесят тысяч евро.",
+     "Оценка — около [250 тыс. €]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 250000,
+    "suf": " €",
+    "label": "ОЦЕНКА",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В двадцать шестом пара отказывается от картины.",
+     "В [2026-м] пара {отказывается} от картины."
+    ]
+   ],
+   "info": null,
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.55,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дело приостановлено. Приговора нет.",
+     "Дело приостановлено. {Приговора нет}."
+    ]
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Портрет вернут наследнице владельца.",
+     "Портрет вернут [наследнице владельца]."
+    ]
+   ],
+   "bg": "museum",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.5
+    }
+   ],
+   "stamp": "ВЕРНУТЬ",
+   "stamp_at": 0.5
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Справедливо или мягко? Пиши в комментариях.",
+     "[Справедливо] или {мягко}? Пиши в комментариях."
+    ]
+   ],
+   "stamp": null,
+   "bg": "study",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.5
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ]
+  }
+ ]
+}
