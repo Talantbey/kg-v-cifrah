@@ -6130,3 +6130,160 @@ def pr_sofa(c, x, y, s, t, o):
 
 
 PROPS.update(portrait=pr_portrait, sofa=pr_sofa)
+
+
+# --- crime21 2026-12-21: «Звонок из коробки» (London stolen-phone smuggling network) -------------------------------
+def bg_warehouse(ctx, t, cam, sc):
+    """Night cargo warehouse: hanging lamps, tall racks stacked with cardboard boxes, a half-open roll-up door with a
+    cold light on the right (ground 1660)."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#10172A"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        src(c, "#0A0F1C"); c.rectangle(-400, -400, W + 800, 700); c.fill()
+        c.set_line_width(6); src(c, "#1B2540")
+        for k in range(-3, 12):
+            c.move_to(k * 140, 300); c.line_to(k * 140 + 70, 200); c.stroke()
+        for i, lx in enumerate((180, 540, 900)):
+            src(c, "#2A3550"); c.rectangle(lx - 3, 200, 6, 180); c.fill()
+            src(c, "#1A2236"); c.move_to(lx - 70, 420); c.line_to(lx - 30, 380); c.line_to(lx + 30, 380); c.line_to(lx + 70, 420)
+            c.close_path(); c.fill()
+            fl = 0.5 if (i == 1 and (t * 2.3) % 1 < 0.1) else 1.0
+            glow(c, lx, 440, 320, C["warm"], 0.22 * fl)
+            src(c, "#FFE3A8", 0.9 * fl); c.arc(lx, 424, 16, 0, 6.3); c.fill()
+        src(c, "#0B1120"); c.rectangle(760, 1060, 280, 600); c.fill()                         # roll-up door
+        src(c, "#2B3754"); c.rectangle(760, 1060, 280, 330); c.fill()
+        c.set_line_width(4); src(c, "#3C4A6C")
+        for k in range(10):
+            c.move_to(760, 1080 + k * 32); c.line_to(1040, 1080 + k * 32); c.stroke()
+        g = cairo.LinearGradient(0, 1390, 0, 1660)
+        g.add_color_stop_rgba(0, *rgb("#9FC3FF", 0.45)); g.add_color_stop_rgba(1, *rgb("#9FC3FF", 0.05))
+        c.set_source(g); c.rectangle(760, 1390, 280, 270); c.fill()
+    with Layer(ctx, cam, 0.4) as c:
+        rnd = random.Random(11)
+        for rx in (-60, 360):                                                                # racks with boxes
+            src(c, "#2A3550")
+            c.rectangle(rx, 760, 18, 900); c.fill(); c.rectangle(rx + 380, 760, 18, 900); c.fill()
+            for sh in range(4):
+                yy = 960 + sh * 230
+                src(c, "#E07A2E", 0.85); c.rectangle(rx, yy, 398, 14); c.fill()
+                bx = rx + 24
+                while bx < rx + 360:
+                    bw = rnd.choice((90, 110, 130)); bh = rnd.choice((110, 140, 170))
+                    if bx + bw > rx + 380:
+                        break
+                    src(c, rnd.choice(("#8A6238", "#7A5530", "#9A7042"))); c.rectangle(bx, yy - bh, bw, bh); c.fill()
+                    src(c, "#C9A56E", 0.7); c.rectangle(bx + bw / 2 - 6, yy - bh, 12, bh); c.fill()
+                    if rnd.random() < 0.5:
+                        src(c, "#F3EEE2"); c.rectangle(bx + 12, yy - bh + 20, bw * 0.45, 28); c.fill()
+                    bx += bw + 10
+    with Layer(ctx, cam, 0.8) as c:
+        src(c, "#0B101C"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, C["yel"], 0.55); c.rectangle(-400, 1700, W + 800, 12); c.fill()
+
+
+BGS.update(warehouse=bg_warehouse)
+GROUND.update(warehouse=1660)
+
+
+def _mini_phone(c, x, y, w, h, lit=False, foil=False, rnd=None):
+    if foil:
+        g = cairo.LinearGradient(x, y, x + w, y + h)
+        g.add_color_stop_rgb(0, *hexc("#D8DDE6")[:3]); g.add_color_stop_rgb(0.5, *hexc("#8E96A6")[:3])
+        g.add_color_stop_rgb(1, *hexc("#E9ECF2")[:3])
+        c.set_source(g); rrect(c, x, y, w, h, 10); c.fill()
+        src(c, "#6A7284", 0.8); c.set_line_width(3)
+        for k in range(3):
+            yy = y + h * (0.25 + 0.25 * k) + (rnd.uniform(-8, 8) if rnd else 0)
+            c.move_to(x + 4, yy); c.line_to(x + w - 4, yy + (rnd.uniform(-10, 10) if rnd else 0)); c.stroke()
+        return
+    src(c, "#0A0D14"); rrect(c, x, y, w, h, 12); c.fill()
+    src(c, "#3A4458"); c.set_line_width(3); rrect(c, x, y, w, h, 12); c.stroke()
+    if lit:
+        g = cairo.LinearGradient(x, y, x, y + h)
+        g.add_color_stop_rgb(0, *hexc("#7FB2FF")[:3]); g.add_color_stop_rgb(1, *hexc("#2F5FD0")[:3])
+        c.set_source(g)
+    else:
+        src(c, "#151B28")
+    rrect(c, x + 6, y + 8, w - 12, h - 16, 8); c.fill()
+
+
+def pr_phonebox(c, x, y, s, t, o):
+    """Open cardboard shipping box packed with rows of smartphones, seen from the front-top; y = ground (box bottom).
+    o.ring: the phone in the middle lights up, shakes and sends ring arcs; o.foil: phones wrapped in silver foil;
+    o.closed: taped shut; o.text: shipping label on the front (e.g. «HONG KONG»); o.n: rows of phones (default 3)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.14); c.arc(0, 0, 440, 0, 6.3); c.restore(); c.fill()
+    src(c, "#7A5530"); c.rectangle(-360, -420, 720, 420); c.fill()                            # front face
+    src(c, "#5E4024"); c.move_to(-360, -420); c.line_to(-300, -500); c.line_to(300, -500); c.line_to(360, -420); c.close_path(); c.fill()
+    if o.get("closed"):
+        src(c, "#9A7042"); c.move_to(-360, -420); c.line_to(-300, -500); c.line_to(300, -500); c.line_to(360, -420)
+        c.close_path(); c.fill()
+        src(c, "#C9A56E"); c.rectangle(-30, -500, 60, 500); c.fill()
+    else:
+        rnd = random.Random(7)
+        c.save(); c.move_to(-340, -420); c.line_to(-292, -488); c.line_to(292, -488); c.line_to(340, -420); c.close_path(); c.clip()
+        src(c, "#2A1C10"); c.paint()
+        c.restore()
+        rows = o.get("n", 3)
+        for r in range(rows):                                                               # phones standing in rows
+            yy = -640 + r * 44; xx0 = -300 + r * 6
+            for k in range(11):
+                xx = xx0 + k * 54
+                mid = (k == 5)
+                if mid and o.get("ring"):
+                    continue
+                _mini_phone(c, xx, yy, 46, 150, lit=False, foil=o.get("foil"), rnd=rnd)
+        if o.get("ring"):
+            sh = 7 * math.sin(t * 50)
+            px, py = -300 + (rows - 1) * 6 + 5 * 54 - 20 + sh, -760
+            glow(c, px + 43, py + 110, 360, "#7FB2FF", 0.6)
+            _mini_phone(c, px, py, 86, 190, lit=True)
+            c.set_line_width(9); src(c, C["yel"])
+            for k, rr in enumerate((130, 185, 240)):
+                if (t * 2 + k * 0.3) % 1 < 0.75:
+                    c.arc(px + 43, py + 90, rr, -2.5, -0.65); c.stroke()
+        src(c, "#7A5530"); c.rectangle(-360, -420, 720, 420); c.fill()                        # front face again
+        src(c, "#9A7042"); c.move_to(-360, -420); c.line_to(-430, -560); c.line_to(-330, -560); c.line_to(-300, -500)
+        c.close_path(); c.fill()                                                              # open flaps
+        c.move_to(360, -420); c.line_to(430, -560); c.line_to(330, -560); c.line_to(300, -500); c.close_path(); c.fill()
+    src(c, "#5E4024", 0.6); c.set_line_width(4); c.rectangle(-360, -420, 720, 420); c.stroke()
+    src(c, "#C9A56E", 0.8); c.rectangle(-360, -250, 720, 26); c.fill()                         # tape band
+    if o.get("text"):
+        src(c, "#F3EEE2"); rrect(c, -230, -200, 460, 150, 8); c.fill()
+        src(c, C["ink"]); c.rectangle(-200, -170, 8, 90); c.fill()
+        for k in range(10):
+            c.rectangle(-180 + k * 14, -170, 4 + (k % 3) * 3, 90); c.fill()
+        label(c, o["text"], 80, -110, 50, C["ink"], HEADF, shadow=False)
+    c.restore()
+
+
+def pr_findmy(c, x, y, s, t, o):
+    """Smartphone held upright showing a «find my phone» map: streets, a pulsing blue dot at the target and a pin;
+    y = centre; o.text: label of the place on the screen (e.g. «СКЛАД · ХИТРОУ»); o.cap: caption under the phone."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 440, C["cool"], 0.22)
+    src(c, "#0B0E14"); rrect(c, -190, -380, 380, 760, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -190, -380, 380, 760, 50); c.stroke()
+    c.save(); rrect(c, -170, -350, 340, 700, 32); c.clip()
+    src(c, "#E8E4DA"); c.paint()
+    src(c, "#BFD8F2"); c.move_to(-170, 200); c.curve_to(-60, 160, 40, 260, 170, 210); c.line_to(170, 280)
+    c.curve_to(40, 330, -60, 230, -170, 270); c.close_path(); c.fill()                         # river
+    src(c, "#C9E3B8"); c.rectangle(-150, -300, 110, 90); c.fill(); c.rectangle(40, -40, 120, 100); c.fill()
+    c.set_line_width(14); src(c, "#FFFFFF")
+    for a, b in (((-170, -150), (170, -120)), ((-170, 60), (170, 110)), ((-60, -350), (-20, 350)), ((90, -350), (60, 350))):
+        c.move_to(*a); c.line_to(*b); c.stroke()
+    c.set_line_width(8); src(c, "#F2C14E"); c.move_to(-170, -20); c.line_to(170, -60); c.stroke()
+    ph = (t * 1.1) % 1
+    src(c, "#2F7BFF", 0.35 * (1 - ph)); c.arc(40, -10, 30 + ph * 110, 0, 6.3); c.fill()
+    src(c, "#FFFFFF"); c.arc(40, -10, 26, 0, 6.3); c.fill()
+    src(c, "#2F7BFF"); c.arc(40, -10, 19, 0, 6.3); c.fill()
+    if o.get("text"):
+        src(c, "#FFFFFF"); rrect(c, -150, -300 + 0, 300, 64, 14); c.fill()
+        label(c, o["text"], 0, -258, 32, C["ink"], HEADF, shadow=False)
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -368, 100, 22, 11); c.fill()
+    if o.get("cap"):
+        label(c, o["cap"], 0, 470, 56, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(phonebox=pr_phonebox, findmy=pr_findmy)

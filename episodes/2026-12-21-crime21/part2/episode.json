@@ -1,0 +1,529 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок из коробки",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок из коробки — часть 2 из 3\nСлед на посылках выводит полицию на двух мужчин с кличками «Чайка» и «Цапля». Засада на дороге, айфоны в фольге и ещё 2 000 телефонов по адресам. А в Хитроу останавливают пассажира, который летал в Алжир больше 200 раз.\nВаша версия — что найдут у него в сумке? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, у кого уже крали телефон.\n\n#криминал #реальныеистории #truecrime #кража #айфон #лондон #контрабанда #полиция",
+ "package": {
+  "title": "Звонок из коробки — часть 2",
+  "source": "Operation Echosteep (Met Police), cross-checked 2026-12-21: Met news 'Met dismantles suspected smuggling gang in UK's largest phone theft crackdown' (07.10.2025: started Dec 2024, box of ~1,000 iPhones bound for Hong Kong at warehouse near Heathrow, almost all stolen; further shipments intercepted, forensics on packages identified two men; arrest 23.09.2025 NE London, phones in car, ~2,000 more at linked properties; up to 40,000 phones UK->China in 12 months, up to 40% of London thefts; thieves paid up to £300, sold up to $5,000 in China; ~80,000 stolen in London 2024; 46 arrests in two weeks; 28 properties London & Herts; 11 arrests courier-van robberies iPhone 17; man stopped at Heathrow 20.09.2025 with 10 phones, 2 iPads, 2 laptops, 2 Rolex, >200 trips London-Algeria in 2 years, charged with handling; Featherstone 'largest crackdown...'); BBC via Graphic.com.gh 07.10.2025 (Christmas Eve theft, victim tracked iPhone to warehouse near Heathrow; box with 894 other phones; phone heard ringing; forensics on packages; bodycam stop of car, phones wrapped in foil; ~2,000 at properties; up to 40%); The National 06.10.2025 (Find My tracking, phones in boxes still ringing, codenames Seagull & Heron, 40,000, £300, $5,000, Algeria mule 200+ trips, 46 arrests, 80,000); Gulf News 07.10.2025 (Christmas Eve, tracked to Heathrow warehouse, nearly 900 phones, foil-wrapped iPhones); Malwarebytes 09.10.2025 (Christmas Eve Find My, almost 900 phones, Hong Kong, 46 arrests, 28 locations); Met press release 29.04.2026 (three men plead guilty at Southwark Crown Court: conspiracy to handle stolen goods + participating in OCG; two also conspiracy to remove stolen goods; codenames Seagull/Heron; several hundred phones in the car); Waltham Forest Echo 28.09.2026 + Parrot/P.M. News 26.09.2026 + KabulNow 09.2026 (sentenced 25.09.2026 Southwark Crown Court: 9.5 y ('Seagull'), 9 y ('Heron'), 6.5 y = 25 years). Convicted men not named in the video (codenames only); no victims named; Heathrow passenger only charged — no name, no verdict claimed."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|ИЗ КОРОБКИ",
+   "subtitle": "ЛОНДОН · 23.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "road",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "foil": true
+    }
+   ],
+   "parts": [
+    [
+     "Айфоны в машине завёрнуты в фольгу.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Лондон. Полиция ищет банду.",
+     "[Лондон]. Полиция ищет {банду}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "fx": [],
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "След на посылках ведёт к двум мужчинам.",
+     "След на посылках — к {двум мужчинам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. КЛИЧКИ",
+   "parts": [
+    [
+     "В деле у них клички: Чайка и Цапля.",
+     "Клички: [«Чайка»] и [«Цапля»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри до главной цифры.",
+     "Досмотри до {главной цифры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СХЕМА",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "Уличный вор",
+     "Скупщик",
+     "Отправка за границу"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Схема — как цепочка.",
+     "Схема — как [цепочка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.6,
+     "dir": 1,
+     "move": 220,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.78,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Первое звено — уличный вор.",
+     "Первое звено — {уличный вор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "pre": "£",
+    "label": "ВОРУ ЗА ОДИН ТЕЛЕФОН",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Ему платят до трёхсот фунтов за телефон.",
+     "Ему платят до [£300] за телефон."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 300,
+    "to": 5000,
+    "pre": "$",
+    "label": "ЦЕНА В КИТАЕ",
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "В Китае — до пяти тысяч долларов.",
+     "В Китае — до [$5 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "sticker": "3. ЗАСАДА",
+   "info": {
+    "k": "date",
+    "d": 23,
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Двадцать третье сентября.",
+     "[23 сентября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "siren",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.35,
+     "y": 0.86,
+     "s": 0.8
+    },
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Полиция блокирует их машину.",
+     "Полиция {блокирует} их машину."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "n": 4
+    }
+   ],
+   "parts": [
+    [
+     "Внутри — сотни телефонов.",
+     "Внутри — [сотни телефонов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "foil": true
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Многие обёрнуты фольгой.",
+     "Многие обёрнуты {фольгой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "foil": true
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "По версии полиции — чтобы их не отследили.",
+     "Чтобы их {не отследили}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Чайку и Цаплю задерживают.",
+     "[«Чайку»] и [«Цаплю»] задерживают."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 2000,
+    "label": "ТЕЛЕФОНОВ ПО АДРЕСАМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "По их адресам — ещё две тысячи телефонов.",
+     "По их адресам — ещё [2 000] телефонов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут полиция называет масштаб.",
+     "И тут полиция называет {масштаб}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 40000,
+    "label": "ВЫВЕЗЕНО В КИТАЙ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "До сорока тысяч телефонов за год.",
+     "До [40 000] телефонов за год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "40%",
+    "label": "КРАДЕНЫХ ТЕЛЕФОНОВ ЛОНДОНА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Около сорока процентов всех краж Лондона.",
+     "Около [40%] всех краж Лондона."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но как телефоны покидают страну?",
+     "Но как телефоны {покидают страну}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "sticker": "4. АЭРОПОРТ",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.6,
+     "dir": 1,
+     "acc": [
+      "briefcase"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.72,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Хитроу. Полиция останавливает пассажира.",
+     "[Хитроу]. Полиция останавливает пассажира."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 200,
+    "pre": "> ",
+    "label": "ПЕРЕЛЁТОВ ЗА 2 ГОДА",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Он летал в Алжир больше двухсот раз.",
+     "В Алжир — больше [200] раз."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "info": null,
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Офицер открывает его сумку.",
+     "Офицер открывает его {сумку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А внутри…",
+     "А внутри…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

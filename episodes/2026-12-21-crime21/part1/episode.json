@@ -1,0 +1,535 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок из коробки",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок из коробки — часть 1 из 3\nКанун Рождества, Лондон: у прохожего крадут айфон. Владелец открывает «Найти телефон» — и точка ведёт на грузовой склад у аэропорта Хитроу. Из коробки, адресованной в Гонконг, звонит его телефон. А рядом — почти 900 таких же.\nКак думаете, кто стоит за этой коробкой? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто вечно ходит с телефоном в руке.\n\n#криминал #реальныеистории #truecrime #кража #айфон #лондон #контрабанда #полиция",
+ "package": {
+  "title": "Звонок из коробки — часть 1",
+  "source": "Operation Echosteep (Met Police), cross-checked 2026-12-21: Met news 'Met dismantles suspected smuggling gang in UK's largest phone theft crackdown' (07.10.2025: started Dec 2024, box of ~1,000 iPhones bound for Hong Kong at warehouse near Heathrow, almost all stolen; further shipments intercepted, forensics on packages identified two men; arrest 23.09.2025 NE London, phones in car, ~2,000 more at linked properties; up to 40,000 phones UK->China in 12 months, up to 40% of London thefts; thieves paid up to £300, sold up to $5,000 in China; ~80,000 stolen in London 2024; 46 arrests in two weeks; 28 properties London & Herts; 11 arrests courier-van robberies iPhone 17; man stopped at Heathrow 20.09.2025 with 10 phones, 2 iPads, 2 laptops, 2 Rolex, >200 trips London-Algeria in 2 years, charged with handling; Featherstone 'largest crackdown...'); BBC via Graphic.com.gh 07.10.2025 (Christmas Eve theft, victim tracked iPhone to warehouse near Heathrow; box with 894 other phones; phone heard ringing; forensics on packages; bodycam stop of car, phones wrapped in foil; ~2,000 at properties; up to 40%); The National 06.10.2025 (Find My tracking, phones in boxes still ringing, codenames Seagull & Heron, 40,000, £300, $5,000, Algeria mule 200+ trips, 46 arrests, 80,000); Gulf News 07.10.2025 (Christmas Eve, tracked to Heathrow warehouse, nearly 900 phones, foil-wrapped iPhones); Malwarebytes 09.10.2025 (Christmas Eve Find My, almost 900 phones, Hong Kong, 46 arrests, 28 locations); Met press release 29.04.2026 (three men plead guilty at Southwark Crown Court: conspiracy to handle stolen goods + participating in OCG; two also conspiracy to remove stolen goods; codenames Seagull/Heron; several hundred phones in the car); Waltham Forest Echo 28.09.2026 + Parrot/P.M. News 26.09.2026 + KabulNow 09.2026 (sentenced 25.09.2026 Southwark Crown Court: 9.5 y ('Seagull'), 9 y ('Heron'), 6.5 y = 25 years). Convicted men not named in the video (codenames only); no victims named; Heathrow passenger only charged — no name, no verdict claimed."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|ИЗ КОРОБКИ",
+   "subtitle": "ЛОНДОН · 23.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "warehouse",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "ring": true,
+     "text": "HONG KONG"
+    }
+   ],
+   "parts": [
+    [
+     "В коробке на складе звонит украденный телефон.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈ 900",
+    "label": "ТЕЛЕФОНОВ В КОРОБКЕ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "А рядом — ещё почти девятьсот телефонов.",
+     "А рядом — ещё почти [900] телефонов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "info": null,
+   "sfx": "riser",
+   "parts": [
+    [
+     "Одна коробка выведет на целую сеть.",
+     "Одна коробка выведет на {целую сеть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "sticker": "1. КРАЖА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Лондон. Канун Рождества.",
+     "[Лондон]. Канун Рождества."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "whoosh",
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.6,
+     "dir": 1,
+     "move": 90,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "На улице у прохожего крадут айфон.",
+     "На улице у прохожего {крадут айфон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 80000,
+    "label": "УКРАДЕНО В ЛОНДОНЕ · 2024",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Таких краж в городе — восемьдесят тысяч за год.",
+     "Таких краж — [80 000] за год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "style": "smart"
+    }
+   ],
+   "parts": [
+    [
+     "Обычно телефон исчезает навсегда.",
+     "Обычно телефон исчезает {навсегда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "2. СЛЕД",
+   "props": [
+    {
+     "k": "findmy",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Но владелец открывает «Найти телефон».",
+     "Но владелец открывает [«Найти телефон»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "findmy",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6,
+     "text": "СКЛАД · ХИТРОУ"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Точка на карте — у аэропорта Хитроу.",
+     "Точка на карте — у аэропорта [Хитроу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "props": [],
+   "parts": [
+    [
+     "Сигнал ведёт на грузовой склад.",
+     "Сигнал ведёт на [грузовой склад]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.55,
+     "dir": 1,
+     "move": 60,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.5,
+     "closed": true
+    }
+   ],
+   "parts": [
+    [
+     "Охрана ищет нужную коробку.",
+     "Охрана ищет [нужную коробку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.32,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.55,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "И слышит: из коробки доносится звонок.",
+     "И слышит: из коробки — {звонок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Коробку вскрывают.",
+     "Коробку {вскрывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "parts": [
+    [
+     "Внутри — ряды айфонов.",
+     "Внутри — [ряды айфонов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "КРАДЕНЫЕ",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "Почти все — краденые.",
+     "Почти все — {краденые}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "3. АДРЕС",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "closed": true,
+     "text": "HONG KONG"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На коробке — адрес доставки.",
+     "На коробке — [адрес доставки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.8,
+      0.36,
+      "ГОНКОНГ"
+     ]
+    ]
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Гонконг.",
+     "[Гонконг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sfx": "riser",
+   "parts": [
+    [
+     "Это не один вор. Это целая сеть.",
+     "Это не один вор. Это {целая сеть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но кто её отправляет?",
+     "Но кто её {отправляет}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.5,
+     "closed": true
+    }
+   ],
+   "parts": [
+    [
+     "Полиция перехватывает новые посылки.",
+     "Полиция перехватывает [новые посылки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Эксперты изучают упаковку.",
+     "Эксперты изучают [упаковку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И на картоне находят след.",
+     "И на картоне находят {след}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "MATCH"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Проверка. Совпадение.",
+     "Проверка. {Совпадение}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "MATCH × 2"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И оно не одно.",
+     "И оно {не одно}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

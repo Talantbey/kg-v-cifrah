@@ -1,0 +1,447 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Звонок из коробки",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Звонок из коробки — часть 3 из 3\nЧто было в сумке у пассажира из Хитроу, 46 арестов за две недели и суд над «Чайкой» и «Цаплей». В сентябре 2026-го трое получают вместе 25 лет — а десятки тысяч айфонов уже за границей.\nСтанут ли в Лондоне красть телефоны меньше? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто носит телефон в заднем кармане.\n\n#криминал #реальныеистории #truecrime #кража #айфон #лондон #контрабанда #полиция",
+ "package": {
+  "title": "Звонок из коробки — часть 3",
+  "source": "Operation Echosteep (Met Police), cross-checked 2026-12-21: Met news 'Met dismantles suspected smuggling gang in UK's largest phone theft crackdown' (07.10.2025: started Dec 2024, box of ~1,000 iPhones bound for Hong Kong at warehouse near Heathrow, almost all stolen; further shipments intercepted, forensics on packages identified two men; arrest 23.09.2025 NE London, phones in car, ~2,000 more at linked properties; up to 40,000 phones UK->China in 12 months, up to 40% of London thefts; thieves paid up to £300, sold up to $5,000 in China; ~80,000 stolen in London 2024; 46 arrests in two weeks; 28 properties London & Herts; 11 arrests courier-van robberies iPhone 17; man stopped at Heathrow 20.09.2025 with 10 phones, 2 iPads, 2 laptops, 2 Rolex, >200 trips London-Algeria in 2 years, charged with handling; Featherstone 'largest crackdown...'); BBC via Graphic.com.gh 07.10.2025 (Christmas Eve theft, victim tracked iPhone to warehouse near Heathrow; box with 894 other phones; phone heard ringing; forensics on packages; bodycam stop of car, phones wrapped in foil; ~2,000 at properties; up to 40%); The National 06.10.2025 (Find My tracking, phones in boxes still ringing, codenames Seagull & Heron, 40,000, £300, $5,000, Algeria mule 200+ trips, 46 arrests, 80,000); Gulf News 07.10.2025 (Christmas Eve, tracked to Heathrow warehouse, nearly 900 phones, foil-wrapped iPhones); Malwarebytes 09.10.2025 (Christmas Eve Find My, almost 900 phones, Hong Kong, 46 arrests, 28 locations); Met press release 29.04.2026 (three men plead guilty at Southwark Crown Court: conspiracy to handle stolen goods + participating in OCG; two also conspiracy to remove stolen goods; codenames Seagull/Heron; several hundred phones in the car); Waltham Forest Echo 28.09.2026 + Parrot/P.M. News 26.09.2026 + KabulNow 09.2026 (sentenced 25.09.2026 Southwark Crown Court: 9.5 y ('Seagull'), 9 y ('Heron'), 6.5 y = 25 years). Convicted men not named in the video (codenames only); no victims named; Heathrow passenger only charged — no name, no verdict claimed."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗВОНОК|ИЗ КОРОБКИ",
+   "subtitle": "ЛОНДОН · 23.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "airport",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "watch",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "В сумке пассажира — два «Ролекса».",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Лондон. Полиция громит сеть краденых телефонов.",
+     "[Лондон]. Полиция громит сеть {краденых телефонов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0,
+     "style": "smart"
+    }
+   ],
+   "info": {
+    "k": "list",
+    "items": [
+     "10 телефонов",
+     "2 айпада, 2 ноутбука",
+     "2 «Ролекса»"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "А ещё — десять телефонов.",
+     "А ещё — [10] телефонов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "10 телефонов",
+     "2 айпада, 2 ноутбука",
+     "2 «Ролекса»"
+    ],
+    "done": 1,
+    "active": 1,
+    "y": 0.28
+   },
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Два айпада и два ноутбука.",
+     "Два айпада и [два ноутбука]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "airport",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Его обвиняют в сбыте краденого.",
+     "Его обвиняют в {сбыте краденого}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sticker": "1. ОБЛАВЫ",
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А город накрывают облавы.",
+     "А город накрывают {облавы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "fx": [],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "28",
+    "label": "АДРЕСОВ · ЛОНДОН И ХАРТФОРДШИР",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Обыски по двадцати восьми адресам.",
+     "Обыски по [28 адресам]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "van",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Одиннадцать арестов — за налёты на фургоны с айфонами.",
+     "[11 арестов] — за налёты на фургоны с айфонами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 46,
+    "label": "АРЕСТОВ ЗА 2 НЕДЕЛИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "За две недели — сорок шесть арестов.",
+     "За 2 недели — [46 арестов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "parts": [
+    [
+     "Полиция: крупнейшая такая операция в Британии.",
+     "[Крупнейшая] такая операция в Британии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главное — что ждёт Чайку и Цаплю.",
+     "Но что ждёт [«Чайку»] и [«Цаплю»]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "sticker": "2. СУД",
+   "parts": [
+    [
+     "Апрель двадцать шестого. Суд в Лондоне.",
+     "Апрель 2026-го. [Суд] в Лондоне."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ПРИЗНАЛИ ВИНУ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Трое признают вину.",
+     "Трое {признают вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Сговор и участие в преступной группе.",
+     "Сговор и {преступная группа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "parts": [
+    [
+     "Двадцать пятое сентября. Приговор.",
+     "[25 сентября]. Приговор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "9,5",
+    "label": "ЛЕТ · «ЧАЙКА»",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Чайка — девять с половиной лет.",
+     "[«Чайка»] — {9,5 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "9",
+    "label": "ЛЕТ · «ЦАПЛЯ»",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Цапля — девять.",
+     "[«Цапля»] — {9 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "6,5",
+    "label": "ЛЕТ · ТРЕТИЙ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Третий — шесть с половиной.",
+     "Третий — {6,5 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": null,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Вместе — двадцать пять лет тюрьмы.",
+     "Вместе — {25 лет} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "На декабрь двадцать шестого трое за решёткой.",
+     "Декабрь 2026-го: трое {за решёткой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.8,
+      0.36,
+      "КИТАЙ"
+     ]
+    ]
+   },
+   "parts": [
+    [
+     "А десятки тысяч айфонов уже за границей.",
+     "А десятки тысяч айфонов — [за границей]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "info": null,
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "ring": true,
+     "text": "HONG KONG"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И всё началось с одного звонка из коробки.",
+     "Всё началось с [одного звонка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Станут ли в Лондоне красть меньше? Пиши: да или нет.",
+     "Станут красть меньше? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}
