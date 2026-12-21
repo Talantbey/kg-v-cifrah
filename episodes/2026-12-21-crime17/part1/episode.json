@@ -1,0 +1,517 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "40 миллиардов за неделю",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "40 миллиардов за неделю — часть 1 из 3\nМолодой программист из Южной Кореи создаёт монету, которая «всегда стоит ровно доллар», и обещает 20% годовых. Люди несут сбережения, а в мае 2022-го за неделю сгорают 40 миллиардов. Создатель монеты исчезает.\nКак думаете, где он прячется? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто держит крипту.\n\n#криминал #реальныеистории #truecrime #криптовалюта #мошенничество #афера #биткоин #крах",
+ "package": {
+  "title": "40 миллиардов за неделю — часть 1",
+  "source": "Do Kwon / Terraform Labs (U.S. v. Kwon, 23-cr-151, SDNY), cross-checked 2026-12-21: DOJ SDNY press releases 12.08.2025 (plea: conspiracy + wire fraud, max 25 y, forfeit >$19M; May 2021 UST below $1, secret agreement with a high-frequency trading firm to buy UST while claiming the Terra Protocol restored the peg; Anchor ~20%; UST+LUNA >$50B spring 2022; >$40B losses) and 11.12.2025 (15 years, Judge Paul A. Engelmayer; UST below 92 cents May 2021; arrested Montenegro 23.03.2023 with fraudulent passport; extradited 31.12.2024; age 34); Baker McKenzie blog 13.08.2025 (UST lost peg 8.05.2022, LUNA near zero within days; prosecutors cap 12 y; 'What I did was wrong'); Finance Magnates 08.2025 (public story: algorithm restored peg; 12-year cap; transfer to Korea after half); CFI 'What happened to Terra' (Anchor ~20%; by 16.05.2022 essentially worthless; a week); Fortune 12.12.2025 (fled Korea then Singapore; fake Costa Rican passport; 'What I did was wrong'); The Block 11.12.2025 + FinanceFeeds (prosecutors 12 y, defense 5 y; 'chose to lie'; max 135 y on 9 counts; 17 months credit Montenegro); DL News 24.03.2023, PC Gamer 24.03.2023, City AM 24.03.2023, AP/Star-Advertiser 23.03.2023 (Podgorica airport, private jet to Dubai, forged Costa Rican passport, Belgian documents, Serbia, Korea/US/Singapore sought extradition, red notice requested September 2022, publicly denied hiding); Korea Times 15.12.2025 (arrest warrant Sept 2022, possible separate Korean trial, transfer after half); Cryptonomist 16.12.2026, Cryptotimes 17.12.2026, Bloomingbit 16.12.2026 (written judgment 120 months instead of 180 on one count, flagged by BOP, corrected Dec 2026; FCI Fort Dix; total stays 15 years). Do Kwon named: convicted (guilty plea, sentenced). No victims or companions named; trading firm not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "40 МИЛЛИАРДОВ|ЗА НЕДЕЛЮ",
+   "subtitle": "НЬЮ-ЙОРК, США · 11.12.2025",
+   "status": "В РОЗЫСКЕ",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "−$40 МЛРД"
+    }
+   ],
+   "parts": [
+    [
+     "За одну неделю сгорают сорок миллиардов долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Не банк. Не биржа. Одна монета.",
+     "Не банк. Не биржа. [Одна монета]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: у неё была тайна.",
+     "Досмотри: у неё была {тайна}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.6,
+     "mode": "code"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "sticker": "1. СОЗДАТЕЛЬ",
+   "parts": [
+    [
+     "Её создал До Квон, программист из Кореи.",
+     "Её создал [До Квон], программист из Кореи."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "sticker": "2. МОНЕТА",
+   "info": {
+    "k": "big",
+    "text": "$1,00",
+    "label": "1 UST = 1 ДОЛЛАР",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Его монета всегда стоит ровно доллар.",
+     "Его монета всегда стоит ровно [$1]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "info": null,
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Но в сейфе нет долларов. Только код.",
+     "Но в сейфе {нет долларов}. Только код."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 20,
+    "suf": "%",
+    "label": "ГОДОВЫХ ЗА ВКЛАД",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А за вклад — двадцать процентов в год.",
+     "А за вклад — [20%] в год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Люди несут туда сбережения.",
+     "Люди несут туда [сбережения]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "mood": "danger",
+   "stamp": "ТРЕВОГА",
+   "stamp_at": 0.3,
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но однажды монета уже падала.",
+     "Но однажды монета уже {падала}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "$0,92",
+    "label": "МАЙ 2021",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Май двадцать первого. Девяносто два цента.",
+     "Май 2021-го. {92 цента}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "$1,00",
+    "label": "КУРС ВЕРНУЛСЯ",
+    "y": 0.26
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А потом — снова доллар.",
+     "А потом — снова [доллар]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "mode": "ok",
+     "text": "$1.00 ✓"
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Квон уверяет: система починила себя сама.",
+     "Квон: система [починила себя сама]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 50,
+    "pre": "$",
+    "suf": " МЛРД",
+    "label": "ВЕСНА 2022",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Через год — больше пятидесяти миллиардов.",
+     "Через год — больше [$50 млрд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": "3. ОБВАЛ",
+   "info": {
+    "k": "date",
+    "d": 8,
+    "m": "МАЯ",
+    "year": 2022,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Восьмое мая двадцать второго.",
+     "[8 мая] 2022-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "$0,99",
+    "label": "НИЖЕ ДОЛЛАРА",
+    "y": 0.26,
+    "color": "red"
+   },
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.7,
+     "mode": "alert",
+     "text": "UST < $1"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Доллар снова ломается.",
+     "Доллар снова {ломается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Только на этот раз чуда нет.",
+     "Только на этот раз {чуда нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.7
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈ $0",
+    "label": "ЗА НЕДЕЛЮ",
+    "y": 0.26,
+    "color": "red"
+   },
+   "parts": [
+    [
+     "За неделю обе его монеты почти обнуляются.",
+     "За неделю — {почти ноль}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "stamp": "−40 МЛРД",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Инвесторы теряют сорок миллиардов.",
+     "Инвесторы теряют {$40 млрд}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.75,
+     "text": "КРАХ TERRA"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Все ищут виноватого.",
+     "Все ищут [виноватого]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Сентябрь. В Сеуле — ордер на арест.",
+     "Сентябрь. В Сеуле — {ордер на арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "text": "ИНТЕРПОЛ"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Его ищет Интерпол.",
+     "Его ищет {Интерпол}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.6,
+     "mode": "alert",
+     "text": "OFFLINE"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А его стол пуст. Он исчез.",
+     "А его стол пуст. Он {исчез}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Где он — не знает никто.",
+     "Где он — {не знает никто}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
