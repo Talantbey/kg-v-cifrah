@@ -1,0 +1,523 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "1,5 миллиарда за один перевод",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Один обычный перевод — и с криптобиржи ушло около $1,5 млрд 💻\n21 февраля 2025 года криптобиржа Bybit переводила эфир из защищённого хранилища: на экране был правильный адрес, но вредоносный код в стороннем сервисе подменил операцию — около 401 000 ETH ушли хакерам. Через пять дней ФБР заявило, что за атакой стоят хакеры из КНДР (TraderTraitor, они же «Лазарус»). В 2026-м биржа подала в суд в Вашингтоне, суд заморозил найденные средства, но вернуть удалось лишь около $48 млн.\nВернут ли деньги? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #криптовалюта #хакеры #кибератака #ограбление",
+ "youtube": {
+  "title": "На экране был правильный адрес — но ушло $1,5 млрд 💻 #shorts",
+  "tags": [
+   "криптовалюта",
+   "Bybit",
+   "хакеры",
+   "кибератака",
+   "кража криптовалюты",
+   "Лазарус",
+   "ФБР",
+   "эфириум",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Взлом криптобиржи Bybit, 21.02.2025: ~401 000 ETH (~$1,5 млрд); ФБР 26.02.2025 — КНДР (TraderTraitor/Lazarus); иск в суд округа Колумбия 06.2026, предв. запрет 30.07.2026; возвращено ~$48,4 млн на 08.2026 (YouTube y15)",
+  "source": "FBI IC3 PSA I-022625-PSA 26.02.2025 (North Korea responsible for theft of ~$1.5B from Bybit on or about 21.02.2025; 'TraderTraitor'; converted to BTC etc., dispersed across thousands of addresses on multiple blockchains); SecurityWeek 27.02.2025 (malicious code from Safe{Wallet} infrastructure targeted Bybit's Ethereum cold wallet, activated during the next transaction on 21.02, made it appear the funds went to the correct address; TraderTraitor = Lazarus; bounty 5%+5%; $42M frozen early; exchange solvent); Gulf News 11.08.2026 (~401,000 ETH, ~$1.5B; supplier compromised; replenished via investor loans; lawsuit in US District Court for DC vs DPRK, RGB, Lazarus; preliminary injunction freezing assets; ~$48.4M recovered, >$30.5M frozen); Decrypt 10.08.2026 (same suit and injunction; ~5% recovered+frozen; THORChain, mixers; NB says ~500,000 ETH – not used); FinanceFeeds 11.08.2026 (filed under seal 18 June, Judge John Bates, TRO 19.06, PI partially granted 30.07, unsealed 06.08; $48.4M ≈ 3.2%; 90.2% untraceable; bounty up to 10%). No individuals named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "1,5 МЛРД $|ЗА ОДИН ПЕРЕВОД",
+   "subtitle": "Криптобиржа Bybit · 21.02.2025",
+   "status": "НЕ НАЙДЕНО",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.62,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.35,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "−401 000 ETH"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Один обычный перевод — и полтора миллиарда долларов исчезли.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Одна из крупнейших краж в истории.",
+     "Одна из {крупнейших краж} в истории."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "mood": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.2,
+     "n": 8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$1,5 МЛРД",
+    "label": "ПОХИЩЕНО",
+    "y": 0.22
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — грабителей назовёт ФБР.",
+     "Досмотри — грабителей назовёт [ФБР]."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Февраль двадцать пятого. Криптобиржа Bybit.",
+     "Февраль [2025-го]. Криптобиржа [Bybit]."
+    ]
+   ],
+   "sticker": "1. ПЕРЕВОД",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 21,
+    "m": 2,
+    "year": 2025,
+    "y": 0.22
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сотрудники делают обычный перевод.",
+     "Сотрудники делают {обычный} перевод."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.35,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "ok",
+     "text": "ПЕРЕВОД"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.62,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На экране — правильный адрес.",
+     "На экране — [правильный адрес]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "АДРЕС ВЕРНЫЙ"
+    }
+   ],
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но экран обманывает.",
+     "Но экран {обманывает}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ПОДМЕНА"
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Чужой код спрятан в стороннем сервисе.",
+     "Чужой код — в {стороннем сервисе}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.9,
+     "alert": true
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четыреста одна тысяча эфиров уходят хакерам.",
+     "[401 000] эфиров уходят {хакерам}."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 401000,
+    "suf": " ETH",
+    "label": "УШЛО",
+    "y": 0.22
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Биржа обещает награду — десять процентов.",
+     "Награда — [10%] от найденного."
+    ]
+   ],
+   "sticker": "2. ПОГОНЯ",
+   "mood": null,
+   "info": {
+    "k": "big",
+    "text": "10%",
+    "label": "НАГРАДА",
+    "y": 0.22
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но деньги дробят на тысячи адресов.",
+     "Деньги дробят на {тысячи адресов}."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "map",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через пять дней ФБР называет виновных.",
+     "Через [5 дней] ФБР называет {виновных}."
+    ]
+   ],
+   "bg": "board",
+   "info": {
+    "k": "date",
+    "d": 26,
+    "m": 2,
+    "year": 2025,
+    "y": 0.22
+   },
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По данным ФБР — хакеры из Северной Кореи.",
+     "По данным ФБР — хакеры из {КНДР}."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "TRADERTRAITOR"
+    }
+   ],
+   "stamp": "ФБР",
+   "stamp_at": 0.4,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Их называют группировкой «Лазарус».",
+     "Группировка {«Лазарус»}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Июнь двадцать шестого. Биржа подаёт в суд.",
+     "Июнь [2026-го]. Биржа подаёт {в суд}."
+    ]
+   ],
+   "sticker": "3. СУД",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "briefcase"
+     ]
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ответчик — целое государство.",
+     "Ответчик — {целое государство}."
+    ]
+   ],
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Суд замораживает найденные средства.",
+     "Суд [замораживает] найденные средства."
+    ]
+   ],
+   "props": [
+    {
+     "k": "lock",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вернули около сорока восьми миллионов.",
+     "Вернули около [$48 млн]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 2
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 48,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ВОЗВРАЩЕНО",
+    "y": 0.22
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это примерно три процента.",
+     "Это примерно [3%]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈3%",
+    "label": "ОТ ПОХИЩЕННОГО",
+    "y": 0.22
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.8,
+     "n": 6
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На август двадцать шестого остальное не найдено.",
+     "На август [2026-го] остальное {не найдено}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.5
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вернут ли деньги? Пиши: да или нет.",
+     "Вернут ли [деньги]? Пиши: [да] или {нет}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.35,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "−401 000 ETH"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.62,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ]
+  }
+ ]
+}
