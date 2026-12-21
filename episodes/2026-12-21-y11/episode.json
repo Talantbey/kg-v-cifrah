@@ -1,0 +1,512 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Пенсия в парике",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Сын три года получал пенсию умершей матери — пока не пришёл за её удостоверением в парике 👵\nВ ноябре 2025-го в итальянском Борго-Вирджилио под Мантуей в мэрию пришла «пожилая дама» продлить удостоверение личности. Сотрудница заподозрила, что перед ней переодетый мужчина. По версии следствия, мать умерла естественной смертью ещё в 2022-м, а сын скрыл это и продолжал получать её пенсию. Тело нашли в его доме. Его подозревают в мошенничестве и сокрытии тела, приговора нет.\nХитрость или отчаяние? Пиши в комментариях 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мошенничество #италия #пенсия #странныеистории",
+ "youtube": {
+  "title": "Пришла за удостоверением в парике — но это был сын 👵 #shorts",
+  "tags": [
+   "мошенничество",
+   "пенсия",
+   "Италия",
+   "Мантуя",
+   "переоделся матерью",
+   "удостоверение",
+   "странные истории",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Борго-Вирджилио (Мантуя): сын, по версии следствия, 3 года получал пенсию матери (умерла в 2022), переодевался ею, чтобы продлить удостоверение; разоблачён 19.11.2025 (YouTube y11)",
+  "source": "AGI 21.11.2025 (11.11 came to the registry dressed as a woman to renew the mother's ID, the clerk: the woman who declared 85 'non sembrava né una donna e nemmeno anziana'; called back on the morning of 19.11, unmasked by local police: wig, female clothes, foundation, nail polish; carabinieri searched the house, body found mummified in a laundry room inside two sleeping bags under layers of sheets; reported to prosecutors for concealment of a corpse, fraud against the State, impersonation, false public document; also collected father's survivor pension); Il Giorno 20.11.2025 (Borgo Virgilio ~15,000 inhabitants near Mantua; mother died in 2022 of natural causes; pension for three years; occultamento di cadavere e truffa ai danni dell'Inps; under investigation); Open 20.11.2025 (death in 2022, ID expired so he could no longer collect the pension, wig and women's clothes, stopped by police at the town hall); GB News / Mothership / CTV (AP) 25.11.2025 (long skirt, lipstick, nail varnish; thick neck noticed; under investigation for concealment of a body and benefit fraud; mayor Francesco Aporti quotes). No later report (trial/verdict) found today (21.12.2026). Son, mother not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПЕНСИЯ|В ПАРИКЕ",
+   "subtitle": "Борго-Вирджилио · 19.11.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "townhall",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.62,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Пожилая дама пришла в мэрию. Но это мужчина.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По документам ей восемьдесят пять лет.",
+     "По документам ей [85 лет]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1,
+     "text": "УДОСТОВЕРЕНИЕ"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "85 ЛЕТ",
+    "label": "ПО ДОКУМЕНТАМ",
+    "y": 0.24
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — дома найдут главную тайну.",
+     "Досмотри — дома {главная тайна}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Италия, двадцать второй год. Умирает пожилая мать.",
+     "Италия, [2022]. Умирает мать."
+    ]
+   ],
+   "sticker": "1. ПЕНСИЯ",
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "year": 2022,
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Смерть естественная. Но сын молчит.",
+     "Смерть естественная. {Но сын молчит}."
+    ]
+   ],
+   "info": null,
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А её пенсия приходит каждый месяц.",
+     "А её [пенсия] приходит каждый месяц."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Так продолжается три года.",
+     "Так продолжается [3 года]."
+    ]
+   ],
+   "info": {
+    "k": "counter",
+    "to": 36,
+    "suf": " МЕС.",
+    "label": "ПЕНСИЯ ПРИХОДИТ",
+    "y": 0.24,
+    "from": 0
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "n": 6
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но удостоверение матери истекает.",
+     "Но удостоверение {истекает}."
+    ]
+   ],
+   "sticker": "2. ДОКУМЕНТ",
+   "info": null,
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "text": "ИСТЁК СРОК"
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И сын идёт в мэрию сам.",
+     "И сын идёт в [мэрию] сам."
+    ]
+   ],
+   "bg": "townhall",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.6,
+     "move": 60,
+     "rim": "warm"
+    }
+   ],
+   "sticker": null
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Парик. Юбка. Тональный крем. Лак.",
+     "Парик. Юбка. Тональный крем. [Лак]."
+    ]
+   ],
+   "frame": "close",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сотрудница смотрит — и не верит.",
+     "Сотрудница смотрит — {и не верит}."
+    ]
+   ],
+   "frame": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это не женщина. И точно не пожилая.",
+     "{Не женщина}. И точно {не пожилая}."
+    ]
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Девятнадцатое ноября. Его зовут снова. А там полиция.",
+     "[19 ноября]. Его зовут снова. А там — {полиция}."
+    ]
+   ],
+   "bg": "townhall",
+   "info": {
+    "k": "date",
+    "d": 19,
+    "m": 11,
+    "year": 2025,
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.85,
+     "y": 0.9,
+     "s": 0.5
+    }
+   ],
+   "fx": [
+    "siren"
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Под париком — мужчина средних лет.",
+     "Под париком — {мужчина}."
+    ]
+   ],
+   "info": null,
+   "stamp": "РАЗОБЛАЧЁН",
+   "stamp_at": 0.3,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.68,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Карабинеры едут к нему домой.",
+     "Карабинеры едут {к нему домой}."
+    ]
+   ],
+   "sticker": "3. ДОМ",
+   "stamp": null,
+   "bg": "street",
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "move": 50,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.78,
+     "y": 0.9,
+     "s": 0.6
+    }
+   ],
+   "sfx": "siren"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В подсобке — два спальных мешка.",
+     "В подсобке — [2 спальных мешка]."
+    ]
+   ],
+   "sticker": null,
+   "fx": [],
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    },
+    {
+     "k": "magnifier",
+     "x": 0.7,
+     "y": 0.62,
+     "s": 0.7
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Внутри — тело матери. Оно мумифицировалось.",
+     "Внутри — {тело матери}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "stamp": "НАЙДЕНА",
+   "stamp_at": 0.35,
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По версии следствия — мошенничество и сокрытие тела.",
+     "По версии следствия — {мошенничество} и {сокрытие тела}."
+    ]
+   ],
+   "stamp": null,
+   "mood": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "figs": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На ноябрь двадцать пятого — следствие. Приговора нет.",
+     "На ноябрь [2025-го] — следствие. {Приговора нет}."
+    ]
+   ],
+   "props": [],
+   "bg": "office",
+   "stamp": "СЛЕДСТВИЕ",
+   "stamp_at": 0.5
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Хитрость или отчаяние? Пиши в комментариях.",
+     "[Хитрость] или {отчаяние}? Пиши в комментариях."
+    ]
+   ],
+   "stamp": null,
+   "bg": "townhall",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.62,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.8,
+     "y": 0.55,
+     "s": 0.6
+    }
+   ],
+   "mood": "night"
+  }
+ ]
+}
