@@ -1,0 +1,555 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Пароль за 15 тысяч",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Пароль за 15 тысяч — часть 2 из 3\nНезнакомец у бара предлагает айтишнику деньги за один пароль. Дальше — только звонки и четыре голоса в трубке. Цена доступа — меньше трёх тысяч долларов, а через него уходит больше 800 миллионов реалов. И вот к его дому подъезжает полиция.\nВаша версия — он знал, на что идёт, или его обманули? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит запутанные истории.\n\n#криминал #реальныеистории #truecrime #хакеры #киберпреступление #пароль #бразилия #мошенничество",
+ "package": {
+  "title": "Пароль за 15 тысяч — часть 2",
+  "source": "C&M Software / Pix hack, Brazil, 2025 — cross-checked 2026-12-22. Attack: transfers from ~04:30 Mon 30.06.2025 (Baguete 04.07.2025; Xataka 11.07.2025 'madrugada do dia 30'; Seu Dinheiro 04.07.2025 night Sun→Mon); C&M connects smaller institutions to the Central Bank (SPB/Pix), one of 8 approved firms (The Record 07.07.2025; IstoÉ Dinheiro/Estadão 05.07.2025); BMP lost >R$540M (CNN Brasil 04.07.2025 R$541/542M; The Record >540M ≈ US$98M; Baguete >R$500M; techxplore ~$100M); at least 6 institutions (The Record/TV Globo; IstoÉ/BC); total ≥R$800M (IstoÉ/Estadão; Terra/Estadão 04.07.2025), ≈US$140M (CyberInsider; Mitrade); part converted to crypto (The Record citing ZachXBT US$30–40M to BTC/ETH/USDT; Seu Dinheiro BTC/USDT); BC ordered C&M cut off, Pix suspended at some banks (IstoÉ; Terra); C&M: credential misuse / social engineering, not intrusion (IstoÉ; SBT 04.07.2025). Insider: 48-y-o IT worker at C&M (CNN, Baguete, IstoÉ, The Record); approached in March leaving a bar by a man who knew where he worked (SBT; Baguete; The Record 'at a bar'; InfoMoney 07.07.2025 'em março'); R$5k for login+password then R$10k = R$15k (Baguete; InfoMoney; SBT), ≈US$2,700 in two cash payments (The Record); contacts by phone, at least four voices (Baguete; Seu Dinheiro 'at least four other people'); no personal contact after first approach (SBT); ran commands sent by criminals since May (InfoMoney; SBT; Baguete). Arrest Thu 03.07.2025 night at home, north São Paulo, electronics seized (IstoÉ; SBT; Terra; CNN). Confessed being recruited (CNN; Terra; Baguete); lawyer says he is innocent/also a victim, manipulated (InfoMoney 07.07.2025; Xataka 11.07.2025). R$270M frozen in one receiving account (CNN; IstoÉ; The Record; Terra). 25.07.2025 MP-SP charged the operator with theft of R$479.3M from BMP (Times Brasil; DGABC; InfoMoney 25.07.2025). 15–16.07.2025 PF/MP-SP op. Magna Fraus: 2 arrested in Goiás, R$5.5M in crypto recovered (CNN 16.07.2025; bpmoney). 30–31.10.2025 Magna Fraus 2 with Interpol: warrants in 7 states (Jornal de Brasília 30.10.2025: GO, DF, SC, SP, MG, PB, BA; CNN 31.10.2025 'sete estados'), 21 arrested incl. 6 in Spain, 2 in Argentina (CNN; JBr: Spain/Argentina/Portugal asked for help); PF estimate >R$813M (CNN 31.10.2025; JBr); recovered/blocked far below that (R$5.5M crypto; ~R$32M blocked, CNN). 08.01.2026 STJ kept a businessman (arrested in Argentina) in custody (Finsiders 08/22.01.2026); no verdict reported. No names used (none convicted); no victims named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПАРОЛЬ|ЗА 15 000",
+   "subtitle": "САН-ПАУЛУ · 30.06.2025",
+   "status": "АРЕСТ",
+   "bg": "street",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.36,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.66,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Незнакомец у бара знает, где он работает.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.98,
+     "n": 3
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "И предлагает деньги за один пароль.",
+     "И предлагает деньги [за один пароль]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.8,
+     "mode": "alert",
+     "text": "PIX"
+    }
+   ],
+   "parts": [
+    [
+     "Бразилия, 2025-й. Из банков ушли сотни миллионов.",
+     "Бразилия, 2025-й. Из банков ушли {сотни миллионов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "sticker": "1. ВСТРЕЧА",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Март. Ему сорок восемь лет.",
+     "Март. Ему [48] лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.42,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 0.6,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Он айтишник той самой компании-моста.",
+     "Он [айтишник] той самой компании."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.76,
+     "n": 1
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 5000,
+    "label": "РЕАЛОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Первое предложение — пять тысяч реалов.",
+     "Первое предложение — [5 000] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.0,
+     "text": "ЛОГИН / ••••••"
+    }
+   ],
+   "parts": [
+    [
+     "За логин и пароль от системы.",
+     "За {логин и пароль}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "note"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.66,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "hat",
+      "coat"
+     ]
+    }
+   ],
+   "stamp": "СДЕЛКА",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "По версии полиции, он соглашается.",
+     "По версии полиции, он {соглашается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "bg": "black",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но это было только начало.",
+     "Но это было {только начало}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ГОЛОСА",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "Дальше — только звонки.",
+     "Дальше — [только звонки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 4,
+    "missing": true,
+    "label": "ГОЛОСА",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "В трубке — минимум четыре разных голоса.",
+     "В трубке — минимум [4] голоса."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Их лиц он больше не видит.",
+     "Их лиц он {больше не видит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.42,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 0.6,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "С мая он вводит их команды.",
+     "С мая он вводит {их команды}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.98,
+     "n": 2
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "За это — ещё десять тысяч наличными.",
+     "За это — ещё [10 000] наличными."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "15 000",
+    "label": "РЕАЛОВ ЗА ДОСТУП",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Всего — пятнадцать тысяч реалов.",
+     "Всего — [15 000] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "< $3 000",
+    "label": "ЦЕНА ПАРОЛЯ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Это меньше трёх тысяч долларов.",
+     "Это меньше [3 000] долларов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А теперь сравни.",
+     "А теперь {сравни}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 2.2,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 15000,
+    "to": 800000000,
+    "label": "РЕАЛОВ",
+    "y": 0.26
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "Через этот доступ уходит больше восьмисот миллионов.",
+     "Через этот доступ уходит [800+ млн] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "3. СТУК",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 3,
+    "m": "ИЮЛЬ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Четверг. Третье июля. Ночь.",
+     "Четверг. [3 июля]. Ночь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "parts": [
+    [
+     "Север Сан-Паулу. Его дом.",
+     "Север [Сан-Паулу]. Его дом."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "К дому подъезжает полиция.",
+     "К дому подъезжает {полиция}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Стук в дверь.",
+     "{Стук} в дверь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он открывает…",
+     "Он {открывает…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

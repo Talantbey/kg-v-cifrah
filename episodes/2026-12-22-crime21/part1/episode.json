@@ -1,0 +1,497 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Пароль за 15 тысяч",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Пароль за 15 тысяч — часть 1 из 3\nНочью банки в Бразилии сами отправляют сотни миллионов чужим людям. Сейфы целы, выстрелов нет — деньги уходят по проводам за считаные часы. Следователи понимают: дверь открыли изнутри. Но кто сидел за тем компьютером?\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто думает, что его деньги в банке в безопасности.\n\n#криминал #реальныеистории #truecrime #хакеры #киберпреступление #банк #бразилия #ограбление",
+ "package": {
+  "title": "Пароль за 15 тысяч — часть 1",
+  "source": "C&M Software / Pix hack, Brazil, 2025 — cross-checked 2026-12-22. Attack: transfers from ~04:30 Mon 30.06.2025 (Baguete 04.07.2025; Xataka 11.07.2025 'madrugada do dia 30'; Seu Dinheiro 04.07.2025 night Sun→Mon); C&M connects smaller institutions to the Central Bank (SPB/Pix), one of 8 approved firms (The Record 07.07.2025; IstoÉ Dinheiro/Estadão 05.07.2025); BMP lost >R$540M (CNN Brasil 04.07.2025 R$541/542M; The Record >540M ≈ US$98M; Baguete >R$500M; techxplore ~$100M); at least 6 institutions (The Record/TV Globo; IstoÉ/BC); total ≥R$800M (IstoÉ/Estadão; Terra/Estadão 04.07.2025), ≈US$140M (CyberInsider; Mitrade); part converted to crypto (The Record citing ZachXBT US$30–40M to BTC/ETH/USDT; Seu Dinheiro BTC/USDT); BC ordered C&M cut off, Pix suspended at some banks (IstoÉ; Terra); C&M: credential misuse / social engineering, not intrusion (IstoÉ; SBT 04.07.2025). Insider: 48-y-o IT worker at C&M (CNN, Baguete, IstoÉ, The Record); approached in March leaving a bar by a man who knew where he worked (SBT; Baguete; The Record 'at a bar'; InfoMoney 07.07.2025 'em março'); R$5k for login+password then R$10k = R$15k (Baguete; InfoMoney; SBT), ≈US$2,700 in two cash payments (The Record); contacts by phone, at least four voices (Baguete; Seu Dinheiro 'at least four other people'); no personal contact after first approach (SBT); ran commands sent by criminals since May (InfoMoney; SBT; Baguete). Arrest Thu 03.07.2025 night at home, north São Paulo, electronics seized (IstoÉ; SBT; Terra; CNN). Confessed being recruited (CNN; Terra; Baguete); lawyer says he is innocent/also a victim, manipulated (InfoMoney 07.07.2025; Xataka 11.07.2025). R$270M frozen in one receiving account (CNN; IstoÉ; The Record; Terra). 25.07.2025 MP-SP charged the operator with theft of R$479.3M from BMP (Times Brasil; DGABC; InfoMoney 25.07.2025). 15–16.07.2025 PF/MP-SP op. Magna Fraus: 2 arrested in Goiás, R$5.5M in crypto recovered (CNN 16.07.2025; bpmoney). 30–31.10.2025 Magna Fraus 2 with Interpol: warrants in 7 states (Jornal de Brasília 30.10.2025: GO, DF, SC, SP, MG, PB, BA; CNN 31.10.2025 'sete estados'), 21 arrested incl. 6 in Spain, 2 in Argentina (CNN; JBr: Spain/Argentina/Portugal asked for help); PF estimate >R$813M (CNN 31.10.2025; JBr); recovered/blocked far below that (R$5.5M crypto; ~R$32M blocked, CNN). 08.01.2026 STJ kept a businessman (arrested in Argentina) in custody (Finsiders 08/22.01.2026); no verdict reported. No names used (none convicted); no victims named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПАРОЛЬ|ЗА 15 000",
+   "subtitle": "САН-ПАУЛУ · 30.06.2025",
+   "status": "АРЕСТ",
+   "bg": "bank",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "PIX ОТПРАВЛЕН"
+    }
+   ],
+   "parts": [
+    [
+     "Ночью банк сам отправляет миллионы чужим людям.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "mood": "night",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сейф цел. Выстрелов не было.",
+     "{Сейф} цел. Выстрелов не было."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри до конца. Ключ стоил копейки.",
+     "Досмотри до конца. Ключ стоил [копейки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 30,
+    "m": "ИЮНЬ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Бразилия. Конец июня двадцать пятого.",
+     "[Бразилия]. Конец июня 2025-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sticker": "1. МОСТ",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.2,
+      0.36,
+      "БАНКИ"
+     ],
+     [
+      0.5,
+      0.22,
+      "КОМПАНИЯ"
+     ],
+     [
+      0.8,
+      0.36,
+      "ЦЕНТРОБАНК"
+     ]
+    ]
+   },
+   "parts": [
+    [
+     "Одна компания связывает банки с Центробанком.",
+     "Одна компания связывает банки с [Центробанком]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.6,
+     "scene": "none",
+     "text": "PIX"
+    }
+   ],
+   "parts": [
+    [
+     "Через неё идут переводы Пикс.",
+     "Через неё идут переводы [Pix]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "04:30",
+    "y": 0.27
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Ночь. Половина пятого утра.",
+     "Ночь. [04:30] утра."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Система получает приказы: перевести деньги.",
+     "Система получает приказы: {перевести деньги}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "ok"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Приказы выглядят как настоящие.",
+     "Приказы выглядят [как настоящие]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "ЧУЖОЙ"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "stamp": "ЧУЖОЙ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Но их отдаёт не банк.",
+     "Но их отдаёт {не банк}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.98,
+     "n": 5
+    }
+   ],
+   "sticker": "2. СЧЁТ",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 540,
+    "suf": " МЛН",
+    "label": "РЕАЛОВ УХОДИТ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Один банк теряет пятьсот сорок миллионов реалов.",
+     "Один банк теряет [540 млн] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.7
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈ $100 МЛН",
+    "label": "ОДИН БАНК",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Это около ста миллионов долларов.",
+     "Это около [100 млн] долларов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 6,
+    "label": "БАНКОВ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Пострадавших банков — минимум шесть.",
+     "Пострадавших банков — минимум [6]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Часть денег тут же превращают в криптовалюту.",
+     "Часть денег тут же — {в криптовалюту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Утром Центробанк делает то, чего никто не ждал.",
+     "Утром [Центробанк] делает {неожиданное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ОТКЛЮЧЕНО",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Компанию отключают от системы.",
+     "Компанию {отключают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "style": "smart"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "У части банков встают переводы Пикс.",
+     "У части банков встают переводы [Pix]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "3. СЛЕД",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Но вход был по настоящим паролям.",
+     "Но вход — по [настоящим паролям]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Значит, дверь открыли изнутри.",
+     "Значит, дверь открыли {изнутри}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция идёт по цифровому следу.",
+     "Полиция идёт по [цифровому следу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "fx": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "ВХОД"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Он ведёт к одному компьютеру.",
+     "Он ведёт к {одному компьютеру}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "frame": "close",
+   "parts": [
+    [
+     "А за ним сидит…",
+     "А за ним {сидит…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
