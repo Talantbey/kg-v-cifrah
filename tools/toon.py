@@ -6350,3 +6350,132 @@ def pr_panel(c, x, y, s, t, o):
 
 
 PROPS.update(chawan=pr_chawan, panel=pr_panel)
+
+
+# ============================================================ YouTube 2026-12-22 (batch B): jewellery store interior and a
+# jewelled egg pendant (Fabergé «Octopussy» egg, Auckland 2025)
+
+def bg_jeweller(ctx, t, cam, sc):
+    """Upmarket jewellery store at dusk: dark panelled walls with warm spotlights, wall vitrines with sparkles, a long
+    glass counter at the front (ground 1660). sc.alarm -> red flashing light over the counter."""
+    with Layer(ctx, cam, 0.15) as c:
+        src(c, "#141A2C"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        src(c, "#1B2338")
+        for k in range(-2, 10):
+            c.rectangle(k * 160 + 8, 380, 144, 700); c.fill()
+        src(c, "#0C1120"); c.rectangle(-400, -400, W + 800, 360); c.fill()
+        for i, lx in enumerate((160, 540, 920)):                                        # ceiling spots
+            src(c, "#2A3550"); c.rectangle(lx - 40, -40, 80, 30); c.fill()
+            g = cairo.LinearGradient(0, 0, 0, 900)
+            g.add_color_stop_rgba(0, *rgb(C["warm"], 0.20)); g.add_color_stop_rgba(1, *rgb(C["warm"], 0.0))
+            c.set_source(g); c.move_to(lx - 30, -10); c.line_to(lx + 30, -10); c.line_to(lx + 170, 900); c.line_to(lx - 170, 900)
+            c.close_path(); c.fill()
+        rnd = random.Random(4)
+        for vx in (90, 450, 810):                                                       # wall vitrines
+            src(c, "#0A0F1C"); c.rectangle(vx, 520, 180, 360); c.fill()
+            glow(c, vx + 90, 700, 200, C["warm"], 0.18)
+            for sh in range(3):
+                yy = 620 + sh * 110
+                src(c, "#3A2E22"); c.rectangle(vx, yy, 180, 8); c.fill()
+                for j in range(3):
+                    xx = vx + 30 + j * 60; sp = (math.sin(t * 5 + rnd.random() * 6) + 1) / 2
+                    src(c, rnd.choice(("#FFE7A0", "#CFE3FF", "#FFFFFF")), 0.5 + 0.5 * sp)
+                    c.arc(xx, yy - 14, 6 + 3 * sp, 0, 6.3); c.fill()
+            src(c, "#DFF2FF", 0.35); c.set_line_width(3); c.rectangle(vx, 520, 180, 360); c.stroke()
+        src(c, "#2A2219"); c.rectangle(-400, 1080, W + 800, 20); c.fill()
+        label(c, "JEWELLERS", 540, 300, 56, "#D9B25A", HEADF, shadow=False, spacing=8)
+    with Layer(ctx, cam, 0.45) as c:
+        src(c, "#0B1426"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, "#2A1F16"); c.rectangle(-200, 1380, W + 400, 280); c.fill()               # counter
+        src(c, "#3A2C1F"); c.rectangle(-200, 1380, W + 400, 18); c.fill()
+        src(c, "#BFE3FF", 0.10); c.rectangle(-200, 1160, W + 400, 220); c.fill()
+        src(c, "#DFF2FF", 0.5); c.set_line_width(4); c.move_to(-200, 1160); c.line_to(W + 200, 1160); c.stroke()
+        glow(c, 540, 1300, 520, C["warm"], 0.10)
+        if sc.get("alarm"):
+            on = (t * 2.5) % 1 < 0.5
+            glow(c, 540, 420, 700, C["red"], 0.30 if on else 0.08)
+
+
+def pr_fegg(c, x, y, s, t, o):
+    """Jewelled golden egg pendant on a chain, y = centre (egg ≈ 360 px tall at s = 1). Blue sapphires and diamond
+    sparkles. o.open: the egg opens (hinged lid lifts) and a small gold octopus with black eyes peeks out;
+    o.tag: price-tag text on a string; o.xray: drawn inside a faceless body outline as on an X-ray screen;
+    o.chain (default True)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("xray"):
+        src(c, "#0E2A3A"); rrect(c, -330, -560, 660, 1120, 60); c.fill()
+        c.set_line_width(10); src(c, "#7FE3FF", 0.75)
+        c.arc(0, -420, 95, 0, 6.3); c.stroke()                                         # head outline
+        c.move_to(-60, -325); c.line_to(-60, -290); c.curve_to(-250, -270, -260, -200, -250, 200)
+        c.move_to(60, -325); c.line_to(60, -290); c.curve_to(250, -270, 260, -200, 250, 200); c.stroke()
+        src(c, "#7FE3FF", 0.25); c.set_line_width(6)
+        for k in range(5):                                                              # ribs
+            yy = -220 + k * 50
+            c.move_to(-180, yy + 20); c.curve_to(-90, yy - 10, 90, yy - 10, 180, yy + 20); c.stroke()
+        scan = -540 + ((t * 420) % 1080)
+        src(c, "#7FE3FF", 0.18); c.rectangle(-330, scan, 660, 30); c.fill()
+        c.translate(0, 80); c.scale(0.42, 0.42)
+    glow(c, 0, 0, 380, C["yel"], 0.20 + 0.05 * math.sin(t * 3))
+    if o.get("chain", True) and not o.get("xray"):
+        src(c, "#E9C766"); c.set_line_width(6)
+        for k in range(14):
+            c.arc(0, -210 - k * 26, 11, 0, 6.3); c.stroke()
+        src(c, "#E9C766"); c.arc(0, -196, 18, 0, 6.3); c.fill()
+    lift = 0.0
+    if o.get("open"):
+        lift = min(1.0, max(0.0, (t - 0.25) / 0.6))
+    def egg_path(cc):
+        cc.move_to(0, -180); cc.curve_to(120, -180, 150, 40, 150, 60); cc.curve_to(150, 160, 85, 200, 0, 200)
+        cc.curve_to(-85, 200, -150, 160, -150, 60); cc.curve_to(-150, 40, -120, -180, 0, -180); cc.close_path()
+    g = cairo.LinearGradient(-150, 0, 150, 0)
+    g.add_color_stop_rgb(0, *hexc("#8A6420")[:3]); g.add_color_stop_rgb(0.35, *hexc("#F7D774")[:3])
+    g.add_color_stop_rgb(0.55, *hexc("#FFF1B8")[:3]); g.add_color_stop_rgb(1, *hexc("#9C7224")[:3])
+    # bottom half
+    c.save(); c.rectangle(-200, 10, 400, 260); c.clip(); egg_path(c); c.set_source(g); c.fill(); c.restore()
+    if lift > 0:                                                                        # octopus peeking out
+        oy = 10 - 70 * lift
+        src(c, "#2A1A08"); c.save(); c.translate(0, 12); c.scale(1, 0.22); c.arc(0, 0, 140, 0, 6.3); c.restore(); c.fill()
+        src(c, "#F2C94C")
+        for k in range(6):
+            a = math.pi + (k + 0.5) * math.pi / 6
+            c.set_line_width(16); c.move_to(0, oy); c.curve_to(60 * math.cos(a), oy + 40 * math.sin(a) - 20,
+                                                              120 * math.cos(a), oy + 10, 130 * math.cos(a), 20); c.stroke()
+        c.save(); c.translate(0, oy - 30); c.scale(1, 1.15); c.arc(0, 0, 62, 0, 6.3); c.restore(); c.fill()
+        src(c, "#FFF1B8", 0.6); c.arc(-20, oy - 60, 16, 0, 6.3); c.fill()
+        src(c, "#05070D"); c.arc(-24, oy - 22, 11, 0, 6.3); c.fill(); c.arc(24, oy - 22, 11, 0, 6.3); c.fill()
+        src(c, "#FFFFFF"); c.arc(-20, oy - 26, 4, 0, 6.3); c.fill(); c.arc(28, oy - 26, 4, 0, 6.3); c.fill()
+    # top half (lid), lifted and rotated around the back hinge
+    c.save()
+    if lift > 0:
+        c.translate(150, 10); c.rotate(-1.0 * lift); c.translate(-150, -10 - 30 * lift)
+    c.save(); c.rectangle(-200, -260, 400, 270); c.clip(); egg_path(c); c.set_source(g); c.fill(); c.restore()
+    src(c, "#2F6BE0"); c.set_line_width(14); c.move_to(-145, -10); c.curve_to(-60, -40, 60, -40, 145, -10); c.stroke()
+    for k in range(5):
+        xx = -100 + k * 50; yy = -95 - 30 * math.cos((xx / 100.0) * 1.2)
+        src(c, "#1F4FC4"); c.arc(xx, yy, 13, 0, 6.3); c.fill()
+        src(c, "#9CC2FF"); c.arc(xx - 4, yy - 4, 4, 0, 6.3); c.fill()
+    c.restore()
+    src(c, "#2F6BE0"); c.set_line_width(14); c.move_to(-148, 30); c.curve_to(-60, 60, 60, 60, 148, 30); c.stroke()
+    rnd = random.Random(21)
+    for k in range(18):                                                                 # diamond sparkles
+        xx = rnd.uniform(-120, 120); yy = rnd.uniform(-150, 180)
+        if lift > 0 and yy < 10:
+            continue
+        sp = (math.sin(t * 6 + k) + 1) / 2
+        src(c, "#FFFFFF", 0.35 + 0.65 * sp); r = 4 + 6 * sp
+        c.move_to(xx, yy - r * 2); c.line_to(xx + r * 0.5, yy); c.line_to(xx, yy + r * 2); c.line_to(xx - r * 0.5, yy)
+        c.close_path(); c.fill(); c.move_to(xx - r * 2, yy); c.line_to(xx, yy + r * 0.5); c.line_to(xx + r * 2, yy)
+        c.line_to(xx, yy - r * 0.5); c.close_path(); c.fill()
+    if o.get("tag"):
+        src(c, "#DDDDDD"); c.set_line_width(3); c.move_to(110, 120); c.curve_to(180, 160, 190, 220, 210, 250); c.stroke()
+        c.save(); c.translate(230, 300); c.rotate(-0.25)
+        src(c, C["paper"]); c.move_to(-70, -40); c.line_to(90, -40); c.line_to(90, 40); c.line_to(-70, 40); c.line_to(-100, 0)
+        c.close_path(); c.fill()
+        src(c, "#555555"); c.arc(-70, 0, 7, 0, 6.3); c.fill()
+        label(c, o["tag"], 15, 14, 34, C["ink"], HEADF, shadow=False)
+        c.restore()
+    c.restore()
+
+
+PROPS.update(fegg=pr_fegg)
+BGS.update(jeweller=bg_jeweller)
