@@ -1,0 +1,535 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Лувр за четыре минуты",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Лувр за четыре минуты — часть 2 из 3\nМеньше четырёх минут внутри: две витрины, восемь украшений императриц и королев на 88 миллионов евро. Побег на скутерах, попытка сжечь подъёмник — и корона с 1300 бриллиантами, брошенная прямо на мостовой. А через шесть дней один из подозреваемых уже в аэропорту.\nВаша версия — улетит он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #лувр #париж #кража #драгоценности",
+ "package": {
+  "title": "Лувр за четыре минуты — часть 2",
+  "source": "Louvre crown jewels heist, 19.10.2025 — cross-checked 2026-12-22: AP timeline via Yahoo (22.10.2025: museum opens 9:00; ~9:30 truck with freight/basket lift parked on Quai François Mitterrand, traffic cones; 9:34 two enter Apollo Gallery via window, alarm; 9:35 disc cutters on two cases, visitors evacuated; 9:38 leave by same window, two accomplices on two scooters; <4 min inside; 8 objects, €88M ($102M); Eugénie crown >1300 diamonds found outside; yellow vest + disc cutter left; security stopped one setting truck on fire; ~100 investigators; lift taken from owner with threats on 10.10); Insurance Journal/Bloomberg 21.10.2025 (7-minute heist, 9:34, disc grinders, two cases, TMax scooters, failed to burn lift, crown 1354 diamonds + 56 emeralds dropped, yellow vest with DNA); NPR 19.10.2025 (7 min, scooters, tried to set lift on fire, crown damaged, museum evacuated); Fox 22.10.2025 (Beccuau: posed as movers hiring lift, threatened owner; <4 min inside; €88M; crown damaged but recoverable); AP/ABC7 02.11.2025 (25.10: 34-y-o arrested at CDG about to fly to Algeria, DNA on scooter; 39-y-o arrested at home Aubervilliers, DNA on case; 29.10: 37-y-o, DNA in lift basket, denies; partner 38 denies; charges: organised-gang theft, conspiracy); Ara 26.10.2025 (CDG, flight to Algeria; second in Seine-Saint-Denis; 150 DNA samples; €88M; 7 min); CBS + PBS/AP 28.11.2025 (4th member, 39, arrested; organised-gang theft up to 15 y; jewels not recovered; Eugénie crown found outside); 60 Minutes/CBS 13.12.2026 (four suspects in custody not naming names, DNA from dropped items, loot nowhere to be found, yellow vests, posed as workers); AFP/Express Tribune 20.10.2026 (four main suspects in jail awaiting trial, no new leads, jewels on Interpol list); Latin Times 15.12.2026 (as of 16.12.2026 eight jewels not recovered, four primary suspects held). No names of suspects (none convicted); no victims named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЛУВР|ЗА 4 МИНУТЫ",
+   "subtitle": "ПАРИЖ · 19.10.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "louvre",
+   "figs": [],
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 1.1,
+     "rot": -20,
+     "cracks": true
+    }
+   ],
+   "cones": false,
+   "mood": "night",
+   "parts": [
+    [
+     "На мостовой у музея лежит брошенная корона.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "diamonds",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1300+",
+    "label": "БРИЛЛИАНТОВ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "В ней больше тысячи трёхсот бриллиантов.",
+     "В ней — больше [1300] бриллиантов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53
+    }
+   ],
+   "broken": true,
+   "info": null,
+   "parts": [
+    [
+     "Октябрь двадцать пятого. Ограбление Лувра.",
+     "Октябрь 2025-го. Ограбление [Лувра]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.3,
+     "y": 0.87,
+     "s": 0.7,
+     "broken": true
+    },
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.72,
+     "y": 0.87,
+     "s": 0.7,
+     "broken": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "sticker": "1. ДОБЫЧА",
+   "parts": [
+    [
+     "Они вскрывают две витрины.",
+     "Они вскрывают [2 витрины]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ДИАДЕМЫ",
+     "КОЛЬЕ",
+     "СЕРЬГИ",
+     "БРОШЬ"
+    ],
+    "done": 4,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Диадемы. Колье. Серьги. Брошь.",
+     "Диадемы. Колье. Серьги. [Брошь]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 88,
+    "suf": " МЛН €",
+    "label": "ОЦЕНКА ПРОКУРАТУРЫ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Восемь предметов на восемьдесят восемь миллионов.",
+     "[8] предметов на [88 млн] евро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но самое странное — впереди.",
+     "Но самое {странное} — впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "broken": true,
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "riders": 2
+    }
+   ],
+   "figs": [],
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "sticker": "2. ПОБЕГ",
+   "parts": [
+    [
+     "Назад — через то же окно.",
+     "Назад — через [то же окно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "03:59",
+    "to": "03:57",
+    "label": "ВНУТРИ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Внутри они пробыли меньше четырёх минут.",
+     "Внутри — меньше [4 минут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "info": null,
+   "cones": false,
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.3,
+     "y": 0.865,
+     "s": 0.55,
+     "dir": -1
+    },
+    {
+     "k": "moto",
+     "x": 0.72,
+     "y": 0.865,
+     "s": 0.55,
+     "dir": -1
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Внизу ждут двое сообщников на скутерах.",
+     "Внизу ждут двое — [на скутерах]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "fire": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Подъёмник пытаются поджечь.",
+     "Подъёмник пытаются {поджечь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53
+    }
+   ],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "run",
+     "x": 0.85,
+     "s": 0.45,
+     "dir": -1,
+     "rim": "cool",
+     "move": -80
+    }
+   ],
+   "parts": [
+    [
+     "Но поджечь не выходит — им мешают.",
+     "Но поджечь [не выходит]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.25,
+     "y": 0.865,
+     "s": 0.6,
+     "dir": 1,
+     "move": 220
+    }
+   ],
+   "figs": [],
+   "cam": "shake",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Скутеры срываются с места.",
+     "Скутеры срываются {с места}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "fall": true,
+     "at": 0.2,
+     "rot": -18
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "И на бегу падает корона императрицы Евгении.",
+     "На бегу падает [корона императрицы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "rot": -25,
+     "cracks": true
+    }
+   ],
+   "stamp": "БРОШЕНА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Её найдут у музея — помятой.",
+     "Её найдут у музея — {помятой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "≈ 7 МИН",
+    "label": "ВСЁ ОГРАБЛЕНИЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Всё ограбление — около семи минут.",
+     "Всё ограбление — около [7 минут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sticker": "3. СЛЕД",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "За дело берутся сто следователей.",
+     "За дело берутся [100] следователей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "figs": [],
+   "cones": false,
+   "props": [
+    {
+     "k": "chainsaw",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.6,
+     "on": false
+    }
+   ],
+   "parts": [
+    [
+     "На мостовой — жёлтый жилет и дисковая пила.",
+     "Жёлтый жилет и [дисковая пила]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dna",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "bg": "black",
+   "sfx": "heart",
+   "parts": [
+    [
+     "На них — то, чего воры не заметили.",
+     "На них — то, чего воры {не заметили}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "briefcase"
+     ],
+     "move": 50
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Через шесть дней один из подозреваемых уже в аэропорту.",
+     "Через [6 дней] — один уже {в аэропорту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.7,
+     "y": 0.35,
+     "s": 0.6
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его рейс — за границу.",
+     "Его рейс — {за границу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "briefcase"
+     ]
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Посадка вот-вот начнётся…",
+     "Посадка {вот-вот начнётся}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

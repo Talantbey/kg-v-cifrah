@@ -1,0 +1,498 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Лувр за четыре минуты",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Лувр за четыре минуты — часть 3 из 3\nЗадержание в аэропорту, ДНК на скутере, витрине и подъёмнике, четверо подозреваемых под стражей. Суда ещё не было — а восемь сокровищ Франции, по последним данным на декабрь 2026-го, так и не найдены.\nНайдут ли драгоценности? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #ограбление #лувр #париж #кража #драгоценности",
+ "package": {
+  "title": "Лувр за четыре минуты — часть 3",
+  "source": "Louvre crown jewels heist, 19.10.2025 — cross-checked 2026-12-22: AP timeline via Yahoo (22.10.2025: museum opens 9:00; ~9:30 truck with freight/basket lift parked on Quai François Mitterrand, traffic cones; 9:34 two enter Apollo Gallery via window, alarm; 9:35 disc cutters on two cases, visitors evacuated; 9:38 leave by same window, two accomplices on two scooters; <4 min inside; 8 objects, €88M ($102M); Eugénie crown >1300 diamonds found outside; yellow vest + disc cutter left; security stopped one setting truck on fire; ~100 investigators; lift taken from owner with threats on 10.10); Insurance Journal/Bloomberg 21.10.2025 (7-minute heist, 9:34, disc grinders, two cases, TMax scooters, failed to burn lift, crown 1354 diamonds + 56 emeralds dropped, yellow vest with DNA); NPR 19.10.2025 (7 min, scooters, tried to set lift on fire, crown damaged, museum evacuated); Fox 22.10.2025 (Beccuau: posed as movers hiring lift, threatened owner; <4 min inside; €88M; crown damaged but recoverable); AP/ABC7 02.11.2025 (25.10: 34-y-o arrested at CDG about to fly to Algeria, DNA on scooter; 39-y-o arrested at home Aubervilliers, DNA on case; 29.10: 37-y-o, DNA in lift basket, denies; partner 38 denies; charges: organised-gang theft, conspiracy); Ara 26.10.2025 (CDG, flight to Algeria; second in Seine-Saint-Denis; 150 DNA samples; €88M; 7 min); CBS + PBS/AP 28.11.2025 (4th member, 39, arrested; organised-gang theft up to 15 y; jewels not recovered; Eugénie crown found outside); 60 Minutes/CBS 13.12.2026 (four suspects in custody not naming names, DNA from dropped items, loot nowhere to be found, yellow vests, posed as workers); AFP/Express Tribune 20.10.2026 (four main suspects in jail awaiting trial, no new leads, jewels on Interpol list); Latin Times 15.12.2026 (as of 16.12.2026 eight jewels not recovered, four primary suspects held). No names of suspects (none convicted); no victims named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЛУВР|ЗА 4 МИНУТЫ",
+   "subtitle": "ПАРИЖ · 19.10.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "airport",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.42,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.55,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "mood": "danger",
+   "parts": [
+    [
+     "Подозреваемого берут в аэропорту перед вылетом.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.35,
+      0.18,
+      "ПАРИЖ"
+     ],
+     [
+      0.45,
+      0.38,
+      "АЛЖИР"
+     ]
+    ]
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он собирался улететь в Алжир.",
+     "Он собирался улететь [в Алжир]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "info": null,
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53
+    }
+   ],
+   "broken": true,
+   "parts": [
+    [
+     "Осень двадцать пятого. Ограблен Лувр.",
+     "Осень 2025-го. Ограблен [Лувр]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "sticker": "1. УЛИКИ",
+   "parts": [
+    [
+     "Как полиция вышла на след?",
+     "Как полиция вышла {на след}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dna",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "На брошенных при побеге вещах — следы ДНК.",
+     "На брошенных вещах — [ДНК]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "bg": "street",
+   "parts": [
+    [
+     "ДНК задержанного — на скутере для побега.",
+     "ДНК — на [скутере] для побега."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.68,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "В тот же день берут второго мужчину.",
+     "В тот же день — [второй]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0,
+     "broken": true
+    }
+   ],
+   "parts": [
+    [
+     "Его ДНК — на разбитой витрине.",
+     "Его ДНК — на [разбитой витрине]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "rot": -25,
+     "cracks": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но это не главная загадка.",
+     "Но это {не главная загадка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "2. АРЕСТЫ",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Ещё через четыре дня — новые аресты.",
+     "Ещё через [4 дня] — новые аресты."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53
+    }
+   ],
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "parts": [
+    [
+     "ДНК мужчины — в люльке подъёмника.",
+     "Его ДНК — в [люльке подъёмника]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.62,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "И его подруга. Оба свою вину отрицают.",
+     "Оба вину [отрицают]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ГРУППА ИЗ ЧЕТЫРЁХ",
+    "hl": [
+     3
+    ],
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "В ноябре — предполагаемый четвёртый участник.",
+     "Ноябрь: предполагаемый [четвёртый]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ОБВИНЕНИЕ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Обвинение — кража организованной бандой.",
+     "Кража {организованной бандой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "15 ЛЕТ",
+    "label": "МАКСИМУМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Это до пятнадцати лет тюрьмы.",
+     "Это до [15 лет] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "info": null,
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0,
+     "broken": true
+    }
+   ],
+   "sfx": "heart",
+   "sticker": "3. ДОБЫЧА",
+   "parts": [
+    [
+     "Но где драгоценности?",
+     "Но где {драгоценности}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Задержанные не называют имён.",
+     "Задержанные {не называют имён}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Кто заказал кражу — неизвестно.",
+     "Кто заказал кражу — {неизвестно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "ДЕКАБРЯ",
+    "year": 2026,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "На декабрь двадцать шестого — четверо под стражей.",
+     "Декабрь 2026-го: [4] под стражей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "props": [],
+   "parts": [
+    [
+     "Суда ещё не было. Приговора нет.",
+     "Суда ещё не было. [Приговора нет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "А восемь сокровищ Франции так и не найдены.",
+     "А [8 сокровищ] так и {не найдены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли драгоценности? Пиши: да или нет.",
+     "Найдут? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}

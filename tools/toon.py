@@ -6479,3 +6479,187 @@ def pr_fegg(c, x, y, s, t, o):
 
 PROPS.update(fegg=pr_fegg)
 BGS.update(jeweller=bg_jeweller)
+
+
+# ============================================================ crime17 2026-12-22 (Louvre crown jewels heist, 2025):
+# a palace facade on the river quay with a balcony window, a truck-mounted furniture lift, a jewel vitrine item
+
+def bg_louvre(ctx, t, cam, sc):
+    """Palace facade on a river quay, early morning (ground 1660): mansard roof with dormers, a row of tall arched
+    windows, a stone balcony at x≈560–900 (y≈1010) under the target window (x≈640–820, y≈700–990); road with traffic
+    cones. sc.broken -> the target window is smashed open (dark, glass shards); sc.cones (default True)."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#25344F", "#7C8FB0")
+        glow(c, 160, 420, 520, "#FFD9A0", 0.20)
+    with Layer(ctx, cam, 0.25) as c:
+        # facade
+        src(c, "#4A4F63"); c.rectangle(-400, 520, W + 800, 1200); c.fill()
+        src(c, "#3A3F52"); c.rectangle(-400, 1010, W + 800, 22); c.fill()
+        # mansard roof + dormers
+        src(c, "#2B3446"); c.move_to(-400, 520); c.line_to(-400, 330); c.line_to(W + 400, 330); c.line_to(W + 400, 520); c.close_path(); c.fill()
+        for dx in range(-300, W + 300, 260):
+            src(c, "#59607A"); c.move_to(dx, 520); c.line_to(dx, 400); c.line_to(dx + 50, 360); c.line_to(dx + 100, 400); c.line_to(dx + 100, 520); c.close_path(); c.fill()
+            src(c, "#1A2033"); rrect(c, dx + 25, 410, 50, 80, 20); c.fill()
+        src(c, "#6A7090"); c.rectangle(-400, 505, W + 800, 18); c.fill()
+        # pilasters and windows
+        broken = sc.get("broken", False)
+        for k, wx in enumerate(range(-220, W + 300, 230)):
+            src(c, "#555B72"); c.rectangle(wx - 30, 520, 26, 1140); c.fill()
+            target = (640 <= wx + 100 <= 820)
+            for (y0, h) in ((620, 330), (1110, 380)):
+                x0 = wx + 30
+                if target and y0 == 620:
+                    x0, y0, h = 650, 680, 310
+                if broken and target and y0 == 680:
+                    src(c, "#06080E"); c.move_to(x0, y0 + h); c.line_to(x0, y0 + 60); c.arc(x0 + 80, y0 + 60, 80, math.pi, 0); c.line_to(x0 + 160, y0 + h); c.close_path(); c.fill()
+                    src(c, "#DFF2FF", 0.8); c.set_line_width(3); rnd = random.Random(4)
+                    for q in range(9):
+                        a = q * 0.7; r = rnd.uniform(40, 120)
+                        c.move_to(x0 + 80, y0 + 150); c.line_to(x0 + 80 + r * math.cos(a), y0 + 150 + r * math.sin(a)); c.stroke()
+                    continue
+                g = cairo.LinearGradient(0, y0, 0, y0 + h)
+                g.add_color_stop_rgb(0, *hexc("#9DB3D6")[:3]); g.add_color_stop_rgb(1, *hexc("#3E5378")[:3])
+                c.set_source(g); c.move_to(x0, y0 + h); c.line_to(x0, y0 + 60); c.arc(x0 + 80, y0 + 60, 80, math.pi, 0); c.line_to(x0 + 160, y0 + h); c.close_path(); c.fill()
+                src(c, "#2B3044"); c.set_line_width(6); c.move_to(x0 + 80, y0); c.line_to(x0 + 80, y0 + h); c.stroke()
+                c.move_to(x0, y0 + h * 0.55); c.line_to(x0 + 160, y0 + h * 0.55); c.stroke()
+        # balcony under the target window
+        src(c, "#6A7090"); c.rectangle(560, 990, 340, 26); c.fill()
+        src(c, "#5A6080")
+        for bx in range(572, 900, 30):
+            c.rectangle(bx, 1016, 14, 70); c.fill()
+        c.rectangle(560, 1084, 340, 16); c.fill()
+        # base / quay wall
+        src(c, "#333849"); c.rectangle(-400, 1540, W + 800, 130); c.fill()
+    with Layer(ctx, cam, 0.5) as c:
+        ground(c, 1660, "#151A26", "#2A3040")
+        src(c, "#E8E2CF", 0.5)
+        for xx in range(-300, W + 300, 160):
+            c.rectangle(xx, 1760, 80, 10); c.fill()
+        if sc.get("cones", True):
+            for cx in (170, 950):
+                src(c, C["ora"]); c.move_to(cx - 26, 1662); c.line_to(cx, 1580); c.line_to(cx + 26, 1662); c.close_path(); c.fill()
+                src(c, "#FFFFFF"); c.rectangle(cx - 14, 1612, 28, 12); c.fill()
+
+
+def pr_lift(c, x, y, s, t, o):
+    """Truck with a furniture lift (inclined ladder boom with a platform at the top), y = ground; o.riders = 0..2 faceless
+    figures in yellow vests on the platform. The top of the boom
+    goes to the screen point (o.tx, o.ty) (0..1, default 0.66, 0.53); o.rise: the boom extends over 1 s from o.at;
+    o.fire: flames and smoke on the truck bed; o.dir = -1 puts the cab on the left."""
+    d = o.get("dir", 1)
+    tx, ty = o.get("tx", 0.66) * W, o.get("ty", 0.53) * H
+    k = sm(p(t, o.get("at", 0.0), 1.0)) if o.get("rise") else 1.0
+    # truck body (in local scaled coords)
+    c.save(); c.translate(x, y); c.scale(s * d, s)
+    src(c, "#C9CED8"); rrect(c, -260, -150, 330, 90, 10); c.fill()                     # flat bed / base
+    src(c, "#E5E9F0"); rrect(c, 70, -230, 170, 170, 18); c.fill()                     # cab
+    src(c, "#2E4A74"); rrect(c, 140, -215, 85, 70, 10); c.fill()                      # windscreen
+    src(c, C["ora"]); c.rectangle(-260, -100, 500, 16); c.fill()
+    for wx in (-180, 170):
+        src(c, "#000000"); c.arc(wx, -50, 50, 0, 6.3); c.fill(); src(c, "#555E75"); c.arc(wx, -50, 18, 0, 6.3); c.fill()
+    src(c, C["yel"]); c.arc(150, -240, 10 + 3 * math.sin(t * 9), 0, 6.3); c.fill()
+    c.restore()
+    # boom from the bed pivot to the target
+    px, py = x - 200 * s * d, y - 150 * s
+    ex, ey = px + (tx - px) * k, py + (ty - py) * k
+    ang = math.atan2(ey - py, ex - px)
+    L = math.hypot(ex - px, ey - py)
+    c.save(); c.translate(px, py); c.rotate(ang)
+    src(c, "#B7BECC"); c.rectangle(0, -14, L, 28); c.fill()
+    src(c, "#7D8597"); c.set_line_width(4)
+    for q in range(0, int(L), 40):
+        c.move_to(q, -14); c.line_to(q + 20, 14); c.stroke()
+    c.restore()
+    src(c, "#2B3044"); c.arc(px, py, 18, 0, 6.3); c.fill()
+    # platform at the top
+    if k > 0.6:
+        src(c, "#E5E9F0"); c.rectangle(ex - 70, ey - 8, 140, 16); c.fill()
+        src(c, C["ora"]); c.set_line_width(5); c.rectangle(ex - 70, ey - 60, 140, 52); c.stroke()
+        for q in range(int(o.get("riders", 0))):                                # faceless workers in yellow vests
+            rx = ex - 32 + q * 64; c.save(); c.translate(rx, ey - 8)
+            src(c, "#05080F"); c.arc(0, -150, 22, 0, 6.3); c.fill(); rrect(c, -26, -126, 52, 80, 14); c.fill()
+            c.rectangle(-20, -50, 16, 42); c.fill(); c.rectangle(4, -50, 16, 42); c.fill()
+            src(c, "#E8F53A"); rrect(c, -24, -120, 48, 56, 10); c.fill()
+            src(c, "#C9D3E3"); c.rectangle(-24, -96, 48, 7); c.fill()
+            c.restore()
+    if o.get("fire"):
+        fx_, fy_ = x - 90 * s * d, y - 150 * s
+        for q in range(7):
+            h = (90 + 40 * math.sin(t * 13 + q * 1.7)) * s
+            xx = fx_ + (q - 3) * 34 * s
+            src(c, C["ora"], 0.9); c.move_to(xx - 22 * s, fy_); c.curve_to(xx - 20 * s, fy_ - h * 0.6, xx, fy_ - h * 0.7, xx, fy_ - h)
+            c.curve_to(xx, fy_ - h * 0.7, xx + 20 * s, fy_ - h * 0.6, xx + 22 * s, fy_); c.close_path(); c.fill()
+            src(c, C["yel"], 0.9); c.arc(xx, fy_ - 20 * s, 14 * s, 0, 6.3); c.fill()
+        for q in range(5):
+            r = (60 + q * 30) * s; yy = fy_ - 160 * s - q * 70 * s - (t * 40) % 60
+            src(c, "#555B6B", 0.35); c.arc(fx_ + math.sin(t + q) * 30, yy, r, 0, 6.3); c.fill()
+
+
+def _tiara(c, x, y, s, t):
+    """Small jewelled tiara (bottom-centre at x, y)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -60, 190, C["cool"], 0.25)
+    src(c, "#E8EDF5"); c.set_line_width(12); c.move_to(-130, 0); c.curve_to(-60, -40, 60, -40, 130, 0); c.stroke()
+    for q in range(9):
+        a = -1.0 + q * 0.25; xx = 120 * math.sin(a); hh = 60 + 50 * math.cos(a * 1.4)
+        src(c, "#E8EDF5"); c.move_to(xx - 10, -20 - 8 * math.cos(a)); c.line_to(xx, -20 - hh); c.line_to(xx + 10, -20 - 8 * math.cos(a)); c.close_path(); c.fill()
+        src(c, "#2F6BE0" if q % 2 else "#38C27B"); c.arc(xx, -24 - hh, 11, 0, 6.3); c.fill()
+        sp = (math.sin(t * 6 + q) + 1) / 2
+        src(c, "#FFFFFF", 0.4 + 0.6 * sp); c.arc(xx - 3, -27 - hh, 3 + 2 * sp, 0, 6.3); c.fill()
+    c.restore()
+
+
+def _necklace(c, x, y, s, t):
+    """Necklace with big sapphires laid on a cushion; y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#E8C766"); c.set_line_width(6); c.move_to(-120, -60); c.curve_to(-110, 60, 110, 60, 120, -60); c.stroke()
+    for q in range(7):
+        a = -1.1 + q * (2.2 / 6); xx = 115 * math.sin(a); yy = -60 + 90 * math.cos(a) - 10
+        src(c, "#1F4FC4"); c.arc(xx, yy, 18 if q == 3 else 12, 0, 6.3); c.fill()
+        src(c, "#9CC2FF"); c.arc(xx - 4, yy - 4, 4, 0, 6.3); c.fill()
+    c.restore()
+
+
+_vitrine_orig = pr_vitrine
+
+
+def pr_vitrine2(c, x, y, s, t, o):
+    """pr_vitrine + o.item = tiara | necklace | jewels (tiara and necklace) | empty (velvet stands, nothing on them)."""
+    it = o.get("item", "helmet")
+    if it not in ("tiara", "necklace", "jewels", "empty"):
+        return _vitrine_orig(c, x, y, s, t, o)
+    _vitrine_orig(c, x, y, s, t, dict(o, item="none"))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#4A1020"); c.move_to(-120, -360); c.line_to(-90, -440); c.line_to(90, -440); c.line_to(120, -360); c.close_path(); c.fill()
+    if it in ("tiara", "jewels"):
+        _tiara(c, -40 if it == "jewels" else 0, -450, 0.75, t)
+    if it in ("necklace", "jewels"):
+        _necklace(c, 70 if it == "jewels" else 0, -560 if it == "jewels" else -520, 0.6 if it == "jewels" else 0.9, t)
+    c.restore()
+
+
+_crown_orig = pr_crown
+
+
+def pr_crown2(c, x, y, s, t, o):
+    """pr_crown + o.rot (degrees) and o.fall: drops from 400 px above and bounces at o.at; o.cracks: damage marks."""
+    yy = y
+    if o.get("fall"):
+        k = p(t, o.get("at", 0.0), 0.45)
+        yy = y - 400 * (1 - k * k)
+        if k >= 1:
+            yy = y - 30 * abs(math.sin((t - o.get("at", 0.0) - 0.45) * 9)) * max(0, 1 - (t - o.get("at", 0.0) - 0.45) * 2)
+    c.save(); c.translate(x, yy); c.rotate(math.radians(o.get("rot", 0))); c.translate(-x, -yy)
+    _crown_orig(c, x, yy, s, t, o)
+    if o.get("cracks"):
+        c.save(); c.translate(x, yy); c.scale(s, s)
+        src(c, "#2A1A08"); c.set_line_width(5)
+        c.move_to(-60, -150); c.line_to(-40, -100); c.line_to(-70, -60); c.stroke()
+        c.move_to(70, -120); c.line_to(50, -80); c.line_to(80, -40); c.stroke()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(lift=pr_lift, vitrine=pr_vitrine2, crown=pr_crown2)
+BGS.update(louvre=bg_louvre)
+GROUND.update(louvre=1660)

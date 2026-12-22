@@ -1,0 +1,548 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Лувр за четыре минуты",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Лувр за четыре минуты — часть 1 из 3\nВоскресное утро, Париж. Лувр открыт всего полчаса, а у фасада паркуется грузовик с мебельным подъёмником — вокруг конусы, будто ремонт. Двое в жёлтых жилетах поднимаются к окну галереи, где хранятся драгоценности французских королей. Срабатывает тревога — а диск уже режет стекло витрины.\nКак думаете, успеют ли они уйти? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #лувр #париж #кража #драгоценности",
+ "package": {
+  "title": "Лувр за четыре минуты — часть 1",
+  "source": "Louvre crown jewels heist, 19.10.2025 — cross-checked 2026-12-22: AP timeline via Yahoo (22.10.2025: museum opens 9:00; ~9:30 truck with freight/basket lift parked on Quai François Mitterrand, traffic cones; 9:34 two enter Apollo Gallery via window, alarm; 9:35 disc cutters on two cases, visitors evacuated; 9:38 leave by same window, two accomplices on two scooters; <4 min inside; 8 objects, €88M ($102M); Eugénie crown >1300 diamonds found outside; yellow vest + disc cutter left; security stopped one setting truck on fire; ~100 investigators; lift taken from owner with threats on 10.10); Insurance Journal/Bloomberg 21.10.2025 (7-minute heist, 9:34, disc grinders, two cases, TMax scooters, failed to burn lift, crown 1354 diamonds + 56 emeralds dropped, yellow vest with DNA); NPR 19.10.2025 (7 min, scooters, tried to set lift on fire, crown damaged, museum evacuated); Fox 22.10.2025 (Beccuau: posed as movers hiring lift, threatened owner; <4 min inside; €88M; crown damaged but recoverable); AP/ABC7 02.11.2025 (25.10: 34-y-o arrested at CDG about to fly to Algeria, DNA on scooter; 39-y-o arrested at home Aubervilliers, DNA on case; 29.10: 37-y-o, DNA in lift basket, denies; partner 38 denies; charges: organised-gang theft, conspiracy); Ara 26.10.2025 (CDG, flight to Algeria; second in Seine-Saint-Denis; 150 DNA samples; €88M; 7 min); CBS + PBS/AP 28.11.2025 (4th member, 39, arrested; organised-gang theft up to 15 y; jewels not recovered; Eugénie crown found outside); 60 Minutes/CBS 13.12.2026 (four suspects in custody not naming names, DNA from dropped items, loot nowhere to be found, yellow vests, posed as workers); AFP/Express Tribune 20.10.2026 (four main suspects in jail awaiting trial, no new leads, jewels on Interpol list); Latin Times 15.12.2026 (as of 16.12.2026 eight jewels not recovered, four primary suspects held). No names of suspects (none convicted); no victims named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЛУВР|ЗА 4 МИНУТЫ",
+   "subtitle": "ПАРИЖ · 19.10.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "louvre",
+   "figs": [],
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "riders": 2
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Двое в жёлтых жилетах режут окно самого известного музея мира.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.4
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А внизу уже ходят туристы.",
+     "А внизу уже ходят [туристы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "clock",
+    "time": "09:30",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Музей открыт всего полчаса.",
+     "Музей открыт всего [полчаса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "timer",
+    "from": "04:00",
+    "to": "03:50",
+    "label": "ВНУТРИ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Они управятся за четыре минуты.",
+     "Они управятся за [4 минуты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но на бегу потеряют кое-что бесценное.",
+     "Но потеряют кое-что {бесценное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "sticker": "1. УТРО",
+   "info": {
+    "k": "date",
+    "d": 19,
+    "m": "ОКТЯБРЯ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Париж, воскресное утро.",
+     "[Париж], воскресное утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.35
+    }
+   ],
+   "parts": [
+    [
+     "Лувр открывается в девять утра.",
+     "[Лувр] открывается в 9 утра."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.3,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.5,
+     "ty": 0.8,
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "В девять тридцать у фасада — грузовик.",
+     "В 9:30 у фасада — [грузовик]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.5,
+     "ty": 0.8
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.35,
+    0.8
+   ],
+   "parts": [
+    [
+     "На нём — подъёмник для мебели.",
+     "На нём — [подъёмник для мебели]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.5,
+     "ty": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Конусы — как будто ремонт.",
+     "Конусы — как будто [ремонт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.85,
+     "s": 0.42,
+     "dir": -1,
+     "rim": "cool",
+     "move": -50
+    }
+   ],
+   "parts": [
+    [
+     "Никто не обращает внимания.",
+     "Никто {не обращает внимания}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "rise": true,
+     "at": 0.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут стрела ползёт вверх.",
+     "И тут стрела ползёт {вверх}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "parts": [
+    [
+     "Прямо к балкону над набережной.",
+     "Прямо к [балкону] над набережной."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "jewels",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "sticker": "2. ЗАЛ",
+   "parts": [
+    [
+     "За окном — галерея Аполлона.",
+     "За окном — [галерея Аполлона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "crown",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Здесь хранят драгоценности французских королей.",
+     "Здесь — драгоценности [королей Франции]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "riders": 2
+    }
+   ],
+   "figs": [],
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Двое поднимаются наверх.",
+     "Двое поднимаются {наверх}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "chainsaw",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "В руках — дисковая пила.",
+     "В руках — {дисковая пила}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "props": [
+    {
+     "k": "lift",
+     "x": 0.36,
+     "y": 0.865,
+     "s": 0.9,
+     "tx": 0.66,
+     "ty": 0.53,
+     "riders": 1
+    }
+   ],
+   "broken": true,
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close",
+   "focus": [
+    0.66,
+    0.45
+   ],
+   "parts": [
+    [
+     "Девять тридцать четыре. Окно поддаётся.",
+     "9:34. Окно {поддаётся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ВЗЛОМ",
+   "stamp_at": 0.2,
+   "mood": "danger",
+   "parts": [
+    [
+     "Они уже внутри.",
+     "Они уже {внутри}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "alarm",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "text": "ТРЕВОГА"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Срабатывает сигнализация.",
+     "Срабатывает {сигнализация}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.25,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.65,
+     "s": 0.4,
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Охрана выводит посетителей из зала.",
+     "Охрана выводит [посетителей]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "move": 60
+    }
+   ],
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "jewels",
+     "x": 0.75,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А двое идут прямо к витринам.",
+     "А двое — прямо {к витринам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "jewels",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    },
+    {
+     "k": "chainsaw",
+     "x": 0.3,
+     "y": 0.45,
+     "s": 0.6
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Диск касается стекла.",
+     "Диск касается {стекла}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "jewels",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0,
+     "broken": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "По витрине бежит трещина…",
+     "По витрине бежит {трещина}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
