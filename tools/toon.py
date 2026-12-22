@@ -6287,3 +6287,66 @@ def pr_findmy(c, x, y, s, t, o):
 
 
 PROPS.update(phonebox=pr_phonebox, findmy=pr_findmy)
+
+
+# ============================================================ YouTube 2026-12-22: gold tea bowl (Takashimaya, Tokyo 2024)
+# and a cardboard painting panel with a shipping-label strip (fake paintings, Orlando 2022)
+
+def pr_chawan(c, x, y, s, t, o):
+    """Pure-gold tea bowl (chawan), y = bottom; o.glow (default True), o.box: hexagonal acrylic case around it."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("glow", True):
+        glow(c, 0, -110, 260, C["yel"], 0.20 + 0.05 * math.sin(t * 3))
+    g = cairo.LinearGradient(-150, 0, 150, 0)
+    g.add_color_stop_rgb(0, *hexc("#8A6420")[:3]); g.add_color_stop_rgb(0.35, *hexc("#F7D774")[:3])
+    g.add_color_stop_rgb(0.55, *hexc("#FFF1B8")[:3]); g.add_color_stop_rgb(1, *hexc("#9C7224")[:3])
+    src(c, "#6E4E18"); c.rectangle(-55, -24, 110, 24); c.fill()                       # foot ring
+    c.set_source(g); c.move_to(-150, -190); c.curve_to(-150, -60, -90, -24, 0, -24)
+    c.curve_to(90, -24, 150, -60, 150, -190); c.close_path(); c.fill()               # body
+    src(c, "#B8862B"); c.save(); c.translate(0, -190); c.scale(1, 0.22); c.arc(0, 0, 150, 0, 6.3); c.restore(); c.fill()
+    src(c, "#6E4E18"); c.save(); c.translate(0, -188); c.scale(1, 0.18); c.arc(0, 0, 132, 0, 6.3); c.restore(); c.fill()
+    src(c, "#FFFFFF", 0.55); c.move_to(-110, -165); c.curve_to(-112, -110, -90, -70, -60, -52); c.set_line_width(10); c.stroke()
+    sp = (math.sin(t * 4) + 1) / 2
+    src(c, "#FFFFFF", 0.4 + 0.5 * sp); c.arc(70, -120, 8 + 4 * sp, 0, 6.3); c.fill()
+    if o.get("box"):
+        src(c, "#BFE3FF", 0.10); c.rectangle(-200, -330, 400, 330); c.fill()
+        src(c, "#DFF2FF", 0.6); c.set_line_width(4); c.rectangle(-200, -330, 400, 330); c.stroke()
+        c.move_to(-200, -330); c.line_to(-140, -380); c.line_to(140, -380); c.line_to(200, -330); c.stroke()
+        if o.get("box") == "open":
+            src(c, "#DFF2FF", 0.6); c.move_to(140, -380); c.line_to(260, -470); c.stroke()
+        src(c, "#FFFFFF", 0.25); c.move_to(-180, -310); c.line_to(-140, -310); c.line_to(-190, -200); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_panel(c, x, y, s, t, o):
+    """Rough cardboard panel painted with bright abstract scribbles, y = centre; o.label: shipping-label strip text
+    (shown highlighted), o.fake: red X over it."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -2))); c.scale(s, s)
+    src(c, "#000000", 0.35); c.rectangle(-210, -250, 440, 520); c.fill()
+    src(c, "#B98E5A"); c.rectangle(-220, -260, 440, 520); c.fill()
+    src(c, "#A27A4A"); c.set_line_width(3)
+    for yy in range(-240, 260, 26):
+        c.move_to(-220, yy); c.line_to(220, yy); c.stroke()
+    rnd = random.Random(o.get("seed", 5))
+    cols = ["#E8402E", "#F2C230", "#2F7DE1", "#111111", "#FFFFFF", "#38B26B"]
+    for k in range(14):
+        src(c, cols[k % len(cols)], 0.9); c.set_line_width(rnd.uniform(8, 22))
+        x0, y0 = rnd.uniform(-180, 180), rnd.uniform(-220, 120)
+        c.move_to(x0, y0)
+        for j in range(3):
+            c.line_to(x0 + rnd.uniform(-120, 120), y0 + rnd.uniform(-90, 90))
+        c.stroke()
+    src(c, "#111111"); c.set_line_width(10)                                          # faceless head shape
+    c.arc(0, -40, 70, 0, 6.3); c.stroke()
+    if o.get("label"):
+        a = 0.6 + 0.4 * (math.sin(t * 6) > 0) if o.get("blink", True) else 1
+        src(c, "#FFFFFF"); c.rectangle(-200, 150, 400, 80); c.fill()
+        label(c, o["label"], 0, 205, 34, C["ink"], HEADF, shadow=False)
+        src(c, C["red"], a); c.set_line_width(8); c.rectangle(-212, 140, 424, 100); c.stroke()
+    if o.get("fake"):
+        src(c, C["red"], 0.9); c.set_line_width(26)
+        c.move_to(-190, -230); c.line_to(190, 230); c.move_to(190, -230); c.line_to(-190, 230); c.stroke()
+    c.restore()
+
+
+PROPS.update(chawan=pr_chawan, panel=pr_panel)
