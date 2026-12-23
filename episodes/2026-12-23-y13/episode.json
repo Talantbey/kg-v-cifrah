@@ -1,0 +1,525 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фальшивые стулья Версаля",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Версаль купил «королевские» стулья — а их сделали в наши дни 🪑\nИзвестный эксперт по старинной мебели и резчик по дереву годами выдавали новые стулья за мебель XVIII века и продавали их галереям, коллекционерам и даже Версалю. Их выдали не стулья, а деньги: следователи заметили странные траты. В июне 2025-го суд признал обоих виновными.\nОтличил бы ты подделку? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #подделка #Версаль #Франция #антиквариат",
+ "youtube": {
+  "title": "Версаль купил стулья королевы — но их сделали в наши дни 🪑 #shorts",
+  "tags": [
+   "Версаль",
+   "подделка",
+   "антиквариат",
+   "стулья",
+   "Мария-Антуанетта",
+   "Франция",
+   "мошенничество",
+   "суд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Подделка «королевских» стульев XVIII века (эксперт + резчик), проданных галереям, коллекционерам и Версалю; арест 2016; приговор суда в Понтуазе 11.06.2025 (YouTube y13)",
+  "source": "The Art Newspaper 12.06.2025 (sentenced 11 June; guilty; chairs presented as commissioned by relatives of Louis XV/XVI; 4 years incl. 44 months suspended for the expert, 3 years incl. 32 months suspended for the restorer; 4 months pre-trial detention served, won't return to prison; confessed when arrested in 2016; 'I was the head and he was the hands'); TAN 05.05.2025 (started 2007; Marie Antoinette pair; property investment of an associate flagged; trial March 2025 Pontoise; same quote); Finestre sull'Arte 13.06.2025 (2008–2015; six fakes in Versailles' collections for >€1.5m; tax authorities flagged suspicious money; suspended four-year term, four months already served); Atlas Obscura 08.01.2024 (Versailles paid $1.9m for four chairs in 2009; chairs claimed to have decorated Marie Antoinette's rooms; associate paid cash for property, said money came from the carver; arrested 2016). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "СТУЛ|КОРОЛЕВЫ?",
+   "subtitle": "Версаль, Франция · 11.06.2025",
+   "status": "ПРИГОВОР",
+   "bg": "palace",
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.75
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Версаль покупает стулья из покоев Марии-Антуанетты.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1000000,
+    "pre": "€",
+    "label": "ЦЕНА ДЛЯ ВЕРСАЛЯ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "И платит за них больше миллиона евро.",
+     "Больше [1 миллиона евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "louvre",
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — подвох ты не угадаешь.",
+     "Подвох ты {не угадаешь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЭКСПЕРТ",
+   "bg": "paris",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Париж, конец двухтысячных.",
+     "Париж, [конец 2000-х]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.75,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Известный эксперт по старинной мебели.",
+     "Известный {эксперт} по мебели."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "И резчик по дереву, мастер реставрации.",
+     "И [резчик по дереву]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.32,
+     "y": 0.88,
+     "s": 0.45
+    },
+    {
+     "k": "rchair",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 0.45,
+     "col": "#E6B8C8"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "По данным суда, вместе они делают «королевские» стулья.",
+     "Вместе — {«королевские»} стулья."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": null,
+   "bg": "palace",
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "XVIII ВЕК",
+    "label": "ЯКОБЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Будто бы из дворцов восемнадцатого века.",
+     "Будто бы [XVIII век]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПРОДАЖА",
+   "info": null,
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.7,
+     "y": 0.88,
+     "s": 0.45
+    }
+   ],
+   "stamp": "ПОДЛИННИК",
+   "stamp_at": 0.5,
+   "sfx": "heart",
+   "parts": [
+    [
+     "А подлинность подтверждает… тот самый эксперт.",
+     "Подлинность подтверждает… {тот самый эксперт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "stamp": null,
+   "bg": "museum",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.5,
+     "s": 0.4
+    }
+   ],
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.35
+    }
+   ],
+   "parts": [
+    [
+     "Стулья уходят в галереи и к коллекционерам.",
+     "В [галереи] и к [коллекционерам]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "figs": [],
+   "props": [],
+   "sfx": "boom",
+   "parts": [
+    [
+     "И даже в Версаль.",
+     "И даже — в [Версаль]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.4,
+     "n": 9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "€ МИЛЛИОНЫ",
+    "label": "ПРОДАЖИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Всего — на миллионы евро.",
+     "На [миллионы евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но выдало их не дерево. А деньги.",
+     "Выдало {не дерево}. А [деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ПРОВЕРКА"
+    }
+   ],
+   "parts": [
+    [
+     "Следователи замечают человека из их окружения.",
+     "Следователи замечают [человека]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "city",
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "briefcase"
+     ],
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Он вкладывает в недвижимость огромные суммы.",
+     "Огромные суммы — в {недвижимость}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Откуда деньги? Ниточка ведёт к резчику.",
+     "Ниточка ведёт {к резчику}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.25,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.55,
+     "s": 0.5,
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.45,
+   "mood": "danger",
+   "parts": [
+    [
+     "Две тысячи шестнадцатый: обоих задерживают.",
+     "[2016]: обоих {задерживают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": null,
+   "mood": null,
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.55,
+     "fake": true,
+     "at": 0.6
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Эксперт признаётся: я был головой, он — руками.",
+     "«Я был [головой], он — [руками]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.45,
+   "parts": [
+    [
+     "Июнь двадцать пятого: оба признаны виновными.",
+     "[Июнь 2025]: оба {виновны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "4 МЕС.",
+    "label": "РЕАЛЬНО ПРОВЕЛИ ПОД СТРАЖЕЙ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Сроки — почти целиком условные.",
+     "Сроки — почти целиком [условные]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "palace",
+   "props": [
+    {
+     "k": "rchair",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.42
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Отличил бы ты подделку? Пиши: да или нет.",
+     "Отличил бы подделку? [Да] или {нет}?"
+    ]
+   ]
+  }
+ ]
+}
