@@ -6764,7 +6764,7 @@ def pr_suitcase(c, x, y, s, t, o):
             pr_suitcase(c, x + (i - (n - 1) / 2) * 190 * s, y, s * (0.92 + 0.08 * (i % 2)), t, dict(o, n=1))
         return
     c.save(); c.translate(x, y); c.scale(s, s)
-    col = o.get("col", "#3B4250")
+    col = o.get("col", "#8693A8")
     src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 170 if not o.get("open") else 300, 0, 6.3); c.fill(); c.restore()
     if o.get("open"):
         src(c, mix(col, "#000000", 0.3)); rrect(c, -290, -60, 580, 60, 12); c.fill()        # bottom shell

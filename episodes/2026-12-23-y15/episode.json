@@ -1,0 +1,510 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Чемоданы с иенами",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Три чемодана с 420 млн иен отняли посреди Токио 🧳\nВ январе 2026-го у станции Уэно нападавшие с баллончиком отняли у курьеров чемоданы с наличными, которые везли в Гонконг. Через несколько часов в аэропорту Ханэда напали на другую группу с деньгами, а в Гонконге её участников ограбили снова. В марте полиция задержала семерых мужчин; о приговоре пока не сообщалось.\nСовпадение или одна банда? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #Япония #Токио #якудза",
+ "youtube": {
+  "title": "У станции в Токио отняли 3 чемодана — внутри 420 млн иен 🧳 #shorts",
+  "tags": [
+   "ограбление",
+   "Токио",
+   "Япония",
+   "Уэно",
+   "Ханэда",
+   "иены",
+   "чемоданы с деньгами",
+   "якудза",
+   "Гонконг",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Ограбление курьеров с ¥≈420 млн (3 чемодана), Хигаси-Уэно (Тайто), Токио, 29.01.2026 ~21:30; попытка на парковке Ханэды (¥190 млн, 2 чемодана) ~00:10 30.01; ограбление в Гонконге на ¥51 млн; 7 задержанных 14.03.2026 (YouTube y15)",
+  "source": "Jiji via Adnkronos 30.01.2026 (Thursday ~9:30 pm, Higashiueno, Taito Ward near Ueno station; estimated ¥423M in three suitcases; carriers take yen to Hong Kong via Haneda; three assailants, spray (tear gas), fled in a vehicle; ~12:10 am Haneda P5 parking lot, man in his 50s with three colleagues, two suitcases ¥190M, spray, nothing stolen); The Star/AFP 31.01.2026 (about ¥420M ≈ US$2.7M, pepper spray, busy street in central Tokyo, ¥190M Haneda); Jiji via The Nation 14.03.2026 (seven men arrested 14 Mar, members of Yamaguchi-gumi/Sumiyoshi-kai/Kyokuto-kai-related groups; three suitcases ¥423M; Haneda about three hours later; two of the Haneda carriers later robbed of about ¥51M in Hong Kong); VnExpress 15.03.2026 (seven men arrested, ¥420M ≈ US$2.6M, three suitcases, pepper spray, Haneda attempt failed); Jiji via Adnkronos 02.07.2026 (Haneda attempt ~2.5 h after Taito robbery; Hong Kong robbery of ~¥51M; arrested and indicted). No verdict found in sources. No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "420 МЛН ¥|В ЧЕМОДАНАХ",
+   "subtitle": "Токио, Япония · 29.01.2026",
+   "status": "АРЕСТ",
+   "bg": "street",
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.95,
+     "n": 3
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Посреди Токио у людей отнимают три чемодана наличных.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.05,
+     "open": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 420,
+    "suf": " МЛН ¥",
+    "label": "≈ 2,7 МЛН ДОЛЛАРОВ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Внутри — около четырёхсот двадцати миллионов иен.",
+     "Внутри — около [420 млн иен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "+3 ЧАСА",
+    "label": "И СНОВА НАПАДЕНИЕ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.7,
+     "n": 2
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — через три часа всё повторится.",
+     "Через [3 часа] {всё повторится}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. УЭНО",
+   "info": {
+    "k": "clock",
+    "time": "21:30",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Двадцать девятое января, полдесятого вечера.",
+     "[29 января], [21:30]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.5,
+     "s": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Улица у станции Уэно.",
+     "У станции [Уэно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.2,
+      "ТОКИО"
+     ],
+     [
+      0.28,
+      0.36,
+      "ГОНКОНГ"
+     ]
+    ],
+    "label": "КУДА ВЕЗЛИ ДЕНЬГИ"
+   },
+   "parts": [
+    [
+     "Деньги везут в Гонконг.",
+     "Деньги везут {в Гонконг}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.3,
+     "y": 0.88,
+     "s": 0.5,
+     "n": 3
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.75,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.88,
+     "s": 0.48,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Внезапно к ним подбегают трое.",
+     "Подбегают {трое}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [
+    "fog"
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.6,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "В лицо — струя из баллончика.",
+     "В лицо — {баллончик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "cam": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.4,
+     "y": 0.88,
+     "s": 0.8,
+     "move": 110
+    }
+   ],
+   "stamp": "ОГРАБЛЕНИЕ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Чемоданы — в машину, и нападавшие исчезают.",
+     "Чемоданы — в машину. {Исчезли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ХАНЭДА",
+   "stamp": null,
+   "mood": null,
+   "bg": "garage",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Полночь. Аэропорт Ханэда, парковка.",
+     "[Полночь]. Парковка [Ханэды]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "car",
+     "x": 0.35,
+     "y": 0.88,
+     "s": 0.8
+    },
+    {
+     "k": "suitcase",
+     "x": 0.72,
+     "y": 0.88,
+     "s": 0.45,
+     "n": 2
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.85,
+     "s": 0.45,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Другая группа — два чемодана, сто девяносто миллионов иен.",
+     "Другие — [2 чемодана], [190 млн иен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [
+    "fog"
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И снова — баллончик.",
+     "И снова — {баллончик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "mood": null,
+   "cam": null,
+   "stamp": "СОРВАЛОСЬ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Но на этот раз унести деньги не удалось.",
+     "Но деньги [не унесли]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А дальше — ещё страннее.",
+     "А дальше — {ещё страннее}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "props": [],
+   "parts": [
+    [
+     "Двое из этой группы летят в Гонконг.",
+     "Двое летят [в Гонконг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "51 000 000 ¥",
+    "label": "ОГРАБЛЕНИЕ В ГОНКОНГЕ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "open": true,
+     "empty": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И там их грабят — ещё на пятьдесят один миллион иен.",
+     "Там их грабят — ещё на {51 млн иен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "bg": "black",
+   "props": [],
+   "mood": null,
+   "info": {
+    "k": "people",
+    "n": 7,
+    "label": "ЗАДЕРЖАНЫ",
+    "y": 0.28
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "Четырнадцатое марта: задержаны семеро мужчин.",
+     "[14 марта]: задержаны {семеро}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": null,
+   "bg": "tokyo",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "hat"
+     ]
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "По версии полиции, среди них — члены группировок якудзы.",
+     "По версии полиции — {якудза}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "О приговоре пока не сообщалось.",
+     "О приговоре [пока не сообщалось]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Совпадение или одна банда? Пиши в комментариях.",
+     "[Совпадение] или {одна банда}? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
