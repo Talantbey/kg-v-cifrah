@@ -7013,3 +7013,55 @@ def pr_cctv(c, x, y, s, t, o):
 
 
 PROPS.update(cutout=pr_cutout, tote=pr_tote, cctv=pr_cctv)
+
+
+def pr_call(c, x, y, s, t, o):
+    """Smartphone with an incoming / active call screen; y = centre. o.name: caller line (e.g. «МИНИСТР»),
+    o.num: number line (e.g. «+39 06 ••• ••»), o.mode: incoming (green/red buttons, ringing) | active (timer o.time)
+    | fake (red «ФЕЙК» bar over the caller), o.wave: animated voice waveform on screen; o.text: caption under the phone."""
+    mode = o.get("mode", "incoming")
+    ring = mode == "incoming"
+    c.save(); c.translate(x + (4 * math.sin(t * 45) if ring and (t % 1.2) < 0.6 else 0), y); c.scale(s, s)
+    glow(c, 0, 0, 430, C["red"] if mode == "fake" else "#38E07B" if ring else C["cool"], 0.20)
+    src(c, "#0B0E14"); rrect(c, -190, -380, 380, 760, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -190, -380, 380, 760, 50); c.stroke()
+    c.save(); rrect(c, -170, -350, 340, 700, 32); c.clip()
+    g = cairo.LinearGradient(0, -350, 0, 350); g.add_color_stop_rgb(0, *rgb("#16243F")[:3]); g.add_color_stop_rgb(1, *rgb("#0A1222")[:3])
+    c.set_source(g); c.paint()
+    if ring:                                                                              # pulsing rings round avatar
+        for i in range(3):
+            ph = ((t * 0.9) + i / 3) % 1
+            src(c, "#FFFFFF", 0.25 * (1 - ph)); c.set_line_width(4); c.arc(0, -170, 70 + ph * 90, 0, 6.3); c.stroke()
+    src(c, "#2C3D5E"); c.arc(0, -170, 70, 0, 6.3); c.fill()                              # faceless avatar
+    src(c, "#9FB0CF"); c.arc(0, -192, 24, 0, 6.3); c.fill()
+    c.move_to(-42, -118); c.curve_to(-40, -160, 40, -160, 42, -118); c.close_path(); c.fill()
+    label(c, o.get("name", "МИНИСТР"), 0, -48, 40, "#FFFFFF", HEADF, shadow=False)
+    label(c, o.get("num", "+39 06 ••• ••••"), 0, -2, 28, "#AFC0DD", HEADF, shadow=False)
+    if o.get("wave") or mode in ("active", "fake"):
+        for i in range(17):
+            hgt = 10 + 60 * abs(math.sin(t * 7 + i * 0.9)) * (0.5 + 0.5 * math.sin(i * 0.5 + t * 2))
+            src(c, C["red"] if mode == "fake" else C["yel"], 0.9); rrect(c, -136 + i * 16, 90 - hgt / 2, 9, hgt, 4); c.fill()
+    if mode == "active":
+        sec = int(o.get("start", 12) + t)
+        label(c, "%02d:%02d" % (sec // 60, sec % 60), 0, 40, 30, "#38E07B", HEADF, shadow=False)
+    if ring:
+        src(c, "#D8342C"); c.arc(-85, 260, 44, 0, 6.3); c.fill()
+        src(c, "#38E07B"); c.arc(85, 260 - 6 * abs(math.sin(t * 6)), 44, 0, 6.3); c.fill()
+        for bx in (-85, 85):
+            src(c, "#FFFFFF"); c.set_line_width(9); c.arc(bx, 266 if bx < 0 else 260, 20, 3.5, 5.9); c.stroke()
+    else:
+        src(c, "#D8342C"); c.arc(0, 260, 44, 0, 6.3); c.fill()
+        src(c, "#FFFFFF"); c.set_line_width(9); c.arc(0, 266, 20, 3.5, 5.9); c.stroke()
+    if mode == "fake":
+        c.save(); c.translate(0, -110); c.rotate(-0.18)
+        src(c, C["red"], 0.92); c.rectangle(-240, -40, 480, 80); c.fill()
+        label(c, o.get("stamp", "ФЕЙК"), 0, 16, 50, "#FFFFFF", HEADF, shadow=False)
+        c.restore()
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -368, 100, 22, 11); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 470, 56, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(call=pr_call)

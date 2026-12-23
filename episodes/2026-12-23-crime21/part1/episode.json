@@ -1,0 +1,504 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Голос министра",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Голос министра — часть 1 из 3\nВ трубке — знакомый голос министра обороны Италии. Богатейшим людям страны рассказывают про журналистов в заложниках и просят тайно заплатить выкуп. Один бизнесмен верит и отправляет почти миллион евро. А потом «генерал» просит ещё миллион…\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто всегда берёт трубку с незнакомых номеров.\n\n#криминал #реальныеистории #truecrime #мошенничество #дипфейк #италия #новости #нейросети",
+ "package": {
+  "title": "Голос министра — часть 1",
+  "source": "Fake 'Crosetto' AI-voice ransom scam, Italy, Jan–Feb 2025 — cross-checked 2026-12-23. Callers posed as Defence Minister and staff, voice cloned/synthetic (Euronews 10.02.2025; Reuters via Yahoo 12.02.2025; Il Post 11.02.2025; Fanpage 13.02.2025). Cover: ransom for Italian journalists held in the Middle East, state can't pay openly, refund by Bank of Italy (Reuters; Il Post; Euronews). Calls appeared to come from Rome government offices / 06 prefix (Reuters; Il Post). Fake 'general Giovanni Montalbano' (Euronews; Il Post). Targets: Armani, Bertelli (Prada), Beretta, Menarini/Aleotti, Caprotti, Tronchetti Provera, Della Valle, Del Vecchio etc. (Euronews; ANSA 13–14.02.2025; Il Giorno 13.02.2025) — not named in video. Only confirmed payer: ex-Inter owner (victim, not named in video), two transfers ~450–470k each, total ~980k / almost €1M (Reuters; Il Giorno 13–14.02; Fanpage). Asked for another million / general pressed for more (ANSA 14.02; Il Giorno 14.02). 'It all seemed real' (The News/Repubblica; Fanpage; Il Post). Discovery: businessman friend asked the minister why his secretary phoned for his number; staff had called no one; minister had the number already (Euronews; Il Post). Minister made it public 'so no one falls into the trap' (Euronews; Il Post). Tronchetti hung up (Il Giorno; fanpage); several complaints filed (ANSA: 4 by 10.02; Il Giorno: 7 incl. minister). Money traced to a Dutch account in names of foreigners and frozen entirely (Reuters; ANSA 12–13.02; Gulf News/AFP 13.02; Unione Sarda 12.02; Il Giorno); attempts to move it on / to Hong Kong (Il Post; Fanpage; Il Giorno 14.02; Euronews HK). Central-bank cooperation (Fanpage; Il Giorno). Victim: 'Bravi, non era semplice' (ANSA 12.02 headline; Il Giornale Popolare). Officials thought recovery would be hard (Reuters). Two foreign account holders under investigation for criminal association for aggravated fraud and impersonation (ANSA 13–14.02; Il Giorno 14.02; Sky TG24 13.02); may act for others/organised group (ANSA 13–14.02). No names of suspects. Latest reports found: Feb 2025 — no arrests/trial reported."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ГОЛОС|МИНИСТРА",
+   "subtitle": "МИЛАН · 12.02.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "МИНИСТР ОБОРОНЫ",
+     "mode": "incoming"
+    }
+   ],
+   "parts": [
+    [
+     "Звонит министр обороны. Просит миллион.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "МИНИСТР",
+     "num": "+39 06 ••• ••••",
+     "mode": "active"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Голос — его. Номер — римский.",
+     "Голос — [его]. Номер — [римский]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "МИНИСТР",
+     "mode": "fake"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но министр никому не звонил.",
+     "Но министр {никому} не звонил."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "black",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.3,
+     "ring": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Досмотри: всё решит один звонок.",
+     "Досмотри: всё решит [один звонок]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "2025",
+    "label": "ИТАЛИЯ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Италия. Начало двадцать пятого года.",
+     "[Италия]. Начало 2025-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "sticker": "1. ЗВОНОК",
+   "props": [],
+   "parts": [
+    [
+     "Звонят богатейшим людям страны.",
+     "Звонят [богатейшим] людям страны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "list",
+    "items": [
+     "МОДА",
+     "ОРУЖИЕ",
+     "ЛЕКАРСТВА"
+    ],
+    "y": 0.3,
+    "active": 0
+   },
+   "parts": [
+    [
+     "Модельеру. Оружейникам. Фармацевтам.",
+     "[Модельеру]. [Оружейникам]. [Фармацевтам]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "info": null,
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "МИНИСТР",
+     "mode": "active"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Трубку берёт сам «министр».",
+     "Трубку берёт сам «{министр}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И просит о том, в чём не отказывают.",
+     "И просит о том, в чём {не отказывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sticker": "2. ЛЕГЕНДА",
+   "parts": [
+    [
+     "Итальянские журналисты — в заложниках.",
+     "Итальянские журналисты — {в заложниках}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.18,
+      "РИМ"
+     ],
+     [
+      0.74,
+      0.36,
+      "?"
+     ]
+    ],
+    "label": "ЗАЛОЖНИКИ"
+   },
+   "parts": [
+    [
+     "Где-то на Ближнем Востоке.",
+     "Где-то на [Ближнем Востоке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "info": {
+    "k": "timer",
+    "from": "00:59",
+    "to": "00:41",
+    "label": "ВЫКУП"
+   },
+   "parts": [
+    [
+     "Нужен выкуп. Срочно.",
+     "Нужен {выкуп}. Срочно."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "palace",
+   "mood": "night",
+   "info": null,
+   "parts": [
+    [
+     "Государство открыто платить не может.",
+     "Государство открыто платить {не может}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.52,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Поэтому заплатите вы. Тайно.",
+     "Поэтому заплатите [вы]. Тайно."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.3,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Деньги потом вернёт Банк Италии.",
+     "Деньги потом вернёт [Банк Италии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Многие не верят. Но один — платит.",
+     "Многие не верят. Но один — {платит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "sticker": "3. ПЕРЕВОД",
+   "parts": [
+    [
+     "Бывший хозяин футбольного клуба.",
+     "Бывший хозяин [футбольного клуба]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "to": 450000,
+    "suf": " €",
+    "label": "ПЕРЕВОД №1",
+    "y": 0.26
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Первый перевод — почти полмиллиона евро.",
+     "Первый перевод — почти 500 000 €."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 450000,
+    "to": 980000,
+    "suf": " €",
+    "label": "ИТОГО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Второй — ещё столько же.",
+     "Второй — ещё [столько же]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "info": null,
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "ГЕНЕРАЛ",
+     "mode": "incoming"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Тут звонит «генерал Монтальбано».",
+     "Тут звонит «{генерал} Монтальбано»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "ГЕНЕРАЛ",
+     "mode": "active"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Он требует ещё миллион.",
+     "Он требует {ещё миллион}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Бизнесмен замирает.",
+     "Бизнесмен {замирает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.3,
+      "МИЛАН"
+     ],
+     [
+      0.62,
+      0.14,
+      "?"
+     ]
+    ],
+    "label": "ДЕНЬГИ"
+   },
+   "cam": "shake",
+   "parts": [
+    [
+     "А первый миллион — уже за границей…",
+     "А первый миллион — уже {за границей}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
