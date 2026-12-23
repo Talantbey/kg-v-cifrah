@@ -6797,3 +6797,89 @@ def pr_suitcase(c, x, y, s, t, o):
 
 
 PROPS.update(gpu=pr_gpu, rchair=pr_rchair, suitcase=pr_suitcase)
+
+
+def _onion_one(c, r, cut=False, fake=False):
+    """One onion centred at 0,0 with radius r (body), sprout up, roots down."""
+    # body: rounded bulb narrowing to a neck on top
+    def body():
+        c.new_path()
+        c.move_to(0, -r * 1.55)
+        c.curve_to(r * 0.25, -r * 1.2, r * 1.05, -r * 0.75, r * 1.0, 0)
+        c.curve_to(r * 0.95, r * 0.75, r * 0.45, r * 0.98, 0, r * 0.98)
+        c.curve_to(-r * 0.45, r * 0.98, -r * 0.95, r * 0.75, -r * 1.0, 0)
+        c.curve_to(-r * 1.05, -r * 0.75, -r * 0.25, -r * 1.2, 0, -r * 1.55)
+        c.close_path()
+    g = cairo.RadialGradient(-r * 0.35, -r * 0.4, r * 0.1, 0, 0, r * 1.4)
+    if fake:
+        g.add_color_stop_rgba(0, *rgb("#F7E2B5")); g.add_color_stop_rgba(0.5, *rgb("#D9A25A"))
+        g.add_color_stop_rgba(1, *rgb("#8A5A24"))
+    else:
+        g.add_color_stop_rgba(0, *rgb("#F5D7A0")); g.add_color_stop_rgba(0.45, *rgb("#C9853A"))
+        g.add_color_stop_rgba(1, *rgb("#6E3E14"))
+    if cut:
+        # lower half only, with a white powder core
+        c.save()
+        c.rectangle(-r * 1.3, -r * 0.05, r * 2.6, r * 1.2); c.clip()
+        body(); c.set_source(g); c.fill_preserve(); src(c, "#4A2A0C", 0.7); c.set_line_width(3); c.stroke()
+        c.restore()
+        c.save(); c.translate(0, 0); c.scale(1, 0.32)
+        c.arc(0, 0, r * 1.0, 0, 6.2832); src(c, "#E9C48A", 1); c.fill()
+        c.arc(0, 0, r * 0.82, 0, 6.2832); src(c, "#FFFFFF", 1); c.fill()
+        c.restore()
+        rnd = random.Random(5)
+        for i in range(22):
+            px = rnd.uniform(-r * 0.6, r * 0.6); py = rnd.uniform(-r * 0.5, -r * 0.05)
+            c.arc(px, py, rnd.uniform(3, 8), 0, 6.2832); src(c, "#FFFFFF", 0.95); c.fill()
+        # top half lifted off to the side
+        c.save(); c.translate(r * 1.25, -r * 0.9); c.rotate(0.6)
+        c.rectangle(-r * 1.3, -r * 1.7, r * 2.6, r * 1.68); c.clip()
+        body(); c.set_source(g); c.fill_preserve(); src(c, "#4A2A0C", 0.7); c.set_line_width(3); c.stroke()
+        c.restore()
+        return
+    body(); c.set_source(g); c.fill_preserve(); src(c, "#4A2A0C", 0.7); c.set_line_width(3); c.stroke()
+    # skin lines
+    src(c, "#5A3210", 0.45); c.set_line_width(2.5)
+    for k in (-0.55, -0.2, 0.2, 0.55):
+        c.move_to(0, -r * 1.45); c.curve_to(r * k * 1.6, -r * 0.6, r * k * 1.7, r * 0.5, 0, r * 0.95); c.stroke()
+    # sprout and roots
+    src(c, "#B8874A", 1); c.set_line_width(5)
+    c.move_to(0, -r * 1.5); c.line_to(r * 0.08, -r * 1.85); c.stroke()
+    src(c, "#E8D5B0", 0.9); c.set_line_width(2.5)
+    for k in (-0.25, -0.1, 0.05, 0.2):
+        c.move_to(r * k * 0.5, r * 0.95); c.line_to(r * k, r * 1.15); c.stroke()
+    if fake:
+        label(c, "?", r * 0.05, -r * 0.2, r * 0.9, C["red"], HEADF, shadow=False)
+
+
+def pr_onion(c, x, y, s, t, o):
+    """Onions (yellow-brown bulbs); y = bottom. o.n = count in a pile (default 1);
+    o.cut -> one big onion cut open with white powder inside; o.fake -> one bulb in the pile marked with a red «?»."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 1))
+    if o.get("cut"):
+        glow(c, 0, -110, 260, "#FFFFFF", 0.12)
+        _onion_one(c, 130, cut=True)
+        c.restore(); return
+    glow(c, 0, -80, 200 + 30 * n, C["yel"], 0.10)
+    rnd = random.Random(int(o.get("seed", 11)))
+    if n == 1:
+        c.save(); c.translate(0, -125); _onion_one(c, 120); c.restore()
+    else:
+        rows = []
+        per = max(1, int(round(n ** 0.5 + 1)))
+        i = 0; row = 0
+        while i < n:
+            k = min(per - row, n - i) if per - row > 0 else 1
+            for j in range(k):
+                rows.append((row, j, k)); i += 1
+            row += 1
+        fake_i = int(o.get("fake_i", len(rows) // 2)) if o.get("fake") else -1
+        for idx, (row, j, k) in enumerate(rows):
+            cx = (j - (k - 1) / 2) * 130 + rnd.uniform(-8, 8)
+            cy = -70 - row * 105
+            c.save(); c.translate(cx, cy); _onion_one(c, 62, fake=(idx == fake_i)); c.restore()
+    c.restore()
+
+
+PROPS.update(onion=pr_onion)

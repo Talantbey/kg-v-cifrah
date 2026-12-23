@@ -1,0 +1,461 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Луковицы с кокаином",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Кокаин прятали в фальшивых луковицах 🧅\nВ порт Барселоны пришли 20 тонн настоящего лука, а среди него — поддельные луковицы с кокаином, около 100 кг. По версии полиции, груз отвезли на заброшенный склад под Валенсией и там отделили подделки вручную. В декабре 2026-го задержаны шестеро; предполагаемого главаря взяли в аэропорту Мадрида, трое под стражей, суда пока не было.\nХитрость или глупость — прятать кокаин в луке? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #контрабанда #Испания #Барселона #наркотрафик",
+ "youtube": {
+  "title": "Полиция разрезала луковицу — а внутри кокаин 🧅 #shorts",
+  "tags": [
+   "кокаин в луке",
+   "Испания",
+   "Барселона",
+   "Валенсия",
+   "контрабанда",
+   "наркотрафик",
+   "порт",
+   "операция Слеза",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Операция «Lágrima»: ~100 кг кокаина в поддельных луковицах среди 20 т лука, порт Барселоны → провинция Валенсия; 6 задержаны, 3 в тюрьме, предполагаемый лидер задержан в Мадрид-Барахас; объявлено 16.12.2026 (YouTube y21)",
+  "source": "Ministerio del Interior release 16.12.2026 ('Desarticulada una organización criminal trasnacional dedicada a la importación de cocaína oculta en cebollas': ~100 kg, cebollas simuladas, 20 t real onions, Port of Barcelona, truck to Valencia province, abandoned warehouse, separated fake from real, home in Valencia province, two searches, six arrested, three to prison incl. leader, leader at check-in counter at Madrid-Barajas about to flee abroad, firearm, 2 vehicles, devices, Policía Nacional + Guardia Civil + SVA, started early 2026, to evade scanners, operation Lágrima); ARA 16.12.2026 (same facts; bypass scanners); Euronews 17.12.2026 (~100 kg, realistic artificial onions, 20 t, Barcelona port, Valencia warehouse, six arrested, three remanded, leader at Barajas, firearm, two vehicles); The Independent via Yahoo 16.12.2026 (~100 kg, 20 t, abandoned warehouse, six suspected members, three imprisoned, leader at Barajas); CBS News 16.12.2026 (over 200 pounds, six arrested, three in prison). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОКАИН|В ЛУКОВИЦАХ",
+   "subtitle": "Барселона, Испания · 16.12.2026",
+   "status": "АРЕСТ",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "cut": true
+    }
+   ],
+   "parts": [
+    [
+     "Полицейский разрезает луковицу. А внутри — кокаин.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bricks",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 100,
+    "suf": " КГ",
+    "label": "КОКАИНА",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Около ста килограммов — в фальшивых луковицах.",
+     "Около [100 кг] — в {фальшивых} луковицах."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — у этой операции очень меткое название.",
+     "У операции — {меткое название}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ГРУЗ",
+   "bg": "sea",
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Порт Барселоны. Приходит груз лука.",
+     "Порт [Барселоны]. Груз {лука}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9,
+     "n": 9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "20 ТОНН",
+    "label": "НАСТОЯЩЕГО ЛУКА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать тонн настоящего лука.",
+     "[20 тонн] настоящего лука."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9,
+     "n": 9,
+     "fake": true
+    }
+   ],
+   "frame": null,
+   "sfx": "heart",
+   "parts": [
+    [
+     "А среди них — подделки, почти как настоящие.",
+     "Среди них — {подделки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.94,
+     "s": 0.75
+    }
+   ],
+   "parts": [
+    [
+     "По версии полиции — чтобы обмануть сканеры.",
+     "Чтобы обмануть {сканеры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СКЛАД",
+   "bg": "road",
+   "props": [
+    {
+     "k": "truck",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Грузовик везёт лук в провинцию Валенсия.",
+     "Грузовик везёт лук в [Валенсию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "warehouse",
+   "props": [],
+   "fx": [
+    "dust"
+   ],
+   "parts": [
+    [
+     "Там его прячут на заброшенном складе.",
+     "Прячут на {заброшенном складе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.65,
+     "s": 0.45,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6,
+     "n": 6,
+     "fake": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Сообщники вручную отделяют фальшивый лук от настоящего.",
+     "Отделяют {фальшивый} лук от настоящего."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [],
+   "bg": "board",
+   "mood": null,
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но следствие идёт с начала года.",
+     "Но следствие идёт [с начала года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9
+    }
+   ],
+   "bg": "street",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция, гражданская гвардия и таможня.",
+     "{Полиция}, {гвардия} и {таможня}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ФИНАЛ",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 6,
+    "label": "ЗАДЕРЖАНЫ",
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Два обыска под Валенсией. Задержаны шестеро.",
+     "[2 обыска]. Задержаны {шестеро}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "airport",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "briefcase"
+     ],
+     "move": 40
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А главный подозреваемый — уже в аэропорту.",
+     "Главный — {уже в аэропорту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По версии полиции, он хотел улететь за границу.",
+     "Хотел {улететь за границу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.68,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.5,
+   "cam": "shake",
+   "parts": [
+    [
+     "Его задерживают прямо у стойки регистрации.",
+     "Задержан {у стойки регистрации}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "mood": null,
+   "figs": [],
+   "bg": "prison",
+   "parts": [
+    [
+     "Трое, включая его, — под стражей до суда.",
+     "Трое — {под стражей} до суда."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "pistol",
+     "x": 0.35,
+     "y": 0.72,
+     "s": 0.8
+    },
+    {
+     "k": "car",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Изъяты пистолет и две машины.",
+     "Изъяты {пистолет} и [2 машины]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "stamp": "СЛЕЗА",
+   "stamp_at": 0.45,
+   "parts": [
+    [
+     "А операцию назвали «Слеза».",
+     "Операция — [«Слеза»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "onion",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "cut": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Хитрость или глупость — прятать кокаин в луке? Пиши.",
+     "[Хитрость] или {глупость}? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
