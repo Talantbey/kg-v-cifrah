@@ -6663,3 +6663,137 @@ def pr_crown2(c, x, y, s, t, o):
 PROPS.update(lift=pr_lift, vitrine=pr_vitrine2, crown=pr_crown2)
 BGS.update(louvre=bg_louvre)
 GROUND.update(louvre=1660)
+
+
+# ============================================================ YouTube 2026-12-23 (batch A): AI chips, royal chair, cash suitcases
+
+
+def pr_gpu(c, x, y, s, t, o):
+    """AI accelerator chip close-up: green circuit board with gold traces, a big dark die with a glowing core and o.text
+    (default «AI»), memory chips around it, pulsing light running along the traces; y = centre. o.n > 1: a row of n
+    small boards instead (y = centre of the row)."""
+    n = int(o.get("n", 1))
+    if n > 1:
+        for i in range(n):
+            pr_gpu(c, x + (i - (n - 1) / 2) * 230 * s, y, s * 0.42, t + i * 0.3, dict(o, n=1))
+        return
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 380, "#5CFFB0", 0.10 + 0.04 * math.sin(t * 3))
+    src(c, "#000000", 0.4); rrect(c, -255, -215, 520, 440, 22); c.fill()
+    src(c, "#0F5A3A"); rrect(c, -260, -220, 520, 440, 22); c.fill()
+    src(c, "#1B7A50"); c.set_line_width(3); rrect(c, -248, -208, 496, 416, 18); c.stroke()
+    src(c, "#D9A93A", 0.85); c.set_line_width(4)
+    for k in range(-6, 7):
+        c.move_to(k * 34, -200); c.line_to(k * 34, -150); c.line_to(k * 30, -120); c.stroke()
+        c.move_to(k * 34, 200); c.line_to(k * 34, 150); c.line_to(k * 30, 120); c.stroke()
+    for k in range(-4, 5):
+        c.move_to(-245, k * 38); c.line_to(-190, k * 38); c.stroke()
+        c.move_to(245, k * 38); c.line_to(190, k * 38); c.stroke()
+    ph = (t * 1.4) % 1.0                                                          # light running along the traces
+    src(c, "#9CFFD0", 0.9); c.arc(-200 + 400 * ph, -175, 7, 0, 6.3); c.fill()
+    c.arc(200 - 400 * ph, 175, 7, 0, 6.3); c.fill()
+    for mx, my in ((-175, -70), (-175, 70), (175, -70), (175, 70)):              # memory stacks
+        src(c, "#1A1D24"); rrect(c, mx - 32, my - 50, 64, 100, 6); c.fill()
+        src(c, "#3A404C"); c.set_line_width(2); rrect(c, mx - 32, my - 50, 64, 100, 6); c.stroke()
+    src(c, "#B8BEC8"); rrect(c, -135, -125, 270, 250, 14); c.fill()                # heat spreader
+    g = cairo.LinearGradient(-120, -110, 120, 110)
+    g.add_color_stop_rgb(0, 0.10, 0.11, 0.14); g.add_color_stop_rgb(1, 0.20, 0.22, 0.27)
+    c.set_source(g); rrect(c, -118, -108, 236, 216, 10); c.fill()
+    glow(c, 0, 0, 120, "#5CFFB0", 0.20 + 0.10 * math.sin(t * 5))
+    label(c, o.get("text", "AI"), 0, 22, 74, "#9CFFD0", HEADF, shadow=False)
+    src(c, "#FFFFFF", 0.25); c.move_to(-110, -100); c.line_to(-40, -100); c.line_to(-110, -30); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_rchair(c, x, y, s, t, o):
+    """18th-century French royal armchair (Louis XV style) in front view: carved gilded frame with a crown-like crest,
+    oval padded back and seat in o.col fabric (default pale blue silk with a flower pattern), curved cabriole legs;
+    y = floor. o.tag: a price tag on a string (text); o.fake: a red diagonal «X» flashes over it from o.at s;
+    o.glint (default True)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    gold = cairo.LinearGradient(-200, 0, 200, 0)
+    for st, hx in ((0, "#8A6420"), (0.3, "#F2CF6A"), (0.5, "#FFF0B0"), (0.7, "#E0B34A"), (1, "#7E5A1C")):
+        gold.add_color_stop_rgb(st, *hexc(hx)[:3])
+    fab = o.get("col", "#9FC3E6")
+    src(c, "#000000", 0.35); c.save(); c.scale(1, 0.1); c.arc(0, 0, 230, 0, 6.3); c.fill(); c.restore()
+    c.set_source(gold); c.set_line_width(22); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for sx in (-1, 1):                                                            # cabriole legs
+        c.move_to(sx * 150, -250); c.curve_to(sx * 185, -170, sx * 120, -90, sx * 165, -8); c.stroke()
+        c.move_to(sx * 95, -250); c.curve_to(sx * 110, -160, sx * 70, -90, sx * 95, -8); c.stroke()
+    c.set_source(gold); rrect(c, -205, -300, 410, 62, 26); c.fill()               # seat rail
+    src(c, fab); rrect(c, -185, -322, 370, 50, 24); c.fill()                       # seat cushion
+    c.set_source(gold); c.set_line_width(20)                                      # arms
+    for sx in (-1, 1):
+        c.move_to(sx * 200, -300); c.curve_to(sx * 240, -380, sx * 235, -430, sx * 170, -470); c.stroke()
+    c.save(); c.translate(0, -560); c.scale(1, 1.22)                               # oval back frame + padding
+    c.set_source(gold); c.arc(0, 0, 175, 0, 6.3); c.fill()
+    src(c, fab); c.arc(0, 0, 145, 0, 6.3); c.fill()
+    c.restore()
+    src(c, "#FFFFFF", 0.35)                                                       # small flower pattern on the silk
+    for fx, fy in ((-60, -640), (50, -600), (-30, -520), (70, -500), (0, -700), (-80, -560), (20, -440)):
+        for a in range(5):
+            c.arc(fx + 9 * math.cos(a * 1.257), fy + 9 * math.sin(a * 1.257), 5, 0, 6.3); c.fill()
+    c.set_source(gold)                                                            # carved crest on top
+    c.move_to(-70, -760); c.curve_to(-50, -830, -15, -840, 0, -800); c.curve_to(15, -840, 50, -830, 70, -760)
+    c.close_path(); c.fill()
+    c.arc(0, -835, 16, 0, 6.3); c.fill()
+    if o.get("glint", True):
+        sp = (math.sin(t * 3.5) + 1) / 2
+        src(c, "#FFFFFF", 0.35 + 0.55 * sp); c.arc(-120, -720, 6 + 6 * sp, 0, 6.3); c.fill()
+        c.arc(150, -290, 4 + 5 * (1 - sp), 0, 6.3); c.fill()
+    if o.get("tag"):
+        src(c, "#E8E2D0"); c.set_line_width(3); c.move_to(170, -470); c.line_to(255, -420); c.stroke()
+        c.save(); c.translate(255, -420); c.rotate(0.25)
+        src(c, C["paper"]); rrect(c, 0, -34, 230, 68, 10); c.fill()
+        src(c, "#7A6A48"); c.arc(18, 0, 8, 0, 6.3); c.fill()
+        label(c, o["tag"], 125, 14, 34, C["ink"], HEADF, shadow=False)
+        c.restore()
+    if o.get("fake") and t >= o.get("at", 0.3):
+        src(c, C["red"], 0.92); c.set_line_width(30); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.move_to(-220, -820); c.line_to(220, -20); c.move_to(220, -820); c.line_to(-220, -20); c.stroke()
+    c.restore()
+
+
+def pr_suitcase(c, x, y, s, t, o):
+    """Hard-shell rolling suitcase(s) with a pulled-out handle; y = ground. o.n = count side by side (default 1);
+    o.col (default dark grey); o.open: the front one lies open showing stacks of banknotes (o.cash text on a paper band,
+    default «¥»); o.empty with o.open: open and empty; o.tag: text on a luggage tag."""
+    n = int(o.get("n", 1))
+    if n > 1 and not o.get("open"):
+        for i in range(n):
+            pr_suitcase(c, x + (i - (n - 1) / 2) * 190 * s, y, s * (0.92 + 0.08 * (i % 2)), t, dict(o, n=1))
+        return
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col = o.get("col", "#3B4250")
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 170 if not o.get("open") else 300, 0, 6.3); c.fill(); c.restore()
+    if o.get("open"):
+        src(c, mix(col, "#000000", 0.3)); rrect(c, -290, -60, 580, 60, 12); c.fill()        # bottom shell
+        src(c, mix(col, "#000000", 0.55)); rrect(c, -270, -52, 540, 44, 8); c.fill()
+        src(c, col); c.move_to(-290, -60); c.line_to(-250, -420); c.line_to(250, -420); c.line_to(290, -60); c.close_path(); c.fill()  # lid
+        src(c, mix(col, "#000000", 0.45)); c.move_to(-262, -80); c.line_to(-230, -398); c.line_to(230, -398); c.line_to(262, -80); c.close_path(); c.fill()
+        if not o.get("empty"):
+            for r in range(2):
+                for k in range(5):
+                    bx, by = -230 + k * 94, -70 - r * 26
+                    src(c, "#E9E2CC"); rrect(c, bx, by - 24, 84, 26, 3); c.fill()
+                    src(c, "#C9BE9A"); c.set_line_width(1.5); rrect(c, bx, by - 24, 84, 26, 3); c.stroke()
+                    src(c, C["red"] if o.get("cash", "¥") == "¥" else C["yel"]); c.rectangle(bx + 34, by - 24, 14, 26); c.fill()
+            label(c, o.get("cash", "¥"), 0, -250, 120, C["yel"], HEADF)
+        c.restore(); return
+    src(c, "#9AA3B2"); c.set_line_width(9)                                         # handle
+    c.move_to(-40, -330); c.line_to(-40, -470); c.line_to(40, -470); c.line_to(40, -330); c.stroke()
+    src(c, col); rrect(c, -120, -340, 240, 320, 26); c.fill()
+    src(c, mix(col, "#FFFFFF", 0.12)); c.set_line_width(5)
+    for k in (-60, 0, 60):
+        c.move_to(k, -320); c.line_to(k, -40); c.stroke()
+    src(c, "#FFFFFF", 0.12); rrect(c, -105, -325, 50, 260, 20); c.fill()
+    src(c, "#111111")
+    for wx in (-85, 85):
+        c.arc(wx, -12, 16, 0, 6.3); c.fill()
+    if o.get("tag"):
+        src(c, C["paper"]); c.save(); c.translate(60, -300); c.rotate(0.3); rrect(c, 0, 0, 120, 60, 8); c.fill()
+        label(c, o["tag"], 60, 42, 30, C["ink"], HEADF, shadow=False); c.restore()
+    c.restore()
+
+
+PROPS.update(gpu=pr_gpu, rchair=pr_rchair, suitcase=pr_suitcase)

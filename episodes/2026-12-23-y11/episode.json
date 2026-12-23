@@ -1,0 +1,572 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фура с чипами на 200 миллионов",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Угнанную фуру с чипами для ИИ остановили после погони 🚚\nВ декабре 2026-го в Южной Калифорнии полиция нашла угнанную фуру с чипами Nvidia, а затем второй прицеп в Палмдейле — по оценке полиции, груз стоит больше 200 млн долларов. Двоим подозреваемым предъявлено обвинение в крупной краже, вину они не признают; полиция ищет других участников.\nОдиночки или целая сеть? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #Калифорния #Nvidia #чипы #США",
+ "youtube": {
+  "title": "Угнали фуру с чипами для ИИ — на $200 млн 🚚 #shorts",
+  "tags": [
+   "кража чипов",
+   "Nvidia",
+   "фура",
+   "Калифорния",
+   "погоня",
+   "искусственный интеллект",
+   "кража груза",
+   "полиция",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Фура с чипами Nvidia на >$200 млн, Онтарио/Фонтана/Палмдейл, Калифорния, 09.12.2026; 2 задержанных (25 и 36 лет), обвинение grand theft, not guilty (YouTube y11)",
+  "source": "CBS LA 15.12.2026 (report of a stolen semi on Dec. 9, Ontario PD located it on a freeway later that day, driver arrested; second truck traced to Palmdale; more than $200M; DA charged both with grand theft; pleaded not guilty; Inland Empire Cargo Theft Task Force); ABC7 LA 16.12.2026 (Fontana officers located truck, driver fled sparking a chase, pulled over; two other vehicles suspected of following the truck; second stolen trailer in Palmdale; over $200M; suspects 25 and 36; Sgt. Weiske: sophisticated syndicate, surveillance/counter-surveillance/follow vehicles; more people may be involved); KSL/AP 16.12.2026 (pulled over on a freeway a week ago; pursuit; est. $200M; two arrested, grand theft, denial plea, public defenders; second trailer Palmdale; Oakland PD checking connection to $11.4M Nvidia shipment that left Oakland in August); AP/KSAT 22.12.2026 ($200M in Nvidia chips, two truckloads; $11.4M August case). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "200 МЛН $|В ФУРЕ",
+   "subtitle": "Онтарио, Калифорния · 09.12.2026",
+   "status": "СУД",
+   "bg": "road",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.7,
+     "dir": 1,
+     "text": ""
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "По шоссе мчится угнанная фура.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "gpu",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 200,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ОЦЕНКА ГРУЗА",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Внутри — чипы на двести миллионов долларов.",
+     "Внутри — чипы на [$200 миллионов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.55,
+     "dir": 1,
+     "text": ""
+    }
+   ],
+   "figs": [],
+   "sfx": "riser",
+   "mood": "danger",
+   "parts": [
+    [
+     "Досмотри — за ней ехал целый эскорт.",
+     "За ней ехал {целый эскорт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. УГОН",
+   "bg": "black",
+   "mood": null,
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 9,
+    "m": "ДЕКАБРЯ",
+    "year": 2026,
+    "y": 0.28
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Калифорния, девятое декабря.",
+     "Калифорния, [9 декабря]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "ring": true
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "В полицию звонят: угнан грузовик.",
+     "Звонок: {угнан грузовик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "gpu",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.5,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "В прицепе — чипы Nvidia.",
+     "В прицепе — чипы [Nvidia]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "gpu",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.75,
+     "text": "AI"
+    }
+   ],
+   "parts": [
+    [
+     "На таких работает искусственный интеллект.",
+     "На них работает [искусственный интеллект]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПОГОНЯ",
+   "bg": "road",
+   "frame": null,
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.45,
+     "y": 0.86,
+     "s": 0.6,
+     "dir": 1,
+     "text": "",
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "В тот же день фуру замечают на шоссе.",
+     "Фуру замечают [в тот же день]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.6,
+     "dir": 1,
+     "text": "",
+     "move": 90
+    },
+    {
+     "k": "police",
+     "x": 0.1,
+     "y": 0.88,
+     "s": 0.6,
+     "move": 90
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Водитель не тормозит.",
+     "Водитель {не тормозит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.55,
+     "dir": 1,
+     "text": "",
+     "move": 120
+    },
+    {
+     "k": "police",
+     "x": 0.05,
+     "y": 0.88,
+     "s": 0.6,
+     "move": 120
+    }
+   ],
+   "parts": [
+    [
+     "Начинается погоня.",
+     "Начинается {погоня}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.6,
+     "dir": 1,
+     "text": ""
+    },
+    {
+     "k": "police",
+     "x": 0.12,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Наконец фура съезжает на обочину.",
+     "Фура [на обочине]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.25,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.6,
+     "s": 0.5,
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.8,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "stamp": "ЗАДЕРЖАН",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Водителя, двадцати пяти лет, задерживают.",
+     "Водитель, [25 лет], — {задержан}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "stamp": null,
+   "mood": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но это была только половина груза.",
+     "Но это — {только половина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ЭСКОРТ",
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.3,
+     "y": 0.88,
+     "s": 0.7
+    },
+    {
+     "k": "car",
+     "x": 0.72,
+     "y": 0.88,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Рядом полиция замечает ещё две машины.",
+     "Ещё [две машины] рядом."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "car",
+     "x": 0.15,
+     "y": 0.88,
+     "s": 0.55,
+     "move": 60
+    },
+    {
+     "k": "trailer",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.5,
+     "dir": 1,
+     "text": "",
+     "move": 60
+    },
+    {
+     "k": "car",
+     "x": 0.88,
+     "y": 0.88,
+     "s": 0.55,
+     "move": 60
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "По версии следствия, они сопровождали фуру.",
+     "По версии следствия — {сопровождение}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": null,
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.62,
+      0.36,
+      "ОНТАРИО"
+     ],
+     [
+      0.4,
+      0.17,
+      "ПАЛМДЕЙЛ"
+     ]
+    ],
+    "label": "ВТОРОЙ ГРУЗ"
+   },
+   "parts": [
+    [
+     "Второй прицеп находят в Палмдейле.",
+     "Второй прицеп — в [Палмдейле]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "$200 000 000+",
+    "label": "ДВА ГРУЗА",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "gpu",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.5,
+     "n": 3
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Вместе — больше двухсот миллионов долларов.",
+     "Вместе — больше [$200 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.5,
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.7,
+     "s": 0.5,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Задержан второй подозреваемый, тридцати шести лет.",
+     "Второй подозреваемый — [36 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "board",
+   "sfx": "riser",
+   "props": [],
+   "parts": [
+    [
+     "Полиция считает: участников больше.",
+     "Участников — {больше}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ОБВИНЕНИЕ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Обоим предъявлено обвинение в крупной краже.",
+     "Обвинение — {крупная кража}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Вину они не признают. Суд впереди.",
+     "Вину [не признают]. Суд впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "gpu",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.8,
+     "text": "?"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Одиночки или целая сеть? Пиши в комментариях.",
+     "[Одиночки] или {сеть}? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
