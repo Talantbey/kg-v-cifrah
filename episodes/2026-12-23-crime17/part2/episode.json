@@ -1,0 +1,542 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Матисс в холщовой сумке",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Матисс в холщовой сумке — часть 2 из 3\nУже на следующий день первый подозреваемый задержан — его вычислили по камерам. Но второй на свободе, а гравюр нигде нет. Проходят месяцы, и вдруг след приводит в Рио — к совсем другому делу. А в августе полиция стучится в обычную дверь под Сан-Паулу.\nВаша версия — что за этой дверью? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #искусство #матисс #бразилия",
+ "package": {
+  "title": "Матисс в холщовой сумке — часть 2",
+  "source": "Theft of 8 Matisse prints (from 'Jazz', 1947) + 5 Portinari works ('Menino de Engenho') from Biblioteca Mário de Andrade, São Paulo, Sun 07.12.2025, morning shortly after opening, exhibition 'Do livro ao museu' (with MAM-SP). Cross-checked 2026-12-23: CBS News 07.12.2025 (two armed thieves, held up guard and elderly couple, canvas bag; 08.12 suspect arrested via camera analysis, getaway car found; city: value not only economic); NBC News (police: overpowered guard and elderly couple, 8 works in canvas bag; camera footage + facial recognition; one of two arrested); Euronews 09.12.2025 (Sunday morning, broke display case, suspect arrested Monday); Smithsonian (threatened guard and elderly couple with guns, escaped on foot); The Art Newspaper 08.12.2025, 07.01.2026 (first suspect remains in custody, second still at large, R$700k–1m), 17.08.2026 (13.08.2026 eight Matisse found in São Bernardo do Campo, man arrested suspected of storing them for alleged mastermind, firearm; mastermind arrested April 2026 in Rio in separate art-theft probe; Portinari still missing, possibly sold); Reuters via The Star 14.08.2026 (same; >1m reais ≈ $193k; Portinari believed sold); DGABC 13.08.2026 (flagrante for receptação + illegal gun; mastermind preventively arrested April 2026 over attempted bribe to steal art from a federal institution in Rio); Prefeitura de São Paulo 13.08.2026 (works recovered, returned to library, conservation check, >R$1m). No charges/convictions reported in any source as of Dec 2026. No names used (none convicted)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МАТИСС|В СУМКЕ",
+   "subtitle": "САН-ПАУЛУ · 07.12.2025",
+   "status": "АРЕСТ",
+   "bg": "city",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "На подозреваемом наручники. А Матисса нигде нет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.2,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 0,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 1,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.8,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 2,
+     "r": -3
+    }
+   ],
+   "mood": "night",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сан-Паулу. Из библиотеки украли тринадцать работ.",
+     "Из библиотеки украли [13 работ]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "tote",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Матисс и Портинари — в холщовой сумке.",
+     "[Матисс] и [Портинари] — в сумке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 1000000,
+    "from": 0,
+    "pre": "R$ ",
+    "label": "ОЦЕНКА",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Дороже миллиона реалов.",
+     "Дороже [1 000 000] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А след уведёт в совсем другое дело.",
+     "А след уведёт в {другое дело}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "sticker": "1. АРЕСТ",
+   "info": {
+    "k": "date",
+    "d": 8,
+    "m": "ДЕКАБРЯ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Понедельник. Прошли всего сутки.",
+     "Понедельник. Прошли [всего сутки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.9
+    },
+    {
+     "k": "man",
+     "x": 0.65,
+     "pose": "hands_up",
+     "s": 0.9,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Первого подозреваемого берут в центре города.",
+     "Первого {подозреваемого} берут в центре."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.95,
+     "zoom": true
+    }
+   ],
+   "parts": [
+    [
+     "Его вычислили по камерам.",
+     "Вычислили [по камерам]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    },
+    {
+     "k": "police",
+     "x": 0.85,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "В тот же день находят машину для побега.",
+     "Находят [машину] для побега."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "sit",
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Он под стражей. Приговора нет.",
+     "Под стражей. [Приговора нет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 80,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но второй всё ещё на свободе.",
+     "Но второй — {на свободе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.2,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 0,
+     "r": -3,
+     "empty": true
+    },
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 1,
+     "r": 3,
+     "empty": true
+    },
+    {
+     "k": "cutout",
+     "x": 0.8,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 2,
+     "r": -3,
+     "empty": true
+    }
+   ],
+   "mood": "night",
+   "frame": "close",
+   "parts": [
+    [
+     "А гравюр — нигде.",
+     "А гравюр — {нигде}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "sticker": "2. ПОИСКИ",
+   "info": {
+    "k": "list",
+    "items": [
+     "ДЕКАБРЬ",
+     "ЯНВАРЬ",
+     "ФЕВРАЛЬ",
+     "МАРТ"
+    ],
+    "done": 4,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Проходит месяц. Потом ещё три.",
+     "Месяц. Потом [ещё 3]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.22,
+      "САН-ПАУЛУ"
+     ],
+     [
+      0.72,
+      0.32,
+      "РИО"
+     ]
+    ],
+    "label": "430 КМ",
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "И вдруг — новость из Рио-де-Жанейро.",
+     "И вдруг — новость из [Рио]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "АПРЕЛЬ",
+    "label": "2026",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Апрель двадцать шестого.",
+     "[Апрель] 2026-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.9
+    },
+    {
+     "k": "man",
+     "x": 0.62,
+     "pose": "stand",
+     "s": 0.9,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.85,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Полиция берёт человека по другому делу.",
+     "Задержание по {другому делу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Подозрение — попытка украсть искусство.",
+     "Попытка украсть {искусство}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "stamp": "ОРГАНИЗАТОР?",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "По версии следствия, он организовал и кражу Матисса.",
+     "По версии следствия — {организатор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.7,
+     "empty": true
+    }
+   ],
+   "parts": [
+    [
+     "Но Матисса у него нет.",
+     "Но [Матисса] у него нет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Август. Полиция едет в соседний город.",
+     "Август. Полиция едет {в соседний город}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Обычный адрес под Сан-Паулу.",
+     "Обычный адрес под [Сан-Паулу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "open": true
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Дверь открывается. А внутри…",
+     "Дверь открывается. А {внутри…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

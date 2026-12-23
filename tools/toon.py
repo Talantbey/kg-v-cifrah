@@ -6883,3 +6883,133 @@ def pr_onion(c, x, y, s, t, o):
 
 
 PROPS.update(onion=pr_onion)
+
+
+# ============================================================ paper cut-out prints, canvas tote, CCTV monitor (crime17 2026-12-23)
+
+_CUT_PAL = [("#1F4FBF", ["#F2C230", "#E8E2D0", "#D8342C", "#111111"]),
+            ("#D8342C", ["#F2C230", "#1F4FBF", "#E8E2D0", "#111111"]),
+            ("#F2C230", ["#1F4FBF", "#D8342C", "#2E8B57", "#111111"]),
+            ("#111111", ["#F2C230", "#D8342C", "#E8E2D0", "#1F4FBF"]),
+            ("#2E8B57", ["#F2C230", "#E8E2D0", "#D8342C", "#1F4FBF"])]
+
+
+def _blob(c, rnd, cx, cy, r):
+    n = rnd.randint(5, 8); pts = []
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.25, 0.25)
+        rr = r * rnd.uniform(0.55, 1.15); pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    c.move_to((pts[-1][0] + pts[0][0]) / 2, (pts[-1][1] + pts[0][1]) / 2)
+    for i in range(n):
+        p, q = pts[i], pts[(i + 1) % n]
+        c.curve_to(p[0], p[1], p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
+    c.close_path()
+
+
+def pr_cutout(c, x, y, s, t, o):
+    """Generic modernist paper cut-out print (bright flat background, abstract stars, waves and leaf blobs) in a thin
+    white mat and black frame; y = centre. o.n: palette/seed index 0..; o.frame=False: loose sheet (no frame);
+    o.empty: only the empty mat with a dust outline; o.glow: warm glow; o.r: tilt in degrees."""
+    c.save(); c.translate(x, y + 6 * math.sin(t * 1.6 + o.get("n", 0))); c.rotate(math.radians(o.get("r", 0))); c.scale(s, s)
+    if o.get("glow", True):
+        glow(c, 0, 0, 320, C["yel"], 0.16)
+    if o.get("frame", True):
+        src(c, "#0C0C10"); c.rectangle(-190, -240, 380, 480); c.fill()
+        src(c, "#EFEAE0"); c.rectangle(-170, -220, 340, 440); c.fill()
+    else:
+        src(c, "#000000", 0.35); c.rectangle(-142, -182, 300, 380); c.fill()
+    if o.get("empty"):
+        c.set_line_width(4); c.set_dash([14, 10]); src(c, "#9A9488"); c.rectangle(-130, -170, 260, 340); c.stroke(); c.set_dash([])
+        c.restore(); return
+    k = int(o.get("n", 0)); bgc, cols = _CUT_PAL[k % len(_CUT_PAL)]
+    rnd = random.Random(100 + k)
+    src(c, bgc); c.rectangle(-130, -170, 260, 340); c.fill()
+    c.save(); c.rectangle(-130, -170, 260, 340); c.clip()
+    src(c, cols[2]); c.rectangle(-130, rnd.uniform(-40, 60), 260, 26); c.fill()        # paper band
+    for i in range(3):                                                                     # leaf blobs
+        src(c, cols[(i + 1) % 4]); _blob(c, rnd, rnd.uniform(-90, 90), rnd.uniform(-120, 120), rnd.uniform(34, 60)); c.fill()
+    for i in range(rnd.randint(3, 5)):                                                     # little stars
+        sx, sy, sr = rnd.uniform(-110, 110), rnd.uniform(-150, 150), rnd.uniform(12, 22)
+        src(c, cols[0]); c.move_to(sx, sy - sr)
+        for j in range(1, 10):
+            a = -math.pi / 2 + j * math.pi / 5; rr = sr if j % 2 == 0 else sr * 0.45
+            c.line_to(sx + rr * math.cos(a), sy + rr * math.sin(a))
+        c.close_path(); c.fill()
+    src(c, cols[3]); c.move_to(-130, 150)                                                  # wave strip
+    for i in range(9):
+        c.line_to(-130 + i * 33, 150 + (14 if i % 2 else -10))
+    c.line_to(130, 170); c.line_to(-130, 170); c.close_path(); c.fill()
+    c.restore()
+    c.restore()
+
+
+def pr_tote(c, x, y, s, t, o):
+    """Plain beige canvas tote bag with two handles; y = bottom. o.full: corners of colourful prints stick out of the
+    top; o.swing: swings slightly (carried); o.dir."""
+    c.save(); c.translate(x, y)
+    if o.get("swing", True):
+        c.rotate(0.05 * math.sin(t * 3))
+    c.scale(s * o.get("dir", 1), s)
+    glow(c, 0, -170, 240, C["warm"], 0.12)
+    if o.get("full", True):
+        for i, (dx, r, col) in enumerate(((-60, -0.18, "#1F4FBF"), (10, 0.06, "#D8342C"), (70, 0.2, "#F2C230"))):
+            c.save(); c.translate(dx, -300); c.rotate(r)
+            src(c, "#EFEAE0"); c.rectangle(-55, -70, 110, 140); c.fill()
+            src(c, col); c.rectangle(-45, -60, 90, 120); c.fill(); c.restore()
+    c.set_line_width(16); src(c, "#B9A47E")
+    c.move_to(-90, -300); c.curve_to(-90, -430, 90, -430, 90, -300); c.stroke()
+    g = cairo.LinearGradient(-150, 0, 150, 0)
+    g.add_color_stop_rgb(0, *hexc("#B5A27E")[:3]); g.add_color_stop_rgb(0.5, *hexc("#D9C9A3")[:3]); g.add_color_stop_rgb(1, *hexc("#A8946E")[:3])
+    c.set_source(g); c.move_to(-150, -310); c.line_to(150, -310); c.line_to(165, 0); c.line_to(-165, 0); c.close_path(); c.fill()
+    src(c, "#8C7A58", 0.6); c.set_line_width(4); c.move_to(-150, -292); c.line_to(150, -292); c.stroke()
+    c.restore()
+
+
+def _cctv_man(c, x, y, h, ph, t):
+    s = math.sin(t * 6 + ph)
+    src(c, "#DDE8DD", 0.85)
+    c.arc(x, y - h * 0.9, h * 0.09, 0, 2 * math.pi); c.fill()
+    c.set_line_width(h * 0.12); c.move_to(x, y - h * 0.8); c.line_to(x, y - h * 0.45); c.stroke()
+    c.set_line_width(h * 0.08)
+    c.move_to(x, y - h * 0.45); c.line_to(x + h * 0.14 * s, y); c.stroke()
+    c.move_to(x, y - h * 0.45); c.line_to(x - h * 0.14 * s, y); c.stroke()
+    c.move_to(x, y - h * 0.75); c.line_to(x + h * 0.12 * s, y - h * 0.45); c.stroke()
+
+
+def pr_cctv(c, x, y, s, t, o):
+    """Security-camera monitor: grainy green-grey footage of two faceless figures walking past an entrance, one with a
+    bag, «REC» dot and timestamp o.time (default «07.12.2025»); y = centre. o.zoom: a red box locks onto the left figure;
+    o.text: caption strip at the bottom (e.g. «РАСПОЗНАВАНИЕ»)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, "#7FD18B", 0.10)
+    src(c, "#15181E"); rrect(c, -300, -220, 600, 440, 22); c.fill()
+    src(c, "#0E1A12"); c.rectangle(-270, -190, 540, 380); c.fill()
+    c.save(); c.rectangle(-270, -190, 540, 380); c.clip()
+    src(c, "#26382A"); c.rectangle(-270, 90, 540, 100); c.fill()                        # floor
+    src(c, "#1C2B20"); c.rectangle(-60, -150, 150, 240); c.fill()                       # doorway
+    src(c, "#33503A"); c.set_line_width(6); c.rectangle(-60, -150, 150, 240); c.stroke()
+    off = ((t * 40) % 120) - 60
+    _cctv_man(c, -140 + off, 150, 190, 0, t)
+    _cctv_man(c, 0 + off, 150, 200, 1.3, t)
+    src(c, "#C9C2A8", 0.8); c.rectangle(30 + off, 50, 46, 50); c.fill()                # bag
+    rnd = random.Random(int(t * 12))
+    for i in range(70):                                                                  # grain
+        src(c, "#FFFFFF", rnd.uniform(0.03, 0.12)); c.rectangle(rnd.uniform(-270, 270), rnd.uniform(-190, 190), 3, 3); c.fill()
+    for i in range(0, 380, 8):                                                           # scanlines
+        src(c, "#000000", 0.18); c.rectangle(-270, -190 + i, 540, 3); c.fill()
+    if o.get("zoom"):
+        on = (t * 2.4) % 1 < 0.65
+        c.set_line_width(7); src(c, C["red"], 1 if on else 0.55)
+        c.rectangle(-140 + off - 55, -55, 110, 215); c.stroke()
+    c.restore()
+    if (t * 1.5) % 1 < 0.6:
+        src(c, C["red"]); c.arc(-230, -160, 12, 0, 2 * math.pi); c.fill()
+    label(c, "REC", -175, -148, 26, "#FFFFFF", HEADF, shadow=False)
+    label(c, o.get("time", "07.12.2025"), 170, -148, 24, "#DDE8DD", HEADF, shadow=False)
+    if o.get("text"):
+        src(c, C["red"], 0.9); c.rectangle(-270, 140, 540, 50); c.fill()
+        label(c, o["text"], 0, 176, 30, "#FFFFFF", HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(cutout=pr_cutout, tote=pr_tote, cctv=pr_cctv)

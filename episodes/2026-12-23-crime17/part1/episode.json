@@ -1,0 +1,686 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Матисс в холщовой сумке",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Матисс в холщовой сумке — часть 1 из 3\nВоскресное утро в Сан-Паулу. В библиотеке только открылась выставка с гравюрами Матисса и работами Портинари — и тут входят двое с оружием. Охранник и пожилая пара под прицелом, 13 работ уходят в обычную холщовую сумку. Камеры записали всё — но где сама сумка?\nКак думаете, найдут ли работы? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #искусство #матисс #бразилия",
+ "package": {
+  "title": "Матисс в холщовой сумке — часть 1",
+  "source": "Theft of 8 Matisse prints (from 'Jazz', 1947) + 5 Portinari works ('Menino de Engenho') from Biblioteca Mário de Andrade, São Paulo, Sun 07.12.2025, morning shortly after opening, exhibition 'Do livro ao museu' (with MAM-SP). Cross-checked 2026-12-23: CBS News 07.12.2025 (two armed thieves, held up guard and elderly couple, canvas bag; 08.12 suspect arrested via camera analysis, getaway car found; city: value not only economic); NBC News (police: overpowered guard and elderly couple, 8 works in canvas bag; camera footage + facial recognition; one of two arrested); Euronews 09.12.2025 (Sunday morning, broke display case, suspect arrested Monday); Smithsonian (threatened guard and elderly couple with guns, escaped on foot); The Art Newspaper 08.12.2025, 07.01.2026 (first suspect remains in custody, second still at large, R$700k–1m), 17.08.2026 (13.08.2026 eight Matisse found in São Bernardo do Campo, man arrested suspected of storing them for alleged mastermind, firearm; mastermind arrested April 2026 in Rio in separate art-theft probe; Portinari still missing, possibly sold); Reuters via The Star 14.08.2026 (same; >1m reais ≈ $193k; Portinari believed sold); DGABC 13.08.2026 (flagrante for receptação + illegal gun; mastermind preventively arrested April 2026 over attempted bribe to steal art from a federal institution in Rio); Prefeitura de São Paulo 13.08.2026 (works recovered, returned to library, conservation check, >R$1m). No charges/convictions reported in any source as of Dec 2026. No names used (none convicted)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МАТИСС|В СУМКЕ",
+   "subtitle": "САН-ПАУЛУ · 07.12.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "library",
+   "figs": [],
+   "props": [
+    {
+     "k": "tote",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Двое выносят восемь работ Матисса в холщовой сумке.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.35,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 60,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "x": 0.6,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "coat"
+     ],
+     "move": 60,
+     "rim": "red"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Средь бела дня. Через главный вход.",
+     "Средь [бела дня]. Через главный вход."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 90,
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "x": 0.55,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "coat"
+     ],
+     "move": 90,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "И просто уходят пешком.",
+     "И просто уходят {пешком}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.742,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но гравюры всплывут там, где их не ждали.",
+     "Но гравюры {всплывут} там, где их не ждали."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. ВЫСТАВКА",
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "ДЕКАБРЯ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Бразилия, Сан-Паулу. Воскресное утро.",
+     "[Бразилия], Сан-Паулу. Воскресное утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 3,
+     "x": 0.5,
+     "s": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "Библиотека имени Мариу ди Андради.",
+     "Библиотека имени [Мариу ди Андради]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.32,
+     "y": 0.27,
+     "s": 0.6,
+     "n": 0,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.68,
+     "y": 0.27,
+     "s": 0.6,
+     "n": 1,
+     "r": 3
+    }
+   ],
+   "parts": [
+    [
+     "Там идёт выставка «От книги к музею».",
+     "Выставка [«От книги к музею»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.14,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 1,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.38,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 2,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.62,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 3,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.86,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 4,
+     "r": 3
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "На стене — восемь гравюр Матисса.",
+     "[8 гравюр] Матисса."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0,
+     "text": "JAZZ",
+     "sub": "1947"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1947",
+    "label": "ГОД ИЗДАНИЯ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Из его знаменитой книги «Джаз».",
+     "Из книги [«Джаз»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "info": null,
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.14,
+     "y": 0.26,
+     "s": 0.4,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.32,
+     "y": 0.26,
+     "s": 0.4,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.4,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.68,
+     "y": 0.26,
+     "s": 0.4,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.86,
+     "y": 0.26,
+     "s": 0.4,
+     "empty": false
+    }
+   ],
+   "parts": [
+    [
+     "И пять работ бразильца Портинари.",
+     "И [5 работ] Портинари."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "10:00",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Библиотека открылась совсем недавно.",
+     "Библиотека открылась [совсем недавно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "2. ДВОЕ",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 50,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "x": 0.52,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "coat"
+     ],
+     "move": 50,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И тут входят двое.",
+     "И тут входят {двое}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "pose": "point",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Оба вооружены.",
+     "Оба {вооружены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.25,
+     "pose": "point",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "hands_up",
+     "x": 0.7,
+     "s": 0.9,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Под прицелом — охранник.",
+     "Под прицелом — {охранник}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.62,
+     "pose": "hands_up",
+     "s": 0.9,
+     "dir": -1,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "hands_up",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "И пожилая пара посетителей.",
+     "И {пожилая пара}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.2,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 0,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 1,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.8,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 2,
+     "r": -3
+    }
+   ],
+   "stamp": "ОГРАБЛЕНИЕ",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Это ограбление.",
+     "Это {ограбление}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.25,
+     "s": 0.45,
+     "n": 2,
+     "frame": false
+    },
+    {
+     "k": "tote",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Гравюры одну за другой — в сумку.",
+     "Гравюры одну за другой — [в сумку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "tote",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 13,
+    "from": 0,
+    "label": "РАБОТ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Всего — тринадцать работ.",
+     "Всего — [13 работ]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 110
+    },
+    {
+     "k": "man",
+     "x": 0.62,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "coat"
+     ],
+     "move": 110
+    }
+   ],
+   "parts": [
+    [
+     "И снова на улицу. Пешком.",
+     "И снова на улицу. [Пешком]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.95
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но у библиотеки есть глаза.",
+     "Но у библиотеки есть {глаза}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.95,
+     "zoom": true
+    }
+   ],
+   "parts": [
+    [
+     "Камеры записали обоих.",
+     "Камеры записали [обоих]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.95,
+     "zoom": true,
+     "text": "АНАЛИЗ"
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Полиция разбирает записи кадр за кадром.",
+     "Полиция разбирает записи [кадр за кадром]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Один из них — всё ещё в городе.",
+     "Один из них — {всё ещё в городе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "run",
+     "x": 0.3,
+     "s": 0.9,
+     "move": 120
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Полиция уже рядом. Но где сумка?",
+     "Полиция уже рядом. Но где {сумка}?"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

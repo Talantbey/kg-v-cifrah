@@ -1,0 +1,566 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Матисс в холщовой сумке",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Матисс в холщовой сумке — часть 3 из 3\nВосемь гравюр Матисса находятся там, где их никто не ждал, — и возвращаются в библиотеку. Но пять работ Портинари, по последним данным на декабрь 2026-го, так и не найдены: полиция считает, что их уже продали. Приговоров пока нет.\nНайдут ли Портинари? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #кража #искусство #матисс #бразилия",
+ "package": {
+  "title": "Матисс в холщовой сумке — часть 3",
+  "source": "Theft of 8 Matisse prints (from 'Jazz', 1947) + 5 Portinari works ('Menino de Engenho') from Biblioteca Mário de Andrade, São Paulo, Sun 07.12.2025, morning shortly after opening, exhibition 'Do livro ao museu' (with MAM-SP). Cross-checked 2026-12-23: CBS News 07.12.2025 (two armed thieves, held up guard and elderly couple, canvas bag; 08.12 suspect arrested via camera analysis, getaway car found; city: value not only economic); NBC News (police: overpowered guard and elderly couple, 8 works in canvas bag; camera footage + facial recognition; one of two arrested); Euronews 09.12.2025 (Sunday morning, broke display case, suspect arrested Monday); Smithsonian (threatened guard and elderly couple with guns, escaped on foot); The Art Newspaper 08.12.2025, 07.01.2026 (first suspect remains in custody, second still at large, R$700k–1m), 17.08.2026 (13.08.2026 eight Matisse found in São Bernardo do Campo, man arrested suspected of storing them for alleged mastermind, firearm; mastermind arrested April 2026 in Rio in separate art-theft probe; Portinari still missing, possibly sold); Reuters via The Star 14.08.2026 (same; >1m reais ≈ $193k; Portinari believed sold); DGABC 13.08.2026 (flagrante for receptação + illegal gun; mastermind preventively arrested April 2026 over attempted bribe to steal art from a federal institution in Rio); Prefeitura de São Paulo 13.08.2026 (works recovered, returned to library, conservation check, >R$1m). No charges/convictions reported in any source as of Dec 2026. No names used (none convicted)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МАТИСС|В СУМКЕ",
+   "subtitle": "САН-ПАУЛУ · 07.12.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.2,
+     "y": 0.5,
+     "s": 0.52,
+     "n": 0,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.52,
+     "n": 1,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.8,
+     "y": 0.5,
+     "s": 0.52,
+     "n": 2,
+     "r": -3
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "В обычном доме под Сан-Паулу лежат восемь Матиссов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "props": [
+    {
+     "k": "tote",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Декабрь двадцать пятого. Кража из библиотеки.",
+     "Декабрь 2025-го. Украдены из [библиотеки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "cap"
+     ],
+     "move": 70,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "x": 0.55,
+     "pose": "walk",
+     "s": 0.9,
+     "acc": [
+      "coat"
+     ],
+     "move": 70,
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Двое с оружием, холщовая сумка.",
+     "Двое с {оружием}, холщовая сумка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но нашлось не всё. И это главная загадка.",
+     "Нашлось {не всё}. Это главная загадка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. НАХОДКА",
+   "info": {
+    "k": "date",
+    "d": 13,
+    "m": "АВГУСТА",
+    "year": 2026,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Тринадцатое августа двадцать шестого.",
+     "[13 августа] 2026-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "parts": [
+    [
+     "Город Сан-Бернарду-ду-Кампу.",
+     "[Сан-Бернарду-ду-Кампу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "open": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.9,
+     "move": 60
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция входит по адресу.",
+     "Полиция входит {по адресу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.14,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 0,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.38,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 1,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.62,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 2,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.86,
+     "y": 0.27,
+     "s": 0.42,
+     "n": 3,
+     "r": 3
+    }
+   ],
+   "mood": "night",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Внутри — все восемь гравюр Матисса.",
+     "Внутри — [все 8] гравюр Матисса."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Человека в доме задерживают.",
+     "Человека в доме {задерживают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "parts": [
+    [
+     "По версии следствия, он хранил их для организатора.",
+     "По версии следствия — хранил для [организатора]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ОРУЖИЕ",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Там же находят пистолет.",
+     "Там же — {пистолет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.32,
+     "y": 0.27,
+     "s": 0.55,
+     "n": 2,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.68,
+     "y": 0.27,
+     "s": 0.55,
+     "n": 3,
+     "r": 3
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в доме — только Матисс.",
+     "Но в доме — [только Матисс]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "sticker": "2. ПОРТИНАРИ",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.14,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.32,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.68,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.86,
+     "y": 0.26,
+     "s": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Пять работ Портинари так и не нашли.",
+     "[5 работ] Портинари {не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Полиция считает: их уже продали.",
+     "Полиция считает: их {уже продали}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "library",
+   "sticker": "3. ВОЗВРАЩЕНИЕ",
+   "props": [
+    {
+     "k": "cutout",
+     "x": 0.2,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 1,
+     "r": -3
+    },
+    {
+     "k": "cutout",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 2,
+     "r": 3
+    },
+    {
+     "k": "cutout",
+     "x": 0.8,
+     "y": 0.27,
+     "s": 0.5,
+     "n": 3,
+     "r": -3
+    }
+   ],
+   "parts": [
+    [
+     "А гравюры Матисса возвращают в библиотеку.",
+     "Гравюры возвращают [в библиотеку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.74,
+     "s": 0.9
+    },
+    {
+     "k": "cutout",
+     "x": 0.4,
+     "y": 0.27,
+     "s": 0.55,
+     "n": 3,
+     "frame": false
+    }
+   ],
+   "parts": [
+    [
+     "Сначала их проверят реставраторы.",
+     "Сначала — [реставраторы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А что с подозреваемыми?",
+     "А что с {подозреваемыми}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "pose": "sit",
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 8,
+    "m": "ДЕКАБРЯ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Первого задержали на следующий день после кражи.",
+     "Первый — задержан [на следующий день]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.6,
+     "pose": "sit",
+     "s": 0.9,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Предполагаемый организатор под арестом с апреля.",
+     "Организатор — под арестом [с апреля]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "О приговорах пока не сообщали.",
+     "Приговоров [пока нет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.14,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.32,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.68,
+     "y": 0.26,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.86,
+     "y": 0.26,
+     "s": 0.4
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "На декабрь двадцать шестого Портинари так и не найдены.",
+     "На декабрь 2026-го Портинари {не найдены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Найдут ли Портинари? Пиши: да или нет.",
+     "Найдут? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
