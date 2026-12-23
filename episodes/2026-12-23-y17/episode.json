@@ -1,0 +1,496 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Склад музея",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Больше 1000 вещей исчезли со склада музея за одну ночь 🏺\nВ октябре 2025-го двое в масках проникли в хранилище Музея Калифорнии в Окленде: пропали корзины коренных американцев, украшения, резные бивни, старые фото и значки. О краже сообщили лишь через две недели — по просьбе следствия, а через четыре дня ограбили Лувр. В 2026-м полиция задержала двоих, обвинений им пока не предъявили, ни одна вещь не найдена.\nВернут ли музею его сокровища? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #музей #США #Калифорния",
+ "youtube": {
+  "title": "За одну ночь со склада музея пропало 1000 вещей 🏺 #shorts",
+  "tags": [
+   "кража из музея",
+   "Окленд",
+   "Калифорния",
+   "США",
+   "ФБР",
+   "ограбление",
+   "музей",
+   "артефакты",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража >1000 предметов со склада Oakland Museum of California, 15.10.2025 ~03:30; объявлено 29.10.2025; 2 задержаны (июнь и ноябрь 2026), обвинений нет, предметы не найдены (YouTube y17)",
+  "source": "OPD release (oaklandca.gov 'OPD and FBI Partner to Investigate Major Theft of Oakland Artifacts': just before 3:30 a.m. Oct 15, 2025; with FBI); ABC7 30.10.2025 (about 3:30 a.m. Oct 15; over 1,000 items; jewelry, Native American baskets, ivory tusks, photographs; police asked museum not to say anything; info released Wed Oct 29; days before Louvre heist); Washington Times/AP 31.10.2025 (more than 1,000 items; engraved walrus tusks, baskets, metalwork jewelry, political campaign memorabilia; FBI Art Crime Team; museum: 'more of a crime of opportunity', grabbed what they could easily find; Louvre days later); Fox News 30.10.2025 (more than 1,000 objects; Louvre heist Oct 19, 2025); CBS SF (two suspects on video; around 3:30 a.m. Oct 15; museum director: priceless historically but not valuable on black market); KTVU 02.12.2026 (two Oakland residents arrested, one in June, one last month; not charged; third suspect sought; items not recovered); Patch 02.12.2026 (two masked suspects walking around facility; arrests June and November; no charges filed; one more person of interest sought; none of 1,000-plus items recovered; political pins, baskets, daguerreotypes, jewelry). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "1000 ВЕЩЕЙ|ЗА 1 НОЧЬ",
+   "subtitle": "Окленд, США · 15.10.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "warehouse",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Из музейного склада за ночь пропадает больше тысячи вещей.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1000,
+    "pre": "+",
+    "suf": "",
+    "label": "ПРЕДМЕТОВ ИСЧЕЗЛИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Больше тысячи исторических предметов.",
+     "Больше [1000] исторических предметов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "14 ДНЕЙ",
+    "label": "ТИШИНЫ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А музей молчит об этом две недели.",
+     "А музей {молчит} [2 недели]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И главный вопрос: зачем ворам всё это?",
+     "Главный вопрос: {зачем} ворам всё это?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. НОЧЬ",
+   "props": [],
+   "bg": "city",
+   "fx": [
+    "fog"
+   ],
+   "info": {
+    "k": "clock",
+    "time": "03:30",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Пятнадцатое октября, Окленд. Половина четвёртого утра.",
+     "[15 октября], [Окленд]. [03:30]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "fx": [],
+   "sticker": null,
+   "info": null,
+   "parts": [
+    [
+     "Это не сам музей, а его склад.",
+     "Не музей — а его {склад}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ],
+     "move": 30
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.52,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "hat"
+     ],
+     "move": 30
+    }
+   ],
+   "props": [
+    {
+     "k": "mask",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.6,
+     "in": 0.3
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Внутри — двое в масках.",
+     "Внутри — {двое в масках}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ДОБЫЧА",
+   "mood": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "item": "empty"
+    }
+   ],
+   "info": {
+    "k": "list",
+    "items": [
+     "КОРЗИНЫ",
+     "УКРАШЕНИЯ",
+     "РЕЗНЫЕ БИВНИ",
+     "СТАРЫЕ ФОТО",
+     "ЗНАЧКИ"
+    ],
+    "active": 0,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Пропадают корзины коренных американцев.",
+     "Пропадают [корзины] коренных американцев."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "museum",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.38,
+     "y": 0.7,
+     "s": 0.9
+    },
+    {
+     "k": "ring",
+     "x": 0.64,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Украшения и резные бивни моржа.",
+     "[Украшения] и резные [бивни моржа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Старинные фотографии и значки.",
+     "Старинные [фотографии] и [значки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но самое странное — дальше.",
+     "Но самое {странное} — дальше."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.75,
+     "text": "КРАЖА В МУЗЕЕ"
+    }
+   ],
+   "parts": [
+    [
+     "О краже объявляют через две недели — по просьбе следствия.",
+     "Объявляют через [2 недели] — {по просьбе следствия}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "louvre",
+   "props": [],
+   "mood": "danger",
+   "stamp": "ЛУВР",
+   "stamp_at": 0.4,
+   "cam": "shake",
+   "parts": [
+    [
+     "А через четыре дня грабят Лувр.",
+     "Через [4 дня] грабят {Лувр}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "mood": null,
+   "stamp": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "В Окленде за дело берётся ФБР.",
+     "Подключается {ФБР}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "boxes",
+   "props": [
+    {
+     "k": "duffel",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Музей считает: воры брали то, что под рукой.",
+     "Брали то, что {под рукой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.4,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "На чёрном рынке это почти не продать.",
+     "На {чёрном рынке} — почти не продать."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но для истории — это бесценно.",
+     "Для истории — [бесценно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ЗАДЕРЖАНЫ 2 ИЗ 3",
+    "hl": [
+     0,
+     1
+    ],
+    "y": 0.26
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "В двадцать шестом году задержаны двое.",
+     "В 2026-м {задержаны двое}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Обвинений им пока нет. Третьего ищут.",
+     "Обвинений [пока нет]. {Третьего ищут}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "props": [
+    {
+     "k": "duffel",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.45,
+   "mood": "danger",
+   "parts": [
+    [
+     "А из тысячи вещей пока не нашли ни одной.",
+     "Из [1000] вещей не нашли {ни одной}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "mood": null,
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 0.75,
+     "item": "empty"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Вернут ли музею его сокровища? Пиши: да или нет.",
+     "Вернут сокровища? [Да] или {нет}?"
+    ]
+   ]
+  }
+ ]
+}
