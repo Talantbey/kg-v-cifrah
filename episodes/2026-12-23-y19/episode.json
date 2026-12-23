@@ -1,0 +1,422 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Пропавший мост",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Стальной мост исчез за одну ночь 🌉\nВ январе 2026-го в индийском городе Корба жители вечером ещё ходили по 40-летнему пешеходному мосту через канал, а утром его не стало: на опорах остались следы газовых резаков. Полиция задержала пятерых из 15 подозреваемых, часть стали нашли спрятанной прямо в канале. По версии следствия, мост пустили на металлолом; суд вину пока не установил.\nСоберут ли мост обратно? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #Индия #мост #металлолом",
+ "youtube": {
+  "title": "Вечером по мосту ходили люди. Утром моста не стало 🌉 #shorts",
+  "tags": [
+   "кража моста",
+   "Индия",
+   "Корба",
+   "Чхаттисгарх",
+   "металлолом",
+   "мост украли",
+   "кража",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража 40-летнего стального пешеходного моста через Хасдео-канал, Корба (Чхаттисгарх), ночь 17/18.01.2026; 5 задержаны из 15 установленных (январь 2026) (YouTube y19)",
+  "source": "PTI via ThePrint 24.01.2026 and Millennium Post 25.01.2026 (on Jan 18 residents noticed bridge missing; 70-ft steel bridge, over 10 tonnes, more than four decades old, pedestrian pathway over canal, Ward 17 Dhodhipara; gas cutters; corporator complaint; special team; 15 accused identified, five arrested, rest traced; ~7 tonnes of steel hidden inside the canal seized; vehicle seized; accused confessed to sell as scrap); Deccan Chronicle 23.01.2026 (60-ft, 5-ft wide, ~30 tonnes per that source; last used till 11 pm Jan 17, gone in the morning; around four decades old; gas cutter marks on stumps; Ward 17 councillor complaint; SIT; 15 identified, five arrested; portion of the bridge found in the creek below; case under BNS); Aaj Tak 23.01.2026 (Hindi: ~60 ft, 25–30 t, ~40 years old, intact till 11 pm, scrap mafia suspected, SIT, raids on scrap dealers). Length/weight differ between sources, so video says only 'more than 10 tonnes' and no length. No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "МОСТ ИСЧЕЗ|ЗА 1 НОЧЬ",
+   "subtitle": "Корба, Индия · 18.01.2026",
+   "status": "АРЕСТ",
+   "bg": "bridge",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Вечером по мосту ещё ходят люди. Утром моста нет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "10+ ТОНН",
+    "label": "СТАЛИ ИСЧЕЗЛИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Больше десяти тонн стали исчезли за одну ночь.",
+     "Больше [10 тонн] стали — {за одну ночь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — часть моста найдут в неожиданном месте.",
+     "Часть моста найдут {в неожиданном месте}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. МОСТ",
+   "props": [],
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.55,
+      0.3,
+      "КОРБА"
+     ]
+    ],
+    "label": "ШТАТ ЧХАТТИСГАРХ"
+   },
+   "parts": [
+    [
+     "Индия, город Корба.",
+     "[Индия], город [Корба]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "bridge",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "warm",
+     "move": 40
+    },
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.65,
+     "s": 0.43,
+     "dir": -1,
+     "rim": "warm",
+     "move": 35
+    }
+   ],
+   "parts": [
+    [
+     "Над каналом — стальной пешеходный мостик.",
+     "Над каналом — {стальной} пешеходный мостик."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 40,
+    "suf": " ЛЕТ",
+    "label": "ВОЗРАСТ МОСТА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Ему около сорока лет.",
+     "Ему около [40 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НОЧЬ",
+   "info": {
+    "k": "clock",
+    "time": "23:00",
+    "y": 0.28
+   },
+   "bg": "bridge",
+   "fx": [
+    "fog"
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Семнадцатое января. Последние прохожие — в одиннадцать вечера.",
+     "[17 января]. Последние прохожие — в [23:00]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "river",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 4,
+     "x": 0.5,
+     "s": 0.42
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А утром жители не верят глазам.",
+     "Утром жители {не верят глазам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "river",
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "Моста больше нет.",
+     "Моста {больше нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "torch",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На обрезанных опорах — следы газовых резаков.",
+     "Следы {газовых резаков}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "text": "ЗАЯВЛЕНИЕ"
+    }
+   ],
+   "frame": null,
+   "parts": [
+    [
+     "Местный депутат пишет заявление в полицию.",
+     "Депутат пишет {заявление в полицию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "bg": "board",
+   "props": [],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция собирает спецгруппу.",
+     "Полиция собирает {спецгруппу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И находит то, чего никто не ждал.",
+     "И находит то, {чего никто не ждал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "props": [],
+   "stamp": "НАЙДЕНО",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Часть моста спрятана прямо в канале под ним.",
+     "Часть моста — {прямо в канале}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.4,
+     "y": 0.88,
+     "s": 0.8
+    },
+    {
+     "k": "torch",
+     "x": 0.66,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "По версии полиции, мост резали на металлолом.",
+     "По версии полиции — {на металлолом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 15,
+    "label": "ПОДОЗРЕВАЕМЫЕ",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Следствие насчитало пятнадцать участников.",
+     "Участников — [15]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 15,
+    "label": "ЗАДЕРЖАНЫ 5",
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "y": 0.28
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "Пятеро задержаны.",
+     "{Пятеро} задержаны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Остальных, по данным на январь, ещё ищут.",
+     "Остальных — {ещё ищут}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "props": [],
+   "parts": [
+    [
+     "А вину суд ещё не установил.",
+     "Вину суд [ещё не установил]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "fx": [
+    "fog"
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Соберут ли мост обратно? Пиши: да или нет.",
+     "Соберут мост обратно? [Да] или {нет}?"
+    ]
+   ]
+  }
+ ]
+}
