@@ -1,0 +1,670 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Проверка из Центробанка",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Проверка из Центробанка — часть 1 из 3\nБангалор, ноябрь 2025-го. Фургон с 71 миллионом рупий для банкоматов останавливают люди, которые называют себя проверкой из Центробанка Индии. Охрану пересаживают в чужую машину, ящики с деньгами переносят на эстакаде без камер — и машина с фальшивыми номерами исчезает.\nКак думаете, кто они и откуда знали маршрут? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #индия #инкассаторы #расследование #новости",
+ "package": {
+  "title": "Проверка из Центробанка — часть 1",
+  "source": "Bengaluru ATM cash van robbery, 19.11.2025 (Siddapura PS limits; South End Circle / Dairy Circle flyover). Cross-checked 2026-12-24: TNM 20.11.2025 (gang posing as RBI officials in Toyota Innova; driver kept in CMS van, other staff moved to robbers' car; both drove to Dairy Circle flyover, no CCTV coverage; cash moved to Innova; armed guards did not retaliate; fake plate of a Swift from Kalyan Nagar; robbers knew schedule; reported ~1 h late); Gulf News/IANS 19.11.2025 (Rs 7.11 cr; Innova, posed as RBI officials; fake plate KA 03 NC 8052 of a Swift; Dairy Circle flyover; CMS reported late; insider suspicion); Wikipedia '2025 Bengaluru cash van robbery' (BBC 21.11.2025 '$800,000'; RBI officials claiming regulatory violations; custodian + 2 armed guards put in robbers' vehicle, driver told to wait at flyover; no phones, CCTV-free areas; 50 CCTV cameras; arrests within 60 h: CMS vehicle in-charge, ex-CMS employee, serving constable); Prokerala/IANS 22.11.2025 (3 arrested; Rs 5.76 cr; 11 teams; Innova with fake registration tracked near Chittoor AP; no mobile phones, CCTV shadow zones; 3 months planning, 15-day recce; informed late); Deccan Chronicle 22.11.2025 (police told 90 min late; avoided phones, CCTV shadow areas, different languages; plates changed; car seized near Chittoor; later 6 arrested, Rs 6.29 cr); NewsBytes 22.11.2025 (mobile tower data: constable and ex-employee called each other several times during the heist; 3 months recce); South First 23.11.2025 (avoided phones, shadow areas, multiple languages; constable allegedly advised gang how to evade law enforcement; constable and ex-employee exchanged calls during robbery); TNM 22.11.2025 (phone records of past CMS employees; constable allegedly trained recruits on police patterns; car found near Tirupati AP); Deccan Herald 25.11.2025 (9 arrested; Rs 6.55 cr of 7.11 recovered); Deccan Herald 12.02.2026 / TNM 13.02.2026 / Hans India 14.02.2026 (chargesheet 12.02.2026, 1,328 pages, 129 evidences, 9 accused; dacoity, conspiracy, wrongful restraint, intimidation, destruction of evidence; motive: debts). No verdict found in reports as of 2026-12-24. Names of accused (unconvicted) not used; staff by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПРОВЕРКА|ИЗ ЦЕНТРОБАНКА",
+   "subtitle": "БАНГАЛОР, ИНДИЯ · 19.11.2025",
+   "status": "СУД",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 0.95,
+     "drive": true
+    },
+    {
+     "k": "idcard",
+     "x": 0.72,
+     "y": 0.42,
+     "s": 0.7,
+     "text": "ПРОВЕРКА",
+     "sub": "ЦЕНТРОБАНК"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Посреди дня инкассаторов останавливают люди из Центробанка.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cashbox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 3,
+     "open": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 71,
+    "suf": " МЛН",
+    "label": "РУПИЙ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "В фургоне — семьдесят один миллион рупий.",
+     "В фургоне — 71 миллион [рупий]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "$800 000",
+    "label": "ПРИМЕРНО",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Это почти восемьсот тысяч долларов.",
+     "Это почти [800 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Банда продумала всё. Кроме одного.",
+     "Банда продумала всё. {Кроме одного}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. МАРШРУТ",
+   "info": {
+    "k": "date",
+    "d": 19,
+    "m": "НОЯБРЯ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Бангалор, Индия. Ноябрь.",
+     "[Бангалор], Индия. Ноябрь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "info": null,
+   "props": [
+    {
+     "k": "cashbox",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.22,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Фургон забирает наличные в банке.",
+     "Фургон забирает [наличные] в банке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "drive": true,
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Деньги — для банкоматов города.",
+     "Деньги — для [банкоматов] города."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.33,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Внутри — водитель и охрана с оружием.",
+     "Внутри — водитель и [охрана с оружием]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.95
+    },
+    {
+     "k": "car",
+     "x": 0.78,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И тут дорогу перекрывает машина.",
+     "И тут дорогу {перекрывает машина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Из неё выходят несколько мужчин.",
+     "Из неё выходят {несколько мужчин}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0,
+     "text": "ПРОВЕРКА",
+     "sub": "ЦЕНТРОБАНК"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Мы из Центробанка.",
+     "«Мы из [Центробанка]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "У вас нарушения. Нужна проверка.",
+     "У вас {нарушения}. Нужна проверка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.25,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.4,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.12,
+     "s": 0.8,
+     "rim": "red",
+     "dir": 1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "У охраны оружие. Но она не сопротивляется.",
+     "У охраны оружие. Но она {не сопротивляется}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПЕРЕСАДКА",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.28,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm",
+     "dir": 1,
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.14,
+     "s": 0.8,
+     "rim": "red",
+     "dir": 1,
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Охрану пересаживают в их машину.",
+     "Охрану пересаживают {в их машину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 1.0,
+     "drive": true,
+     "move": 60
+    },
+    {
+     "k": "cashvan",
+     "x": 0.25,
+     "y": 0.86,
+     "s": 0.95,
+     "drive": true,
+     "move": 60
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Водителю приказывают ехать следом.",
+     "Водителю приказывают {ехать следом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bridge",
+   "props": [],
+   "parts": [
+    [
+     "Короткий путь — на эстакаду.",
+     "Короткий путь — на [эстакаду]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.8,
+     "text": "НЕТ СИГНАЛА",
+     "time": "19.11.2025"
+    }
+   ],
+   "frame": "close",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Там нет ни одной камеры.",
+     "Там нет {ни одной камеры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.28,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true
+    },
+    {
+     "k": "cashbox",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.6,
+     "n": 2
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.58,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Ящики с деньгами переносят к ним.",
+     "Ящики с деньгами {переносят к ним}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "figs": [],
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.35,
+   "sfx": "riser",
+   "parts": [
+    [
+     "А номера на их машине — чужие.",
+     "А номера на их машине — {чужие}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true,
+     "empty": true
+    },
+    {
+     "k": "car",
+     "x": 0.78,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": 1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.48,
+     "s": 0.7,
+     "acc": [
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Водителю бросают: жди здесь.",
+     "Водителю бросают: «{Жди здесь}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close",
+   "figs": [],
+   "parts": [
+    [
+     "Дверь захлопывается.",
+     "Дверь {захлопывается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true,
+     "empty": true
+    },
+    {
+     "k": "car",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": 1,
+     "drive": true,
+     "move": 260
+    }
+   ],
+   "sfx": "whoosh",
+   "cam": "shake",
+   "parts": [
+    [
+     "Машина с деньгами срывается с места.",
+     "Машина с деньгами {срывается с места}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но откуда они знали маршрут фургона?",
+     "Откуда они {знали маршрут}?"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

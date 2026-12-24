@@ -7454,3 +7454,96 @@ def pr_bus(c, x, y, s, t, o):
 
 
 PROPS.update(kayak=pr_kayak, raft=pr_raft, lifevest=pr_lifevest, bus=pr_bus)
+
+
+def pr_cashvan(c, x, y, s, t, o):
+    """Armoured cash-in-transit van (boxy, light grey with a blue stripe), side view, front to the right; y = ground;
+    o.dir; o.text: word on the side (default «CASH»); o.open: rear doors swung open showing the cash boxes
+    (o.empty: the hold is empty); o.drive: wheels turn and the body bobs; o.lights: hazard lights blink."""
+    c.save(); c.translate(x, y); c.scale(s * o.get("dir", 1), s)
+    drive = o.get("drive", False)
+    bob = 3 * math.sin(t * 14) if drive else 0
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 440, 0, 6.3); c.restore(); c.fill()
+    c.translate(0, bob)
+    body = "#C9CFD8"; dark = "#7D8796"
+    src(c, body); rrect(c, -400, -470, 560, 400, 22); c.fill()                       # cargo box
+    src(c, "#B5BCC7"); c.move_to(160, -380); c.line_to(300, -380); c.line_to(400, -250); c.line_to(400, -70)
+    c.line_to(160, -70); c.close_path(); c.fill()                                     # cab
+    src(c, "#1F3159"); c.move_to(190, -355); c.line_to(290, -355); c.line_to(370, -255); c.line_to(190, -255); c.close_path(); c.fill()
+    src(c, "#8FB3E8", 0.35); c.move_to(205, -345); c.line_to(240, -345); c.line_to(215, -265); c.line_to(205, -265); c.close_path(); c.fill()
+    src(c, "#2E5FB8"); c.rectangle(-400, -230, 800, 34); c.fill()                     # stripe
+    src(c, dark); c.rectangle(-400, -100, 800, 30); c.fill()
+    for vx in range(-370, 140, 60):                                                   # rivets
+        src(c, "#9AA3B1"); c.arc(vx, -450, 5, 0, 6.3); c.fill(); c.arc(vx, -120, 5, 0, 6.3); c.fill()
+    src(c, "#3B4454"); rrect(c, -140, -400, 120, 46, 8); c.fill()                     # small armoured window
+    label(c, o.get("text", "CASH"), -120, -290, 74, "#2E5FB8", HEADF, shadow=False)
+    glow(c, 395, -120, 40, "#FFF3C4", 0.9)
+    on = (t * 3) % 1 < 0.5
+    if o.get("lights") and on:
+        glow(c, 395, -170, 70, C["ora"], 0.9); glow(c, -398, -170, 70, C["ora"], 0.9)
+    glow(c, -398, -120, 30, C["red"], 0.8)
+    for wx in (-260, 250):
+        src(c, "#000000"); c.arc(wx, -60, 64, 0, 6.3); c.fill(); src(c, "#3A4766"); c.arc(wx, -60, 26, 0, 6.3); c.fill()
+        if drive:
+            a = t * 9; src(c, "#111827"); c.set_line_width(6)
+            c.move_to(wx + 24 * math.cos(a), -60 + 24 * math.sin(a)); c.line_to(wx - 24 * math.cos(a), -60 - 24 * math.sin(a)); c.stroke()
+    if o.get("open"):
+        src(c, "#05080F"); c.rectangle(-400, -440, 40, 350); c.fill()
+        src(c, "#0B1426"); c.rectangle(-560, -440, 160, 360); c.fill()               # hold seen through the doors
+        if not o.get("empty"):
+            for k in range(3):
+                src(c, "#6E7786"); rrect(c, -545, -190 - k * 85, 130, 75, 6); c.fill()
+                src(c, C["yel"]); c.rectangle(-490, -170 - k * 85, 20, 20); c.fill()
+        src(c, "#AEB5C1"); c.move_to(-400, -450); c.line_to(-560, -500); c.line_to(-560, -60); c.line_to(-400, -80); c.close_path(); c.fill()
+        src(c, "#000000", 0.25); c.move_to(-400, -450); c.line_to(-560, -500); c.line_to(-560, -60); c.line_to(-400, -80); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_cashbox(c, x, y, s, t, o):
+    """Stack of steel cash cassettes / boxes with yellow seals; y = bottom; o.n = count (default 3); o.open: the top box
+    is open and shows banknote bricks; o.empty: the open box is empty."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 3))
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.15); c.arc(0, 0, 230, 0, 6.3); c.restore(); c.fill()
+    for k in range(n):
+        yy = -110 * (k + 1)
+        src(c, "#7C8594"); rrect(c, -190, yy, 380, 104, 10); c.fill()
+        src(c, "#9BA4B2"); c.rectangle(-190, yy, 380, 16); c.fill()
+        src(c, "#4A5260"); rrect(c, -40, yy + 40, 80, 30, 6); c.fill()
+        src(c, C["yel"]); c.rectangle(110, yy + 30, 34, 50); c.fill()
+    if o.get("open"):
+        yy = -110 * n
+        src(c, "#0B1426"); c.rectangle(-175, yy - 6, 350, 30); c.fill()
+        if not o.get("empty"):
+            for i in range(5):
+                src(c, C["money"]); rrect(c, -160 + i * 66, yy - 46, 58, 44, 4); c.fill()
+                src(c, C["yel"]); c.rectangle(-140 + i * 66, yy - 46, 14, 44); c.fill()
+            glow(c, 0, yy - 40, 260, C["yel"], 0.25)
+        src(c, "#9BA4B2"); c.move_to(-190, yy); c.line_to(-150, yy - 150); c.line_to(230, yy - 150); c.line_to(190, yy); c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_idcard(c, x, y, s, t, o):
+    """Official-looking ID card held out (slight tilt): faceless silhouette photo, o.text (big line, default
+    «ПРОВЕРКА»), o.sub (small line), a round seal; o.fake: a red diagonal «ФАЛЬШИВКА» band after 0.4 s."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(-5 + 2 * math.sin(t * 1.5))); c.scale(s, s)
+    src(c, "#000000", 0.35); rrect(c, -265, -155, 540, 330, 24); c.fill()
+    src(c, C["paper"]); rrect(c, -270, -170, 540, 330, 24); c.fill()
+    src(c, "#2E5FB8"); c.rectangle(-270, -170, 540, 64); rrect(c, -270, -170, 540, 64, 24); c.fill()
+    label(c, o.get("sub", "ОФИЦИАЛЬНО"), 0, -126, 30, "#FFFFFF", HEADF, shadow=False)
+    src(c, "#C9CFD8"); rrect(c, -240, -80, 170, 210, 10); c.fill()
+    src(c, "#4A5260"); c.arc(-155, -10, 44, 0, 6.3); c.fill(); c.move_to(-225, 120); c.curve_to(-215, 40, -95, 40, -85, 120); c.fill()
+    txt_ = o.get("text", "ПРОВЕРКА"); fs = 52
+    while fs > 22 and tw(c, txt_, HEADF, fs) > 290:
+        fs -= 1
+    label(c, txt_, 105, -20, fs, C["ink"], HEADF, shadow=False)
+    for k in range(3):
+        src(c, "#7C8594", 0.8); c.rectangle(-40, 20 + k * 30, 260 - k * 50, 10); c.fill()
+    c.set_line_width(6); src(c, "#2E5FB8", 0.7); c.arc(190, 90, 48, 0, 6.3); c.stroke(); c.arc(190, 90, 30, 0, 6.3); c.stroke()
+    if o.get("fake") and t > 0.4:
+        c.save(); c.rotate(math.radians(-18)); src(c, C["red"], 0.9); c.rectangle(-330, -36, 660, 72); c.fill()
+        label(c, "ФАЛЬШИВКА", 0, 18, 50, "#FFFFFF", HEADF, shadow=False); c.restore()
+    c.restore()
+
+
+PROPS.update(cashvan=pr_cashvan, cashbox=pr_cashbox, idcard=pr_idcard)

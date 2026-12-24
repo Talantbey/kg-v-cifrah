@@ -1,0 +1,423 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Проверка из Центробанка",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Проверка из Центробанка — часть 3 из 3\nДвое созванивались прямо во время налёта — по версии следствия, бывший сотрудник инкассаторской компании и действующий полицейский. Меньше чем через три дня — аресты, больше 60 миллионов рупий найдено, задержаны девять человек. В феврале 2026-го обвинение на 1328 страниц ушло в суд, приговора пока нет.\nКто опаснее для банка: чужой или свой? Чужой или свой 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #индия #инкассаторы #расследование #новости",
+ "package": {
+  "title": "Проверка из Центробанка — часть 3",
+  "source": "Bengaluru ATM cash van robbery, 19.11.2025 (Siddapura PS limits; South End Circle / Dairy Circle flyover). Cross-checked 2026-12-24: TNM 20.11.2025 (gang posing as RBI officials in Toyota Innova; driver kept in CMS van, other staff moved to robbers' car; both drove to Dairy Circle flyover, no CCTV coverage; cash moved to Innova; armed guards did not retaliate; fake plate of a Swift from Kalyan Nagar; robbers knew schedule; reported ~1 h late); Gulf News/IANS 19.11.2025 (Rs 7.11 cr; Innova, posed as RBI officials; fake plate KA 03 NC 8052 of a Swift; Dairy Circle flyover; CMS reported late; insider suspicion); Wikipedia '2025 Bengaluru cash van robbery' (BBC 21.11.2025 '$800,000'; RBI officials claiming regulatory violations; custodian + 2 armed guards put in robbers' vehicle, driver told to wait at flyover; no phones, CCTV-free areas; 50 CCTV cameras; arrests within 60 h: CMS vehicle in-charge, ex-CMS employee, serving constable); Prokerala/IANS 22.11.2025 (3 arrested; Rs 5.76 cr; 11 teams; Innova with fake registration tracked near Chittoor AP; no mobile phones, CCTV shadow zones; 3 months planning, 15-day recce; informed late); Deccan Chronicle 22.11.2025 (police told 90 min late; avoided phones, CCTV shadow areas, different languages; plates changed; car seized near Chittoor; later 6 arrested, Rs 6.29 cr); NewsBytes 22.11.2025 (mobile tower data: constable and ex-employee called each other several times during the heist; 3 months recce); South First 23.11.2025 (avoided phones, shadow areas, multiple languages; constable allegedly advised gang how to evade law enforcement; constable and ex-employee exchanged calls during robbery); TNM 22.11.2025 (phone records of past CMS employees; constable allegedly trained recruits on police patterns; car found near Tirupati AP); Deccan Herald 25.11.2025 (9 arrested; Rs 6.55 cr of 7.11 recovered); Deccan Herald 12.02.2026 / TNM 13.02.2026 / Hans India 14.02.2026 (chargesheet 12.02.2026, 1,328 pages, 129 evidences, 9 accused; dacoity, conspiracy, wrongful restraint, intimidation, destruction of evidence; motive: debts). No verdict found in reports as of 2026-12-24. Names of accused (unconvicted) not used; staff by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПРОВЕРКА|ИЗ ЦЕНТРОБАНКА",
+   "subtitle": "БАНГАЛОР, ИНДИЯ · 19.11.2025",
+   "status": "СУД",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Среди задержанных — действующий полицейский.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.45,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true,
+     "empty": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Бангалор. Инкассаторы потеряли семьдесят один миллион рупий.",
+     "[Бангалор]. Минус [71 миллион] рупий."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.8,
+     "text": "НЕТ СИГНАЛА",
+     "time": "19.11.2025"
+    }
+   ],
+   "parts": [
+    [
+     "Банда не оставила ни звонков, ни камер.",
+     "Банда не оставила {ни звонков, ни камер}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.85,
+     "name": "НОМЕР 1",
+     "num": "+91 ••• ••• ••••",
+     "mode": "active",
+     "wave": true
+    }
+   ],
+   "sticker": "1. ЗВОНКИ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но двое всё-таки позвонили.",
+     "Но двое {всё-таки позвонили}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Первый — бывший сотрудник инкассаторской компании.",
+     "Первый — [бывший сотрудник] компании."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Второй — полицейский констебль.",
+     "Второй — {полицейский}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "Тот, кто должен ловить грабителей.",
+     "Тот, кто должен {ловить грабителей}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.9,
+     "ring": true
+    }
+   ],
+   "stamp": "ОШИБКА",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Банда отказалась от телефонов. А они — нет.",
+     "Банда без телефонов. {А они — нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sticker": "2. АРЕСТЫ",
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Меньше чем через три дня — первые аресты.",
+     "Меньше чем через [3 дня] — аресты."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95
+    }
+   ],
+   "parts": [
+    [
+     "Ещё один — отвечал за машины в той же компании.",
+     "Ещё один — отвечал за [машины] компании."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "По версии следствия, он учил банду обходить полицию.",
+     "По версии следствия, учил {обходить полицию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "figs": [],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Машину находят в соседнем штате.",
+     "Машину находят в [соседнем штате]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 60,
+    "pre": "> ",
+    "suf": " МЛН",
+    "label": "НАЙДЕНО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Больше шестидесяти миллионов находят.",
+     "Больше [60 миллионов] находят."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "cashbox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 3,
+     "open": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Почти все деньги.",
+     "Почти [все деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 9,
+    "label": "ЗАДЕРЖАНЫ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Всего задержаны девять человек.",
+     "Всего задержаны [9] человек."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.3,
+     "text": "ДОЛГИ"
+    }
+   ],
+   "parts": [
+    [
+     "Мотив, по версии следствия, — долги.",
+     "Мотив, по версии следствия, — [долги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "sticker": "3. СУД",
+   "info": {
+    "k": "big",
+    "text": "1328",
+    "label": "СТРАНИЦ",
+    "y": 0.28
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "В феврале двадцать двадцать шестого дело уходит в суд.",
+     "Февраль 2026 — дело {в суде}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 9,
+     "x": 0.5,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Девять обвиняемых. Разбой и сговор.",
+     "[9] обвиняемых. {Разбой и сговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "stamp": "СУД",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Вина не доказана. Приговора нет.",
+     "Вина не доказана. {Приговора нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто опаснее для банка: чужой или свой? Пиши: чужой или свой.",
+     "[Чужой] или [свой]?"
+    ]
+   ]
+  }
+ ]
+}
