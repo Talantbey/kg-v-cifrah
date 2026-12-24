@@ -1,0 +1,515 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "865 айфонов в фольге",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Украденный айфон нашёлся в коробке у аэропорта — а рядом ещё 865 📱\nВ декабре 2024-го владелец украденного телефона отследил его до грузового склада у Хитроу. В коробках лежали сотни айфонов в фольге, адрес — Гонконг. По версии полиции, сеть вывезла в Китай до 40 000 телефонов — около 40% всех краж Лондона. В сентябре 2026-го трое признавших вину получили вместе 25 лет тюрьмы.\nСтанут ли в Лондоне красть меньше? Да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #Лондон #айфон #контрабанда #полиция",
+ "youtube": {
+  "title": "Украденный айфон нашёлся в коробке — а рядом ещё 865 📱 #shorts",
+  "tags": [
+   "Лондон",
+   "Хитроу",
+   "айфон",
+   "кража телефонов",
+   "контрабанда",
+   "Гонконг",
+   "Найти iPhone",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Великобритания: операция Echosteep (Met Police) — сеть вывоза краденых телефонов Лондон → Гонконг/Китай; декабрь 2024 жертва отследила телефон до склада у Хитроу; 865 телефонов в фольге в 9 коробках; до 40 000 телефонов за год, ~40% краж Лондона; ворам до £300, в Китае до $5000; 23.09.2025 арест двоих, ~2000 телефонов по адресам; 3 признали вину; 25.09.2026 Southwark Crown Court — 9,5 + 9 + 6,5 = 25 лет (YouTube y17)",
+  "source": "Met Police 06-07.10.2025 'Met dismantles suspected smuggling gang in UK's largest phone theft crackdown' (started Dec, box ~1000 iPhones to Hong Kong near Heathrow; up to 40,000 phones; ~40%; 80,000 stolen in London last year; £300; up to $5,000 in China; 23.09 arrests, ~2,000 devices); The National 06.10.2025 (find my phone, packages found, Hong Kong, 40,000, 40%, £300, $5,000, 23.09); 9to5mac 07.10.2025 citing BBC (tracked to airport warehouse, box with 894 others, >2,000 devices); CPS London South 25.09.2026 'Three men jailed after admitting role in £5 million stolen phone smuggling network' (nine boxes, 865 phones in tin foil, 40,000 exported, pleaded guilty, sentences 9.5/9/6.5); Met Police 25.09.2026 'Three jailed for 25 years' (Southwark Crown Court, December 2024 warehouse near Heathrow, Hong Kong, pleaded guilty in April); LBC 25.09.2026 (victim tracked phone to DHL Heathrow site, 865 smartphones wrapped in tin foil, £300, $5,000, 25 years). Convicted men's names not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "865 АЙФОНОВ|В ФОЛЬГЕ",
+   "subtitle": "Лондон · 25.09.2026",
+   "status": "ПРИГОВОР",
+   "bg": "warehouse",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "foil": true,
+     "text": "HONG KONG"
+    }
+   ],
+   "parts": [
+    [
+     "Украденный айфон нашёлся в коробке у аэропорта.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "865",
+    "label": "ТЕЛЕФОНОВ В КОРОБКАХ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "А рядом — ещё восемьсот шестьдесят пять.",
+     "Рядом — ещё [865] телефонов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — настоящий масштаб тебя удивит.",
+     "Настоящий масштаб — {удивит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. СЛЕД",
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.42,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Лондон. Декабрь двадцать четвёртого.",
+     "[Лондон]. Декабрь 2024-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "sfx": "whoosh",
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.33,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.6,
+     "dir": 1,
+     "move": 110,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "У прохожего крадут айфон.",
+     "У прохожего {крадут айфон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "findmy",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Владелец открывает «Найти телефон».",
+     "Он открывает [«Найти телефон»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [
+    {
+     "k": "findmy",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.6,
+     "text": "СКЛАД · ХИТРОУ"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Точка — на складе у Хитроу.",
+     "Точка — склад у [Хитроу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "frame": "close",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "foil": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Внутри — телефоны, завёрнутые в фольгу.",
+     "Телефоны — в {фольге}."
+    ]
+   ],
+   "bg": "warehouse"
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.2,
+      "ЛОНДОН"
+     ],
+     [
+      0.8,
+      0.36,
+      "ГОНКОНГ"
+     ]
+    ]
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Адрес доставки — Гонконг.",
+     "Адрес — [Гонконг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "board",
+   "sfx": "heart",
+   "stamp": "СЕТЬ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Это целая сеть.",
+     "Это {целая сеть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СХЕМА",
+   "stamp": null,
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.6,
+     "dir": 1,
+     "move": 220,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "moto",
+     "x": 0.78,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Внизу цепочки — уличные воры.",
+     "Внизу — {уличные воры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "pre": "£",
+    "label": "ВОРУ ЗА ОДИН ТЕЛЕФОН",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Им платят до трёхсот фунтов за телефон.",
+     "Вору — до [£300] за телефон."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 5000,
+    "pre": "$",
+    "label": "ЦЕНА В КИТАЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А в Китае — до пяти тысяч долларов.",
+     "В Китае — до [$5 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но сколько телефонов уже уехало?",
+     "Сколько {уже уехало}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 40000,
+    "label": "ТЕЛЕФОНОВ В КИТАЙ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "По версии полиции — до сорока тысяч.",
+     "До [40 000] телефонов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "40%",
+    "label": "КРАЖ ТЕЛЕФОНОВ В ЛОНДОНЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Около сорока процентов всех краж Лондона.",
+     "[40%] всех краж Лондона."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ЗАСАДА",
+   "info": null,
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "siren",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.35,
+     "y": 0.86,
+     "s": 0.8
+    },
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Сентябрь двадцать пятого. Полиция блокирует машину.",
+     "Сентябрь 2025-го. {Засада}."
+    ]
+   ],
+   "bg": "road",
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.55
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "mood": null,
+   "fx": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "foil": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 2000,
+    "label": "ТЕЛЕФОНОВ ПО АДРЕСАМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "По адресам — ещё около двух тысяч.",
+     "Ещё [2 000] телефонов."
+    ]
+   ],
+   "sticker": null,
+   "stamp": null
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ПРИЗНАЛИ ВИНУ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Суд. Трое участников признают вину.",
+     "Трое [признают вину]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сентябрь двадцать шестого. Приговор.",
+     "Сентябрь 2026-го. {Приговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "prison",
+   "info": {
+    "k": "big",
+    "text": "25",
+    "label": "ЛЕТ НА ТРОИХ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Вместе — двадцать пять лет тюрьмы.",
+     "Вместе — [25 лет] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "phonebox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "ring": true,
+     "text": "HONG KONG"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Станут ли красть меньше? Пиши: да или нет.",
+     "Красть станут меньше? [Да] или {нет}?"
+    ]
+   ]
+  }
+ ]
+}
