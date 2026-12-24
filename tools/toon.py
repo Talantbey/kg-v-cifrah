@@ -7149,8 +7149,8 @@ def pr_syndics(c, x, y, s, t, o):
         c.save(); c.rotate(-0.25); src(c, C["red"], 0.92); c.rectangle(-560, -60, 1120, 120); c.fill()
         label(c, o.get("stamp", "КОПИЯ"), 0, 26, 80, "#FFFFFF", HEADF, shadow=False, spacing=10); c.restore()
     if o.get("price"):
-        src(c, C["yel"]); rrect(c, 180, 250, 300, 110, 16); c.fill()
-        label(c, o["price"], 330, 322, 46, "#15171D", HEADF, shadow=False)
+        src(c, C["yel"]); rrect(c, -190, 290, 380, 110, 16); c.fill()
+        label(c, o["price"], 0, 362, 50, "#15171D", HEADF, shadow=False)
     c.restore()
 
 
