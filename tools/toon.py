@@ -7314,5 +7314,55 @@ def pr_tchair(c, x, y, s, t, o):
 
 
 PROPS.update(tchair=pr_tchair)
+
+
+def pr_bulb(c, x, y, s, t, o):
+    """Classic light bulb with a screw base, glowing warm; y = centre. o.off: dark glass, no glow; o.flicker: the glow flickers."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    on = not o.get("off"); a = 1.0
+    if o.get("flicker"):
+        a = 0.55 + 0.45 * abs(math.sin(t * 9) * math.sin(t * 3.3))
+    if on:
+        glow(c, 0, -40, 320, C["warm"], 0.35 * a)
+    src(c, "#FFE7A0" if on else "#3A4356", 0.95 if on else 0.9); c.arc(0, -60, 120, 0, 6.3); c.fill()
+    c.move_to(-70, 30); c.line_to(70, 30); c.line_to(55, 110); c.line_to(-55, 110); c.close_path(); c.fill()
+    src(c, "#C77A1A" if on else "#222833"); c.set_line_width(6)
+    c.move_to(-30, 60); c.line_to(-20, -60); c.line_to(0, -30); c.line_to(20, -60); c.line_to(30, 60); c.stroke()
+    src(c, "#9AA3AE")
+    for k in range(4):
+        rrect(c, -58 + k * 3, 110 + k * 22, 116 - k * 6, 18, 6); c.fill()
+    src(c, "#3A3F47"); c.arc(0, 205, 20, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_blindbox(c, x, y, s, t, o):
+    """Rows of small pastel collectible «blind boxes» with a big question mark on each (no character shown); y = bottom.
+    o.n: boxes per row (default 5); o.rows: rows (default 2); o.fake: a red diagonal «X» over every box; o.pop: boxes pop in one by one."""
+    n = int(o.get("n", 5)); rows = int(o.get("rows", 2))
+    cols = ("#F4B6C2", "#B8E0D2", "#FFE5A5", "#C9C3F2", "#A8D8F0")
+    c.save(); c.translate(x, y); c.scale(s, s)
+    w = 150; h = 170; gap = 18
+    for r in range(rows):
+        for i in range(n):
+            k = r * n + i
+            sc = 1.0
+            if o.get("pop"):
+                sc = E.eob(p(t, 0.05 + 0.06 * k, 0.25))
+                if sc <= 0: continue
+            bx = (i - (n - 1) / 2) * (w + gap) + (r % 2) * 40; by = -h - r * (h - 40)
+            c.save(); c.translate(bx, by + h / 2); c.scale(sc, sc); c.translate(0, -h / 2)
+            src(c, "#000000", 0.35); rrect(c, -w / 2 + 8, 8, w, h, 10); c.fill()
+            src(c, cols[k % len(cols)]); rrect(c, -w / 2, 0, w, h, 10); c.fill()
+            src(c, "#FFFFFF", 0.5); c.rectangle(-w / 2, 22, w, 10); c.fill()
+            label(c, "?", 0, h / 2 + 30, 96, "#2A2F45", HEADF, shadow=False)
+            if o.get("fake"):
+                src(c, C["red"]); c.set_line_width(12)
+                c.move_to(-w / 2 + 14, 14); c.line_to(w / 2 - 14, h - 14); c.stroke()
+                c.move_to(w / 2 - 14, 14); c.line_to(-w / 2 + 14, h - 14); c.stroke()
+            c.restore()
+    c.restore()
+
+
+PROPS.update(bulb=pr_bulb, blindbox=pr_blindbox)
 BGS.update(temple=bg_temple)
 GROUND.update(temple=1660)
