@@ -7065,3 +7065,210 @@ def pr_call(c, x, y, s, t, o):
 
 
 PROPS.update(call=pr_call)
+
+
+# ---------------------------------------------------------------- 2026-12-24 (YouTube y11/y13/y15)
+
+def pr_parcel(c, x, y, s, t, o):
+    """Cardboard express-mail parcel; y = bottom. o.text: label on the side (default «EXPRESS»); o.open: flaps open
+    and banknote bundles stick out of the top; o.n: several parcels in a row (default 1)."""
+    n = int(o.get("n", 1))
+    for i in range(n):
+        dx = (i - (n - 1) / 2) * 300 * s
+        c.save(); c.translate(x + dx, y); c.scale(s, s)
+        src(c, "#B98A52"); c.rectangle(-140, -230, 280, 230); c.fill()
+        src(c, "#9C7142"); c.rectangle(-140, -230, 280, 26); c.fill()
+        src(c, "#D9C9A3", 0.85); c.rectangle(-22, -230, 44, 230); c.fill()          # tape
+        src(c, "#FFFFFF"); c.rectangle(-110, -150, 150, 90); c.fill()
+        label(c, o.get("text", "EXPRESS"), -35, -112, 26, C["red"], HEADF, shadow=False)
+        src(c, "#15171D"); 
+        for k in range(3):
+            c.rectangle(-100, -95 + k * 12, 120 - k * 25, 5); c.fill()
+        if o.get("open"):
+            for j in range(4):
+                bx = -100 + j * 55; by = -230 - 40 - 10 * math.sin(t * 3 + j)
+                src(c, C["money"]); c.save(); c.translate(bx + 20, by + 30); c.rotate(-0.2 + j * 0.12)
+                c.rectangle(-24, -50, 48, 100); c.fill(); src(c, "#7E9A5A"); c.rectangle(-24, -8, 48, 16); c.fill(); c.restore()
+            src(c, "#8A6236"); c.move_to(-140, -230); c.line_to(-200, -300); c.line_to(-150, -310); c.line_to(-100, -230); c.fill()
+            c.move_to(140, -230); c.line_to(200, -300); c.line_to(150, -310); c.line_to(100, -230); c.fill()
+        c.restore()
+
+
+def pr_coffin(c, x, y, s, t, o):
+    """Funeral scene: closed dark-wood coffin on a stand, side view, with a wreath of white flowers on top and two tall
+    candles with flickering flames; y = ground. o.candles = False hides the candles."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -300, 520, C["warm"], 0.18)
+    src(c, "#1C1410"); c.rectangle(-300, -170, 30, 170); c.fill(); c.rectangle(270, -170, 30, 170); c.fill()
+    src(c, "#4A2E1C"); c.move_to(-360, -170); c.line_to(360, -170); c.line_to(330, -330); c.line_to(-330, -330); c.close_path(); c.fill()
+    src(c, "#5E3B24"); c.move_to(-340, -330); c.line_to(340, -330); c.line_to(300, -380); c.line_to(-300, -380); c.close_path(); c.fill()
+    src(c, "#C9A060"); c.set_line_width(5)
+    for hx in (-200, 0, 200):
+        c.move_to(hx - 40, -250); c.line_to(hx + 40, -250); c.stroke()
+    for i in range(9):                                                                   # flowers
+        fx = -120 + i * 30; fy = -395 - 18 * math.sin(i / 8 * math.pi)
+        src(c, "#2F5A33"); c.arc(fx, fy + 10, 16, 0, 6.3); c.fill()
+        src(c, "#F4F1E8"); c.arc(fx, fy, 15, 0, 6.3); c.fill()
+        src(c, "#E9D36A"); c.arc(fx, fy, 5, 0, 6.3); c.fill()
+    if o.get("candles", True):
+        for cx in (-450, 450):
+            src(c, "#2A2018"); c.rectangle(cx - 30, -30, 60, 30); c.fill()
+            src(c, "#EFE6D2"); c.rectangle(cx - 14, -420, 28, 390); c.fill()
+            fl = 1 + 0.15 * math.sin(t * 17 + cx)
+            glow(c, cx, -450, 120, C["warm"], 0.45)
+            src(c, "#FFD36B"); c.save(); c.translate(cx, -450); c.scale(1, 1.8 * fl); c.arc(0, 0, 12, 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_syndics(c, x, y, s, t, o):
+    """Dutch Golden-Age group portrait (generic, not a copy): six faceless men in black clothes, white collars and tall
+    black hats behind a table with a red oriental carpet, warm brown ground, in a heavy gold frame; y = centre
+    (≈ 860 × 600 px at s = 1). o.fake: red «КОПИЯ» band; o.price: yellow price tag text; o.glow."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("glow", True):
+        glow(c, 0, 0, 640, C["warm"], 0.16)
+    src(c, "#6B4E1A"); c.rectangle(-470, -340, 940, 680); c.fill()
+    src(c, "#C99A3A"); c.rectangle(-450, -320, 900, 640); c.fill()
+    src(c, "#8A6424"); c.rectangle(-420, -290, 840, 580); c.fill()
+    g = cairo.LinearGradient(-400, -270, 400, 270)
+    g.add_color_stop_rgb(0, *rgb("#5A3A1C")[:3]); g.add_color_stop_rgb(1, *rgb("#21140A")[:3])
+    c.set_source(g); c.rectangle(-400, -270, 800, 540); c.fill()
+    for i in range(6):
+        px = -320 + i * 128; py = -40 + (40 if i == 3 else 0) - (10 if i % 2 else 0)
+        src(c, "#0E0A07"); c.move_to(px - 58, 160); c.curve_to(px - 60, py + 20, px + 60, py + 20, px + 58, 160); c.fill()
+        src(c, "#EFE7D6"); c.save(); c.translate(px, py + 18); c.scale(1.6, 0.6); c.arc(0, 0, 26, 0, 6.3); c.restore(); c.fill()
+        src(c, "#C8996E"); c.arc(px, py - 22, 30, 0, 6.3); c.fill()                     # faceless head
+        if i != 3:
+            src(c, "#0B0806"); c.save(); c.translate(px, py - 52); c.scale(1.9, 0.35); c.arc(0, 0, 30, 0, 6.3); c.restore(); c.fill()
+            c.rectangle(px - 26, py - 112, 52, 60); c.fill()
+    src(c, "#8E1F17"); c.rectangle(-400, 120, 800, 150); c.fill()                       # carpet table
+    src(c, "#C9802F", 0.8)
+    for k in range(9):
+        c.rectangle(-380 + k * 90, 170, 50, 12); c.fill(); c.rectangle(-360 + k * 90, 215, 20, 30); c.fill()
+    if o.get("fake"):
+        c.save(); c.rotate(-0.25); src(c, C["red"], 0.92); c.rectangle(-560, -60, 1120, 120); c.fill()
+        label(c, o.get("stamp", "КОПИЯ"), 0, 26, 80, "#FFFFFF", HEADF, shadow=False, spacing=10); c.restore()
+    if o.get("price"):
+        src(c, C["yel"]); rrect(c, 180, 250, 300, 110, 16); c.fill()
+        label(c, o["price"], 330, 322, 46, "#15171D", HEADF, shadow=False)
+    c.restore()
+
+
+def pr_lion(c, x, y, s, t, o):
+    """Chinese lion-dance costume (red and gold head with big eyes and fur fringe, long red-gold cloth body, two pairs of
+    legs in yellow trousers underneath), bobbing; y = ground. o.dir; o.pounce: lunges forward and the front dancer
+    jumps out from under the head; o.dance (default True): head bobs and the mouth flaps."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x, y); c.scale(s * d, s)
+    pounce = o.get("pounce")
+    k = eo(p(t, 0.3, 0.4)) if pounce else 0
+    bob = 18 * math.sin(t * 6) if o.get("dance", True) else 0
+    for lx in (-260, -170, 60, 150):                                                     # legs
+        ph = math.sin(t * 6 + lx)
+        src(c, "#E8B320"); c.rectangle(lx - 22 + 10 * ph, -230, 44, 200); c.fill()
+        src(c, "#151515"); c.rectangle(lx - 30 + 10 * ph, -40, 64, 40); c.fill()
+    src(c, "#C0201C"); c.move_to(-360, -220); c.curve_to(-340, -420 + bob, 0, -470 + bob, 120, -420 + bob)
+    c.line_to(120, -220); c.close_path(); c.fill()                                       # cloth body
+    src(c, "#F2C230")
+    for i in range(7):
+        c.arc(-320 + i * 60, -232, 20, 0, 3.14); c.fill()
+    for i in range(10):
+        src(c, "#FFFFFF", 0.85); c.arc(-330 + i * 45, -400 + bob + 20 * math.sin(i), 9, 0, 6.3); c.fill()
+    hx = 210 + 200 * k; hy = -380 + bob - 120 * k
+    c.save(); c.translate(hx, hy); c.rotate(0.12 * math.sin(t * 5) - 0.3 * k)
+    src(c, "#F4F1E8"); c.arc(-20, 10, 190, 0, 6.3); c.fill()                             # fur
+    src(c, "#D8261F"); c.arc(0, 0, 165, 0, 6.3); c.fill()
+    src(c, "#F2C230"); c.move_to(-150, -40); c.curve_to(-60, -200, 60, -200, 150, -40); c.line_to(120, -30)
+    c.curve_to(60, -150, -60, -150, -120, -30); c.close_path(); c.fill()
+    src(c, "#2A7F3B"); c.arc(0, -150, 30, 0, 6.3); c.fill()                              # horn mirror
+    src(c, "#BFE3FF"); c.arc(0, -150, 16, 0, 6.3); c.fill()
+    for ex in (-60, 60):
+        src(c, "#FFFFFF"); c.arc(ex, -40, 42, 0, 6.3); c.fill()
+        src(c, "#111111"); c.arc(ex + 6, -36, 20, 0, 6.3); c.fill()
+        src(c, "#F2C230"); c.set_line_width(8); c.arc(ex, -40, 44, 3.4, 6.0); c.stroke()
+    mo = 26 + 20 * abs(math.sin(t * 7)) if o.get("dance", True) else 26
+    src(c, "#7A0E0B"); c.move_to(-90, 60); c.curve_to(-60, 60 + mo * 2, 60, 60 + mo * 2, 90, 60); c.close_path(); c.fill()
+    src(c, "#FFFFFF")
+    for tx in range(-70, 80, 28):
+        c.move_to(tx, 60); c.line_to(tx + 12, 80); c.line_to(tx + 24, 60); c.fill()
+    src(c, "#F2C230"); c.rectangle(-100, 40, 200, 18); c.fill()
+    c.restore()
+    c.restore()
+    if pounce and k > 0.05:
+        draw_person(c, x + d * (120 + 260 * k) * s, y, 600 * s, pose="run", t=t, dir=d, kind="man", rim="red", a=min(1, k * 2))
+
+
+def pr_amulets(c, x, y, s, t, o):
+    """Pile of small Buddhist amulets: gold and bronze framed pendants (rounded rectangles with a domed seated-figure
+    silhouette inside) on red cloth, sparkling; y = centre. o.n (default 9); o.tag: price tag text."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, C["warm"], 0.22)
+    src(c, "#7E1414"); c.save(); c.scale(1.6, 0.55); c.arc(0, 60, 260, 0, 6.3); c.restore(); c.fill()
+    rnd = random.Random(5)
+    n = int(o.get("n", 9))
+    for i in range(n):
+        ax = -300 + (i % 5) * 150 + rnd.randint(-20, 20); ay = -60 + (i // 5) * 120 + rnd.randint(-15, 15)
+        c.save(); c.translate(ax, ay); c.rotate(rnd.uniform(-0.4, 0.4))
+        src(c, rnd.choice(("#D9A93A", "#B9822F", "#E8C35A"))); rrect(c, -50, -70, 100, 140, 24); c.fill()
+        src(c, "#3A2A12"); rrect(c, -36, -54, 72, 108, 16); c.fill()
+        src(c, "#C9A060"); c.arc(0, -16, 12, 0, 6.3); c.fill()
+        c.move_to(-26, 36); c.curve_to(-26, -6, 26, -6, 26, 36); c.close_path(); c.fill()
+        src(c, "#FFF6D8", 0.6 + 0.4 * math.sin(t * 4 + i)); c.arc(30, -50, 5, 0, 6.3); c.fill()
+        src(c, "#D9C27A"); c.set_line_width(3); c.arc(0, -82, 12, 0, 6.3); c.stroke()
+        c.restore()
+    if o.get("tag"):
+        src(c, C["yel"]); rrect(c, -180, 190, 360, 90, 14); c.fill()
+        label(c, o["tag"], 0, 250, 44, "#15171D", HEADF, shadow=False)
+    c.restore()
+
+
+def bg_temple(ctx, t, cam, sc):
+    """Thai temple fair at night: a temple with tiered, steep gold-trimmed roofs and curled finials in the middle,
+    strings of coloured bulbs, a Ferris-wheel glow and fair stalls with warm lights; ground 1660."""
+    with Layer(ctx, cam, 0.0) as c:
+        sky(c, "#0A0C24", "#3A2450"); stars(c, t, 60, 700)
+    with Layer(ctx, cam, 0.15) as c:
+        wx, wy = 880, 980
+        c.set_line_width(6); src(c, "#2A2F55")
+        c.arc(wx, wy, 300, 0, 6.3); c.stroke()
+        for i in range(12):
+            a_ = i / 12 * 6.283 + t * 0.15
+            c.move_to(wx, wy); c.line_to(wx + 300 * math.cos(a_), wy + 300 * math.sin(a_)); c.stroke()
+            src(c, ("#FF5A7A", "#FFD24D", "#5AD1FF")[i % 3], 0.8); c.arc(wx + 300 * math.cos(a_), wy + 300 * math.sin(a_), 10, 0, 6.3); c.fill()
+            src(c, "#2A2F55")
+    with Layer(ctx, cam, 0.35) as c:
+        cx, base = 430, 1500
+        src(c, "#2A1B14"); c.rectangle(cx - 300, base - 300, 600, 300); c.fill()
+        for k in range(4):
+            src(c, "#F2C46B", 0.8); c.rectangle(cx - 230 + k * 130, base - 230, 60, 150); c.fill()
+        for tier in range(3):                                                             # stacked roofs
+            ww = 420 - tier * 90; yy = base - 300 - tier * 150
+            src(c, "#7A1E1E" if tier % 2 == 0 else "#1F4A7A")
+            c.move_to(cx - ww, yy); c.line_to(cx, yy - 230); c.line_to(cx + ww, yy); c.close_path(); c.fill()
+            src(c, "#E7B84A"); c.set_line_width(10)
+            c.move_to(cx - ww, yy); c.line_to(cx, yy - 230); c.line_to(cx + ww, yy); c.stroke()
+            for sgn in (-1, 1):
+                c.move_to(cx + sgn * ww, yy); c.curve_to(cx + sgn * (ww + 30), yy - 10, cx + sgn * (ww + 40), yy - 50, cx + sgn * (ww + 20), yy - 70); c.stroke()
+        src(c, "#E7B84A"); c.move_to(cx - 14, base - 300 - 2 * 150 - 230); c.line_to(cx, base - 300 - 2 * 150 - 360); c.line_to(cx + 14, base - 300 - 2 * 150 - 230); c.fill()
+        glow(c, cx, base - 400, 500, C["warm"], 0.12)
+    with Layer(ctx, cam, 0.6) as c:
+        for i, sx in enumerate((-60, 760)):
+            src(c, "#1A1426"); c.rectangle(sx, 1380, 380, 280); c.fill()
+            src(c, ("#E5262A", "#2A8F5A")[i]); c.move_to(sx - 20, 1390); c.line_to(sx + 190, 1300); c.line_to(sx + 400, 1390); c.close_path(); c.fill()
+            glow(c, sx + 190, 1480, 220, C["warm"], 0.35)
+            src(c, "#FFD98A", 0.85); c.rectangle(sx + 30, 1440, 320, 90); c.fill()
+    with Layer(ctx, cam, 0.85) as c:
+        ground(c, 1660, "#0B0A16")
+        for row, y0 in enumerate((1150, 1260)):
+            src(c, "#05070D"); c.set_line_width(3); c.move_to(-50, y0); c.curve_to(300, y0 + 70, 780, y0 + 70, W + 50, y0); c.stroke()
+            for i in range(16):
+                lx = -20 + i * 72; u = (lx + 50) / (W + 100)
+                ly = y0 + 4 * 52 * u * (1 - u) + 6
+                on = 0.55 + 0.45 * math.sin(t * 4 + i * 1.3 + row)
+                col = ("#FF5A7A", "#FFD24D", "#5AD1FF", "#7CFF8A")[(i + row) % 4]
+                glow(c, lx, ly, 34, col, 0.35 * on); src(c, col, on); c.arc(lx, ly, 9, 0, 6.3); c.fill()
+
+
+PROPS.update(parcel=pr_parcel, coffin=pr_coffin, syndics=pr_syndics, lion=pr_lion, amulets=pr_amulets)
+BGS.update(temple=bg_temple)
+GROUND.update(temple=1660)
