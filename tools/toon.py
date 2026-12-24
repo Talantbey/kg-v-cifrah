@@ -7270,5 +7270,49 @@ def bg_temple(ctx, t, cam, sc):
 
 
 PROPS.update(parcel=pr_parcel, coffin=pr_coffin, syndics=pr_syndics, lion=pr_lion, amulets=pr_amulets)
+
+
+def pr_tchair(c, x, y, s, t, o):
+    """Stack of metal café-terrace chairs (bistro style, side view) as left outside a bar at night; y = ground.
+    o.n: chairs in a stack (default 6); o.stacks: number of stacks side by side (default 1); o.chain: a chain with a
+    padlock wrapped round the stack (o.cut: the chain is broken and hangs open); o.col: chair colour; o.empty: only the
+    chain lying on the ground, no chairs (the stack is gone); o.lift: the top chairs float up and away (being taken)."""
+    n = int(o.get("n", 6)); ns = int(o.get("stacks", 1)); col = o.get("col", "#B9C2CC")
+    for j in range(ns):
+        dx = (j - (ns - 1) / 2) * 330 * s
+        c.save(); c.translate(x + dx, y); c.scale(s, s)
+        src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 200, 0, 6.3); c.restore(); c.fill()
+        if not o.get("empty"):
+            for i in range(n):
+                lift = 0
+                if o.get("lift") and i >= n - 2:
+                    lift = 260 * eo(p(t, 0.3 + 0.25 * (i - n + 2), 0.8))
+                oy = -i * 26 - lift; ox = i * 4
+                c.save(); c.translate(ox, oy)
+                src(c, col); c.set_line_width(12); c.set_line_cap(1)
+                c.move_to(-110, 0); c.line_to(-90, -190); c.stroke()            # back leg
+                c.move_to(110, 0); c.line_to(95, -190); c.stroke()              # front leg
+                c.move_to(-90, -190); c.line_to(-120, -400); c.stroke()         # back post
+                src(c, "#8E97A2"); rrect(c, -105, -205, 215, 24, 8); c.fill()   # seat
+                src(c, col); c.set_line_width(9)
+                for k in range(3):
+                    c.move_to(-95 - k * 7, -250 - k * 45); c.line_to(-40 - k * 4, -255 - k * 45); c.stroke()
+                c.restore()
+        if o.get("chain") or o.get("empty"):
+            src(c, "#D8D8D0"); c.set_line_width(7)
+            if o.get("cut") or o.get("empty"):
+                for k in range(9):
+                    c.arc(-120 + k * 30, -10 - 6 * math.sin(k), 14, 0, 6.3); c.stroke()
+                src(c, "#E0B33A"); rrect(c, 150, -60, 56, 50, 8); c.fill()
+                src(c, "#D8D8D0"); c.set_line_width(8); c.arc(178, -60, 20, 3.14, 6.28); c.stroke()
+            else:
+                for k in range(10):
+                    c.arc(-120 + k * 26, -150 + 8 * math.sin(k * 1.3), 13, 0, 6.3); c.stroke()
+                src(c, "#E0B33A"); rrect(c, 120, -140, 60, 54, 8); c.fill()
+                src(c, "#D8D8D0"); c.set_line_width(8); c.arc(150, -140, 22, 3.14, 6.28); c.stroke()
+        c.restore()
+
+
+PROPS.update(tchair=pr_tchair)
 BGS.update(temple=bg_temple)
 GROUND.update(temple=1660)
