@@ -1,0 +1,519 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Утонул понарошку",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Утонул понарошку — часть 2 из 3\nНоутбук выдаёт всё: новый паспорт, страховка жизни на 375 000 долларов и переписка с женщиной из Узбекистана. А сама ночь «гибели» была расписана по минутам — надувная лодка, спрятанный велосипед, автобусы, самолёт. И вот детективы выходят на него.\nВаша версия — вернётся он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит запутанные истории.\n\n#криминал #реальныеистории #truecrime #побег #инсценировка #расследование #сша #детектив",
+ "package": {
+  "title": "Утонул понарошку — часть 2",
+  "source": "Ryan Borgwardt, Watertown WI, faked drowning on Green Lake (deepest lake in Wisconsin), 11/12.08.2024. Cross-checked 2026-12-24: ABC News 26.08.2025 (overturned kayak + life jacket found; prosecutors: he believed great depth = body would not surface; second passport; $375k life insurance; woman from Uzbekistan; returned Dec 2024, charged; no contest to obstructing an officer; 89 days = days missing; both sides recommended 45 days, max 9 months; quote 'I deeply regret...'); FOX6 Milwaukee 26.08.2025 (e-bike stashed near boat launch, kayak + child-size inflatable boat, overturned kayak, dumped phone, paddled to shore, rode e-bike overnight to Madison, bus to Detroit, Canada, plane; entered Canada via Detroit-Windsor tunnel 12.08; Georgia ~6000 miles; search >1 month, ~$40k; laptop: cleared hard drives & browser, passport photos on day he vanished, $375k policy Jan 2024; contact 11.11 through a Russian-speaking woman, asked for a video; 89 days Green Lake County Jail, Huber); NBC News Nov 2024 (fishing rod, tackle box; dive team + 3 cadaver dogs; almost 8 weeks; new passport, original reported lost; moved funds to foreign bank; Canada ran his name 13.08); Global News 13.11.2024 (50+ days, divers, sonar, cadaver dogs; 8 weeks; laptop; Uzbekistan woman; insurance January); AP via Courthouse News 11.12.2024 (deepest lake; e-bike ~70 mi to Madison; bus Detroit, Canada, plane; lived in Georgia; contact 11.11; video in orange T-shirt, not smiling, in apartment; flew home 10.12, turned himself in, came back because of family; misdemeanor obstruction; search cost >= $35k); Washington Times 27.08.2025 (sentence 89 days, $30,000 restitution, court costs, DNA; Russian-speaking woman); GMA 10.09.2025 (email: tossed the phone, 66 miles; $30,000 restitution; flew back from Batumi; apologized); TMJ4/NBC26 08.12.2025 + Court TV (released from jail Dec 2, 2025, $30,000 restitution). Convicted (no contest) but no name used in voice anyway; wife/children by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "УТОНУЛ|ПОНАРОШКУ",
+   "subtitle": "ВИСКОНСИН, США · 11.08.2024",
+   "status": "ПРИГОВОР",
+   "bg": "road",
+   "figs": [],
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.4,
+     "y": 0.86,
+     "s": 0.85,
+     "rider": true,
+     "move": 70
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Ночью по шоссе едет «утонувший» рыбак.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "100+ КМ",
+    "label": "ЗА ОДНУ НОЧЬ",
+    "y": 0.27
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "До утра — больше ста километров.",
+     "До утра — [100+ км]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "info": null,
+   "props": [
+    {
+     "k": "kayak",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.8,
+     "flip": true
+    }
+   ],
+   "parts": [
+    [
+     "Висконсин. Его каяк нашли вверх дном.",
+     "[Висконсин]. Каяк нашли {вверх дном}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.85,
+     "mode": "alert"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но ноутбук рассказал совсем другое.",
+     "Но [ноутбук] рассказал другое."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": "1. ПАСПОРТ",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 1.0,
+     "text": "ПАСПОРТ"
+    }
+   ],
+   "parts": [
+    [
+     "Первое. Новый паспорт. Старый — «утерян».",
+     "[Новый паспорт]. Старый — {«утерян»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ДЕНЬГИ",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Второе. Деньги — за границу.",
+     "Второе. Деньги — [за границу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СТРАХОВКА",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "text": "СТРАХОВКА"
+    }
+   ],
+   "parts": [
+    [
+     "Третье. Страховка жизни.",
+     "Третье. [Страховка жизни]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 375000,
+    "pre": "$",
+    "label": "СТРАХОВКА ЖИЗНИ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "На 375 тысяч долларов.",
+     "На [375 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "board",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И четвёртое. Самое неожиданное.",
+     "И четвёртое. {Самое неожиданное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": "4. ПЕРЕПИСКА",
+   "figs": [
+    {
+     "k": "woman",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.3,
+     "y": 0.8,
+     "s": 0.45,
+     "scene": "none"
+    }
+   ],
+   "parts": [
+    [
+     "Переписка с женщиной из Узбекистана.",
+     "Переписка с женщиной из [Узбекистана]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "forest",
+   "figs": [],
+   "sticker": "ТА НОЧЬ",
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "parts": [
+    [
+     "У причала заранее спрятан электровелосипед.",
+     "У причала спрятан [электровелосипед]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "fx": [],
+   "props": [
+    {
+     "k": "kayak",
+     "x": 0.42,
+     "y": 0.73,
+     "s": 0.85,
+     "flip": false
+    },
+    {
+     "k": "raft",
+     "x": 0.74,
+     "y": 0.74,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "В каяке — детская надувная лодка.",
+     "В каяке — {надувная лодка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "kayak",
+     "x": 0.45,
+     "y": 0.73,
+     "s": 0.9,
+     "flip": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Он переворачивает каяк.",
+     "Он [переворачивает] каяк."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "kayak",
+     "x": 0.3,
+     "y": 0.73,
+     "s": 0.7,
+     "flip": true
+    },
+    {
+     "k": "mobile",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.4,
+     "scene": "none"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Телефон — в воду.",
+     "Телефон — {в воду}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "raft",
+     "x": 0.4,
+     "y": 0.73,
+     "s": 1.0,
+     "rider": true,
+     "move": 45
+    }
+   ],
+   "parts": [
+    [
+     "И гребёт к берегу на надувной лодке.",
+     "И гребёт [к берегу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.3,
+      "ОЗЕРО"
+     ],
+     [
+      0.34,
+      0.34,
+      "МЭДИСОН"
+     ],
+     [
+      0.52,
+      0.26,
+      "ДЕТРОЙТ"
+     ],
+     [
+      0.66,
+      0.18,
+      "КАНАДА"
+     ]
+    ],
+    "label": "МАРШРУТ"
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "А дальше — маршрут, как в кино.",
+     "А дальше — маршрут, {как в кино}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "info": null,
+   "props": [
+    {
+     "k": "bike",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8,
+     "rider": true,
+     "move": 90
+    }
+   ],
+   "parts": [
+    [
+     "Всю ночь на велосипеде — до Мэдисона.",
+     "Всю ночь — до [Мэдисона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "bus",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 120
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Автобусом — в Детройт. Оттуда — в Канаду.",
+     "Автобус — [Детройт]. Потом — [Канада]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sky",
+   "props": [],
+   "parts": [
+    [
+     "И на самолёт.",
+     "И на [самолёт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "КОНТАКТ",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.35,
+     "pose": "think",
+     "s": 0.85
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.72,
+     "y": 0.78,
+     "s": 0.6,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Ноябрь. Детективы выходят на русскоязычную женщину.",
+     "Ноябрь. Детективы находят {русскоязычную женщину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.35,
+     "pose": "point",
+     "s": 0.85
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Через неё — на него самого.",
+     "Через неё — [на него самого]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.65,
+     "name": "НЕИЗВЕСТНЫЙ",
+     "num": "+995 ••• •• ••",
+     "mode": "incoming"
+    }
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Они требуют доказать, что он жив.",
+     "Докажи, что {ты жив}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.65,
+     "scene": "none"
+    }
+   ],
+   "frame": "close",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И на экране появляется видео…",
+     "И на экране — {видео}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

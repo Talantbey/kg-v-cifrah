@@ -7366,3 +7366,91 @@ def pr_blindbox(c, x, y, s, t, o):
 PROPS.update(bulb=pr_bulb, blindbox=pr_blindbox)
 BGS.update(temple=bg_temple)
 GROUND.update(temple=1660)
+
+
+def pr_kayak(c, x, y, s, t, o):
+    """Sit-on kayak side view on water, y = water line; bobs gently. o.flip: capsized (hull up, no paddler);
+    o.rider: faceless paddler with a double paddle; o.dir: 1|-1; o.col: hull colour (default orange)."""
+    d = o.get("dir", 1); flip = o.get("flip", False); col = o.get("col", C["ora"])
+    bob = 6 * math.sin(t * 2.2); rot = 0.03 * math.sin(t * 1.7)
+    c.save(); c.translate(x, y + bob); c.rotate(rot); c.scale(s * d, s)
+    # ripples
+    c.set_line_width(4)
+    for k in range(3):
+        rr = 260 + k * 70 + (t * 40) % 70
+        src(c, "#9DB8E8", max(0, 0.35 - k * 0.1)); c.save(); c.scale(1, 0.12); c.arc(0, 40, rr, 0, 6.3); c.stroke(); c.restore()
+    if flip:
+        src(c, col); c.move_to(-300, 10); c.curve_to(-200, -70, 200, -70, 300, 10); c.close_path(); c.fill()
+        src(c, "#000000", 0.25); c.move_to(-300, 10); c.curve_to(-150, -20, 150, -20, 300, 10); c.close_path(); c.fill()
+        c.set_line_width(6); src(c, "#FFFFFF", 0.5); c.move_to(-220, -26); c.curve_to(-80, -58, 80, -58, 220, -26); c.stroke()
+    else:
+        src(c, col); c.move_to(-300, -20); c.curve_to(-200, 50, 200, 50, 300, -20); c.line_to(300, -26); c.line_to(-300, -26); c.close_path(); c.fill()
+        src(c, "#111827"); rrect(c, -70, -40, 140, 22, 10); c.fill()
+        if o.get("rider"):
+            sil = "#0B1020"; src(c, sil); c.set_line_width(46); c.set_line_cap(1)
+            c.move_to(-10, -40); c.line_to(10, -190); c.stroke()
+            c.arc(18, -250, 44, 0, 6.3); c.fill()
+            a = math.sin(t * 3) * 0.5
+            c.set_line_width(10); src(c, "#C9D2E3")
+            c.move_to(-170 * math.cos(a), -150 - 170 * math.sin(a)); c.line_to(170 * math.cos(a), -150 + 170 * math.sin(a)); c.stroke()
+            c.set_line_width(26); src(c, sil); c.move_to(10, -170); c.line_to(60, -150); c.stroke()
+            c.set_line_cap(0)
+    # water cover in front of the hull bottom
+    src(c, "#1C3154", 0.85); c.rectangle(-360, 22, 720, 30); c.fill()
+    c.restore()
+
+
+def pr_raft(c, x, y, s, t, o):
+    """Small inflatable child-size boat (yellow tube) on water, y = water line. o.rider: faceless man crouched in it
+    paddling; o.dir; motion via `move`."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x, y + 5 * math.sin(t * 2.6)); c.scale(s * d, s)
+    src(c, "#9DB8E8", 0.3); c.save(); c.scale(1, 0.12); c.arc(0, 40, 200, 0, 6.3); c.stroke(); c.restore()
+    if o.get("rider"):
+        sil = "#0B1020"; src(c, sil); c.set_line_width(48); c.set_line_cap(1)
+        c.move_to(-10, -40); c.line_to(20, -160); c.stroke(); c.arc(40, -215, 42, 0, 6.3); c.fill()
+        a = math.sin(t * 4) * 0.6
+        c.set_line_width(9); src(c, "#C9D2E3"); c.move_to(40, -140); c.line_to(40 + 150 * math.cos(a + 1.2), -140 + 150 * math.sin(a + 1.2)); c.stroke()
+        c.set_line_cap(0)
+    src(c, "#E9B526"); rrect(c, -150, -50, 300, 70, 35); c.fill()
+    src(c, "#FFE08A", 0.8); rrect(c, -130, -44, 200, 14, 7); c.fill()
+    src(c, "#B5841A"); c.set_line_width(4)
+    for k in (-60, 60):
+        c.move_to(k, -48); c.line_to(k, 18); c.stroke()
+    src(c, "#1C3154", 0.85); c.rectangle(-200, 18, 400, 26); c.fill()
+    c.restore()
+
+
+def pr_lifevest(c, x, y, s, t, o):
+    """Orange life jacket floating, y = centre; drifts slightly. o.float: bob on water."""
+    c.save(); c.translate(x, y + (5 * math.sin(t * 2) if o.get("float", True) else 0)); c.rotate(0.15 * math.sin(t)); c.scale(s, s)
+    src(c, C["ora"]); rrect(c, -110, -130, 95, 250, 30); c.fill(); rrect(c, 15, -130, 95, 250, 30); c.fill()
+    src(c, "#C9D2E3"); c.set_line_width(10)
+    for yy in (-40, 50):
+        c.move_to(-110, yy); c.line_to(110, yy); c.stroke()
+    src(c, "#FFFFFF", 0.8)
+    for xx in (-62, 62):
+        rrect(c, xx - 30, -110, 60, 12, 5); c.fill()
+    c.restore()
+
+
+def pr_bus(c, x, y, s, t, o):
+    """Intercity coach side view at night, lit windows, y = ground; o.dir; motion via `move`; o.text: destination board."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x, y); c.scale(s * d, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.1); c.arc(0, 0, 420, 0, 6.3); c.fill(); c.restore()
+    src(c, "#C9D2E3"); rrect(c, -400, -330, 800, 290, 34); c.fill()
+    src(c, "#2B4677"); c.rectangle(-400, -120, 800, 30); c.fill()
+    for i in range(7):
+        src(c, C["win"], 0.9); rrect(c, -370 + i * 100, -290, 80, 110, 8); c.fill()
+    src(c, "#7FA6E8", 0.9); rrect(c, 310, -300, 80, 170, 10); c.fill()
+    if o.get("text"):
+        label(c, o["text"], -50, -305, 26, C["ora"], LABF, shadow=False)
+    for wx in (-260, 250):
+        src(c, "#111827"); c.arc(wx, -40, 58, 0, 6.3); c.fill()
+        src(c, "#9AA6BD"); c.arc(wx, -40, 22, 0, 6.3); c.fill()
+    glow(c, 400, -80, 120, C["warm"], 0.45)
+    c.restore()
+
+
+PROPS.update(kayak=pr_kayak, raft=pr_raft, lifevest=pr_lifevest, bus=pr_bus)

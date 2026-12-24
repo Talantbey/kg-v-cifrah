@@ -1,0 +1,452 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Утонул понарошку",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Утонул понарошку — часть 3 из 3\nЕго нашли почти в 10 000 километрах от озера — в Грузии. В декабре 2024-го он сам вернулся в США и сдался полиции. Суд дал ему 89 дней — ровно столько, сколько его считали пропавшим, и 30 000 долларов за поиски.\n89 дней — мягко или справедливо? 👇 Начало — в части 1.\nОтправь тому, кто любит запутанные истории.\n\n#криминал #реальныеистории #truecrime #побег #инсценировка #приговор #сша #детектив",
+ "package": {
+  "title": "Утонул понарошку — часть 3",
+  "source": "Ryan Borgwardt, Watertown WI, faked drowning on Green Lake (deepest lake in Wisconsin), 11/12.08.2024. Cross-checked 2026-12-24: ABC News 26.08.2025 (overturned kayak + life jacket found; prosecutors: he believed great depth = body would not surface; second passport; $375k life insurance; woman from Uzbekistan; returned Dec 2024, charged; no contest to obstructing an officer; 89 days = days missing; both sides recommended 45 days, max 9 months; quote 'I deeply regret...'); FOX6 Milwaukee 26.08.2025 (e-bike stashed near boat launch, kayak + child-size inflatable boat, overturned kayak, dumped phone, paddled to shore, rode e-bike overnight to Madison, bus to Detroit, Canada, plane; entered Canada via Detroit-Windsor tunnel 12.08; Georgia ~6000 miles; search >1 month, ~$40k; laptop: cleared hard drives & browser, passport photos on day he vanished, $375k policy Jan 2024; contact 11.11 through a Russian-speaking woman, asked for a video; 89 days Green Lake County Jail, Huber); NBC News Nov 2024 (fishing rod, tackle box; dive team + 3 cadaver dogs; almost 8 weeks; new passport, original reported lost; moved funds to foreign bank; Canada ran his name 13.08); Global News 13.11.2024 (50+ days, divers, sonar, cadaver dogs; 8 weeks; laptop; Uzbekistan woman; insurance January); AP via Courthouse News 11.12.2024 (deepest lake; e-bike ~70 mi to Madison; bus Detroit, Canada, plane; lived in Georgia; contact 11.11; video in orange T-shirt, not smiling, in apartment; flew home 10.12, turned himself in, came back because of family; misdemeanor obstruction; search cost >= $35k); Washington Times 27.08.2025 (sentence 89 days, $30,000 restitution, court costs, DNA; Russian-speaking woman); GMA 10.09.2025 (email: tossed the phone, 66 miles; $30,000 restitution; flew back from Batumi; apologized); TMJ4/NBC26 08.12.2025 + Court TV (released from jail Dec 2, 2025, $30,000 restitution). Convicted (no contest) but no name used in voice anyway; wife/children by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "УТОНУЛ|ПОНАРОШКУ",
+   "subtitle": "ВИСКОНСИН, США · 11.08.2024",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 1.1,
+     "scene": "none"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Мужчина в оранжевой футболке молча смотрит в камеру.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.65,
+     "scene": "none"
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это он. Тот самый «утонувший».",
+     "Это он. Тот самый {«утонувший»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "props": [
+    {
+     "k": "kayak",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.8,
+     "flip": true
+    }
+   ],
+   "parts": [
+    [
+     "Висконсин. Его искали на дне озера.",
+     "[Висконсин]. Искали {на дне озера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.15,
+      0.3,
+      "ВИСКОНСИН"
+     ],
+     [
+      0.45,
+      0.22,
+      "ЕВРОПА"
+     ],
+     [
+      0.82,
+      0.3,
+      "ГРУЗИЯ"
+     ]
+    ],
+    "label": "ПОЧТИ 10 000 КМ"
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А он — почти в десяти тысячах километров.",
+     "А он — почти в [10 000 км]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.38,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "woman",
+     "x": 0.62,
+     "pose": "stand",
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "В Грузии. С женщиной, с которой познакомился в сети.",
+     "В [Грузии]. С женщиной из сети."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.4,
+     "pose": "point",
+     "s": 0.85
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Полиция просит его вернуться к семье.",
+     "Полиция просит [вернуться]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И в декабре он делает неожиданный ход.",
+     "В декабре — {неожиданный ход}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [],
+   "parts": [
+    [
+     "Сам прилетает обратно в Америку.",
+     "Сам прилетает [в Америку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "hands_up",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "И сдаётся полиции.",
+     "И {сдаётся полиции}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Говорит: вернулся ради семьи.",
+     "Вернулся [ради семьи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "sticker": "СУД",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Обвинение — помеха работе полиции.",
+     "Обвинение — {помеха полиции}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Он не оспаривает обвинение.",
+     "Он [не оспаривает]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 26,
+    "m": "АВГУСТА",
+    "year": 2025,
+    "y": 0.28
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Август 2025-го. Приговор.",
+     "Август [2025]-го. Приговор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "89",
+    "label": "ДНЕЙ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Восемьдесят девять дней тюрьмы.",
+     "{89 дней} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Почему именно восемьдесят девять?",
+     "Почему именно {89}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 89,
+    "label": "ДНЕЙ «В ОЗЕРЕ»",
+    "y": 0.27
+   },
+   "props": [],
+   "parts": [
+    [
+     "Ровно столько дней его считали пропавшим.",
+     "Столько дней его [считали пропавшим]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 3
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И 30 000 долларов — за поиски.",
+     "И [30 000 $] — за поиски."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "В суде он скажет: глубоко сожалею.",
+     "«[Глубоко сожалею]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "walk",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ],
+     "move": 40
+    }
+   ],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "В декабре 2025-го он вышел на свободу.",
+     "В [декабре 2025]-го — {на свободе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Восемьдесят девять дней — это мягко или справедливо? Пиши в комментариях.",
+     "89 дней — [мягко] или [справедливо]?"
+    ]
+   ]
+  }
+ ]
+}
