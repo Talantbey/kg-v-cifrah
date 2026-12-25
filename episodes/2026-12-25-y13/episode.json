@@ -1,0 +1,531 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Слишком легко",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "10 заключённых сбежали через дыру за унитазом — и оставили на стене «To Easy LoL» 🚽\n16 мая 2025 года из городской тюрьмы Нового Орлеана сбежали десять человек. Девятерых поймали за шесть недель, последнего — почти через пять месяцев в Атланте, под домом. Рабочий тюрьмы, перекрывший воду в той камере, признал халатность и получил 2,5 года; его адвокат говорит, что о побеге он не знал. Беглецы ждут суда за побег.\nРабочий — сообщник или козёл отпущения? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #побег #тюрьма #США #НовыйОрлеан",
+ "youtube": {
+  "title": "Написали на стене «Слишком легко» — и ушли через дыру 🚽 #shorts",
+  "tags": [
+   "побег из тюрьмы",
+   "Новый Орлеан",
+   "США",
+   "10 заключённых",
+   "To Easy LoL",
+   "Атланта",
+   "розыск",
+   "халатность",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Побег 10 заключённых из Orleans Justice Center (Новый Орлеан, США), 16.05.2025: неисправная дверь, дыра за унитазом, надпись «To Easy LoL», забор; обнаружено на утреннем пересчёте; 9 пойманы за 6 недель; последний (осуждён за убийство) — 08.10.2025 в Атланте, под домом; рабочий, перекрывший воду, признал халатность, 15.10.2026 — 2,5 года; все 10 ждут суда за побег (YouTube y13)",
+  "source": "Checked 2026-12-25: AP via ABC7 08.10.2025 (May 16; 10 men yanked open a faulty cell door, crawled through hole behind toilet, scaled barbed-wire fence; 'To Easy LoL' above an arrow; discovered at morning headcount hours later; nine others recaptured within six weeks; last, convicted of second-degree murder, hiding in a crawl space in Atlanta 08.10.2025; SWAT gas canisters and police dog; maintenance worker shut off water; at least 16 accused of aiding); Axios New Orleans 08.10.2025 (May 16, 10 inmates, hole behind cell toilet, 'To easy lol', headcount early May 16, standoff, gas and dog, Crimestoppers tip, ~5 months); AP via NY1 15.10.2026 (maintenance worker pleaded guilty to malfeasance in office, 2.5 years + 2.5 suspended + 3 years probation, 10 principal-to-escape counts dropped, lawyer: did not knowingly help; all 10 captured, face aggravated escape charges, jury trial set); LiveNOW/FOX9 16.10.2026 (same; 'To Easy LoL'; at least 14 others arrested); FOX8/WVUE 17.04.2026 (8 found competent for trial on escape charges). No names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "СЛИШКОМ|ЛЕГКО",
+   "subtitle": "Новый Орлеан, США · 16.05.2025",
+   "status": "СУД",
+   "bg": "cell",
+   "mood": "night",
+   "hole": true,
+   "graffiti": "TO EASY LOL",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "На стене камеры: «Слишком легко». И стрелка в дыру.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "hole": true,
+   "info": {
+    "k": "people",
+    "n": 10,
+    "label": "СБЕЖАЛИ",
+    "missing": true,
+    "y": 0.22
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Через эту дыру ушли десять заключённых.",
+     "Ушли {10 заключённых}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.8,
+     "text": "РОЗЫСК"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Одного будут искать почти пять месяцев.",
+     "Одного — {почти 5 месяцев}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. НОЧЬ",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Новый Орлеан. Городская тюрьма.",
+     "[Новый Орлеан]. Тюрьма."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "МАЙ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Шестнадцатое мая двадцать пятого.",
+     "[16 мая 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "cell",
+   "hole": false,
+   "door_open": true,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.75,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Дверь камеры открывают рывком.",
+     "Дверь — {рывком}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "door_open": false,
+   "sticker": "2. ДЫРА",
+   "hole": true,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 0.7,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Со стены снимают унитаз.",
+     "Снимают [унитаз]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.72
+   ],
+   "stamp": "ДЫРА",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "За ним — дыра в стене.",
+     "За ним — {дыра}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "stamp": null,
+   "bg": "black",
+   "hole": false,
+   "props": [
+    {
+     "k": "toilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Воду в этом унитазе заранее перекрыли.",
+     "Воду [заранее перекрыли]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "prison",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Десять человек лезут через забор.",
+     "Через {забор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "hole": true,
+   "graffiti": null,
+   "figs": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Пропажу заметят только на утреннем пересчёте.",
+     "Заметят {только утром}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "fx": [
+    "siren"
+   ],
+   "bg": "city",
+   "figs": [],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 10,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "label": "ПОЙМАНЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "За шесть недель ловят девятерых.",
+     "За 6 недель — [9 из 10]."
+    ]
+   ],
+   "mood": "night",
+   "graffiti": null
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.8,
+     "text": "РОЗЫСК"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Остаётся один. Осуждённый за убийство.",
+     "Остаётся {один}."
+    ]
+   ],
+   "sticker": null,
+   "fx": [],
+   "bg": "black"
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "mood": "night",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.36,
+      "НОВЫЙ ОРЛЕАН"
+     ],
+     [
+      0.72,
+      0.2,
+      "АТЛАНТА"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Октябрь. Атланта. Другой штат.",
+     "[Атланта]. Октябрь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool",
+     "move": 80
+    },
+    {
+     "k": "cop",
+     "pose": "crouch",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.8,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Спецназ окружает дом.",
+     "Спецназ {окружает дом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "smoke",
+     "x": 0.3,
+     "y": 0.8,
+     "s": 1.0
+    },
+    {
+     "k": "dog",
+     "x": 0.65,
+     "y": 0.92,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Газ. Потом — собака.",
+     "{Газ}. Потом — [собака]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.85
+   ],
+   "cam": "shake",
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Беглец прятался в подполе под домом.",
+     "Прятался {под домом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "cam": null,
+   "stamp": null,
+   "bg": "court",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А что с рабочим, перекрывшим воду?",
+     "А {рабочий}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "2,5 ГОДА",
+    "label": "ХАЛАТНОСТЬ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Признал халатность. Два с половиной года тюрьмы.",
+     "[2,5 года] — за {халатность}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "prison",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Адвокат: о побеге он не знал.",
+     "Адвокат: {не знал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "mood": "night",
+   "parts": [
+    [
+     "А все десять беглецов ждут суда за побег.",
+     "[Все 10] ждут {суда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "toilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Рабочий — сообщник или козёл отпущения? Пиши!",
+     "[Сообщник] или [козёл отпущения]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
