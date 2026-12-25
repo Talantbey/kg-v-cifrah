@@ -7547,3 +7547,79 @@ def pr_idcard(c, x, y, s, t, o):
 
 
 PROPS.update(cashvan=pr_cashvan, cashbox=pr_cashbox, idcard=pr_idcard)
+
+
+# ---- small songbird, taped plastic tube with a bird, underwear pouch (YouTube y21 2026-12-25, Miami bird smuggling)
+
+def pr_bird(c, x, y, s, t, o):
+    """Small songbird side view (finch/grosbeak); y = feet; o.color body colour (default olive), o.face accent
+    (e.g. yellow face), o.dir 1|-1, o.flap -> wings flapping, o.hop -> little hops."""
+    body = o.get("color", "#6E7F3A"); face = o.get("face"); d = o.get("dir", 1)
+    hop = abs(math.sin(t * 5 + x)) * 16 if o.get("hop") else 0
+    c.save(); c.translate(x, y - hop * s); c.scale(s * d, s)
+    # legs
+    src(c, "#C89B6A"); c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for lx in (-8, 10):
+        c.move_to(lx, -30); c.line_to(lx, 0); c.stroke(); c.move_to(lx - 8, 0); c.line_to(lx + 10, 0); c.stroke()
+    # tail
+    src(c, _shade(body, -0.35)); c.move_to(-50, -70); c.line_to(-120, -100); c.line_to(-112, -78); c.line_to(-46, -52); c.close_path(); c.fill()
+    # body
+    g = cairo.RadialGradient(10, -90, 4, 0, -70, 80)
+    g.add_color_stop_rgba(0, *rgb(_shade(body, 0.35))); g.add_color_stop_rgba(1, *rgb(body))
+    c.save(); c.translate(0, -68); c.scale(1.0, 0.72); c.arc(0, 0, 62, 0, 6.3); c.restore(); c.set_source(g); c.fill()
+    # head
+    src(c, body); c.arc(46, -112, 34, 0, 6.3); c.fill()
+    if face:
+        src(c, face); c.save(); c.translate(58, -104); c.scale(1, 0.8); c.arc(0, 0, 20, 0, 6.3); c.restore(); c.fill()
+    # beak (thick finch beak)
+    src(c, "#3A3A40"); c.move_to(74, -122); c.line_to(104, -110); c.line_to(74, -98); c.close_path(); c.fill()
+    # eye
+    src(c, "#FFFFFF"); c.arc(56, -120, 7, 0, 6.3); c.fill(); src(c, "#0B0B10"); c.arc(58, -120, 4.5, 0, 6.3); c.fill()
+    # wing
+    a = 0.6 * math.sin(t * 22) if o.get("flap") else 0
+    c.save(); c.translate(-6, -84); c.rotate(-0.25 - a)
+    src(c, _shade(body, -0.25)); c.save(); c.scale(1.0, 0.45); c.arc(-14, 0, 52, 0, 6.3); c.restore(); c.fill()
+    src(c, _shade(body, -0.45), 0.8); c.set_line_width(3)
+    for k in range(3):
+        c.move_to(-50 + k * 12, 4); c.line_to(-10 + k * 12, 14); c.stroke()
+    c.restore()
+    c.restore()
+
+
+def _shade(h, f):
+    r, g, b = [int(h[i:i + 2], 16) for i in (1, 3, 5)]
+    if f >= 0:
+        r, g, b = [int(v + (255 - v) * f) for v in (r, g, b)]
+    else:
+        r, g, b = [int(v * (1 + f)) for v in (r, g, b)]
+    return "#%02X%02X%02X" % (r, g, b)
+
+
+def pr_birdtube(c, x, y, s, t, o):
+    """Row of clear plastic tubes wrapped in tape and black mesh, a small bird inside each; y = bottom;
+    o.n -> number of tubes (default 6), o.colors list of bird colours."""
+    n = int(o.get("n", 6)); cols = o.get("colors", ["#6E7F3A", "#6E7F3A", "#2E4FA8", "#6E7F3A", "#6E7F3A", "#2E4FA8"])
+    c.save(); c.translate(x, y); c.scale(s, s)
+    w = n * 110
+    for i in range(n):
+        tx = -w / 2 + 55 + i * 110
+        c.save(); c.translate(tx, -150); c.rotate(0.05 * math.sin(t * 2 + i))
+        src(c, "#DDEEFF", 0.16); rrect(c, -40, -140, 80, 280, 36); c.fill()
+        bc = cols[i % len(cols)]
+        pr_bird(c, 4, 70 + 6 * math.sin(t * 3 + i), 0.55, t + i, {"color": bc, "face": "#F2C230" if bc == "#6E7F3A" else None})
+        # black mesh
+        c.save(); rrect(c, -40, -140, 80, 280, 36); c.clip()
+        src(c, "#0A0A0E", 0.55); c.set_line_width(2.5)
+        for k in range(-6, 8):
+            c.move_to(-40, -140 + k * 40); c.line_to(40, -100 + k * 40); c.stroke()
+            c.move_to(40, -140 + k * 40); c.line_to(-40, -100 + k * 40); c.stroke()
+        c.restore()
+        src(c, "#DDEEFF", 0.75); c.set_line_width(4); rrect(c, -40, -140, 80, 280, 36); c.stroke()
+        # tape bands
+        for ty in (-110, 0, 100):
+            src(c, "#C9B98A", 0.92); c.rectangle(-44, ty - 12, 88, 24); c.fill()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(bird=pr_bird, birdtube=pr_birdtube)
