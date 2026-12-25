@@ -1,0 +1,709 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Взрыв в музее",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Воры взорвали дверь музея ради золотого шлема 🪖\nВ ночь на 25 января 2025 года трое взорвали дверь Дрентского музея в Ассене и унесли румынские сокровища: золотой шлем из Котофенешть, которому около 2500 лет, и три дакийских браслета. Через 14 месяцев, по сделке со следствием, шлем и два браслета вернули. В июне 2026-го суд дал каждому из троих 47 месяцев тюрьмы, а третий браслет до сих пор не найден.\nПочти 4 года — мало или достаточно? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #музей #Нидерланды #Румыния #золото",
+ "youtube": {
+  "title": "Воры взорвали дверь музея — ради шлема из золота 🪖 #shorts",
+  "tags": [
+   "ограбление музея",
+   "Дрентский музей",
+   "Ассен",
+   "Нидерланды",
+   "Румыния",
+   "шлем Котофенешть",
+   "золото даков",
+   "кража",
+   "суд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Ограбление Дрентского музея (Ассен, Нидерланды), 25.01.2025: взрыв двери, шлем из Котофенешть (~2500 лет, IV в. до н.э.) и 3 дакийских золотых браслета; аресты через несколько дней; возврат шлема и 2 браслетов по сделке (апрель 2026); приговор 05.06.2026 — по 47 месяцев каждому; третий браслет не найден (YouTube y11)",
+  "source": "Checked 2026-12-25: CBS News (sentencing 05.06.2026; explosives to force open a door, video shows crowbar then explosion; helmet + two bracelets found earlier this year after deal; tiny damage; bracelets perfect condition; 47 months each); NL Times 05.06.2026 (25.01.2025, firework bomb blew open door; several suspects arrested not long after; deal with two suspects; third bracelet whereabouts unclear; 47 months each); Romania Insider 06.2026 (4th century BC helmet; arrested after a few days; returned beginning of April; theft and destruction; 47 months); Drents Museum statement 05.06.2026 (helmet and two bracelets returned to Romania with limited damage; appeal to return the last missing bracelet). Earlier IG research 2026-12-16 (Art Newspaper, Euronews/AP 02.04.2026: recovered 01.04.2026). Names of convicts not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ВЗРЫВ|В МУЗЕЕ",
+   "subtitle": "Ассен, Нидерланды · 25.01.2025",
+   "status": "ПРИГОВОР",
+   "bg": "museum",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "helmet",
+     "broken": false
+    }
+   ],
+   "parts": [
+    [
+     "Взрыв выносит дверь музея. А за ней — золото.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "2500 ЛЕТ",
+    "label": "ВОЗРАСТ ШЛЕМА",
+    "y": 0.22
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Этому шлему две с половиной тысячи лет.",
+     "Шлему — [2500 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — одну вещь не нашли до сих пор.",
+     "Одну вещь {не нашли} до сих пор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. ВЫСТАВКА",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Нидерланды, город Ассен.",
+     "Нидерланды, [Ассен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.3,
+      "БУХАРЕСТ"
+     ],
+     [
+      0.28,
+      0.12,
+      "АССЕН"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Сокровища — из Румынии.",
+     "Сокровища — из [Румынии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.15
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Главное — золотой шлем с глазами.",
+     "Главное — [золотой шлем]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.22,
+     "y": 0.78,
+     "s": 0.8
+    },
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "in": 0.2
+    },
+    {
+     "k": "bracelet",
+     "x": 0.78,
+     "y": 0.78,
+     "s": 0.8,
+     "in": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "И три золотых браслета древних даков.",
+     "И [3 золотых браслета]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НОЧЬ",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "helmet",
+     "broken": false
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 25,
+    "m": "ЯНВАРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Ночь на двадцать пятое января.",
+     "Ночь на [25 января]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.3,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.45,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.6,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.82,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Трое в тёмном у двери музея.",
+     "{Трое} у двери музея."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.75,
+    0.7
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Сначала — лом.",
+     "Сначала — {лом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "cam": "shake",
+   "stamp": "ВЗРЫВ",
+   "stamp_at": 0.2,
+   "sfx": "boom",
+   "fx": [
+    "dust"
+   ],
+   "parts": [
+    [
+     "Потом — взрыв.",
+     "Потом — {ВЗРЫВ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "stamp": null,
+   "fx": [],
+   "bg": "museum",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.75,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.62,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    },
+    {
+     "k": "bag",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Витрины разбиты. Шлем — в сумку.",
+     "Шлем — в {сумку}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "road",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.3,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.45,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.7,
+     "dir": 1,
+     "acc": [
+      "cap"
+     ],
+     "rim": "red"
+    }
+   ],
+   "props": [],
+   "fx": [
+    "fog"
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Следом — браслеты. И трое исчезают.",
+     "Следом — {браслеты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ПОИСК",
+   "fx": [],
+   "figs": [],
+   "bg": "board",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Через несколько дней — три ареста.",
+     "Через несколько дней — [3 ареста]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но золота при них нет.",
+     "Но {золота} нет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "board",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "14 МЕСЯЦЕВ",
+    "label": "ПОИСКИ",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Проходит больше года.",
+     "Больше [года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.28,
+     "s": 0.8,
+     "dir": 1,
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.74,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "briefcase",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут двое подозреваемых идут на сделку.",
+     "Двое идут на [сделку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "dent": true
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "АПРЕЛЬ",
+    "label": "2026",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Апрель двадцать шестого. Шлем вернулся.",
+     "[Апрель 2026]. Шлем {вернулся}!"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.5,
+     "dent": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "На нём лишь небольшая вмятина.",
+     "Лишь небольшая {вмятина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.3,
+     "y": 0.8,
+     "s": 0.9
+    },
+    {
+     "k": "bracelet",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.9,
+     "in": 0.2
+    }
+   ],
+   "parts": [
+    [
+     "С ним — два браслета.",
+     "И [2 браслета]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.22,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "bracelet",
+     "x": 0.78,
+     "y": 0.8,
+     "s": 0.8,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А третьего нет.",
+     "А {третьего} нет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 5,
+    "m": "ИЮНЬ",
+    "year": 2026,
+    "y": 0.3
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Июнь двадцать шестого. Суд.",
+     "[Июнь 2026]. {Суд}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "prison",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Всем троим — по сорок семь месяцев тюрьмы.",
+     "Каждому — [47 месяцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А третий браслет так и не найден.",
+     "Браслет {не найден}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "helmet",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "dent": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Почти четыре года — мало или достаточно? Пиши!",
+     "[Мало] или [достаточно]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
