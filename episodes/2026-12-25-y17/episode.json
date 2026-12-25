@@ -1,0 +1,566 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золотой унитаз",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Из дворца вырвали золотой унитаз — за 5 минут 🚽\nВ сентябре 2019-го пятеро на угнанных машинах ворвались во дворец Бленхейм, где родился Черчилль, и за пять минут вырвали из труб работающий унитаз «Америка» из 98 кг золота. В 2025-м суд в Оксфорде приговорил организатора к ещё 4 годам тюрьмы, сообщника — к 27 месяцам, посредника — к условному сроку. Золото так и не нашли.\nНайдут ли хоть грамм золота? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #золото #Англия #кража",
+ "youtube": {
+  "title": "Из дворца вырвали золотой унитаз — за 5 минут 🚽 #shorts",
+  "tags": [
+   "золотой унитаз",
+   "Бленхейм",
+   "ограбление",
+   "кража",
+   "Черчилль",
+   "Англия",
+   "золото",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража золотого унитаза «Америка» (Маурицио Каттелан) из дворца Бленхейм, 14.09.2019; приговоры 05–06.2025; золото не найдено (YouTube y17)",
+  "source": "Checked 2026-12-25: RNZ/Reuters 14.06.2025 (14.09.2019 before dawn, 5 men, two stolen vehicles through locked wooden gates, window, smashed door, ripped from wall, 5 minutes; 98 kg 18-carat, insured £4.75m; Guggenheim 2016; organiser pleaded guilty, 4 years on top of ~20-year term; reconnaissance man 27 months, judge not sure he was present; gold never recovered, probably divided); SCMP/AP 13.06.2025 (sentencing 13.06.2025 Oxford Crown Court, 4 years / 27 months; believed chopped up and sold); ITV Meridian 19.05.2025 (sledgehammers; 98 kg; 20 kg sold in Birmingham Jewellery Quarter at £26,000/kg = £520,000 on 27.09.2019; middleman 21 months suspended + 240 h; one acquitted); CPS Thames & Chiltern 13.06.2025 (DNA in stolen car and on sledgehammer; ~30,000 pages incl. phone messages, voice notes; 4 years / 27 months). Names of convicts not used (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТОЙ|УНИТАЗ",
+   "subtitle": "Бленхейм, Англия · 14.09.2019",
+   "status": "ПРИГОВОР",
+   "bg": "palace",
+   "throne": 0,
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Из дворца вырывают золотой унитаз.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "98 КГ",
+    "label": "ЧИСТОЕ ЗОЛОТО",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Девяносто восемь килограммов золота.",
+     "[98 кг] золота."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — золото ищут до сих пор.",
+     "Золото ищут {до сих пор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ДВОРЕЦ",
+   "bg": "mansion",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "СЕНТЯБРЬ",
+    "year": 2019,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Англия. Дворец, где родился Черчилль.",
+     "[Англия]. Дворец [Черчилля]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "pipe": true
+    }
+   ],
+   "parts": [
+    [
+     "Здесь выставлен арт-объект «Америка».",
+     "Арт-объект [«Америка»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.22,
+     "s": 0.55,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И он по-настоящему работает.",
+     "Он {работает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 4750000,
+    "pre": "£",
+    "label": "СТРАХОВКА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Застрахован почти на пять миллионов фунтов.",
+     "Страховка — [£4,75 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НАЛЁТ",
+   "info": null,
+   "bg": "mansion",
+   "mood": "night",
+   "props": [],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Ночь на четырнадцатое сентября.",
+     "Ночь на [14 сентября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.15,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 260
+    },
+    {
+     "k": "car",
+     "x": -0.25,
+     "y": 0.86,
+     "s": 0.8,
+     "move": 260
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Две угнанные машины проламывают ворота.",
+     "{2 угнанные машины} — в ворота."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "bg": "palace",
+   "throne": 0,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.55
+    }
+   ],
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.82,
+     "y": 0.5,
+     "s": 0.6,
+     "swing": true
+    }
+   ],
+   "parts": [
+    [
+     "Пятеро бегут внутрь с кувалдами.",
+     "{5 человек} с кувалдами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "05:00",
+    "to": "04:40",
+    "label": "НАЛЁТ",
+    "y": 0.3
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "На всё — около пяти минут.",
+     "На всё — около [5 минут]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "palace",
+   "throne": 0,
+   "props": [
+    {
+     "k": "burstpipe",
+     "x": 0.3,
+     "y": 0.87,
+     "s": 0.9
+    },
+    {
+     "k": "goldtoilet",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "cam": "shake",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Унитаз вырывают прямо из труб.",
+     "Вырывают {прямо из труб}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "props": [
+    {
+     "k": "burstpipe",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "stamp": "УКРАДЕН",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Вода заливает старинный дворец.",
+     "Вода заливает {дворец}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "r": 80
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но воры оставляют след.",
+     "Но воры {оставляют след}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "black",
+   "props": [
+    {
+     "k": "dna",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "ДНК — на кувалде и в машине.",
+     "[ДНК] — на кувалде и в машине."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "style": "smart",
+     "ring": true
+    }
+   ],
+   "parts": [
+    [
+     "В телефоне организатора — тысячи сообщений.",
+     "В телефоне — {переписка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "melted": true,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "По версии обвинения, золото делят на части.",
+     "Золото {делят на части}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 520000,
+    "pre": "£",
+    "label": "ВЫРУЧКА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двадцать килограммов продают ювелирам.",
+     "[20 кг] — ювелирам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Суд — только через шесть лет.",
+     "Суд — через {6 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Организатор признаёт вину.",
+     "Организатор {признаёт вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "+4 ГОДА",
+    "label": "ОРГАНИЗАТОР",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Ему — ещё четыре года тюрьмы.",
+     "Ещё [4 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "27 МЕС",
+    "label": "СООБЩНИК",
+    "y": 0.26
+   },
+   "props": [],
+   "bg": "prison",
+   "parts": [
+    [
+     "Сообщнику — двадцать семь месяцев.",
+     "Сообщнику — [27 месяцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "palace",
+   "throne": 0,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "А золото так и не нашли.",
+     "Золото {не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "goldtoilet",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли хоть грамм? Пиши: да или нет.",
+     "Найдут? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
