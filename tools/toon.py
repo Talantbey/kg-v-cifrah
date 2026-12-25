@@ -7754,3 +7754,246 @@ def pr_fridge(c, x, y, s, t, o):
 
 PROPS.update(pinkgem=pr_pinkgem, fridge=pr_fridge)
 BGS.update(villa=bg_villa)
+
+
+# ---- crime21 2026-12-25 (fake Brad Pitt romance scam): chat phone, hospital bed, bank transfer, TV set
+
+def _wrap(c, s, fam, size, maxw):
+    words, lines, cur = str(s).split(), [], ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        if cur and tw(c, test, fam, size) > maxw:
+            lines.append(cur); cur = w
+        else:
+            cur = test
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def pr_chat(c, x, y, s, t, o):
+    """Smartphone with a messenger chat; y = centre. o.name: contact name in the header; o.msgs: list of
+    [text, side] (side "in" = left grey bubble from the contact, "out" = right blue bubble), popping in one by one
+    (o.every s apart, default 0.45); o.typing: animated «…» bubble at the end; o.photo: "hospital" | "selfie" — a photo
+    bubble (faceless man in a hospital bed / a faceless man in sunglasses); o.fake: red «ФЕЙК» bar; o.heart: hearts float
+    up; o.text: caption under the phone."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 440, C["red"] if o.get("fake") else C["cool"], 0.20)
+    src(c, "#0B0E14"); rrect(c, -200, -390, 400, 780, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -200, -390, 400, 780, 50); c.stroke()
+    c.save(); rrect(c, -180, -360, 360, 720, 32); c.clip()
+    src(c, "#0E1626"); c.paint()
+    src(c, "#1A2740"); c.rectangle(-180, -360, 360, 110); c.fill()
+    src(c, "#2C3D5E"); c.arc(-120, -300, 30, 0, 6.3); c.fill()
+    src(c, "#9FB0CF"); c.arc(-120, -310, 11, 0, 6.3); c.fill()
+    c.move_to(-138, -282); c.curve_to(-136, -300, -104, -300, -102, -282); c.close_path(); c.fill()
+    nm = o.get("name", "БРЭД")
+    fs = 34
+    while tw(c, nm, HEADF, fs) > 230 and fs > 20:
+        fs -= 2
+    label(c, nm, -76, -296, fs, "#FFFFFF", HEADF, align="l", shadow=False)
+    label(c, "в сети", -76, -262, 22, "#5FD48A", LABF, align="l", shadow=False)
+    yy = -225
+    every = o.get("every", 0.45)
+    items = list(o.get("msgs", []))
+    if o.get("photo"):
+        items.append(["__photo__", "in"])
+    for i, (txt, side) in enumerate(items):
+        k = sm(p(t, 0.15 + i * every, 0.25))
+        if k <= 0:
+            break
+        if txt == "__photo__":
+            bw, bh = 250, 250
+            bx = -160
+            c.save(); c.translate(0, (1 - k) * 30)
+            src(c, "#24324D", k); rrect(c, bx, yy, bw, bh, 18); c.fill()
+            src(c, "#DCE6F2", k); rrect(c, bx + 12, yy + 12, bw - 24, bh - 24, 10); c.fill()
+            if o["photo"] == "hospital":
+                src(c, "#8FA8C8", k); rrect(c, bx + 30, yy + 150, 190, 22, 6); c.fill()          # bed
+                src(c, "#FFFFFF", k); rrect(c, bx + 34, yy + 128, 60, 28, 10); c.fill()          # pillow
+                src(c, "#1B2233", k); c.arc(bx + 66, yy + 118, 22, 0, 6.3); c.fill()             # head
+                src(c, "#6E8FB8", k); rrect(c, bx + 84, yy + 120, 130, 34, 14); c.fill()         # blanket
+                src(c, "#55606F", k); c.set_line_width(4); c.move_to(bx + 205, yy + 150); c.line_to(bx + 205, yy + 40); c.stroke()
+                src(c, "#9CD3F0", k); rrect(c, bx + 190, yy + 40, 30, 44, 8); c.fill()           # IV bag
+                src(c, C["red"], k); c.set_line_width(3)
+                c.move_to(bx + 30, yy + 60)
+                for j in range(8):
+                    c.line_to(bx + 40 + j * 16, yy + 60 + (-24 if j % 3 == 1 else 10 if j % 3 == 2 else 0))
+                c.stroke()
+            else:
+                draw_person(c, bx + bw / 2, yy + bh - 12, 260, "stand", t, 1, ("tie",), "man", col="#1B2233", rim="none")
+                src(c, "#000000", k); rrect(c, bx + bw / 2 - 26, yy + 50, 52, 12, 5); c.fill()
+            c.restore()
+            yy += bh + 18
+            continue
+        fsz = 34
+        lines = _wrap(c, txt, LABF, fsz, 268)
+        bw = max(tw(c, ln, LABF, fsz) for ln in lines) + 40
+        bh = len(lines) * 44 + 26
+        bx = -160 if side == "in" else 160 - bw
+        c.save(); c.translate(0, (1 - k) * 30)
+        src(c, "#2A3550" if side == "in" else "#2F7BFF", k); rrect(c, bx, yy, bw, bh, 20); c.fill()
+        for j, ln in enumerate(lines):
+            label(c, ln, bx + 20, yy + 50 + j * 44, fsz, "#FFFFFF", LABF, a=k, align="l", shadow=False)
+        c.restore()
+        yy += bh + 16
+    if o.get("typing") and p(t, 0.15 + len(items) * every, 0.2) > 0:
+        src(c, "#2A3550"); rrect(c, -160, yy, 110, 56, 22); c.fill()
+        for j in range(3):
+            a = 0.4 + 0.6 * abs(math.sin(t * 5 + j * 0.8))
+            src(c, "#FFFFFF", a); c.arc(-128 + j * 24, yy + 28, 8, 0, 6.3); c.fill()
+    if o.get("fake"):
+        c.save(); c.translate(0, 40); c.rotate(-0.2)
+        src(c, C["red"], 0.92); c.rectangle(-260, -45, 520, 90); c.fill()
+        label(c, o.get("stamp", "ФЕЙК"), 0, 18, 56, "#FFFFFF", HEADF, shadow=False)
+        c.restore()
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -378, 100, 22, 11); c.fill()
+    if o.get("heart"):
+        for j in range(5):
+            ph = (t * 0.5 + j / 5) % 1
+            hx = 230 + 40 * math.sin(j * 2.1 + t)
+            hy = 300 - ph * 600
+            src(c, C["red"], 0.9 * (1 - ph))
+            c.save(); c.translate(hx if j % 2 else -hx, hy); c.scale(0.6 + 0.4 * (j % 3) / 2, 0.6 + 0.4 * (j % 3) / 2)
+            c.move_to(0, 30); c.curve_to(-60, -10, -30, -50, 0, -20); c.curve_to(30, -50, 60, -10, 0, 30); c.fill()
+            c.restore()
+    if o.get("text"):
+        label(c, o["text"], 0, 480, 56, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_hospital(c, x, y, s, t, o):
+    """Hospital bed with a faceless patient under a blanket, IV drip and a heart monitor with a moving line;
+    y = floor line; o.fake: the whole scene is drawn as a glitching 'generated picture' with a red «ИИ» tag."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glitch = o.get("fake")
+    if glitch and (t * 6) % 1 < 0.15:
+        c.translate(8 * math.sin(t * 50), 0)
+    src(c, "#5A6578"); c.set_line_width(10)
+    for lx in (-300, 300):
+        c.move_to(lx, 0); c.line_to(lx, -150); c.stroke()
+    src(c, "#AFC2DA"); rrect(c, -320, -190, 640, 50, 12); c.fill()
+    src(c, "#E9F0F8"); rrect(c, -300, -250, 160, 70, 26); c.fill()
+    src(c, C["sil"]); c.arc(-210, -265, 52, 0, 6.3); c.fill()
+    src(c, "#6E8FB8"); c.move_to(-170, -190); c.curve_to(-120, -290, 260, -270, 310, -190); c.close_path(); c.fill()
+    src(c, "#5A79A3"); c.set_line_width(5)
+    for k in range(3):
+        c.move_to(-60 + k * 110, -260); c.curve_to(-40 + k * 110, -230, -40 + k * 110, -215, -60 + k * 110, -192); c.stroke()
+    src(c, "#7A8698"); c.set_line_width(8); c.move_to(390, 0); c.line_to(390, -520); c.stroke()
+    c.move_to(350, -520); c.line_to(430, -520); c.stroke()
+    src(c, "#9CD3F0", 0.85); rrect(c, 365, -510, 50, 80, 12); c.fill()
+    src(c, "#C8E6F5"); c.set_line_width(3); c.move_to(390, -430); c.curve_to(390, -330, 200, -330, 120, -250); c.stroke()
+    mx, my = -420, -560
+    src(c, "#11151F"); rrect(c, mx, my, 280, 180, 16); c.fill()
+    src(c, "#06140C"); rrect(c, mx + 14, my + 14, 252, 152, 8); c.fill()
+    src(c, "#38E07B"); c.set_line_width(4)
+    c.save(); rrect(c, mx + 14, my + 14, 252, 152, 8); c.clip()
+    off = (t * 160) % 120
+    c.move_to(mx + 14, my + 90)
+    for j in range(0, 300, 6):
+        xx = mx + 14 + j
+        ph = (j + off) % 120
+        dy = -55 if 50 < ph < 56 else 35 if 56 <= ph < 62 else 0
+        c.line_to(xx, my + 90 + dy)
+    c.stroke(); c.restore()
+    label(c, o.get("bpm", "92"), mx + 230, my + 50, 30, "#38E07B", HEADF, shadow=False)
+    if glitch:
+        for k in range(4):
+            yy = -560 + ((t * 300 + k * 157) % 620)
+            src(c, "#86B6FF", 0.18); c.rectangle(-460, yy, 920, 10); c.fill()
+        c.save(); c.translate(240, -470); c.rotate(-0.12)
+        src(c, C["red"], 0.95); rrect(c, -90, -44, 180, 88, 14); c.fill()
+        label(c, o.get("tag", "ИИ"), 0, 18, 54, "#FFFFFF", HEADF, shadow=False)
+        c.restore()
+    if o.get("text"):
+        label(c, o["text"], 0, 90, 56, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_transfer(c, x, y, s, t, o):
+    """Phone with a bank-transfer screen; y = centre. o.amount: e.g. «9 000 €» (or o.to / o.from for a counting
+    number with o.suf), o.dest: destination line (e.g. «СЧЁТ В ТУРЦИИ»), o.status: line under the green check
+    (default «ОТПРАВЛЕНО»), o.text: caption under the phone."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 430, "#38E07B", 0.16)
+    src(c, "#0B0E14"); rrect(c, -190, -380, 380, 760, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -190, -380, 380, 760, 50); c.stroke()
+    c.save(); rrect(c, -170, -350, 340, 700, 32); c.clip()
+    src(c, "#0F1B2E"); c.paint()
+    label(c, "ПЕРЕВОД", 0, -270, 36, "#AFC0DD", HEADF, shadow=False)
+    if "to" in o:
+        k = sm(p(t, 0.1, 1.0))
+        v = int(o.get("from", 0) + (o["to"] - o.get("from", 0)) * k)
+        amt = "{:,}".format(v).replace(",", " ") + o.get("suf", " €")
+    else:
+        amt = o.get("amount", "9 000 €")
+    fs = 64
+    while tw(c, amt, HEADF, fs) > 300 and fs > 30:
+        fs -= 2
+    label(c, amt, 0, -160, fs, "#FFFFFF", HEADF, shadow=False)
+    src(c, "#1F2C45"); rrect(c, -140, -110, 280, 70, 16); c.fill()
+    d = o.get("dest", "ПОЛУЧАТЕЛЬ")
+    ds = 26
+    while tw(c, d, LABF, ds) > 260 and ds > 16:
+        ds -= 1
+    label(c, d, 0, -66, ds, "#FFC83D", LABF, shadow=False)
+    k = sm(p(t, 0.5, 0.4))
+    src(c, "#38E07B", k); c.arc(0, 90, 80 * (0.6 + 0.4 * k), 0, 6.3); c.fill()
+    if k > 0:
+        src(c, "#FFFFFF", k); c.set_line_width(16); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.move_to(-36, 90); c.line_to(-8, 118); c.line_to(42, 62); c.stroke()
+    label(c, o.get("status", "ОТПРАВЛЕНО"), 0, 220, 32, "#38E07B", HEADF, a=k, shadow=False)
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -368, 100, 22, 11); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 470, 56, C["yel"], HEADF)
+    c.restore()
+
+
+def pr_tv(c, x, y, s, t, o):
+    """Flat TV on a stand; y = bottom. Screen: a faceless woman silhouette in a studio with a red «ЭФИР» tag and a
+    news ticker o.ticker; o.laugh: laughing «ХА-ХА» bubbles and emoji pop around it; o.off: the screen goes dark
+    with «УДАЛЕНО» (removed)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -330, 520, C["cool"], 0.22)
+    src(c, "#2A2F3A"); c.move_to(-140, 0); c.line_to(140, 0); c.line_to(40, -60); c.line_to(-40, -60); c.close_path(); c.fill()
+    src(c, "#0A0C12"); rrect(c, -420, -620, 840, 520, 20); c.fill()
+    c.save(); rrect(c, -395, -595, 790, 470, 8); c.clip()
+    if o.get("off"):
+        src(c, "#05060A"); c.paint()
+        label(c, o.get("offtext", "УДАЛЕНО"), 0, -340, 70, C["red"], HEADF, shadow=False)
+    else:
+        g = cairo.LinearGradient(0, -595, 0, -125); g.add_color_stop_rgb(0, *rgb("#2B4A7A")[:3]); g.add_color_stop_rgb(1, *rgb("#122038")[:3])
+        c.set_source(g); c.paint()
+        for k in range(6):
+            src(c, "#86B6FF", 0.08); c.rectangle(-395 + k * 140, -595, 60, 470); c.fill()
+        draw_person(c, 0, -125, 400, "sit", t, 1, (), "woman", col="#0B101C", rim="warm")
+        src(c, C["red"]); rrect(c, -370, -570, 130, 50, 8); c.fill()
+        label(c, "ЭФИР", -305, -533, 30, "#FFFFFF", HEADF, shadow=False)
+        src(c, "#E5262A"); c.rectangle(-395, -190, 790, 65); c.fill()
+        tk = o.get("ticker", "СЕНСАЦИЯ")
+        tx = 400 - ((t * 220) % (tw(c, tk, HEADF, 34) + 800))
+        label(c, tk, tx, -145, 34, "#FFFFFF", HEADF, align="l", shadow=False)
+    c.restore()
+    if o.get("laugh"):
+        for j, (lx, ly, txt) in enumerate(((-470, -660, "ХА-ХА"), (330, -700, "😂"), (430, -380, "ЛОЛ"), (-500, -300, "😂"), (0, -760, "ХА-ХА"))):
+            k = pop(t, 0.2 + j * 0.25)
+            if k <= 0:
+                continue
+            c.save(); c.translate(lx, ly + 8 * math.sin(t * 3 + j)); c.scale(k, k)
+            if txt == "😂":
+                src(c, "#FFC83D"); c.arc(0, 0, 60, 0, 6.3); c.fill()
+                src(c, "#3A2A10"); c.set_line_width(7)
+                c.move_to(-34, -14); c.line_to(-14, -6); c.stroke(); c.move_to(34, -14); c.line_to(14, -6); c.stroke()
+                src(c, "#3A2A10"); c.move_to(-34, 12); c.curve_to(-20, 50, 20, 50, 34, 12); c.close_path(); c.fill()
+                src(c, "#5FB8FF"); c.arc(-46, 6, 10, 0, 6.3); c.fill(); c.arc(46, 6, 10, 0, 6.3); c.fill()
+            else:
+                w = tw(c, txt, HEADF, 44) + 50
+                src(c, "#FFFFFF"); rrect(c, -w / 2, -40, w, 80, 30); c.fill()
+                label(c, txt, 0, 16, 44, C["ink"], HEADF, shadow=False)
+            c.restore()
+    c.restore()
+
+
+PROPS.update(chat=pr_chat, hospital=pr_hospital, transfer=pr_transfer, tv=pr_tv)

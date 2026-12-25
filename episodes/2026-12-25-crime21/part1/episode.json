@@ -1,0 +1,502 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фальшивый Брэд Питт",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Фальшивый Брэд Питт — часть 1 из 3\nФранцуженке пишет «мама Брэда Питта», а на следующий день — сам «Брэд». Селфи, паспорт, стихи каждый день и предложение руки и сердца. Потом — подарки, застрявшие на таможне, и первые 9 000 евро. А однажды ночью ей приходит письмо от врача.\nКак думаете, что в этом письме? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто знакомится в интернете.\n\n#криминал #реальныеистории #truecrime #мошенничество #аферы #брэдпитт #искусственныйинтеллект #новости",
+ "package": {
+  "title": "Фальшивый Брэд Питт — часть 1",
+  "source": "AI 'Brad Pitt' romance scam, France (contact from 02.2023; TF1 'Sept à huit' 12.01.2025). Cross-checked 2026-12-25: Euronews 15.01.2025 (victim 53, interior designer, divorcing a millionaire; fake 'mother' wrote first; AI photos of Pitt in hospital with kidney cancer; doctor email; customs fee ~€9,000 for luxury bag; accounts frozen by divorce from Jolie; ~€800k to account in Turkey; total €830k; realised summer 2024 (Pitt with Inès de Ramon); TF1 12.01.2025; Toulouse FC and Netflix France jokes deleted, TF1 pulled segment over harassment); Fortune 16.01.2025 (AI selfies incl. hospital bed; 'kidney treatment'; Pitt rep to EW: 'It's awful that scammers take advantage of fans' strong connection with celebrities'; TF1 pulled report; Toulouse FC/Netflix posts deleted; Spain 09.2024: 5 arrested, 2 women); NZ Herald (Feb 2023 Instagram after ski photos; 'Jane Etta Pitt': 'My son needs a woman like you'; next day 'Brad' wrote; passport images, AI photos; ~18 months daily; poems, love; €9,000 customs; doctor 'fighting to survive'; realised summer 2024); ProtoThema/AFP 17.01.2025 (start Feb 2023, Instagram, ski; complaint La Réunion; financial police; no suspect identified); Konbini/AFP 17.01.2025 + Paris Match BE 17.01.2025 (investigation opened in La Réunion, brigade financière, 'aucun suspect n'est identifié', tracing accounts); DH 11.02.2025 + NeozOne 09.02.2025 + Konbini 21.01.2025 (private scam-hunter, ex-scammer, claims scammer in Nigeria; not confirmed by police); ABC7 / Time / SCMP 09.2024 (Spain, Guardia Civil 'Operation Bralina', 2 women, €325k, 5 arrested). Search 2026-12-25 found no report of arrests in the French case. Victim not named; scammers unidentified."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|БРЭД ПИТТ",
+   "subtitle": "ФРАНЦИЯ · 12.01.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "city",
+   "figs": [],
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.72,
+     "name": "МАМА БРЭДА ПИТТА",
+     "msgs": [
+      [
+       "Моему сыну нужна такая женщина, как ты",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Мать Брэда Питта пишет ей в Инстаграм.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 830000,
+    "suf": " €",
+    "label": "ЦЕНА ПЕРЕПИСКИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Цена переписки — восемьсот тридцать тысяч евро.",
+     "Цена переписки — [830 000 евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А кто ей писал — неизвестно до сих пор.",
+     "А кто ей писал — {неизвестно} до сих пор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. ЗНАКОМСТВО",
+   "info": {
+    "k": "big",
+    "text": "02.2023",
+    "label": "ФРАНЦИЯ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Франция. Февраль двадцать третьего.",
+     "[Франция]. Февраль 2023-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "study",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Ей пятьдесят три. Дизайнер интерьеров.",
+     "Ей 53. [Дизайнер интерьеров]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "forest",
+   "fx": [
+    "snow"
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "warm",
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Она выкладывает фото с лыжного курорта.",
+     "Она выкладывает фото с [лыжного курорта]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "МАМА БРЭДА ПИТТА",
+     "msgs": [
+      [
+       "Моему сыну нужна такая женщина, как ты",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Пишет женщина: я мама Брэда Питта.",
+     "Пишет женщина: «я {мама Брэда Питта}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Привет. Мама рассказала мне о тебе",
+       "in"
+      ]
+     ],
+     "typing": true
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На следующий день пишет сам «Брэд».",
+     "На следующий день пишет сам [«Брэд»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Это я. Смотри",
+       "in"
+      ]
+     ],
+     "photo": "selfie"
+    },
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "text": "W. B. PITT",
+     "in": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Приходят селфи. И фото паспорта.",
+     "Приходят [селфи]. И фото {паспорта}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ИИ"
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но снимки сделал искусственный интеллект.",
+     "Но снимки сделал {искусственный интеллект}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "sticker": "2. РОМАН",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Доброе утро, любимая",
+       "in"
+      ],
+      [
+       "Доброе утро!",
+       "out"
+      ]
+     ],
+     "heart": true
+    }
+   ],
+   "parts": [
+    [
+     "Они переписываются каждый день.",
+     "Они переписываются [каждый день]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Стихи, любовь. Он зовёт её замуж.",
+     "Стихи, любовь. Он зовёт её [замуж]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "club",
+   "sticker": "3. ПОДАРКИ",
+   "props": [
+    {
+     "k": "handbag",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Он хочет прислать ей дорогие подарки.",
+     "Он хочет прислать ей [дорогие подарки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handbag",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0
+    },
+    {
+     "k": "barrier",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Но подарки застряли на таможне.",
+     "Но подарки {застряли на таможне}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "СЧЁТ ЗАМОРОЖЕН"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "А его счета заморожены.",
+     "А его счета {заморожены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.8,
+     "text": "РАЗВОД"
+    }
+   ],
+   "parts": [
+    [
+     "Якобы из-за развода с Анджелиной Джоли.",
+     "Якобы из-за {развода} с Анджелиной Джоли."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "transfer",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "amount": "9 000 €",
+     "dest": "ТАМОЖЕННАЯ ПОШЛИНА"
+    }
+   ],
+   "parts": [
+    [
+     "Пошлину платит она. Девять тысяч евро.",
+     "Пошлину платит она. [9 000 евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но это было только начало.",
+     "Но это было {только начало}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Однажды ночью приходит письмо.",
+     "Однажды ночью приходит {письмо}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "ДОКТОР",
+     "msgs": [],
+     "typing": true
+    }
+   ],
+   "frame": "close",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Отправитель — врач.",
+     "Отправитель — {врач}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "boom",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "ДОКТОР",
+     "msgs": [],
+     "typing": true,
+     "fake": false
+    }
+   ],
+   "parts": [
+    [
+     "Она открывает его. И читает первую строчку…",
+     "Она открывает его. И читает {первую строчку}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

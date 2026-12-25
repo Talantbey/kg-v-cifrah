@@ -1,0 +1,478 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фальшивый Брэд Питт",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Фальшивый Брэд Питт — часть 3 из 3\nСелфи, больница, паспорт — всё было фальшивкой, созданной искусственным интеллектом. Её история выходит в эфир, над ней смеётся вся страна, и канал снимает сюжет из-за травли. Финансовая полиция ищет счета, а в Испании за такую же схему уже задержали пятерых.\nНайдут ли фальшивого Брэда? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто знакомится в интернете.\n\n#криминал #реальныеистории #truecrime #мошенничество #аферы #брэдпитт #дипфейк #новости",
+ "package": {
+  "title": "Фальшивый Брэд Питт — часть 3",
+  "source": "AI 'Brad Pitt' romance scam, France (contact from 02.2023; TF1 'Sept à huit' 12.01.2025). Cross-checked 2026-12-25: Euronews 15.01.2025 (victim 53, interior designer, divorcing a millionaire; fake 'mother' wrote first; AI photos of Pitt in hospital with kidney cancer; doctor email; customs fee ~€9,000 for luxury bag; accounts frozen by divorce from Jolie; ~€800k to account in Turkey; total €830k; realised summer 2024 (Pitt with Inès de Ramon); TF1 12.01.2025; Toulouse FC and Netflix France jokes deleted, TF1 pulled segment over harassment); Fortune 16.01.2025 (AI selfies incl. hospital bed; 'kidney treatment'; Pitt rep to EW: 'It's awful that scammers take advantage of fans' strong connection with celebrities'; TF1 pulled report; Toulouse FC/Netflix posts deleted; Spain 09.2024: 5 arrested, 2 women); NZ Herald (Feb 2023 Instagram after ski photos; 'Jane Etta Pitt': 'My son needs a woman like you'; next day 'Brad' wrote; passport images, AI photos; ~18 months daily; poems, love; €9,000 customs; doctor 'fighting to survive'; realised summer 2024); ProtoThema/AFP 17.01.2025 (start Feb 2023, Instagram, ski; complaint La Réunion; financial police; no suspect identified); Konbini/AFP 17.01.2025 + Paris Match BE 17.01.2025 (investigation opened in La Réunion, brigade financière, 'aucun suspect n'est identifié', tracing accounts); DH 11.02.2025 + NeozOne 09.02.2025 + Konbini 21.01.2025 (private scam-hunter, ex-scammer, claims scammer in Nigeria; not confirmed by police); ABC7 / Time / SCMP 09.2024 (Spain, Guardia Civil 'Operation Bralina', 2 women, €325k, 5 arrested). Search 2026-12-25 found no report of arrests in the French case. Victim not named; scammers unidentified."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|БРЭД ПИТТ",
+   "subtitle": "ФРАНЦИЯ · 12.01.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "stage",
+   "figs": [],
+   "props": [
+    {
+     "k": "tv",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "laugh": true,
+     "ticker": "ЕЁ ОБМАНУЛ «БРЭД ПИТТ»"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Над её историей смеётся вся Франция.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Её больше года обманывал фальшивый Брэд Питт.",
+     "Её обманывал {фальшивый Брэд Питт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "830 000 €",
+    "label": "ПОТЕРЯНО",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Она потеряла восемьсот тридцать тысяч евро.",
+     "Она потеряла [830 000 евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "1. ПРАВДА",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Я люблю тебя",
+       "in"
+      ]
+     ],
+     "photo": "hospital",
+     "fake": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Селфи, больница, паспорт — всё фальшивка.",
+     "Селфи, больница, паспорт — всё {фальшивка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [
+    {
+     "k": "hospital",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "fake": true
+    }
+   ],
+   "parts": [
+    [
+     "Снимки создал искусственный интеллект.",
+     "Снимки создал {искусственный интеллект}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.85,
+     "rim": "warm"
+    },
+    {
+     "k": "cop",
+     "pose": "sit",
+     "x": 0.68,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Она пишет заявление в полицию.",
+     "Она пишет [заявление в полицию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "sticker": "2. ЭФИР",
+   "bg": "stage",
+   "props": [
+    {
+     "k": "tv",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "ticker": "ЕЁ ОБМАНУЛ «БРЭД ПИТТ»"
+    }
+   ],
+   "parts": [
+    [
+     "Январь двадцать пятого. Её историю показывают по телевизору.",
+     "Январь 2025-го. Её историю показывают [по ТВ]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "tv",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "laugh": true,
+     "ticker": "ЕЁ ОБМАНУЛ «БРЭД ПИТТ»"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Соцсети взрываются насмешками.",
+     "Соцсети {взрываются насмешками}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "ФУТБОЛЬНЫЙ КЛУБ",
+     "msgs": [
+      [
+       "Брэд сказал, что придёт на наш стадион. А вы?",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Шутит даже футбольный клуб.",
+     "Шутит даже {футбольный клуб}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "NETFLIX ФРАНЦИЯ",
+     "msgs": [
+      [
+       "Четыре фильма с Брэдом Питтом. По-настоящему бесплатно",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "И французский Нетфликс.",
+     "И французский {Netflix}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но тут шутки резко заканчиваются.",
+     "Но тут шутки {резко заканчиваются}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "stage",
+   "props": [
+    {
+     "k": "tv",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "off": true
+    }
+   ],
+   "stamp": "ТРАВЛЯ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Канал снимает сюжет: женщину травят.",
+     "Сюжет снимают: женщину {травят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "ПРЕДСТАВИТЕЛЬ ПИТТА",
+     "msgs": [
+      [
+       "Ужасно, когда мошенники пользуются любовью фанатов",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Люди Питта: ужасно, когда мошенники пользуются любовью фанатов.",
+     "Люди Питта: «ужасно, когда {мошенники} пользуются любовью фанатов»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "sticker": "3. СЛЕД",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Финансовая полиция ищет счета.",
+     "Финансовая полиция ищет [счета]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.2,
+      "ФРАНЦИЯ"
+     ],
+     [
+      0.4,
+      0.4,
+      "НИГЕРИЯ?"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Частный сыщик: след ведёт в Нигерию.",
+     "Частный сыщик: след ведёт в {Нигерию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Полиция это не подтверждала.",
+     "Полиция это {не подтверждала}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "А в Испании похожую схему раскрыли.",
+     "А в [Испании] похожую схему раскрыли."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 5,
+    "label": "ЗАДЕРЖАНЫ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Там задержали пятерых.",
+     "Там [задержали пятерых]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "stamp": "НЕ РАСКРЫТО",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Во Франции, на декабрь двадцать шестого, арестов не известно.",
+     "Во Франции на декабрь 2026-го арестов {не известно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Деньги не вернули.",
+     "Деньги {не вернули}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли фальшивого Брэда? Пиши: да или нет.",
+     "Найдут ли «Брэда»? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

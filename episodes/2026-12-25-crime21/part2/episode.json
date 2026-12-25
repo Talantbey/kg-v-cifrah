@@ -1,0 +1,563 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фальшивый Брэд Питт",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Фальшивый Брэд Питт — часть 2 из 3\n«Брэд» в больнице: врач пишет, что он борется за жизнь, а счета для лечения заморожены. Француженка как раз разводится с мужем-миллионером — и переводит деньги на счёт в Турции, снова и снова. Всего 830 000 евро. А летом 2024-го она открывает новости.\nВаша версия — она поверит «Брэду» снова или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто верит всему в интернете.\n\n#криминал #реальныеистории #truecrime #мошенничество #аферы #брэдпитт #дипфейк #новости",
+ "package": {
+  "title": "Фальшивый Брэд Питт — часть 2",
+  "source": "AI 'Brad Pitt' romance scam, France (contact from 02.2023; TF1 'Sept à huit' 12.01.2025). Cross-checked 2026-12-25: Euronews 15.01.2025 (victim 53, interior designer, divorcing a millionaire; fake 'mother' wrote first; AI photos of Pitt in hospital with kidney cancer; doctor email; customs fee ~€9,000 for luxury bag; accounts frozen by divorce from Jolie; ~€800k to account in Turkey; total €830k; realised summer 2024 (Pitt with Inès de Ramon); TF1 12.01.2025; Toulouse FC and Netflix France jokes deleted, TF1 pulled segment over harassment); Fortune 16.01.2025 (AI selfies incl. hospital bed; 'kidney treatment'; Pitt rep to EW: 'It's awful that scammers take advantage of fans' strong connection with celebrities'; TF1 pulled report; Toulouse FC/Netflix posts deleted; Spain 09.2024: 5 arrested, 2 women); NZ Herald (Feb 2023 Instagram after ski photos; 'Jane Etta Pitt': 'My son needs a woman like you'; next day 'Brad' wrote; passport images, AI photos; ~18 months daily; poems, love; €9,000 customs; doctor 'fighting to survive'; realised summer 2024); ProtoThema/AFP 17.01.2025 (start Feb 2023, Instagram, ski; complaint La Réunion; financial police; no suspect identified); Konbini/AFP 17.01.2025 + Paris Match BE 17.01.2025 (investigation opened in La Réunion, brigade financière, 'aucun suspect n'est identifié', tracing accounts); DH 11.02.2025 + NeozOne 09.02.2025 + Konbini 21.01.2025 (private scam-hunter, ex-scammer, claims scammer in Nigeria; not confirmed by police); ABC7 / Time / SCMP 09.2024 (Spain, Guardia Civil 'Operation Bralina', 2 women, €325k, 5 arrested). Search 2026-12-25 found no report of arrests in the French case. Victim not named; scammers unidentified."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|БРЭД ПИТТ",
+   "subtitle": "ФРАНЦИЯ · 12.01.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "cell",
+   "figs": [],
+   "props": [
+    {
+     "k": "hospital",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Брэд Питт присылает ей фото из больницы.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Француженка больше года переписывается с «Брэдом Питтом».",
+     "Француженка больше года пишет [«Брэду Питту»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "ПОЧТИ ВСЁ",
+    "label": "ОНА ОТДАСТ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сейчас она отдаст ему почти всё.",
+     "Сейчас она отдаст ему {почти всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "ДОКТОР",
+     "msgs": [
+      [
+       "Он в тяжёлом состоянии",
+       "in"
+      ],
+      [
+       "Он борется за жизнь",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Врач пишет: он борется за жизнь.",
+     "Врач пишет: он {борется за жизнь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "sticker": "1. БОЛЕЗНЬ",
+   "props": [
+    {
+     "k": "hospital",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Диагноз — рак почки.",
+     "Диагноз — {рак почки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "hospital",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На фото — он под капельницей.",
+     "На фото — он {под капельницей}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Нужны деньги на лечение.",
+     "Нужны [деньги] на лечение."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "СЧЁТ ЗАМОРОЖЕН"
+    }
+   ],
+   "parts": [
+    [
+     "А его счета всё ещё заморожены.",
+     "А его счета всё ещё {заморожены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут совпадает одна деталь.",
+     "И тут совпадает {одна деталь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.85,
+     "rim": "warm",
+     "dir": -1
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.7,
+     "s": 0.9,
+     "dir": 1,
+     "move": 60,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Она как раз разводится с мужем-миллионером.",
+     "Она разводится с [мужем-миллионером]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 8
+    }
+   ],
+   "parts": [
+    [
+     "У неё на счету — деньги после развода.",
+     "У неё на счету — [деньги] после развода."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПЕРЕВОДЫ",
+   "props": [
+    {
+     "k": "transfer",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "amount": "НА ЛЕЧЕНИЕ",
+     "dest": "СЧЁТ В ТУРЦИИ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Она переводит. Снова и снова.",
+     "Она {переводит}. Снова и снова."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.25,
+      "ФРАНЦИЯ"
+     ],
+     [
+      0.72,
+      0.36,
+      "ТУРЦИЯ"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Деньги уходят на счёт в Турции.",
+     "Деньги уходят на счёт в {Турции}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 830000,
+    "suf": " €",
+    "label": "ВСЕГО",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Всего — восемьсот тридцать тысяч евро.",
+     "Всего — [830 000 евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "heart",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но главный удар — ещё впереди.",
+     "Но {главный удар} — ещё впереди."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Скоро я приеду к тебе",
+       "in"
+      ],
+      [
+       "Жду!",
+       "out"
+      ]
+     ],
+     "heart": true
+    }
+   ],
+   "parts": [
+    [
+     "Он обещает: скоро приедет.",
+     "Он обещает: [скоро приедет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "ring",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "И они поженятся.",
+     "И они [поженятся]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": "3. НОВОСТИ",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "ЛЕТО 2024",
+    "label": "НОВОСТИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Лето две тысячи двадцать четвёртого.",
+     "Лето 2024-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Она открывает новости.",
+     "Она открывает [новости]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.8,
+     "text": "БРЭД ПИТТ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "На фото — настоящий Брэд Питт.",
+     "На фото — {настоящий} Брэд Питт."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.8,
+     "text": "НОВАЯ ПАРА"
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "А рядом с ним — другая женщина.",
+     "А рядом с ним — {другая женщина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Она смотрит на снимок.",
+     "Она смотрит на {снимок}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Я люблю тебя",
+       "in"
+      ]
+     ],
+     "typing": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Потом — на телефон.",
+     "Потом — на {телефон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.78,
+     "name": "БРЭД ПИТТ",
+     "msgs": [
+      [
+       "Я люблю тебя",
+       "in"
+      ]
+     ],
+     "typing": true
+    }
+   ],
+   "parts": [
+    [
+     "А «Брэд» уже печатает новое сообщение…",
+     "А «Брэд» уже {печатает} новое сообщение…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
