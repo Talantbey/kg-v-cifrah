@@ -1,0 +1,504 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Фальшивый суд",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Он 5 лет выносил приговоры — но суд был фальшивым ⚖️\nВ индийском штате Гуджарат мужчина, по версии полиции, с 2019 года выдавал себя за арбитра: офис как зал суда, помощники в роли юристов, «решения» по земельным спорам за плату. Раскрылось, когда клиент принёс такое решение в настоящий суд. В октябре 2024-го подозреваемого арестовали; обвинение — мошенничество и подлог, приговора пока нет.\nКто виноват: хитрый «судья» или слепая система? Пиши 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мошенничество #Индия #суд #афера",
+ "youtube": {
+  "title": "Он 5 лет выносил приговоры — но суд был фальшивым ⚖️ #shorts",
+  "tags": [
+   "фальшивый суд",
+   "фальшивый судья",
+   "Индия",
+   "Гуджарат",
+   "мошенничество",
+   "арбитраж",
+   "подлог",
+   "афера",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "«Фальшивый суд» в Гандинагаре (Гуджарат, Индия): самозваный арбитр с 2019 г. выносил «решения» по земельным спорам; решение 2019 г. о госземле в Палди (Ахмадабад) разоблачено в City Civil Court; FIR по заявлению регистратора, арест 21.10.2024; обвинения: мошенничество, подлог, злоупотребление доверием; проверка ~12 решений; приговор не найден (YouTube y19)",
+  "source": "Checked 2026-12-25: Business Standard/PTI 22.10.2024 (fake tribunal since 2019, orders 2019-2024; claimed arbitrator; courtroom paraphernalia; Paldi govt land award 2019 to a client who sued Ahmedabad Collector; exposed at City Civil Court hearing; registrar's complaint; FIR Karanj PS; arrested; cheating, forgery, criminal breach of trust, false info to public servants; at least a dozen false claims); Deccan Herald 21.10.2024 (same; 'created an environment of a court by keeping staff, advocates', himself as judge; land worth crores; dozen claims); ThePrint/PTI 22.10.2024 (office designed to look like a court; accomplices as court staff/lawyers; targeted people with land disputes pending in Ahmedabad civil court; took fees; at least 5 years; registrar Hardik Desai complaint; arrested); Gujarat Samachar 24.10 and 26.10.2024 (11-day police custody; no Bar Council registration; another FIR ordered — single source, not used); The Wire 24.10.2024 (arrested for running fake court in Gandhinagar ~6 years). No later status (bail/charge sheet/verdict) found; unconvicted — name not used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ФАЛЬШИВЫЙ|СУД",
+   "subtitle": "Гандинагар, Индия · 21.10.2024",
+   "status": "АРЕСТ",
+   "bg": "court",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.62,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "parts": [
+    [
+     "Судья выносит решение. Но суд — фальшивый.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "5 ЛЕТ",
+    "label": "ПО ВЕРСИИ ПОЛИЦИИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "По версии полиции, так длилось пять лет.",
+     "Так длилось [5 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — его выдало собственное решение.",
+     "Его выдало {его же решение}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. КАБИНЕТ",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "ГУДЖАРАТ",
+    "year": 2019,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Индия, штат Гуджарат.",
+     "[Индия]. Штат [Гуджарат]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Мужчина называет себя арбитром.",
+     "Он называет себя {арбитром}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.6,
+     "s": 0.7
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Его офис обставлен как зал суда.",
+     "Офис — как [зал суда]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.5,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.7,
+     "s": 0.5,
+     "rim": "cool",
+     "acc": [
+      "briefcase"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Помощники изображают юристов и персонал.",
+     "Помощники — {«юристы»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5
+    }
+   ],
+   "parts": [
+    [
+     "Клиенты — люди с земельными спорами.",
+     "Клиенты — {земельные споры}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Их дела ждут решения в настоящем суде.",
+     "Дела ждут [настоящего суда]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.4,
+     "n": 4
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он берёт плату — и выносит «решения».",
+     "Плата — и {«решение»}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЗЕМЛЯ",
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "ЗЕМЛЯ",
+    "year": 2019,
+    "y": 0.24
+   },
+   "bg": "map",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Один клиент хочет землю государства.",
+     "Клиент хочет землю {государства}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.6,
+     "s": 0.8,
+     "swing": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "«Судья» решает: земля — его.",
+     "«Судья»: земля — [его]."
+    ]
+   ],
+   "sticker": null,
+   "info": null
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "РЕШЕНИЕ"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но это решение его и погубит.",
+     "Это решение его {погубит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. РАЗОБЛАЧЕНИЕ",
+   "mood": "night",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "note"
+     ],
+     "move": 90
+    }
+   ],
+   "parts": [
+    [
+     "Клиент несёт его в настоящий суд.",
+     "Клиент идёт в [настоящий суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.45,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "РЕШЕНИЕ"
+    },
+    {
+     "k": "magnifier",
+     "x": 0.6,
+     "y": 0.64,
+     "s": 0.8,
+     "in": 0.2
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Юристы государства проверяют документ.",
+     "Документ {проверяют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "text": "РЕШЕНИЕ"
+    }
+   ],
+   "stamp": "ПОДДЕЛКА",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Выясняется: никакой он не арбитр.",
+     "Он {не арбитр}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Регистратор суда идёт в полицию.",
+     "Регистратор — [в полицию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Октябрь двадцать четвёртого. Арест.",
+     "[Октябрь 2024]. {Арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "МОШЕННИЧЕСТВО",
+     "ПОДЛОГ",
+     "ОБМАН ДОВЕРИЯ"
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Обвинение — мошенничество и подлог.",
+     "{Мошенничество} и {подлог}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "to": 12,
+    "label": "«РЕШЕНИЙ» НА ПРОВЕРКЕ",
+    "y": 0.26
+   },
+   "bg": "board",
+   "parts": [
+    [
+     "Полиция проверяет ещё дюжину его «решений».",
+     "Ещё [12] «решений»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "props": [],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Приговора, по последним данным, нет.",
+     "Приговора {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.8
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто виноват: хитрый «судья» или слепая система? Пиши!",
+     "[«Судья»] или {система}? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
