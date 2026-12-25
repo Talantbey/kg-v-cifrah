@@ -1,0 +1,638 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Алмаз за 25 миллионов",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Алмаз за 25 миллионов — часть 1 из 3\nДубай, 2025-й. Ювелиру привозят из Европы редчайший розовый алмаз — 21,25 карата, 25 миллионов долларов. Появляются посредники «богатого покупателя»: дорогие машины, встречи в пятизвёздочных отелях, даже известный эксперт по камням. Последний шаг — показ на частной вилле.\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #дубай #алмаз #мошенничество #расследование",
+ "package": {
+  "title": "Алмаз за 25 миллионов — часть 1",
+  "source": "Dubai pink diamond theft ('Operation Pink Diamond'), announced by Dubai Police 18.08.2025. Cross-checked 2026-12-25: Dubai Media Office 18.08.2025 (21.25 ct Fancy Intense pink, Excellent clarity/symmetry/polish, 0.01% rarity, certified by leading gemological institute, $25m, imported from Europe; jeweller in Dubai since 2005; gang planned >1 year, posed as intermediaries for a wealthy buyer, rented luxury cars, meetings in upscale hotels, brought a renowned diamond expert, persuaded him to take the stone out of secure storage, lured to a villa for viewing by the 'buyer', seized it and fled; task force; advanced technologies; 3 Asian suspects lived together, split up after; simultaneous raids; arrested within 8 hours; diamond hidden in a small refrigerator to be smuggled to an Asian country; owner: patrols within minutes); Gulf News 18.08.2025 (same: 21.25 ct, 0.01%, $25m, since 2005, >1 year, luxury cars, five-star hotels, expert, villa, task force within minutes, tracking technology, refrigerator bound for an Asian country, 8 hours); Gulf Today 18.08.2025 (same, 3-member gang, fridge, 8 hours); Khaleej Times 18.08.2025 (Dh91.8m, fake identities, year-long scheme, private villa, fridge, 3 arrested in 8 hours); CBS News 18.08.2025 (diamond trader, bogus inspection, 3 suspects from an unspecified Asian country, recovered before leaving UAE, CCTV released); Rapaport 19.08.2025 (same). Status: no reliable report found of charges/trial/verdict as of 25.12.2026 -> voice says 'подозреваемые', 'о приговоре не сообщалось'. No names (none published). Owner by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АЛМАЗ|ЗА $25 МЛН",
+   "subtitle": "ДУБАЙ, ОАЭ · 18.08.2025",
+   "status": "АРЕСТ",
+   "mood": "night",
+   "bg": "villa",
+   "figs": [],
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "box": true
+    }
+   ],
+   "parts": [
+    [
+     "Ювелир открывает футляр. Внутри — двадцать пять миллионов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "box": true,
+     "fake": true
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Через минуту футляр будет пуст.",
+     "Через минуту — {пусто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А найдут камень в самом странном месте.",
+     "Найдут его в [самом странном месте]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "props": [],
+   "sticker": "1. КАМЕНЬ",
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "АВГУСТА",
+    "year": 2025,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Дубай. Август две тысячи двадцать пятого.",
+     "[Дубай]. Август 2025."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "cushion": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Розовый алмаз — двадцать один с четвертью карата.",
+     "Розовый алмаз — [21,25 карата]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "0,01 %",
+    "label": "ШАНС НАЙТИ ТАКОЙ ЖЕ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Редкость — одна сотая процента.",
+     "Редкость — [0,01 %]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 25,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ЦЕНА КАМНЯ",
+    "y": 0.27
+   },
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.7,
+     "cushion": true
+    }
+   ],
+   "parts": [
+    [
+     "Цена — двадцать пять миллионов долларов.",
+     "Цена — [25 000 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "jeweller",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Хозяин — ювелир, в Дубае с две тысячи пятого.",
+     "Хозяин — [ювелир], в Дубае с [2005]-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.16,
+      "ЕВРОПА"
+     ],
+     [
+      0.72,
+      0.36,
+      "ДУБАЙ"
+     ]
+    ],
+    "label": "ДОСТАВКА"
+   },
+   "parts": [
+    [
+     "Камень только что привезли из Европы.",
+     "Камень привезли [из Европы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "sticker": "2. ПОКУПАТЕЛЬ",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И тут появляются посредники.",
+     "И тут — [посредники]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "point",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Они ищут камень для богатого клиента.",
+     "Для [богатого клиента]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "figs": [],
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "col": "#E8E8EE"
+    }
+   ],
+   "parts": [
+    [
+     "Дорогие машины напрокат.",
+     "[Дорогие машины] напрокат."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.25,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.75,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "5 ЗВЁЗД",
+    "label": "ОТЕЛИ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Встречи в пятизвёздочных отелях.",
+     "Встречи в [пятизвёздочных] отелях."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "1 ГОД+",
+    "label": "ПОДГОТОВКА",
+    "y": 0.27
+   },
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Он не знает: этот план готовят больше года.",
+     "Этот план готовят {больше года}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "mood": "night",
+   "sticker": "3. ЭКСПЕРТ",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.42,
+     "y": 0.68,
+     "s": 1.1
+    },
+    {
+     "k": "pinkgem",
+     "x": 0.6,
+     "y": 0.74,
+     "s": 0.55,
+     "cushion": true
+    }
+   ],
+   "parts": [
+    [
+     "Они даже приводят известного эксперта.",
+     "Даже [известный эксперт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Покупатель хочет увидеть камень.",
+     "Покупатель хочет [увидеть камень]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "hold",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Ювелира уговаривают достать его из хранилища.",
+     "Достать из [хранилища]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "sticker": "4. ВИЛЛА",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "walk",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "move": 60
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Показ — на частной вилле.",
+     "Показ — на [частной вилле]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.25,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.75,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Внутри его уже ждут трое.",
+     "Его ждут {трое}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9,
+     "box": true
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Он открывает футляр.",
+     "Он открывает [футляр]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.2,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.75,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Покупателя всё нет.",
+     "Покупателя {всё нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.2,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "point",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.75,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И один из троих тянется к футляру…",
+     "Один {тянется к футляру}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

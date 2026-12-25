@@ -7623,3 +7623,134 @@ def pr_birdtube(c, x, y, s, t, o):
 
 
 PROPS.update(bird=pr_bird, birdtube=pr_birdtube)
+
+
+# ---- Dubai villa at night, single big pink diamond, mini fridge (Instagram crime17 2026-12-25, Dubai pink diamond)
+
+def _palm(c, x, base, h, col, t, k=0):
+    sway = 0.04 * math.sin(t * 1.3 + k)
+    c.save(); c.translate(x, base)
+    src(c, col); c.set_line_width(16); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.move_to(0, 0); c.curve_to(10, -h * 0.4, -10, -h * 0.7, 18, -h); c.stroke()
+    c.translate(18, -h); c.rotate(sway)
+    for a in (-2.7, -2.2, -1.7, -1.2, -0.6, -0.1, 0.4):
+        c.save(); c.rotate(a)
+        c.move_to(0, 0); c.curve_to(60, -26, 120, -14, 170, 34); c.curve_to(120, 6, 60, 0, 0, 10); c.close_path(); c.fill()
+        c.restore()
+    c.restore()
+
+
+def bg_villa(ctx, t, cam, sc):
+    """Dubai at night: warm hazy sky, glittering skyline with one needle-like supertall tower, a modern white villa with
+    big lit glass windows, palm trees (ground 1660). sc.alarm -> red/blue flashes on the villa."""
+    with Layer(ctx, cam, 0.12) as c:
+        sky(c, "#0B0F2A", "#3A2A4A"); stars(c, t, 40, 600)
+        glow(c, 540, 1200, 900, "#F2A65A", 0.16)
+    with Layer(ctx, cam, 0.22) as c:
+        skyline(c, t, 31, 1300, 180, 480, "#1A1A36", win_p=0.35, win_a=0.75)
+        # needle supertall
+        src(c, "#20223F"); c.move_to(700, 1300); c.line_to(748, 600); c.line_to(758, 330); c.line_to(762, 200)
+        c.line_to(766, 330); c.line_to(776, 600); c.line_to(830, 1300); c.close_path(); c.fill()
+        for yy in range(420, 1280, 46):
+            src(c, C["win"], 0.55 + 0.3 * math.sin(t * 2 + yy)); c.rectangle(752 - (yy - 420) * 0.04, yy, 20 + (yy - 420) * 0.08, 8); c.fill()
+        c.arc(762, 205, 5, 0, 6.3); src(c, C["red"], 0.5 + 0.5 * math.sin(t * 3)); c.fill()
+    with Layer(ctx, cam, 0.4) as c:
+        src(c, "#0E1226"); c.rectangle(-400, 1300, W + 800, 400); c.fill()
+        # villa: two white cubes
+        src(c, "#C9CED9"); c.rectangle(120, 1060, 560, 600); c.fill()
+        src(c, "#B3B9C7"); c.rectangle(560, 1220, 420, 440); c.fill()
+        src(c, "#E4E8F0"); c.rectangle(100, 1040, 600, 26); c.fill(); c.rectangle(540, 1200, 460, 22); c.fill()
+        for wx, wy, ww, wh in ((160, 1110, 220, 200), (420, 1110, 220, 200), (160, 1360, 480, 230), (610, 1270, 320, 300)):
+            src(c, "#F7C979", 0.88); c.rectangle(wx, wy, ww, wh); c.fill()
+            src(c, "#FFE8B8", 0.35); c.rectangle(wx, wy, ww, wh * 0.3); c.fill()
+            src(c, "#8A8F9C"); c.set_line_width(6); c.rectangle(wx, wy, ww, wh); c.stroke()
+            c.move_to(wx + ww / 2, wy); c.line_to(wx + ww / 2, wy + wh); c.stroke()
+        glow(c, 420, 1400, 520, C["warm"], 0.14)
+        if sc.get("alarm"):
+            on = (t * 2.5) % 1 < 0.5
+            glow(c, 300, 1250, 600, C["red"] if on else "#3A7BFF", 0.28)
+    with Layer(ctx, cam, 0.55) as c:
+        _palm(c, 40, 1680, 560, "#0A0E1C", t, 0); _palm(c, 1010, 1680, 620, "#0A0E1C", t, 2)
+        ground(c, 1660, "#0A0F1E", "#151B30")
+        src(c, "#2A3A6A", 0.5); c.rectangle(-400, 1660, W + 800, 6); c.fill()
+
+
+def pr_pinkgem(c, x, y, s, t, o):
+    """One big pink cut diamond (≈ 300 px wide at s = 1), slowly turning and sparkling; y = centre.
+    o.cushion -> on a dark velvet cushion; o.box -> in an open black jewel case; o.text -> tag under it;
+    o.fake -> grey and dull (a missing stone outline)."""
+    c.save(); c.translate(x, y + 8 * math.sin(t * 1.5)); c.scale(s, s)
+    fake = o.get("fake")
+    if o.get("box"):
+        src(c, "#0B0B12"); rrect(c, -260, 40, 520, 170, 20); c.fill()                     # base
+        src(c, "#2A0F1E"); rrect(c, -230, 56, 460, 110, 14); c.fill()                     # velvet
+        src(c, "#14141E"); c.move_to(-260, 40); c.line_to(-230, -200); c.line_to(230, -200); c.line_to(260, 40); c.close_path(); c.fill()
+        src(c, "#2A0F1E"); c.move_to(-226, 20); c.line_to(-204, -176); c.line_to(204, -176); c.line_to(226, 20); c.close_path(); c.fill()
+        c.translate(0, 30)
+    if o.get("cushion"):
+        src(c, "#000000", 0.4); c.save(); c.scale(1, 0.2); c.arc(0, 760, 300, 0, 6.3); c.fill(); c.restore()
+        g = cairo.RadialGradient(-40, 120, 10, 0, 150, 300)
+        g.add_color_stop_rgb(0, *rgb("#3A1530")[:3]); g.add_color_stop_rgb(1, *rgb("#16081A")[:3])
+        c.save(); c.translate(0, 150); c.scale(1, 0.32); c.arc(0, 0, 280, 0, 6.3); c.restore(); c.set_source(g); c.fill()
+    if not fake:
+        glow(c, 0, 0, 380, "#FF6FB5", 0.32 + 0.06 * math.sin(t * 3))
+    k = 0.85 + 0.15 * math.cos(t * 1.2)                                                    # slow turn
+    r = 150
+    top, mid, bot = -r * 0.55, 0, r * 1.0
+    if fake:
+        src(c, "#9AA3B5", 0.6); c.set_line_width(8); c.set_dash([18, 14])
+        c.move_to(-r * k, mid); c.line_to(-r * 0.6 * k, top); c.line_to(r * 0.6 * k, top); c.line_to(r * k, mid)
+        c.line_to(0, bot); c.close_path(); c.stroke(); c.set_dash([])
+    else:
+        cols = ("#FFB3D6", "#FF7FB8", "#E2508F", "#FF99C8", "#C93A7A")
+        n = 6
+        for i in range(n):                                                                  # crown facets
+            a0 = -r * 0.6 * k + 1.2 * r * k * i / n; a1 = -r * 0.6 * k + 1.2 * r * k * (i + 1) / n
+            b0 = -r * k + 2 * r * k * i / n; b1 = -r * k + 2 * r * k * (i + 1) / n
+            src(c, cols[(i + int(t * 2)) % len(cols)]); c.move_to(a0, top); c.line_to(a1, top); c.line_to(b1, mid); c.line_to(b0, mid); c.close_path(); c.fill()
+        for i in range(n):                                                                  # pavilion facets
+            b0 = -r * k + 2 * r * k * i / n; b1 = -r * k + 2 * r * k * (i + 1) / n
+            src(c, cols[(i + 2 + int(t * 2)) % len(cols)]); c.move_to(b0, mid); c.line_to(b1, mid); c.line_to(0, bot); c.close_path(); c.fill()
+        src(c, "#FFE0EF"); c.move_to(-r * 0.6 * k, top); c.line_to(r * 0.6 * k, top); c.line_to(r * 0.45 * k, top + 14); c.line_to(-r * 0.45 * k, top + 14); c.close_path(); c.fill()
+        src(c, "#FFFFFF", 0.7); c.set_line_width(3)
+        c.move_to(-r * k, mid); c.line_to(r * k, mid); c.stroke()
+        src(c, "#FFFFFF", 0.85); c.move_to(-r * 0.5 * k, top + 4); c.line_to(-r * 0.15 * k, mid - 4); c.line_to(-r * 0.75 * k, mid - 4); c.close_path(); c.fill()
+        for j in range(4):                                                                  # twinkles
+            ph = (t * 1.7 + j * 0.37) % 1.0
+            if ph < 0.35:
+                sx, sy = (-90, -70, 80, 30)[j], (-60, 40, -40, 90)[j]; rr = 30 * math.sin(ph / 0.35 * math.pi)
+                src(c, "#FFFFFF", 0.95); c.set_line_width(4)
+                c.move_to(sx - rr, sy); c.line_to(sx + rr, sy); c.move_to(sx, sy - rr); c.line_to(sx, sy + rr); c.stroke()
+    if o.get("text"):
+        label(c, o["text"], 0, 260 if not o.get("box") else 230, 54, "#FFFFFF", HEADF)
+    c.restore()
+
+
+def pr_fridge(c, x, y, s, t, o):
+    """Small white mini-fridge (≈ 300×420 px at s = 1); y = ground. o.open -> door swung open, glowing inside,
+    with a pink diamond on the shelf; o.tag -> shipping label text on the side (e.g. «ЭКСПОРТ»)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 220, 0, 6.3); c.fill(); c.restore()
+    src(c, "#D9DEE8"); rrect(c, -150, -440, 300, 430, 24); c.fill()
+    src(c, "#AEB5C4"); c.rectangle(-150, -30, 300, 20); c.fill()
+    if o.get("open"):
+        src(c, "#EAF4FF"); rrect(c, -130, -420, 260, 380, 14); c.fill()
+        glow(c, 0, -230, 300, "#DDF0FF", 0.4)
+        src(c, "#B8C6D8"); c.rectangle(-130, -300, 260, 8); c.fill(); c.rectangle(-130, -170, 260, 8); c.fill()
+        pr_pinkgem(c, 0, -225, 0.3, t, {})
+        src(c, "#C9CFDB"); c.move_to(150, -440); c.line_to(300, -400); c.line_to(300, -40); c.line_to(150, -10); c.close_path(); c.fill()
+        src(c, "#9EA6B6"); c.set_line_width(4); c.move_to(150, -440); c.line_to(300, -400); c.line_to(300, -40); c.line_to(150, -10); c.stroke()
+    else:
+        src(c, "#8A92A3"); rrect(c, 104, -360, 16, 120, 8); c.fill()
+        src(c, "#FFFFFF", 0.35); rrect(c, -130, -420, 40, 360, 12); c.fill()
+    if o.get("tag"):
+        c.save(); c.translate(-20, -150); c.rotate(-0.06)
+        src(c, "#F2E2B8"); c.rectangle(-110, -50, 220, 100); c.fill()
+        src(c, "#7A6A4A"); c.set_line_width(3); c.rectangle(-110, -50, 220, 100); c.stroke()
+        label(c, o["tag"], 0, 0, 40, "#B5121B", HEADF, shadow=False)
+        c.restore()
+    c.restore()
+
+
+PROPS.update(pinkgem=pr_pinkgem, fridge=pr_fridge)
+BGS.update(villa=bg_villa)

@@ -1,0 +1,592 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Алмаз за 25 миллионов",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Алмаз за 25 миллионов — часть 2 из 3\nПокупателя не было: камень хватают прямо на вилле, и трое исчезают. Ювелир звонит 999, полиция за минуты собирает спецгруппу. Подозреваемые разбегаются по разным адресам, а алмаз в любой момент могут вывезти из страны. Начинается гонка со временем.\nВаша версия — успеет полиция или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #дубай #алмаз #мошенничество #расследование",
+ "package": {
+  "title": "Алмаз за 25 миллионов — часть 2",
+  "source": "Dubai pink diamond theft ('Operation Pink Diamond'), announced by Dubai Police 18.08.2025. Cross-checked 2026-12-25: Dubai Media Office 18.08.2025 (21.25 ct Fancy Intense pink, Excellent clarity/symmetry/polish, 0.01% rarity, certified by leading gemological institute, $25m, imported from Europe; jeweller in Dubai since 2005; gang planned >1 year, posed as intermediaries for a wealthy buyer, rented luxury cars, meetings in upscale hotels, brought a renowned diamond expert, persuaded him to take the stone out of secure storage, lured to a villa for viewing by the 'buyer', seized it and fled; task force; advanced technologies; 3 Asian suspects lived together, split up after; simultaneous raids; arrested within 8 hours; diamond hidden in a small refrigerator to be smuggled to an Asian country; owner: patrols within minutes); Gulf News 18.08.2025 (same: 21.25 ct, 0.01%, $25m, since 2005, >1 year, luxury cars, five-star hotels, expert, villa, task force within minutes, tracking technology, refrigerator bound for an Asian country, 8 hours); Gulf Today 18.08.2025 (same, 3-member gang, fridge, 8 hours); Khaleej Times 18.08.2025 (Dh91.8m, fake identities, year-long scheme, private villa, fridge, 3 arrested in 8 hours); CBS News 18.08.2025 (diamond trader, bogus inspection, 3 suspects from an unspecified Asian country, recovered before leaving UAE, CCTV released); Rapaport 19.08.2025 (same). Status: no reliable report found of charges/trial/verdict as of 25.12.2026 -> voice says 'подозреваемые', 'о приговоре не сообщалось'. No names (none published). Owner by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АЛМАЗ|ЗА $25 МЛН",
+   "subtitle": "ДУБАЙ, ОАЭ · 18.08.2025",
+   "status": "АРЕСТ",
+   "mood": "danger",
+   "bg": "villa",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.75,
+     "name": "999",
+     "mode": "incoming"
+    }
+   ],
+   "parts": [
+    [
+     "Ювелир стоит у пустого футляра и набирает девять-девять-девять.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "АВГУСТА",
+    "year": 2025,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Дубай, две тысячи двадцать пятый.",
+     "[Дубай], 2025."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "cushion": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Украден розовый алмаз за двадцать пять миллионов.",
+     "Украден алмаз за [$25 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "props": [],
+   "sticker": "1. КРАЖА",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "run",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "move": 200
+    },
+    {
+     "k": "man",
+     "x": 0.55,
+     "pose": "run",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "move": 220
+    },
+    {
+     "k": "man",
+     "x": 0.8,
+     "pose": "run",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "move": 210
+    }
+   ],
+   "cam": "shake",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Трое хватают камень и убегают.",
+     "Трое [хватают камень] — и бегут."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "stamp": "ОБМАН",
+   "stamp_at": 0.3,
+   "bg": "mansion",
+   "parts": [
+    [
+     "Никакого покупателя не было.",
+     "Покупателя {не было}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "col": "#E8E8EE"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Машины, отели — всё было ловушкой.",
+     "Машины, отели — всё {ловушка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "2. ЗВОНОК",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.7,
+     "name": "ПОЛИЦИЯ 999",
+     "mode": "active",
+     "wave": true
+    }
+   ],
+   "parts": [
+    [
+     "Он звонит в полицию.",
+     "Он звонит в [полицию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Патрули приезжают через считаные минуты.",
+     "Патрули — за [считаные минуты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "fx": [],
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.4,
+     "pose": "point",
+     "s": 0.85
+    },
+    {
+     "k": "cop",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но воров уже нет.",
+     "Воров {уже нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "До кражи трое жили вместе.",
+     "До кражи — [жили вместе]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.18,
+      "1"
+     ],
+     [
+      0.55,
+      0.36,
+      "2"
+     ],
+     [
+      0.8,
+      0.2,
+      "3"
+     ]
+    ],
+    "label": "ТРИ УКРЫТИЯ"
+   },
+   "parts": [
+    [
+     "После — разбежались по разным адресам.",
+     "После — {разные адреса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ПОДОЗРЕВАЕМЫЕ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Поймать одного мало. Нужны все трое.",
+     "Нужны [все трое]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8,
+     "cushion": true
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И главное — нужен камень.",
+     "И главное — [камень]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "sticker": "3. ОХОТА",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.35,
+     "pose": "point",
+     "s": 0.85
+    },
+    {
+     "k": "cop",
+     "x": 0.68,
+     "pose": "think",
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Полиция собирает спецгруппу. За минуты.",
+     "[Спецгруппа]. За минуты."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0,
+     "text": "ОТСЛЕЖИВАНИЕ",
+     "time": "08.2025"
+    }
+   ],
+   "parts": [
+    [
+     "Угрозыск включает технологии слежения.",
+     "Включают [слежение]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "03:00",
+    "y": 0.27
+   },
+   "mood": "danger",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Камень могут вывезти из страны.",
+     "Камень могут {вывезти}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "fake": true,
+     "cushion": true
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Тогда его не найдут уже никогда.",
+     "Тогда — {никогда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "radius",
+    "x": 0.55,
+    "yy": 0.27,
+    "label": "ЦЕЛЬ"
+   },
+   "parts": [
+    [
+     "Адреса найдены.",
+     "Адреса [найдены]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.25,
+     "pose": "run",
+     "s": 0.8,
+     "move": 160
+    },
+    {
+     "k": "cop",
+     "x": 0.5,
+     "pose": "run",
+     "s": 0.8,
+     "move": 170
+    },
+    {
+     "k": "cop",
+     "x": 0.75,
+     "pose": "run",
+     "s": 0.8,
+     "move": 150
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Три группы. Три двери. Одновременно.",
+     "[3 группы]. [3 двери]. Разом."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Трое подозреваемых задержаны.",
+     "Трое [задержаны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но где алмаз?",
+     "Но где {алмаз}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.35,
+     "pose": "crouch",
+     "s": 0.85
+    },
+    {
+     "k": "cop",
+     "x": 0.7,
+     "pose": "point",
+     "s": 0.85,
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Полицейские обыскивают угол за углом.",
+     "Обыск — [угол за углом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "fridge",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.3,
+     "pose": "point",
+     "s": 0.85
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И открывают маленькую белую дверцу…",
+     "И открывают [белую дверцу]…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

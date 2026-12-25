@@ -1,0 +1,446 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Алмаз за 25 миллионов",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Алмаз за 25 миллионов — часть 3 из 3\nРозовый алмаз за 25 миллионов нашёлся там, где его никто не стал бы искать — в маленьком холодильнике, готовом к отправке в Азию. От звонка ювелира до ареста — меньше восьми часов. Год подготовки — и одна ночь свободы. Задержанные пока остаются подозреваемыми.\nГениальный план или провал с самого начала? 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #дубай #алмаз #мошенничество #расследование",
+ "package": {
+  "title": "Алмаз за 25 миллионов — часть 3",
+  "source": "Dubai pink diamond theft ('Operation Pink Diamond'), announced by Dubai Police 18.08.2025. Cross-checked 2026-12-25: Dubai Media Office 18.08.2025 (21.25 ct Fancy Intense pink, Excellent clarity/symmetry/polish, 0.01% rarity, certified by leading gemological institute, $25m, imported from Europe; jeweller in Dubai since 2005; gang planned >1 year, posed as intermediaries for a wealthy buyer, rented luxury cars, meetings in upscale hotels, brought a renowned diamond expert, persuaded him to take the stone out of secure storage, lured to a villa for viewing by the 'buyer', seized it and fled; task force; advanced technologies; 3 Asian suspects lived together, split up after; simultaneous raids; arrested within 8 hours; diamond hidden in a small refrigerator to be smuggled to an Asian country; owner: patrols within minutes); Gulf News 18.08.2025 (same: 21.25 ct, 0.01%, $25m, since 2005, >1 year, luxury cars, five-star hotels, expert, villa, task force within minutes, tracking technology, refrigerator bound for an Asian country, 8 hours); Gulf Today 18.08.2025 (same, 3-member gang, fridge, 8 hours); Khaleej Times 18.08.2025 (Dh91.8m, fake identities, year-long scheme, private villa, fridge, 3 arrested in 8 hours); CBS News 18.08.2025 (diamond trader, bogus inspection, 3 suspects from an unspecified Asian country, recovered before leaving UAE, CCTV released); Rapaport 19.08.2025 (same). Status: no reliable report found of charges/trial/verdict as of 25.12.2026 -> voice says 'подозреваемые', 'о приговоре не сообщалось'. No names (none published). Owner by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "АЛМАЗ|ЗА $25 МЛН",
+   "subtitle": "ДУБАЙ, ОАЭ · 18.08.2025",
+   "status": "АРЕСТ",
+   "mood": "night",
+   "bg": "warehouse",
+   "figs": [],
+   "props": [
+    {
+     "k": "fridge",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Алмаз за двадцать пять миллионов лежит в мини-холодильнике.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "fridge",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "tag": "В АЗИЮ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Холодильник готовят к отправке за границу.",
+     "Его готовят [к отправке]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "props": [],
+   "parts": [
+    [
+     "Дубай, две тысячи двадцать пятый. У ювелира украли розовый алмаз.",
+     "[Дубай], 2025. Украден [розовый алмаз]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "21,25 КАРАТ",
+    "label": "FANCY INTENSE PINK",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Двадцать один с четвертью карата. Редкость — одна сотая процента.",
+     "[21,25 карата]. Таких — [0,01 %]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Трое подозреваемых уже задержаны.",
+     "Трое уже [задержаны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "figs": [],
+   "props": [
+    {
+     "k": "fridge",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "open": true
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "А камень нашли здесь.",
+     "А камень — [здесь]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ТАЙНИК",
+   "parts": [
+    [
+     "В обычном маленьком холодильнике.",
+     "В маленьком [холодильнике]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.34,
+      "ДУБАЙ"
+     ],
+     [
+      0.78,
+      0.18,
+      "АЗИЯ"
+     ]
+    ],
+    "label": "ПЛАН"
+   },
+   "parts": [
+    [
+     "По версии полиции, его хотели вывезти в Азию.",
+     "Хотели вывезти [в Азию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "stamp": "СТОП",
+   "stamp_at": 0.2,
+   "parts": [
+    [
+     "Не успели.",
+     "{Не успели}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ВРЕМЯ",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Сколько длилась их свобода?",
+     "Сколько длилась [свобода]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "timer",
+    "from": "00:00",
+    "to": "07:59",
+    "label": "ОТ ЗВОНКА ДО АРЕСТА",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "От звонка до ареста — меньше восьми часов.",
+     "Меньше [8 часов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "1 ГОД+",
+    "label": "ПОДГОТОВКА",
+    "y": 0.27
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "А готовились они больше года.",
+     "Готовились — {больше года}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "villa",
+   "mood": "night",
+   "props": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Год подготовки. И одна ночь свободы.",
+     "[Год] подготовки. {Одна ночь}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "sticker": "3. ИТОГ",
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Операцию назвали «Розовый алмаз».",
+     "Операция [«Розовый алмаз»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "pinkgem",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "cushion": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Камень изъят. Он так и не покинул Эмираты.",
+     "Камень [не покинул Эмираты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "jeweller",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Ювелир: полиция приехала за минуты.",
+     "Полиция — [за минуты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0,
+     "text": "DUBAI POLICE",
+     "time": "08.2025"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Полиция опубликовала кадры с камер.",
+     "Полиция показала [кадры с камер]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Имена задержанных тоже не названы.",
+     "Имена [не названы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Пока они только подозреваемые.",
+     "Пока — [подозреваемые]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "d": 25,
+    "m": "ДЕКАБРЯ",
+    "year": 2026,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "На декабрь двадцать шестого о приговоре не сообщалось.",
+     "На [декабрь 2026] — {приговора нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Гениальный план или провал с самого начала? Пиши в комментариях.",
+     "[Гениальный план] или [провал]?"
+    ]
+   ]
+  }
+ ]
+}
