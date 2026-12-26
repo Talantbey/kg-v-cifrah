@@ -1155,7 +1155,7 @@ def pr_laptop(c, x, y, s, t, o):
 
 
 def pr_coin(c, x, y, s, t, o):
-    """Spinning gold crypto coin with a ₿ mark; o: {"n": stack count}."""
+    """Spinning gold crypto coin with a ₿ mark; o: {"n": stack count, "mark": other text instead of ₿ (e.g. "UST")}."""
     c.save(); c.translate(x, y + 8 * math.sin(t * 2)); c.scale(s, s)
     glow(c, 0, 0, 260, C["yel"], 0.25)
     sx = max(0.15, abs(math.cos(t * 2.2)))
@@ -1166,7 +1166,8 @@ def pr_coin(c, x, y, s, t, o):
     c.set_source(g); c.arc(0, 0, 120, 0, 2 * math.pi); c.fill()
     c.set_line_width(8); src(c, "#B8862B"); c.arc(0, 0, 96, 0, 2 * math.pi); c.stroke()
     if sx > 0.45:
-        label(c, "₿", 0, 46, 130, "#8A5A10", HEADF, shadow=False)
+        mk = o.get("mark", "₿")
+        label(c, mk, 0, 46 if len(mk) < 2 else 24, 130 if len(mk) < 2 else (64 if len(mk) <= 4 else 48), "#8A5A10", HEADF, shadow=False)
     c.restore(); c.restore()
 
 

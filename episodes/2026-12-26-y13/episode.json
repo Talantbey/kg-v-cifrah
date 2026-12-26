@@ -1,0 +1,540 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Король стейблкоина",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Монета «всегда за доллар» обвалилась — и $40 млрд исчезли 💸\nВ мае 2022-го рухнул стейблкоин TerraUSD и его сестра Luna: инвесторы потеряли около 40 миллиардов долларов. Создатель монеты До Квон уехал, а в марте 2023-го его задержали в аэропорту Подгорицы с фальшивым паспортом Коста-Рики. Его выдали США, он признал вину в мошенничестве, и в декабре 2025-го суд в Нью-Йорке дал ему 15 лет. В Южной Корее его тоже ждёт уголовное дело.\n15 лет — это мало? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #крипта #мошенничество #биткоин #суд",
+ "youtube": {
+  "title": "Монета «всегда за доллар» рухнула — и $40 млрд исчезли 💸 #shorts",
+  "tags": [
+   "До Квон",
+   "Terra Luna",
+   "TerraUSD",
+   "стейблкоин",
+   "криптовалюта",
+   "мошенничество",
+   "Черногория",
+   "фальшивый паспорт",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "До Квон и обвал TerraUSD/Luna (05.2022, ~$40 млрд); арест в Подгорице 03.2023 с поддельным паспортом Коста-Рики; экстрадиция в США 31.12.2024; признание вины 08.2025; приговор 15 лет 11.12.2025 (YouTube y13)",
+  "source": "Checked 2026-12-26: Korea Times/AP 12.12.2025 (15 years, Manhattan federal court; '$40 billion in real money'; 'epic, generational scale'; prosecutors asked 12, defense 5, judge called 12 'unreasonably lenient'; stablecoin pegged; 'illusion backed by outside cash infusions'; pleaded guilty in August; fled to Balkans on a false passport; March 2023 arrest in Montenegro; 17 months credited; faces prosecution in South Korea; >$19M forfeiture); Euronews 12.12.2025 (15 years, Judge Engelmayer, $40bn, arrest Montenegro March 2023); Bloomberg 11.12.2025 headline (15 years for $40 billion Terraform fraud); Star-Advertiser/AP 23.03.2023 (arrested at Podgorica Airport trying to depart for Dubai, fake Costa Rican passports, wanted in South Korea, $40bn erased, plunged below $1 peg in May 2022); Fortune/AFP 31.12.2024 (extradited to US, handed to FBI; arrested March 2023 at Podgorica airport boarding flight to Dubai with fake Costa Rican passport; death spiral May 2022; ~$40bn). Kwon is convicted (guilty plea, sentenced) and a public figure, so named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "$40 МЛРД|ИСПАРИЛИСЬ",
+   "subtitle": "Нью-Йорк · 11.12.2025",
+   "status": "ПРИГОВОР",
+   "bg": "city",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "-99%"
+    }
+   ],
+   "parts": [
+    [
+     "Сорок миллиардов долларов испаряются.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А создатель монеты — в бегах.",
+     "А создатель монеты — {в бегах}."
+    ]
+   ],
+   "bg": "airport",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "briefcase"
+     ],
+     "move": 120
+    }
+   ],
+   "sfx": "whoosh",
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — его выдаст один документ.",
+     "Его выдаст {один документ}."
+    ]
+   ],
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Южная Корея. Стартап До Квона.",
+     "[Южная Корея]. Стартап [До Квона]."
+    ]
+   ],
+   "sticker": "1. МОНЕТА",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 0.8,
+     "mode": "code"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его монета — Терра ю-эс-ди.",
+     "Его монета — [TerraUSD]."
+    ]
+   ],
+   "sticker": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.4,
+     "mark": "UST"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она всегда должна стоить доллар.",
+     "Она всегда стоит [$1]."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "$1",
+    "label": "ВСЕГДА",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.2,
+     "mark": "$1"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Обвинение: курс держался на тайных деньгах.",
+     "Обвинение: курс держали {тайные деньги}."
+    ]
+   ],
+   "info": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2,
+     "n": 3
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Май две тысячи двадцать второго.",
+     "Май [2022-го]."
+    ]
+   ],
+   "sticker": "2. ОБВАЛ",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "МАЙ",
+    "year": 2022,
+    "y": 0.26
+   },
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Монета падает ниже доллара.",
+     "Монета {падает ниже доллара}."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "$0.10"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "stamp": "ОБВАЛ",
+   "stamp_at": 0.4
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Сорок миллиардов — в никуда.",
+     "[$40 млрд] — {в никуда}."
+    ]
+   ],
+   "stamp": null,
+   "cam": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.4,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$40 МЛРД",
+    "label": "ПОТЕРИ ИНВЕСТОРОВ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А Квон уже далеко.",
+     "А Квон уже {далеко}."
+    ]
+   ],
+   "info": null,
+   "bg": "sky",
+   "mood": "night",
+   "props": [],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Март двадцать третьего. Аэропорт Черногории.",
+     "Март [2023-го]. Аэропорт Подгорицы."
+    ]
+   ],
+   "sticker": "3. ПАСПОРТ",
+   "bg": "airport",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "briefcase"
+     ],
+     "move": 50
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "МАРТ",
+    "year": 2023,
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он собирается лететь в Дубай.",
+     "Рейс — в [Дубай]."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "sky",
+   "figs": [],
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В руке — паспорт Коста-Рики.",
+     "Паспорт — {Коста-Рики}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2,
+     "text": "COSTA RICA"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И он фальшивый.",
+     "И он {фальшивый}."
+    ]
+   ],
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.2,
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Квона задерживают прямо в аэропорту.",
+     "Квона задерживают {в аэропорту}."
+    ]
+   ],
+   "stamp": null,
+   "cam": null,
+   "bg": "airport",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.7,
+     "y": 0.5,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.6,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В конце двадцать четвёртого его выдают США.",
+     "В конце [2024-го] его выдают [США]."
+    ]
+   ],
+   "mood": "night",
+   "bg": "sky",
+   "figs": [],
+   "props": [
+    {
+     "k": "plane",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В августе он признаёт вину.",
+     "В августе он {признаёт вину}."
+    ]
+   ],
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Обвинение просит двенадцать лет.",
+     "Обвинение просит [12 лет]."
+    ]
+   ],
+   "stamp": null,
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "12 ЛЕТ",
+    "label": "ПРОСИТ ОБВИНЕНИЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Судья: это слишком мягко.",
+     "Судья: {слишком мягко}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Приговор — пятнадцать лет тюрьмы.",
+     "Приговор — [15 лет]."
+    ]
+   ],
+   "bg": "prison",
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В Корее его тоже ждёт суд.",
+     "В Корее его тоже {ждёт суд}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "city",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это мало? Пиши: да или нет.",
+     "Это мало? Пиши: [да] или {нет}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "mark": "UST"
+    }
+   ],
+   "sfx": "riser"
+  }
+ ]
+}
