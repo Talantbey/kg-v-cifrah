@@ -7997,3 +7997,56 @@ def pr_tv(c, x, y, s, t, o):
 
 
 PROPS.update(chat=pr_chat, hospital=pr_hospital, transfer=pr_transfer, tv=pr_tv)
+
+
+def _slipper(c, x, y, s, t, col, ph):
+    """One sequined pump in side view (≈ 260 px long at s = 1), toe to the right, sole at y."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.35); c.save(); c.scale(1, 0.18); c.arc(0, 0, 150, 0, 6.3); c.fill(); c.restore()
+    src(c, "#3A0608")                                                         # heel
+    c.move_to(-120, -20); c.line_to(-95, -20); c.line_to(-100, 0); c.line_to(-112, 0); c.close_path(); c.fill()
+    src(c, col)                                                               # body
+    c.move_to(-130, -110); c.curve_to(-150, -60, -140, -25, -110, -22)
+    c.curve_to(-40, -30, 40, -6, 120, -4); c.curve_to(150, -4, 150, -40, 120, -52)
+    c.curve_to(60, -70, 20, -80, -20, -92); c.curve_to(-60, -70, -100, -80, -130, -110); c.close_path(); c.fill()
+    src(c, "#2A0306"); c.move_to(-118, -98); c.curve_to(-80, -74, -50, -70, -22, -86); c.curve_to(-60, -60, -100, -66, -118, -98); c.fill()
+    for i in range(46):                                                       # sequins sparkle
+        a = i * 2.39996
+        sx = -110 + (i * 53) % 240; sy = -20 - (i * 37) % 60
+        if sx > 100 and sy < -45:
+            continue
+        b = 0.5 + 0.5 * math.sin(t * 5 + a + ph)
+        src(c, "#FF9A8A", 0.25 + 0.6 * b); c.arc(sx, sy, 4, 0, 6.3); c.fill()
+    src(c, "#B0101C")                                                         # bow
+    c.move_to(-20, -88); c.line_to(-60, -118); c.line_to(-56, -70); c.close_path(); c.fill()
+    c.move_to(-20, -88); c.line_to(22, -120); c.line_to(18, -70); c.close_path(); c.fill()
+    src(c, "#FF4050"); c.arc(-20, -90, 14, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_slippers(c, x, y, s, t, o):
+    """A pair of red sequined slippers (≈ 520 px wide at s = 1), y = floor line; sparkle and glow.
+    o.glass -> a white 'СТЕКЛО' tag and dull colour; o.gone -> only one red sequin left on the floor."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    if o.get("gone"):
+        b = 0.5 + 0.5 * math.sin(t * 4)
+        glow(c, 0, -10, 60, "#FF3040", 0.4 * b)
+        src(c, "#E0182A"); c.arc(0, -8, 9, 0, 6.3); c.fill()
+        c.restore(); return
+    dull = o.get("glass")
+    if not dull:
+        glow(c, 0, -80, 330, "#FF2A3A", 0.28 + 0.06 * math.sin(t * 3))
+    col = "#8A3A40" if dull else "#D4101E"
+    _slipper(c, -110, 10, 1.0, t, col, 0.0)
+    _slipper(c, 120, 0, 1.0, t, col, 1.7)
+    if dull:
+        k = pop(t, o.get("at", 0.3))
+        if k > 0:
+            c.save(); c.translate(0, -200); c.scale(k, k); c.rotate(-0.08)
+            src(c, "#FFFFFF"); rrect(c, -150, -45, 300, 90, 12); c.fill()
+            label(c, "СТЕКЛО", 0, 18, 52, C["red"], HEADF, shadow=False)
+            c.restore()
+    c.restore()
+
+
+PROPS.update(slippers=pr_slippers)

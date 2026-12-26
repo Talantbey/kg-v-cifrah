@@ -1,0 +1,567 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Туфли Дороти",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Разбил витрину ради туфель Дороти — а рубины оказались стеклом 👠\nВ 2005-м из музея Джуди Гарленд в Миннесоте украли знаменитые туфельки из «Волшебника страны Оз». Вор думал, что камни настоящие, а скупщик сказал: это стекло. ФБР нашло туфли только в 2018-м, а в январе 2024-го суд оставил 76-летнего вора без тюрьмы: он тяжело болен. Ему велели выплатить музею 23 500 долларов.\nСправедливый приговор? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #музей #США #волшебникстраныоз",
+ "youtube": {
+  "title": "Разбил витрину ради туфель Дороти — а рубины были стеклом 👠 #shorts",
+  "tags": [
+   "туфли Дороти",
+   "Волшебник страны Оз",
+   "Джуди Гарленд",
+   "кража из музея",
+   "ФБР",
+   "приговор",
+   "США",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража туфель Дороти («Волшебник страны Оз») из Judy Garland Museum, Гранд-Рапидс, Миннесота, 2005; найдены ФБР в 2018; приговор 29.01.2024 (YouTube y11)",
+  "source": "Checked 2026-12-26: PBS NewsHour/AP 29.01.2024 (2005, hammer smashed glass of museum door and display case; thought rubies real, fence said glass, got rid of them; insured $1M, market ~$3.5M; FBI recovered 2018 in Minneapolis sting; charged 2023, phone records; pleaded guilty Oct to theft of major artwork; 76, hospice, constant oxygen, COPD, expected to die within months; time served; restitution $23,500, $300/month; never saw the film; nobody else charged); Fortune/AP 29.01.2024 (same; within six months; old mob associate; $1M insured value made him think jewels real; Duluth, Chief Judge Schiltz); Smithsonian 01.02.2024 (single red sequin remained; 2018 sting; one year supervised release; $23,500 at $300/month). Convict named in sources; we use role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ТУФЛИ|ДОРОТИ",
+   "subtitle": "Гранд-Рапидс, США · 29.01.2024",
+   "status": "ПРИГОВОР",
+   "bg": "museum",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5
+    }
+   ],
+   "parts": [
+    [
+     "Вор разбивает витрину ради пары туфель.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Их ищут тринадцать лет.",
+     "Их ищут [13 лет]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "13 ЛЕТ",
+    "label": "В РОЗЫСКЕ",
+    "y": 0.26
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — главный сюрприз ждал самого вора.",
+     "Главный сюрприз ждал {самого вора}."
+    ]
+   ],
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Миннесота. Музей Джуди Гарленд.",
+     "[Миннесота]. Музей Джуди Гарленд."
+    ]
+   ],
+   "sticker": "1. ТУФЛИ",
+   "bg": "museum",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "ГОД",
+    "year": 2005,
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Здесь туфли из «Волшебника страны Оз».",
+     "Туфли из [«Волшебника страны Оз»]."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "none",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    },
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.42
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Страховка — миллион долларов.",
+     "Страховка — [$1 млн]."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 1000000,
+    "pre": "$",
+    "label": "СТРАХОВКА",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Вор бьёт молотком стекло двери.",
+     "Вор бьёт стекло {молотком}."
+    ]
+   ],
+   "sticker": "2. КРАЖА",
+   "info": null,
+   "bg": "museum",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "sledge",
+     "x": 0.7,
+     "y": 0.55,
+     "s": 0.6,
+     "swing": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Потом — стекло витрины.",
+     "Потом — {стекло витрины}."
+    ]
+   ],
+   "sticker": null,
+   "cam": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "empty",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "stamp": "УКРАДЕНЫ",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В витрине остаётся одна блёстка.",
+     "Остаётся {одна блёстка}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 2.0,
+     "gone": true
+    }
+   ],
+   "frame": "close"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он уверен: рубины на туфлях — настоящие.",
+     "Он уверен: [рубины настоящие]."
+    ]
+   ],
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "bag"
+     ],
+     "move": 60
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Иначе зачем страховка на миллион?",
+     "Иначе зачем страховка на {миллион}?"
+    ]
+   ],
+   "sfx": "riser",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но скупщик говорит: это стекло.",
+     "Скупщик: это {стекло}."
+    ]
+   ],
+   "sticker": "3. СЮРПРИЗ",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.5,
+     "glass": true,
+     "at": 0.4
+    },
+    {
+     "k": "magnifier",
+     "x": 0.8,
+     "y": 0.5,
+     "s": 0.6
+    }
+   ],
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А сам фильм вор ни разу не видел.",
+     "Фильм вор {ни разу не видел}."
+    ]
+   ],
+   "sticker": null,
+   "cam": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "tv",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он просто избавляется от туфель.",
+     "Он просто {избавляется} от туфель."
+    ]
+   ],
+   "bg": "street",
+   "props": [
+    {
+     "k": "trashbag",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.6,
+     "rim": "cool",
+     "dir": -1,
+     "move": -50
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В восемнадцатом их находит ФБР.",
+     "В [2018-м] их находит {ФБР}."
+    ]
+   ],
+   "bg": "office",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "ГОД",
+    "year": 2018,
+    "y": 0.24
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но кто вор — никто не знает.",
+     "Но кто вор — {никто не знает}."
+    ]
+   ],
+   "info": null,
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "В две тысячи двадцать третьем он признаёт вину.",
+     "В [2023-м] он {признаёт вину}."
+    ]
+   ],
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "stamp": "ВИНОВЕН",
+   "stamp_at": 0.35
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ему семьдесят шесть. Он на кислороде.",
+     "Ему [76]. Он на {кислороде}."
+    ]
+   ],
+   "stamp": null,
+   "props": [],
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "76 ЛЕТ",
+    "label": "ВОР",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Врачи дают ему не больше полугода.",
+     "Врачи дают ему {полгода}."
+    ]
+   ],
+   "info": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "hospital",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.7
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Приговор — без тюрьмы.",
+     "Приговор — [без тюрьмы]."
+    ]
+   ],
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7,
+     "swing": true
+    }
+   ],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Музею он должен двадцать три тысячи пятьсот долларов.",
+     "Музею — [$23 500]."
+    ]
+   ],
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.6,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 23500,
+    "pre": "$",
+    "label": "ВОЗМЕЩЕНИЕ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Справедливо ли это? Пиши: да или нет.",
+     "Справедливо? Пиши: [да] или {нет}."
+    ]
+   ],
+   "info": null,
+   "bg": "museum",
+   "mood": "night",
+   "props": [
+    {
+     "k": "slippers",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.4
+    }
+   ],
+   "sfx": "riser"
+  }
+ ]
+}
