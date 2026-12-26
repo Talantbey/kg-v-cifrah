@@ -1,0 +1,499 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Письмо от дракона",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Письмо от дракона — часть 1 из 3\nПасха 2025-го. В британской сети M&S ломается бесконтактная оплата, и компания отключает системы. А 23 апреля директору и ещё семи руководителям приходит письмо с адреса их же сотрудника: оскорбления, «все серверы зашифрованы», огнедышащий дракон и ссылка для торга о выкупе.\nКак думаете, что сделает компания — заплатит или будет бороться? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто думает, что хакеры бывают только в кино.\n\n#криминал #реальныеистории #truecrime #хакеры #киберпреступление #британия #выкуп #новости",
+ "package": {
+  "title": "Письмо от дракона — часть 1",
+  "source": "M&S / Co-op / Harrods cyber attacks, UK, April–May 2025. Cross-checked 2026-12-26: NCA press release 10.07.2025 (nationalcrimeagency.gov.uk: 4 arrested 'this morning' at home addresses in West Midlands and London — two males 19, male 17, female 20; suspicion of Computer Misuse Act offences, blackmail, money laundering, participating in an organised crime group; devices seized; NCA National Cyber Crime Unit, Paul Foster); The Register 10.07.2025 (early hours; 17 Brit, 19 Latvian, 19 Brit, 20 Brit woman); TheIndustry.fashion 16.07.2025 + Nation.Cymru (NCA: 'All four individuals have been bailed pending further inquiries'; M&S shut systems Easter Sunday; ~£300m; Co-op payments disrupted and shelves bare from May, members' data stolen; Harrods restricted internet access in May); Reuters via Insurance Journal 10.06.2025 (contactless pay and click&collect problems over Easter weekend; disclosed cyber incident 22.04; stopped clothing/home web+app orders 25.04; resumed after 46-day hiatus 10.06; ~£300m operating profit hit; hackers got in by tricking employees at a third-party contractor); LBC, Al Jazeera 21.05.2025 (£300m); Independent/AOL and Retail Gazette 06.06.2025 citing BBC (email 23.04.2025 from DragonForce to CEO and 7 other executives, sent from an employee's account; abusive; 'encrypted all the servers'; 'the dragon wants to speak to you' link to dark-web ransom portal; dragon image; claimed data of 'millions of customers'; M&S won't comment); Triple Frontiers (upd. 03.12.2026): M&S 13.05.2025 customer data taken — contact details, dates of birth, order histories, not usable payment details or passwords; Co-op all 6.5m members' names/addresses/contacts; chairman declined to say whether ransom paid; none of the four charged or convicted, no public announcement of charges. Status voice: 'на декабрь 2026-го обвинений не объявлено', bailed, no verdict. No names (suspects unconvicted). Executives by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПИСЬМО|ОТ ДРАКОНА",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 22.04.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ВЫКУП"
+    }
+   ],
+   "parts": [
+    [
+     "Директору приходит письмо с огнедышащим драконом.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "£300 МЛН",
+    "label": "ЦЕНА АТАКИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Эта атака обойдётся в триста миллионов фунтов.",
+     "Эта атака обойдётся в [£300 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А началось всё с обычной кассы.",
+     "А началось всё с обычной [кассы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "МАГАЗИН",
+     "col": "#1F6B4A"
+    }
+   ],
+   "sticker": "1. ПАСХА",
+   "info": {
+    "k": "date",
+    "d": 20,
+    "m": "АПРЕЛЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Британия. Пасха двадцать пятого.",
+     "[Британия]. Пасха 2025-го."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.35
+    }
+   ],
+   "parts": [
+    [
+     "Сеть Эм энд Эс.",
+     "Сеть [M&S]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "name": "ОПЛАТА",
+     "mode": "fake"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "На кассах ломается бесконтактная оплата.",
+     "На кассах {ломается} бесконтактная оплата."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0,
+     "alert": true
+    }
+   ],
+   "mood": "danger",
+   "sticker": "2. ВЗЛОМ",
+   "sfx": "riser",
+   "parts": [
+    [
+     "В воскресенье компания отключает системы.",
+     "В воскресенье компания {отключает системы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "АПРЕЛЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать второго апреля — признание: кибератака.",
+     "[22 апреля] — признание: {кибератака}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но это было только начало.",
+     "Но это было [только начало]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "3. ПИСЬМО",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Наутро директор открывает почту.",
+     "Наутро директор открывает почту."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ОТ: СОТРУДНИК"
+    }
+   ],
+   "frame": "close",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Письмо пришло с адреса сотрудника компании.",
+     "Письмо — с адреса {сотрудника компании}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 8,
+    "label": "ПОЛУЧАТЕЛИ",
+    "hl": [
+     0
+    ],
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Его получают ещё семь руководителей.",
+     "Его получают ещё [7] руководителей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ВЗЛОМАНО"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Внутри — оскорбления и издёвки.",
+     "Внутри — {оскорбления} и издёвки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0,
+     "alert": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Хакеры пишут: все серверы зашифрованы.",
+     "Хакеры пишут: {все серверы} зашифрованы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "stamp": "DRAGONFORCE",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Подпись — группа «Драгон Форс».",
+     "Подпись — группа {DragonForce}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "DRAGONFORCE"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "thunder",
+   "parts": [
+    [
+     "И картинка — огнедышащий дракон.",
+     "И картинка — {огнедышащий дракон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "МИЛЛИОНЫ?",
+    "label": "ПО СЛОВАМ ХАКЕРОВ",
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Пишут: украдены данные миллионов клиентов.",
+     "Пишут: украдены данные {миллионов} клиентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "НАПИШИ НАМ"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "«Дракон хочет с вами поговорить».",
+     "«[Дракон] хочет с вами поговорить»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.2
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Ссылка ведёт в даркнет.",
+     "Ссылка ведёт в {даркнет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.3,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "timer",
+    "from": "47:59",
+    "to": "47:40",
+    "label": "ВЫКУП",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Там — торг о выкупе.",
+     "Там — торг о {выкупе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Платить или нет?",
+     "[Платить] или {нет}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "МАГАЗИН",
+     "col": "#1F6B4A",
+     "closed": true
+    }
+   ],
+   "bg": "street",
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Через два дня Эм энд Эс делает немыслимое…",
+     "Через [2 дня] M&S делает {немыслимое}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

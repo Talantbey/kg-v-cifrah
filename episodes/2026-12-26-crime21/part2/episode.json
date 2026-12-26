@@ -1,0 +1,499 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Письмо от дракона",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Письмо от дракона — часть 2 из 3\nM&S на 46 дней закрывает онлайн-заказы одежды, а хакеры уносят контакты, даты рождения и историю заказов клиентов. Следом удар по сети Co-op — данные 6,5 млн пайщиков — и попытка взлома Harrods. Причём вошли они не через код, а обманув людей. А в июле полиция стучит в четыре двери.\nВаша версия — кто окажется за дверью? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто верит каждому звонку «из техподдержки».\n\n#криминал #реальныеистории #truecrime #хакеры #киберпреступление #британия #выкуп #новости",
+ "package": {
+  "title": "Письмо от дракона — часть 2",
+  "source": "M&S / Co-op / Harrods cyber attacks, UK, April–May 2025. Cross-checked 2026-12-26: NCA press release 10.07.2025 (nationalcrimeagency.gov.uk: 4 arrested 'this morning' at home addresses in West Midlands and London — two males 19, male 17, female 20; suspicion of Computer Misuse Act offences, blackmail, money laundering, participating in an organised crime group; devices seized; NCA National Cyber Crime Unit, Paul Foster); The Register 10.07.2025 (early hours; 17 Brit, 19 Latvian, 19 Brit, 20 Brit woman); TheIndustry.fashion 16.07.2025 + Nation.Cymru (NCA: 'All four individuals have been bailed pending further inquiries'; M&S shut systems Easter Sunday; ~£300m; Co-op payments disrupted and shelves bare from May, members' data stolen; Harrods restricted internet access in May); Reuters via Insurance Journal 10.06.2025 (contactless pay and click&collect problems over Easter weekend; disclosed cyber incident 22.04; stopped clothing/home web+app orders 25.04; resumed after 46-day hiatus 10.06; ~£300m operating profit hit; hackers got in by tricking employees at a third-party contractor); LBC, Al Jazeera 21.05.2025 (£300m); Independent/AOL and Retail Gazette 06.06.2025 citing BBC (email 23.04.2025 from DragonForce to CEO and 7 other executives, sent from an employee's account; abusive; 'encrypted all the servers'; 'the dragon wants to speak to you' link to dark-web ransom portal; dragon image; claimed data of 'millions of customers'; M&S won't comment); Triple Frontiers (upd. 03.12.2026): M&S 13.05.2025 customer data taken — contact details, dates of birth, order histories, not usable payment details or passwords; Co-op all 6.5m members' names/addresses/contacts; chairman declined to say whether ransom paid; none of the four charged or convicted, no public announcement of charges. Status voice: 'на декабрь 2026-го обвинений не объявлено', bailed, no verdict. No names (suspects unconvicted). Executives by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПИСЬМО|ОТ ДРАКОНА",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 22.04.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ЗАКАЗЫ ЗАКРЫТЫ"
+    }
+   ],
+   "parts": [
+    [
+     "На сайте гиганта — заказы не принимаются.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "46 ДНЕЙ",
+    "label": "БЕЗ ОНЛАЙН-ЗАКАЗОВ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "И так — сорок шесть дней.",
+     "И так — [46 дней]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "МАГАЗИН",
+     "col": "#1F6B4A"
+    }
+   ],
+   "parts": [
+    [
+     "Хакеры взломали британскую сеть Эм энд Эс.",
+     "Хакеры взломали британскую сеть [M&S]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Досмотри: в конце — стук в дверь.",
+     "Досмотри: в конце — [стук в дверь]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. СТОП",
+   "info": {
+    "k": "date",
+    "d": 25,
+    "m": "АПРЕЛЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать пятое апреля. Онлайн-заказы — стоп.",
+     "[25 апреля]. Онлайн-заказы — {стоп}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "sticker": "2. ДАННЫЕ",
+   "info": {
+    "k": "date",
+    "d": 13,
+    "m": "МАЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тринадцатое мая. Новое признание.",
+     "[13 мая]. Новое признание."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "КОНТАКТЫ",
+     "ДАТЫ РОЖДЕНИЯ",
+     "ИСТОРИЯ ЗАКАЗОВ"
+    ],
+    "y": 0.3,
+    "active": 0
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "Украдены контакты, даты рождения, история заказов.",
+     "{Украдены} контакты, даты рождения, история заказов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "КАРТЫ ЦЕЛЫ"
+    }
+   ],
+   "parts": [
+    [
+     "Платёжных данных и паролей — нет.",
+     "Платёжных данных и паролей — [нет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ],
+     "move": 60
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но хакеры уже идут дальше.",
+     "Но хакеры уже {идут дальше}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [],
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "CO-OP",
+     "col": "#2A5FA8"
+    }
+   ],
+   "sticker": "3. CO-OP",
+   "mood": "night",
+   "parts": [
+    [
+     "Конец апреля. Удар по сети Ко-оп.",
+     "Конец апреля. Удар по сети [Co-op]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "CO-OP",
+     "col": "#2A5FA8",
+     "closed": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Сбои в оплате. Пустые полки.",
+     "Сбои в оплате. {Пустые полки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "to": 6500000,
+    "label": "ПАЙЩИКИ CO-OP",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Данные шести с половиной миллионов пайщиков.",
+     "Данные [6,5 млн] пайщиков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.8,
+     "mode": "alert",
+     "text": "ДОСТУП ЗАКРЫТ"
+    }
+   ],
+   "parts": [
+    [
+     "Следом — попытка взлома универмага Хэрродс.",
+     "Следом — попытка взлома [Harrods]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Как они вошли? Не через код.",
+     "Как они вошли? {Не через код}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.6,
+     "y": 0.66,
+     "s": 0.7,
+     "text": "ПОДРЯДЧИК",
+     "sub": "СОТРУДНИК"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.35,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sticker": "4. ОБМАН",
+   "parts": [
+    [
+     "Они обманули сотрудников подрядчика.",
+     "Они {обманули} сотрудников подрядчика."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ДОСТУП ОТКРЫТ"
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И обошли всю защиту.",
+     "И обошли {всю защиту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "to": 300,
+    "pre": "£",
+    "suf": " МЛН",
+    "label": "ПОТЕРИ ПРИБЫЛИ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "n": 2
+    }
+   ],
+   "parts": [
+    [
+     "Потери — около трёхсот миллионов фунтов.",
+     "Потери — около [£300 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sticker": "5. ОХОТА",
+   "parts": [
+    [
+     "А полиция идёт по следу.",
+     "А полиция {идёт по следу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 10,
+    "m": "ИЮЛЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Десятое июля. Раннее утро.",
+     "[10 июля]. Раннее утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "police",
+     "x": 0.3,
+     "y": 0.87,
+     "s": 0.8
+    },
+    {
+     "k": "door",
+     "x": 0.72,
+     "y": 0.87,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция стучит в четыре дома.",
+     "Полиция стучит в [4] дома."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.1,
+     "open": 0.5
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Двери открываются. А за ними…",
+     "Двери открываются. А за ними…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

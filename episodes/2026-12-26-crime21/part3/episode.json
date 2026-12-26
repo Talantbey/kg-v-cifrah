@@ -1,0 +1,508 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Письмо от дракона",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Письмо от дракона — часть 3 из 3\n10 июля 2025-го полиция задерживает четверых: младшему 17, старшей 20. Их подозревают во взломе, шантаже, отмывании денег и участии в преступной группе, но вскоре всех отпускают под залог. Обвинений по делу пока не объявлено, вина не доказана. И никто так и не сказал, был ли заплачен выкуп.\nПлатить хакерам выкуп — да или нет? 👇 Начало — в части 1.\nОтправь тому, кто любит истории про хакеров.\n\n#криминал #реальныеистории #truecrime #хакеры #киберпреступление #британия #выкуп #новости",
+ "package": {
+  "title": "Письмо от дракона — часть 3",
+  "source": "M&S / Co-op / Harrods cyber attacks, UK, April–May 2025. Cross-checked 2026-12-26: NCA press release 10.07.2025 (nationalcrimeagency.gov.uk: 4 arrested 'this morning' at home addresses in West Midlands and London — two males 19, male 17, female 20; suspicion of Computer Misuse Act offences, blackmail, money laundering, participating in an organised crime group; devices seized; NCA National Cyber Crime Unit, Paul Foster); The Register 10.07.2025 (early hours; 17 Brit, 19 Latvian, 19 Brit, 20 Brit woman); TheIndustry.fashion 16.07.2025 + Nation.Cymru (NCA: 'All four individuals have been bailed pending further inquiries'; M&S shut systems Easter Sunday; ~£300m; Co-op payments disrupted and shelves bare from May, members' data stolen; Harrods restricted internet access in May); Reuters via Insurance Journal 10.06.2025 (contactless pay and click&collect problems over Easter weekend; disclosed cyber incident 22.04; stopped clothing/home web+app orders 25.04; resumed after 46-day hiatus 10.06; ~£300m operating profit hit; hackers got in by tricking employees at a third-party contractor); LBC, Al Jazeera 21.05.2025 (£300m); Independent/AOL and Retail Gazette 06.06.2025 citing BBC (email 23.04.2025 from DragonForce to CEO and 7 other executives, sent from an employee's account; abusive; 'encrypted all the servers'; 'the dragon wants to speak to you' link to dark-web ransom portal; dragon image; claimed data of 'millions of customers'; M&S won't comment); Triple Frontiers (upd. 03.12.2026): M&S 13.05.2025 customer data taken — contact details, dates of birth, order histories, not usable payment details or passwords; Co-op all 6.5m members' names/addresses/contacts; chairman declined to say whether ransom paid; none of the four charged or convicted, no public announcement of charges. Status voice: 'на декабрь 2026-го обвинений не объявлено', bailed, no verdict. No names (suspects unconvicted). Executives by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПИСЬМО|ОТ ДРАКОНА",
+   "subtitle": "ЛОНДОН, БРИТАНИЯ · 22.04.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "street",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.68,
+     "y": 0.87,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "На рассвете полиция стучит в четыре двери.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "fx": [],
+   "info": {
+    "k": "big",
+    "text": "£300 МЛН",
+    "label": "УЩЕРБ M&S",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Ищут тех, кто обрушил гиганта на триста миллионов.",
+     "Ищут тех, кто обрушил гиганта на [£300 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "text": "МАГАЗИН",
+     "col": "#1F6B4A",
+     "closed": true
+    }
+   ],
+   "parts": [
+    [
+     "Весной хакеры взломали сеть Эм энд Эс.",
+     "Весной хакеры взломали сеть [M&S]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но поражает не сумма. А возраст.",
+     "Но поражает не сумма. А {возраст}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. АРЕСТ",
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ЗАДЕРЖАНЫ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Задержаны четверо.",
+     "Задержаны [четверо]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "17",
+    "label": "ЛЕТ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Младшему — семнадцать лет.",
+     "Младшему — [17] лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "19",
+    "label": "ЛЕТ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.38,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.62,
+     "s": 0.45,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Двоим — по девятнадцать.",
+     "Двоим — по [19]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "20",
+    "label": "ЛЕТ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Девушке — двадцать.",
+     "Девушке — [20]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.35,
+      0.12,
+      "УЭСТ-МИДЛЕНДС"
+     ],
+     [
+      0.62,
+      0.27,
+      "ЛОНДОН"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Уэст-Мидлендс и Лондон. Их берут дома.",
+     "[Уэст-Мидлендс] и [Лондон]. Их берут дома."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "sticker": "2. УЛИКИ",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.4,
+     "y": 0.8,
+     "s": 0.8,
+     "mode": "code"
+    },
+    {
+     "k": "handcuffs",
+     "x": 0.75,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Изымают всю электронику.",
+     "Изымают {всю электронику}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "А подозрения — куда серьёзнее взлома.",
+     "А подозрения — куда {серьёзнее} взлома."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ВЗЛОМ",
+     "ШАНТАЖ",
+     "ОТМЫВАНИЕ",
+     "ОПГ"
+    ],
+    "y": 0.3,
+    "active": 1
+   },
+   "parts": [
+    [
+     "Компьютерные преступления. Шантаж.",
+     "Компьютерные преступления. {Шантаж}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ВЗЛОМ",
+     "ШАНТАЖ",
+     "ОТМЫВАНИЕ",
+     "ОПГ"
+    ],
+    "y": 0.3,
+    "active": 3
+   },
+   "parts": [
+    [
+     "Отмывание денег. Участие в преступной группе.",
+     "{Отмывание} денег. Участие в {преступной группе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "mood": "night",
+   "parts": [
+    [
+     "Атаки на Эм энд Эс, Ко-оп и Хэрродс.",
+     "Атаки на [M&S], [Co-op] и [Harrods]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "3. ЗАЛОГ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.45,
+     "dir": 1,
+     "rim": "cool",
+     "move": 50
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Вскоре всех четверых отпускают под залог.",
+     "Вскоре всех [четверых] отпускают под залог."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Проверка продолжается.",
+     "Проверка {продолжается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А один вопрос так и не закрыт.",
+     "А один вопрос так и {не закрыт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "n": 3
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Заплатила ли компания выкуп?",
+     "Заплатила ли компания [выкуп]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Глава совета директоров отвечать отказался.",
+     "Глава совета директоров отвечать {отказался}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "stamp": "РАССЛЕДУЕТСЯ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На декабрь двадцать шестого — обвинений не объявлено.",
+     "На [декабрь 2026-го] обвинений {не объявлено}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ВИНА НЕ ДОКАЗАНА",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Вина не доказана. Приговора нет.",
+     "Вина не доказана. Приговора {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ВЫКУП?"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "tick",
+   "parts": [
+    [
+     "Платить хакерам выкуп? Пиши: да или нет.",
+     "Платить хакерам выкуп? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}
