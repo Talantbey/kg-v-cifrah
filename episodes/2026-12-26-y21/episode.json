@@ -1,0 +1,513 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Возврат на 10 миллионов",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Ждала возврат $100 — а пришло $10,5 млн 💸\nВ мае 2021-го криптобиржа должна была вернуть клиентке из Мельбурна 100 австралийских долларов, но сотрудник ввёл в поле суммы номер счёта — и ушло около 10,47 млн. Ошибку заметили только через 7 месяцев: за это время купили дома и землю, миллион подарили другу, а 4 миллиона отправили на счёт в Малайзии. Её партнёр признал кражу и в августе 2024-го получил 3 года тюрьмы; она признала вину по статье об обращении с преступными деньгами.\nТы бы вернул такие деньги? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #криптовалюта #Австралия #ошибка #суд",
+ "youtube": {
+  "title": "Ждала возврат $100 — а пришло $10,5 млн 💸 #shorts",
+  "tags": [
+   "ошибка банка",
+   "криптобиржа",
+   "10 миллионов",
+   "Австралия",
+   "Мельбурн",
+   "кража",
+   "суд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Crypto.com mistaken AU$10.47M refund (instead of $100) to Melbourne woman, May 2021; partner jailed 3 years 13.08.2024; she got time served + 18-month CCO (YouTube y21)",
+  "source": "Checked 2026-12-26: news.com.au/Yahoo 13.08.2024 (May 2021, $10.47m instead of $100 refund; staff member typed account number into Excel; found in internal audit Dec 2021; $6.07m spent on property, luxury goods and $1m gift to a friend; $4m moved in two payments to Malaysian account; partner pleaded guilty to theft, jailed 3 years by Judge Marich, 361 days served, parole after 2 years; she pleaded guilty to recklessly dealing with proceeds of crime, time served 209 days + 18-month community corrections order); news.com.au/Yahoo 22.02.2024; Bitget/Cryptopolitan 03.08.2024 (two homes and two blocks of land; $1m gift; $4m to Malaysia not returned per prosecutor); The Tribune/IANS 11.10.2022 ($10,474,143; refund May 2021; audit Dec 2021); Fortune 31.08.2022 (account number entered in payment field instead of refund amount; $1.35m Craigieburn house; 7 months); CoinDesk 25.09.2023 (AU$10.47m; four houses; $4m Malaysia). Both convicted, but no names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "$100 →|$10,5 МЛН",
+   "subtitle": "Мельбурн, Австралия · 13.08.2024",
+   "status": "ПРИГОВОР",
+   "bg": "city",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "style": "smart"
+    }
+   ],
+   "parts": [
+    [
+     "Она ждала возврат ста долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А на счёт пришли десять миллионов.",
+     "А пришли {$10,47 млн}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$10,47 МЛН",
+    "label": "ВМЕСТО $100",
+    "y": 0.26
+   },
+   "mood": "danger",
+   "sfx": "boom",
+   "cam": "shake"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — что было дальше, тебя удивит.",
+     "Что было дальше — {удивит}."
+    ]
+   ],
+   "info": null,
+   "cam": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Мельбурн. Май двадцать первого.",
+     "[Мельбурн]. [Май 2021-го]."
+    ]
+   ],
+   "sticker": "1. ОШИБКА",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "МАЙ",
+    "year": 2021,
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Криптобиржа должна вернуть клиентке сто долларов.",
+     "Биржа должна вернуть [$100]."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "code"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но сотрудник вводит в поле суммы номер счёта.",
+     "В поле суммы — {номер счёта}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "ОШИБКА"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "tick"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Это в сто тысяч раз больше.",
+     "В [100 000] раз больше."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.4,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 10474143,
+    "pre": "$",
+    "label": "УШЛО НА СЧЁТ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И семь месяцев этого никто не замечает.",
+     "[7 месяцев] — {никто не замечает}."
+    ]
+   ],
+   "info": {
+    "k": "big",
+    "text": "7 МЕСЯЦЕВ",
+    "label": "БЕЗ ВНИМАНИЯ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.9
+    }
+   ],
+   "mood": "night",
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А деньги тем временем тратят.",
+     "А деньги {тратят}."
+    ]
+   ],
+   "sticker": "2. ПОКУПКИ",
+   "info": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "shopbag",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "warm",
+     "move": 30
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Дом за миллион триста пятьдесят тысяч.",
+     "Дом за [$1,35 млн]."
+    ]
+   ],
+   "sticker": null,
+   "figs": [],
+   "bg": "villa",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "$1,35 МЛН",
+    "label": "ДОМ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ещё дома и участки земли.",
+     "Ещё [дома] и [участки земли]."
+    ]
+   ],
+   "info": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Миллион — в подарок другу.",
+     "[$1 млн] — в подарок другу."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "bag",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Четыре миллиона — на счёт в Малайзии.",
+     "[$4 млн] — на счёт в {Малайзии}."
+    ]
+   ],
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.75,
+      0.32,
+      "МЕЛЬБУРН"
+     ],
+     [
+      0.4,
+      0.14,
+      "МАЛАЙЗИЯ"
+     ]
+    ],
+    "label": ""
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но в декабре биржа проводит проверку.",
+     "Но в [декабре] — {проверка}."
+    ]
+   ],
+   "sticker": "3. ПРОВЕРКА",
+   "info": null,
+   "bg": "office",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "ОШИБКА"
+    }
+   ],
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "И находит ошибку.",
+     "И находит {ошибку}."
+    ]
+   ],
+   "sticker": null,
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ОШИБКА",
+   "stamp_at": 0.25
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Биржа идёт в суд.",
+     "Биржа идёт [в суд]."
+    ]
+   ],
+   "stamp": null,
+   "bg": "court",
+   "mood": "night",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Её партнёр признаёт кражу.",
+     "Её партнёр признаёт {кражу}."
+    ]
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Август двадцать четвёртого — три года тюрьмы.",
+     "[Август 2024-го] — {3 года} тюрьмы."
+    ]
+   ],
+   "bg": "prison",
+   "figs": [],
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Она тоже признала вину — по другой статье.",
+     "Она тоже {признала вину}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "court",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ей зачли срок под стражей и дали полтора года надзора.",
+     "Срок под стражей + [18 месяцев] надзора."
+    ]
+   ],
+   "figs": [],
+   "bg": "street",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А четыре миллиона из Малайзии, по словам прокурора, не вернулись.",
+     "[$4 млн] из Малайзии — {не вернулись}."
+    ]
+   ],
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.4,
+      0.14,
+      "МАЛАЙЗИЯ"
+     ],
+     [
+      0.75,
+      0.32,
+      "МЕЛЬБУРН"
+     ]
+    ],
+    "label": ""
+   },
+   "stamp": null
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ты бы вернул такие деньги? Пиши: да или нет.",
+     "Ты бы вернул? Пиши: [да] или {нет}."
+    ]
+   ],
+   "info": null,
+   "bg": "city",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.4,
+     "n": 4
+    }
+   ],
+   "sfx": "riser"
+  }
+ ]
+}
