@@ -1,0 +1,523 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Деньги в стенах",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "В стенах нашли 20 млн евро — а хозяин дома сам ловил отмывателей 🧱\nВ октябре 2024-го в порту Альхесирас нашли 13 тонн кокаина в контейнере с бананами. Через месяц в доме под Мадридом в стенах и потолке нашли около 20 миллионов евро. Подозреваемый — бывший начальник отдела полиции по борьбе с отмыванием денег. По версии следствия, он помогал наркобандам; суда пока не было, и действует презумпция невиновности. На сентябрь 2026-го он под стражей, следствие продолжается.\nОбъяснит ли он, откуда деньги? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #Испания #коррупция #полиция #расследование",
+ "youtube": {
+  "title": "В стенах нашли 20 млн евро — а хозяин сам ловил отмывателей 🧱 #shorts",
+  "tags": [
+   "20 миллионов в стенах",
+   "Испания",
+   "полиция",
+   "коррупция",
+   "отмывание денег",
+   "кокаин",
+   "Альхесирас",
+   "расследование",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Бывший глава отдела по борьбе с отмыванием денег (UDEF) Нацполиции Испании: ~€20 млн в стенах дома в Алькала-де-Энарес, 11.2024; связь с 13 т кокаина в Альхесирасе 10.2024; под стражей, следствие идёт (YouTube y15)",
+  "source": "Checked 2026-12-26: CBS News/AFP 13.11.2024 (until recently head of fraud and anti-money laundering division of National Police in Madrid; ~€20M hidden in walls and ceilings of couple's home in Alcala de Henares; €1M in office cupboards; arrested with 15 others; partner a police officer; charged with drug trafficking, money laundering, corruption, criminal organisation; remanded; linked to Algeciras seizure 14.10.2024 from Guayaquil, cocaine in banana crates); Euronews 13.11.2024 (economic crimes unit chief; €20M in walls and ceilings; €1M in office; 13 tonnes of cocaine in banana container from Ecuador; largest in Spain; per El Mundo showed gangs how to evade controls; police sources: profits over several years); El Español 06.03.2026 (indicted by judge Francisco de Jorge: drug trafficking, laundering, bribery, revealing secrets; in provisional prison since 2024; 13 t Algeciras); Vozpópuli 16.05.2025 (kept in prison, flight risk; €896,400 in office); Maldita 28.05.2026 (hoax that he was freed is false; in provisional prison since Nov 2024, still under investigation; indictment revoked 12.05 on prosecutors' appeal); Olive Press 22.05.2026 & 16.09.2026 (pleads not guilty; remains in pre-trial detention without bail; investigation continues). Not convicted: no name used, «по версии следствия»."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "20 МЛН €|В СТЕНАХ",
+   "subtitle": "Мадрид, Испания · 13.11.2024",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "villa",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "В стенах дома находят двадцать миллионов евро.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "А хозяин дома — полицейский.",
+     "А хозяин дома — {полицейский}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "badge",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2,
+     "text": "POLICÍA"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Досмотри — его должность тебя удивит.",
+     "Его должность {тебя удивит}."
+    ]
+   ],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Октябрь двадцать четвёртого. Порт Альхесирас.",
+     "[Октябрь 2024-го]. Порт Альхесирас."
+    ]
+   ],
+   "sticker": "1. ГРУЗ",
+   "bg": "sea",
+   "mood": "night",
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "ОКТЯБРЬ",
+    "year": 2024,
+    "y": 0.24
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Контейнер бананов из Эквадора.",
+     "Контейнер [бананов] из Эквадора."
+    ]
+   ],
+   "sticker": null,
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Внутри — тринадцать тонн кокаина.",
+     "Внутри — {13 тонн кокаина}."
+    ]
+   ],
+   "bg": "black",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "13 ТОНН",
+    "label": "КОКАИН",
+    "y": 0.26
+   },
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Рекорд для Испании.",
+     "Рекорд для {Испании}."
+    ]
+   ],
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.2,
+     "s": 0.55,
+     "rim": "warm"
+    }
+   ],
+   "stamp": "РЕКОРД",
+   "stamp_at": 0.25
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Через месяц — обыск в доме под Мадридом.",
+     "Обыск в доме [под Мадридом]."
+    ]
+   ],
+   "sticker": "2. ДОМ",
+   "stamp": null,
+   "figs": [],
+   "bg": "villa",
+   "mood": "night",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "sfx": "siren"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция простукивает стены.",
+     "Полиция {простукивает стены}."
+    ]
+   ],
+   "sticker": null,
+   "bg": "study",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.6,
+     "rim": "cool",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Деньги — в стенах и в потолке.",
+     "Деньги — в [стенах] и [потолке]."
+    ]
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "bricks",
+     "x": 0.3,
+     "y": 0.84,
+     "s": 0.8
+    },
+    {
+     "k": "money",
+     "x": 0.65,
+     "y": 0.84,
+     "s": 1.2,
+     "n": 4
+    }
+   ],
+   "cam": "shake",
+   "stamp": "НАЙДЕНО",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Около двадцати миллионов евро.",
+     "Около [€20 млн]."
+    ]
+   ],
+   "stamp": null,
+   "cam": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.5,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "to": 20000000,
+    "pre": "€",
+    "label": "В ТАЙНИКАХ",
+    "y": 0.26
+   }
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Ещё почти миллион — в его рабочем кабинете.",
+     "Ещё [почти €1 млн] — в кабинете."
+    ]
+   ],
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.6,
+     "y": 0.84,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Но главное — чей это кабинет.",
+     "Но главное — {чей это кабинет}."
+    ]
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он возглавлял отдел по борьбе с отмыванием денег.",
+     "Начальник отдела [по отмыванию денег]."
+    ]
+   ],
+   "sticker": "3. КОМИССАР",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "badge",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.2,
+     "text": "POLICÍA"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он сам должен был искать грязные деньги.",
+     "Он сам {искал грязные деньги}."
+    ]
+   ],
+   "sticker": null,
+   "cam": null,
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Всего задержаны шестнадцать человек.",
+     "Задержаны [16 человек]."
+    ]
+   ],
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "people",
+    "n": 16,
+    "label": "ЗАДЕРЖАНЫ",
+    "hl": [
+     0
+    ],
+    "y": 0.3
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Его партнёрша — тоже полицейская.",
+     "Его партнёрша — {тоже полицейская}."
+    ]
+   ],
+   "info": null,
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "По версии следствия, он помогал наркобандам.",
+     "По версии следствия, он {помогал наркобандам}."
+    ]
+   ],
+   "bg": "sea",
+   "figs": [],
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart"
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Суда пока не было.",
+     "Суда {пока не было}."
+    ]
+   ],
+   "mood": "night",
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.65,
+     "y": 0.55,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Весной дело вернули на доследование.",
+     "Весной дело вернули на [доследование]."
+    ]
+   ],
+   "bg": "board",
+   "props": []
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "На сентябрь двадцать шестого он под стражей.",
+     "На [сентябрь 2026-го] он {под стражей}."
+    ]
+   ],
+   "bg": "prison",
+   "stamp": "ПОД СТРАЖЕЙ",
+   "stamp_at": 0.3
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Объяснит ли он, откуда деньги? Пиши: да или нет.",
+     "Объяснит, откуда деньги? Пиши: [да] или {нет}."
+    ]
+   ],
+   "stamp": null,
+   "bg": "villa",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.4,
+     "n": 4
+    }
+   ],
+   "sfx": "riser"
+  }
+ ]
+}
