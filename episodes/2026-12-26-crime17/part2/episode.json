@@ -1,0 +1,496 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шесть кило золота",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шесть кило золота — часть 2 из 3\nИз парижского музея пропали самородки на 1,5 млн евро. На месте — болгарка, горелка и три газовых баллона, а следов похитителя нет. Через две недели в Барселоне полиция останавливает 24-летнюю женщину, которая уехала из Франции в день кражи.\nВаша версия — что она пыталась спрятать? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #золото #музей #расследование",
+ "package": {
+  "title": "Шесть кило золота — часть 2",
+  "source": "Theft of native gold specimens from the Galerie de minéralogie, Muséum national d'histoire naturelle, Paris, night 15–16.09.2025. Cross-checked 2026-12-26: Paris prosecutor press release 21.10.2025 (tribunal-de-paris.justice.fr: entry shortly after 1 a.m., left ~4 a.m.; 2 doors cut with angle grinder; case opened with blowtorch found nearby; grinder, screwdriver, 3 gas cylinders, saws left; cleaner reported debris, curator found gold missing; Bolivian nuggets bequeathed to Académie des sciences 18th c., Ural nuggets gift of Tsar Nicholas I 1833, Californian gold-rush nuggets, Guyane gold quartz 1883, Australian nugget >5 kg found 1990; ~6 kg; loss €1.5m (native gold > metal value) + €50k damage; value 'inestimable'; judicial inquiry 29.09.2025 after BRB investigation; woman born 01.2001 in China arrested Barcelona 30.09.2025 on European arrest warrant, had left France 16.09.2025, about to return to China, tried to get rid of melted gold ~1 kg; handed over 13.10.2025; mis en examen 13.10.2025 for vol en bande organisée (up to 15 years) and association de malfaiteurs; détention provisoire; investigation continues into melted gold, fate of objects, accomplices); CBS News 22.10.2025 (same: 1 a.m.–4 a.m., grinder, blowtorch, ~6 kg, €1.5m, Barcelona 30.09, left France day of break-in, handed over 13.10, charged, custody); Jerusalem Post 22.10.2025 (same times, tools, items, €1.5m, €50k, 15 years, ~1 kg melted gold, about to fly to China, alarm/video disabled by cyberattack, accomplices not ruled out); SCMP/AFP 21.10.2025 (24-year-old Chinese woman, Barcelona 30.09, cleaner reported debris, about a month before Louvre heist); Smithsonian 18.09.2025 and Dawn/AFP 18.09.2025 (early value €600,000 at raw gold price; alarm and surveillance hit by cyberattack in July per police source to Le Parisien, unclear if working; director: 'extremely professional team, perfectly aware of where they needed to go'); Futura-sciences 18.09.2025 (night 15–16.09, €600k, blowtorch weakened armoured glass). Status: no reliable report of trial/verdict, accomplice arrests or recovery of the rest of the gold found as of 26.12.2026 -> voice: 'приговора нет', 'о находке не сообщалось'. No name (not published). Staff by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6 КГ|ЗОЛОТА",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 16.09.2025",
+   "status": "В РОЗЫСКЕ",
+   "mood": "night",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.35,
+     "y": 0.84,
+     "s": 1.1
+    },
+    {
+     "k": "torch",
+     "x": 0.6,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Золото, которому двести лет, могут просто переплавить.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Париж, две тысячи двадцать пятый.",
+     "[Париж], 2025."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "info": null,
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Из музея украли шесть килограммов самородков.",
+     "Из музея украли [6 кг] самородков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но всё решит одна дата.",
+     "Но всё решит [одна дата]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 600000,
+    "to": 1500000,
+    "suf": " €",
+    "label": "ОЦЕНКА ПРОКУРАТУРЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Прокуратура оценит ущерб в полтора миллиона евро.",
+     "Ущерб — [1 500 000 €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 3
+    }
+   ],
+   "stamp": "БЕСЦЕННО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "А для науки — это бесценно.",
+     "Для науки — [бесценно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "sticker": "1. УЛИКИ",
+   "props": [
+    {
+     "k": "torch",
+     "x": 0.4,
+     "y": 0.87,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "На месте остались инструменты.",
+     "На месте — [инструменты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "БОЛГАРКА",
+     "ОТВЁРТКА",
+     "ПИЛЫ",
+     "3 ГАЗОВЫХ БАЛЛОНА"
+    ],
+    "done": 0,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Болгарка, отвёртка, пилы и три газовых баллона.",
+     "Болгарка, отвёртка, пилы, [3 баллона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но где сам похититель — никто не знает.",
+     "Где похититель — {никто не знает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "sticker": "2. ОХОТА",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.3,
+     "pose": "point",
+     "s": 0.8,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Дело ведёт бригада по борьбе с бандитизмом.",
+     "Дело ведёт [бригада по борьбе с бандитизмом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 29,
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать девятого сентября открывают уголовное дело.",
+     "[29 сентября] — уголовное дело."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.45,
+      0.2,
+      "ПАРИЖ"
+     ],
+     [
+      0.35,
+      0.36,
+      "?"
+     ]
+    ],
+    "label": "ЕВРОПЕЙСКИЙ ОРДЕР"
+   },
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "text": "РОЗЫСК"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "По Европе летит ордер на арест.",
+     "По Европе — [ордер на арест]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Ведь искать придётся не во Франции.",
+     "Искать — [не во Франции]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "sticker": "3. БАРСЕЛОНА",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 30,
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Барселона. Тридцатое сентября.",
+     "[Барселона]. 30 сентября."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "x": 0.4,
+     "pose": "walk",
+     "s": 0.8,
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.6,
+     "y": 0.87,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Молодая женщина собирается вернуться в Китай.",
+     "Она собирается [в Китай]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "pose": "stand",
+     "s": 0.85,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "24",
+    "label": "ГОДА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Ей двадцать четыре года.",
+     "Ей [24 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.45,
+      0.18,
+      "ПАРИЖ 16.09"
+     ],
+     [
+      0.38,
+      0.38,
+      "БАРСЕЛОНА"
+     ]
+    ],
+    "label": "МАРШРУТ"
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "А Францию она покинула в день кражи.",
+     "Уехала из Франции — [в день кражи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.32,
+     "pose": "point",
+     "s": 0.8,
+     "rim": "red"
+    },
+    {
+     "k": "woman",
+     "x": 0.65,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Её задерживает испанская полиция.",
+     "Её {задерживает} полиция."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "pose": "crouch",
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "По версии следствия, она пытается кое от чего избавиться.",
+     "Пытается {кое от чего избавиться}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Это что-то тяжёлое. И блестит…",
+     "Что-то {тяжёлое}. И [блестит]…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шесть кило золота",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шесть кило золота — часть 1 из 3\nПариж, ночь на 16 сентября 2025-го. Кто-то распиливает две двери Музея естественной истории, режет бронестекло горелкой и три часа хозяйничает в зале минералов. Пропадает почти 6 кг самородного золота: дар русского царя, золото Калифорнии и гигант из Австралии. А сигнализация молчит.\nКак думаете, кто стоит за кражей и куда делось золото? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #золото #музей #расследование",
+ "package": {
+  "title": "Шесть кило золота — часть 1",
+  "source": "Theft of native gold specimens from the Galerie de minéralogie, Muséum national d'histoire naturelle, Paris, night 15–16.09.2025. Cross-checked 2026-12-26: Paris prosecutor press release 21.10.2025 (tribunal-de-paris.justice.fr: entry shortly after 1 a.m., left ~4 a.m.; 2 doors cut with angle grinder; case opened with blowtorch found nearby; grinder, screwdriver, 3 gas cylinders, saws left; cleaner reported debris, curator found gold missing; Bolivian nuggets bequeathed to Académie des sciences 18th c., Ural nuggets gift of Tsar Nicholas I 1833, Californian gold-rush nuggets, Guyane gold quartz 1883, Australian nugget >5 kg found 1990; ~6 kg; loss €1.5m (native gold > metal value) + €50k damage; value 'inestimable'; judicial inquiry 29.09.2025 after BRB investigation; woman born 01.2001 in China arrested Barcelona 30.09.2025 on European arrest warrant, had left France 16.09.2025, about to return to China, tried to get rid of melted gold ~1 kg; handed over 13.10.2025; mis en examen 13.10.2025 for vol en bande organisée (up to 15 years) and association de malfaiteurs; détention provisoire; investigation continues into melted gold, fate of objects, accomplices); CBS News 22.10.2025 (same: 1 a.m.–4 a.m., grinder, blowtorch, ~6 kg, €1.5m, Barcelona 30.09, left France day of break-in, handed over 13.10, charged, custody); Jerusalem Post 22.10.2025 (same times, tools, items, €1.5m, €50k, 15 years, ~1 kg melted gold, about to fly to China, alarm/video disabled by cyberattack, accomplices not ruled out); SCMP/AFP 21.10.2025 (24-year-old Chinese woman, Barcelona 30.09, cleaner reported debris, about a month before Louvre heist); Smithsonian 18.09.2025 and Dawn/AFP 18.09.2025 (early value €600,000 at raw gold price; alarm and surveillance hit by cyberattack in July per police source to Le Parisien, unclear if working; director: 'extremely professional team, perfectly aware of where they needed to go'); Futura-sciences 18.09.2025 (night 15–16.09, €600k, blowtorch weakened armoured glass). Status: no reliable report of trial/verdict, accomplice arrests or recovery of the rest of the gold found as of 26.12.2026 -> voice: 'приговора нет', 'о находке не сообщалось'. No name (not published). Staff by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6 КГ|ЗОЛОТА",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 16.09.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "mood": "night",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.42,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "nuggets",
+     "broken": false
+    },
+    {
+     "k": "torch",
+     "x": 0.12,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Ночью в музее кто-то режет витрину огнём.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "nuggets",
+     "broken": false
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "6 КГ",
+    "label": "САМОРОДНОЕ ЗОЛОТО",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "За стеклом — шесть килограммов золота.",
+     "За стеклом — [6 кг золота]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А всплывёт оно совсем в другом виде.",
+     "А всплывёт оно [в другом виде]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "paris",
+   "props": [],
+   "sticker": "1. НОЧЬ",
+   "info": {
+    "k": "date",
+    "d": 16,
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Париж. Музей естественной истории.",
+     "[Париж]. Музей [естественной истории]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "01:05",
+    "y": 0.24
+   },
+   "mood": "danger",
+   "parts": [
+    [
+     "После часа ночи кто-то входит.",
+     "После [01:00] кто-то {входит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "door",
+     "x": 0.38,
+     "y": 0.87,
+     "s": 1.0,
+     "open": 0.6
+    },
+    {
+     "k": "torch",
+     "x": 0.62,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Две двери распилены болгаркой.",
+     "[2 двери] — {болгаркой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "alarm",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0,
+     "text": "ТРЕВОГА"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но сигнализация молчит.",
+     "Но сигнализация {молчит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ДОСТУП ЗАКРЫТ"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "По данным прессы, в июле её атаковали хакеры.",
+     "В июле — {кибератака} на охрану."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "mood": "night",
+   "sticker": "2. ВИТРИНА",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.38,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "nuggets",
+     "broken": false
+    },
+    {
+     "k": "torch",
+     "x": 0.1,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Горелка ослабляет бронированное стекло.",
+     "Горелка ослабляет [бронестекло]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "nuggets",
+     "broken": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И стекло поддаётся.",
+     "И стекло {поддаётся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1700-е",
+    "label": "САМОРОДКИ ИЗ БОЛИВИИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Этому золоту больше двухсот лет.",
+     "Золоту — [больше 200 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "1833",
+    "label": "ДАР НИКОЛАЯ I",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Самородки с Урала — подарок русского царя.",
+     "[Урал] — подарок [русского царя]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "5+ КГ",
+    "label": "НАЙДЕН В 1990",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "И гигант из Австралии — больше пяти килограммов.",
+     "И гигант из [Австралии] — [5+ кг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "info": {
+    "k": "timer",
+    "from": "01:05",
+    "to": "03:59",
+    "label": "ВНУТРИ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Три часа внутри. И никто не мешает.",
+     "[3 часа] внутри. {Никто} не мешает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.7,
+     "y": 0.87,
+     "s": 1.0,
+     "open": 0.8
+    },
+    {
+     "k": "footprints",
+     "x": 0.35,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Около четырёх утра гость уходит.",
+     "Около [04:00] гость {уходит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "sticker": "3. УТРО",
+   "figs": [
+    {
+     "k": "woman",
+     "x": 0.25,
+     "pose": "stand",
+     "s": 0.75,
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.62,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "parts": [
+    [
+     "Утром уборщица видит осколки.",
+     "Утром — [осколки] на полу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "Витрина пуста.",
+     "Витрина {пуста}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "missing": true
+    }
+   ],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 600000,
+    "suf": " €",
+    "label": "ПЕРВАЯ ОЦЕНКА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Одно только золото — шестьсот тысяч евро.",
+     "Только металл — [600 000 €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "props": [],
+   "parts": [
+    [
+     "Директор: работали профессионалы.",
+     "Директор: [«профессионалы»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Они точно знали, куда идти.",
+     "Знали, [куда идти]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.45,
+      0.2,
+      "ПАРИЖ"
+     ],
+     [
+      0.4,
+      0.38,
+      "?"
+     ]
+    ],
+    "label": "16 СЕНТЯБРЯ"
+   },
+   "parts": [
+    [
+     "Но в то же утро",
+     "Но в то же утро…"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "кто-то уже покидает Францию…",
+     "кто-то уже {покидает Францию}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

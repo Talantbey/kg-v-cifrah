@@ -1,0 +1,469 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шесть кило золота",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шесть кило золота — часть 3 из 3\nПочти килограмм расплавленного золота, выдача из Испании и обвинение в краже организованной бандой. Но пропало шесть килограммов — и следствие до сих пор ищет ответы: чьё это золото, где остальное и были ли сообщники. Приговора нет, обвиняемая считается невиновной, пока суд не решит иначе.\nСамородки ещё найдут или их уже расплавили? Найдут или расплавили 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #париж #золото #музей #расследование",
+ "package": {
+  "title": "Шесть кило золота — часть 3",
+  "source": "Theft of native gold specimens from the Galerie de minéralogie, Muséum national d'histoire naturelle, Paris, night 15–16.09.2025. Cross-checked 2026-12-26: Paris prosecutor press release 21.10.2025 (tribunal-de-paris.justice.fr: entry shortly after 1 a.m., left ~4 a.m.; 2 doors cut with angle grinder; case opened with blowtorch found nearby; grinder, screwdriver, 3 gas cylinders, saws left; cleaner reported debris, curator found gold missing; Bolivian nuggets bequeathed to Académie des sciences 18th c., Ural nuggets gift of Tsar Nicholas I 1833, Californian gold-rush nuggets, Guyane gold quartz 1883, Australian nugget >5 kg found 1990; ~6 kg; loss €1.5m (native gold > metal value) + €50k damage; value 'inestimable'; judicial inquiry 29.09.2025 after BRB investigation; woman born 01.2001 in China arrested Barcelona 30.09.2025 on European arrest warrant, had left France 16.09.2025, about to return to China, tried to get rid of melted gold ~1 kg; handed over 13.10.2025; mis en examen 13.10.2025 for vol en bande organisée (up to 15 years) and association de malfaiteurs; détention provisoire; investigation continues into melted gold, fate of objects, accomplices); CBS News 22.10.2025 (same: 1 a.m.–4 a.m., grinder, blowtorch, ~6 kg, €1.5m, Barcelona 30.09, left France day of break-in, handed over 13.10, charged, custody); Jerusalem Post 22.10.2025 (same times, tools, items, €1.5m, €50k, 15 years, ~1 kg melted gold, about to fly to China, alarm/video disabled by cyberattack, accomplices not ruled out); SCMP/AFP 21.10.2025 (24-year-old Chinese woman, Barcelona 30.09, cleaner reported debris, about a month before Louvre heist); Smithsonian 18.09.2025 and Dawn/AFP 18.09.2025 (early value €600,000 at raw gold price; alarm and surveillance hit by cyberattack in July per police source to Le Parisien, unclear if working; director: 'extremely professional team, perfectly aware of where they needed to go'); Futura-sciences 18.09.2025 (night 15–16.09, €600k, blowtorch weakened armoured glass). Status: no reliable report of trial/verdict, accomplice arrests or recovery of the rest of the gold found as of 26.12.2026 -> voice: 'приговора нет', 'о находке не сообщалось'. No name (not published). Staff by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6 КГ|ЗОЛОТА",
+   "subtitle": "ПАРИЖ, ФРАНЦИЯ · 16.09.2025",
+   "status": "АРЕСТ",
+   "mood": "night",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2,
+     "melted": true
+    }
+   ],
+   "parts": [
+    [
+     "Почти килограмм золота — но уже расплавленного.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Париж, двадцать пятый год. Из музея украли самородки.",
+     "[Париж], 2025: украдены [самородки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "x": 0.32,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "x": 0.65,
+     "pose": "stand",
+     "s": 0.8,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Подозреваемую задержали в Барселоне.",
+     "Подозреваемая — [в Барселоне]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: главный вопрос до сих пор без ответа.",
+     "Главный вопрос — {без ответа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.1,
+     "melted": true
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, она пыталась избавиться от золота.",
+     "Пыталась {избавиться} от золота."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "≈1 КГ",
+    "label": "РАСПЛАВЛЕННОЕ ЗОЛОТО",
+    "y": 0.24
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Почти килограмм. Переплавленный в куски.",
+     "Почти [1 кг]. Уже {расплавлен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "6 КГ",
+    "label": "ПРОПАЛО ИЗ МУЗЕЯ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.2,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А пропало — шесть.",
+     "А пропало — {6 кг}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "sticker": "1. ВЫДАЧА",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.38,
+      0.38,
+      "БАРСЕЛОНА"
+     ],
+     [
+      0.45,
+      0.18,
+      "ПАРИЖ"
+     ]
+    ],
+    "label": "13 ОКТЯБРЯ"
+   },
+   "parts": [
+    [
+     "Тринадцатого октября Испания передаёт её Франции.",
+     "[13 октября] — передача Франции."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "parts": [
+    [
+     "Судья предъявляет обвинения.",
+     "Судья — [обвинения]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "list",
+    "items": [
+     "КРАЖА БАНДОЙ",
+     "ПРЕСТУПНЫЙ СГОВОР"
+    ],
+    "done": 0,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Кража организованной бандой и преступный сговор.",
+     "Кража [бандой] и [сговор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "15 ЛЕТ",
+    "label": "МАКСИМУМ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Грозит до пятнадцати лет.",
+     "Грозит до {15 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.45,
+     "y": 0.62,
+     "s": 0.9
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Её помещают под стражу.",
+     "Её — [под стражу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "sticker": "2. ВОПРОСЫ",
+   "info": {
+    "k": "list",
+    "items": [
+     "ЧЬЁ ЗОЛОТО?",
+     "ГДЕ ОСТАЛЬНОЕ?",
+     "КТО ЕЩЁ?"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.3
+   },
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.8,
+     "melted": true
+    }
+   ],
+   "parts": [
+    [
+     "Первое: это золото из музея?",
+     "[Первое]: золото из музея?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ЧЬЁ ЗОЛОТО?",
+     "ГДЕ ОСТАЛЬНОЕ?",
+     "КТО ЕЩЁ?"
+    ],
+    "done": 0,
+    "active": 2,
+    "y": 0.3
+   },
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.9,
+     "missing": true
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Второе: где ещё пять килограммов?",
+     "[Второе]: где ещё {5 кг}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ЧЬЁ ЗОЛОТО?",
+     "ГДЕ ОСТАЛЬНОЕ?",
+     "КТО ЕЩЁ?"
+    ],
+    "done": 0,
+    "active": 3,
+    "y": 0.3
+   },
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "pose": "stand",
+     "s": 0.7,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "pose": "stand",
+     "s": 0.7,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Третье: были ли сообщники?",
+     "[Третье]: были ли {сообщники}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "info": null,
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "parts": [
+    [
+     "Дар царя. Гигант из Австралии. Где они сейчас?",
+     "Дар царя. Гигант. {Где они}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 26,
+    "m": "ДЕКАБРЯ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "На декабрь две тысячи двадцать шестого приговора нет.",
+     "На [декабрь 2026-го] — {приговора нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "stamp": "СЛЕДСТВИЕ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Она обвиняемая, вина не доказана.",
+     "Обвиняемая. Вина [не доказана]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.4,
+     "missing": true
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4,
+   "sfx": "heart",
+   "parts": [
+    [
+     "О находке остального золота не сообщалось.",
+     "О находке — {ни слова}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.35,
+     "y": 0.82,
+     "s": 0.9
+    },
+    {
+     "k": "nugget",
+     "x": 0.68,
+     "y": 0.84,
+     "s": 0.9,
+     "melted": true
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Самородки ещё найдут — или их уже расплавили? Пиши: найдут или расплавили.",
+     "[Найдут] или [расплавили]?"
+    ]
+   ]
+  }
+ ]
+}
