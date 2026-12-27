@@ -1,0 +1,501 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Кража во время матча",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Звезда NFL играл матч — в это время его дом обчистили 🏈\n9 декабря 2024-го, пока квартербек играл в Далласе, из его дома под Цинциннати вынесли часы, украшения и чемоданы почти на $300 000. Через 10 дней ограбили дом звезды NBA в Мемфисе — около $600 000. В январе 2025-го полиция Огайо задержала машину с четырьмя мужчинами, а в декабре 2026-го двое обвиняемых признали вину в федеральном суде. Приговор — в мае 2027-го.\nДадут ли им реальный срок? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #NFL #NBA #США",
+ "youtube": {
+  "title": "Звезда NFL играл матч — в это время его дом обчистили 🏈 #shorts",
+  "tags": [
+   "кража",
+   "ограбление",
+   "NFL",
+   "NBA",
+   "квартербек",
+   "Огайо",
+   "Мемфис",
+   "США",
+   "суд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кражи из домов квартербека NFL (Anderson Township, Огайо, 09.12.2024, ~$300 000) и звезды NBA (Мемфис, ~$600 000); задержание 10.01.2025; 2 признания вины 15.12.2026, приговор 05.2027 (YouTube y19)",
+  "source": "Checked 2026-12-27: WCPO 15.12.2026 (two men pleaded guilty in federal court, S.D. Ohio: interstate transportation of stolen property; destruction/alteration/concealment of records; also Tennessee case; sentencing May 6 and May 27, 2027; third defendant pending; ~$300,000 from home during MNF in Dallas; Memphis ~$600,000; traffic stop Jan 2025, Fairborn hotel; defendant admitted deleting images); Fox19 15.12.2026 (same pleas, up to 10 years; ~$300,000 luggage, watches, jewelry; rear bedroom window broken, came from woods, security detail in front driveway; Jan 10, 2025 arrest Clark County; photos of '9' and 'JB9' necklaces); Spectrum News/AP 15.12.2026 (pleas, up to 10 years, ~$300,000, Memphis ~$600,000); BroBible 16.12.2026 (pleas, sentencing May 6/27, ~10 days later Memphis); Local12/AP 05.02.2025 (traffic stop, 4 men, photos of stolen items recovered after one tried to delete them, JB9 chain, rear window, woods); ESPN 04.03.2026 (Jan 10, 2025 traffic stop, fake IDs); DOJ M.D. Fla. 18.02.2025, NPR 19.02.2025 (similar thefts from other NFL/NBA players' homes, 'crime tourism'). Victims not named in the video (roles only)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "$300 000|ЗА ОДИН МАТЧ",
+   "subtitle": "Огайо · 09.12.2024",
+   "status": "СУД",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.3,
+     "s": 0.4,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Звезда футбола на матче. А его дом грабят.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.45,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Охрана у ворот ничего не видит.",
+     "Охрана {ничего не видит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — их выдаст одна цепочка.",
+     "Их выдаст [одна цепочка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. МАТЧ",
+   "bg": "black",
+   "info": {
+    "k": "date",
+    "d": "9",
+    "m": "ДЕКАБРЯ",
+    "year": 2024,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Девятое декабря. Огайо, США.",
+     "[9 декабря]. Огайо, США."
+    ]
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "ДАЛЛАС",
+    "label": "МАТЧ В ПРЯМОМ ЭФИРЕ",
+    "y": 0.26
+   },
+   "props": [],
+   "parts": [
+    [
+     "Квартербек играет в Далласе. Прямой эфир.",
+     "Квартербек — в [Далласе]. Прямой эфир."
+    ]
+   ],
+   "sticker": null
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "bg": "forest",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.35,
+     "s": 0.5,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.5,
+     "rim": "red",
+     "move": 50,
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, воры приходят из леса.",
+     "Воры приходят {из леса}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "figs": [],
+   "cam": "shake",
+   "sfx": "boom",
+   "stamp": "ВЗЛОМ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Разбито окно спальни.",
+     "Разбито {окно спальни}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "stamp": null,
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "watch",
+     "x": 0.3,
+     "y": 0.66,
+     "s": 0.7
+    },
+    {
+     "k": "suitcase",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Часы, украшения, чемоданы.",
+     "[Часы], украшения, чемоданы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.6,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$300 000",
+    "label": "УКРАДЕНО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Почти на триста тысяч долларов.",
+     "Почти на [$300 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "bg": "board",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А через десять дней — снова.",
+     "Через [10 дней] — {снова}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. МЕМФИС",
+   "bg": "mansion",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.4,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Мемфис. Дом звезды баскетбола.",
+     "Мемфис. Дом звезды [NBA]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$600 000",
+    "label": "УКРАДЕНО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Пропадает около шестисот тысяч.",
+     "Пропадает около [$600 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ТЕЛЕФОНЫ",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "10",
+    "m": "ЯНВАРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Десятое января. Трасса в Огайо.",
+     "[10 января]. Трасса в Огайо."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.35,
+     "y": 0.86,
+     "s": 0.7
+    },
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "СТОП",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "В машине — четверо мужчин.",
+     "В машине — [четверо]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "fx": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "scene": "none"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Один пытается стереть фото.",
+     "Один {стирает фото}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "parts": [
+    [
+     "Но снимки находят.",
+     "Но снимки — [находят]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "9 · JB9",
+    "label": "ЦЕПОЧКИ КВАРТЕРБЕКА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "На них — цепочки квартербека: девятка и «Джей Би девять».",
+     "Цепочки квартербека: [9] и [JB9]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "sticker": null,
+   "parts": [
+    [
+     "Декабрь двадцать шестого. Суд.",
+     "Декабрь 2026. [Суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПРИЗНАНИЕ",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Двое обвиняемых признают вину.",
+     "Двое {признают вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Один — в перевозке краденого.",
+     "Один — {перевозка краденого}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.55,
+     "scene": "none"
+    }
+   ],
+   "parts": [
+    [
+     "Второй — в уничтожении улик.",
+     "Второй — {уничтожение улик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ДО 10 ЛЕТ",
+    "label": "ГРОЗИТ КАЖДОМУ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "До десяти лет каждому. Приговор — в мае.",
+     "До [10 лет]. Приговор — в [мае]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Дадут реальный срок? Пиши: да или нет.",
+     "Реальный срок? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
