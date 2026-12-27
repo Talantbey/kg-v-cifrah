@@ -8051,3 +8051,83 @@ def pr_slippers(c, x, y, s, t, o):
 
 
 PROPS.update(slippers=pr_slippers)
+
+
+# ============================================================ graded card slab, glass-eel bag (YouTube 2026-12-27)
+
+def _slab_one(c, t, col, grade, ph):
+    src(c, "#000000", 0.35); rrect(c, -98, -298, 204, 308, 16); c.fill()
+    src(c, "#DDE6F2", 0.92); rrect(c, -100, -300, 200, 300, 16); c.fill()                 # clear plastic case
+    src(c, "#FFFFFF"); rrect(c, -86, -288, 172, 56, 6); c.fill()                            # grade label
+    src(c, C["red"]); c.rectangle(-86, -288, 172, 10); c.fill()
+    label(c, "GEM MINT", -20, -250, 18, "#15171D", HEADF, shadow=False)
+    label(c, str(grade), 58, -246, 34, C["red"], HEADF, shadow=False)
+    src(c, col); rrect(c, -76, -220, 152, 206, 8); c.fill()                                 # the card
+    src(c, "#FFFFFF", 0.85); rrect(c, -64, -208, 128, 110, 6); c.fill()
+    src(c, mix(col, "#FFFFFF", 0.35)); c.arc(0, -153, 40, 0, 6.3); c.fill()                 # generic creature blob
+    src(c, "#15171D"); c.arc(-14, -160, 6, 0, 6.3); c.fill(); c.arc(14, -160, 6, 0, 6.3); c.fill()
+    src(c, "#FFFFFF", 0.8)
+    for k in range(3):
+        c.rectangle(-60, -86 + k * 18, 120 - k * 30, 7); c.fill()
+    sh = (t * 0.6 + ph) % 1.6 - 0.3                                                          # moving shine
+    src(c, "#FFFFFF", 0.35); c.move_to(-100 + sh * 200, -300); c.line_to(-60 + sh * 200, -300)
+    c.line_to(-140 + sh * 200, 0); c.line_to(-180 + sh * 200, 0); c.close_path(); c.fill()
+
+
+def pr_slab(c, x, y, s, t, o):
+    """Graded collectible card(s) sealed in clear plastic cases with a grade label (generic, no brand); y = bottom.
+    o.n = number of slabs fanned out (default 1); o.grade (default 10); o.gone -> empty dashed outlines with «?»."""
+    n = int(o.get("n", 1)); cols = ["#E8B630", "#3A7BD5", "#D8342C", "#2E8B57", "#8E44AD"]
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -150, 260 + 40 * n, C["yel"], 0.12)
+    for i in range(n):
+        a = (i - (n - 1) / 2) * 0.22
+        c.save(); c.translate((i - (n - 1) / 2) * 70, 0); c.rotate(a)
+        if o.get("gone"):
+            c.set_dash([18, 12]); src(c, "#FFFFFF", 0.7); c.set_line_width(6)
+            rrect(c, -100, -300, 200, 300, 16); c.stroke(); c.set_dash([])
+            label(c, "?", 0, -120, 90, C["yel"], HEADF, shadow=False)
+        else:
+            _slab_one(c, t, cols[i % len(cols)], o.get("grade", 10), i * 0.4)
+        c.restore()
+    c.restore()
+
+
+def pr_eels(c, x, y, s, t, o):
+    """Clear plastic bag(s) of water, tied at the top, full of tiny see-through glass eels wriggling; y = bottom.
+    o.n = number of bags (default 1); o.ice -> bags lie on ice cubes; o.count = eels per bag (default 26)."""
+    n = int(o.get("n", 1)); per = int(o.get("count", 26))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -160, 300 + 60 * n, C["cool"], 0.16)
+    if o.get("ice"):
+        rnd = random.Random(5)
+        for k in range(10 + 6 * n):
+            ix = rnd.uniform(-170 * n, 170 * n); iy = rnd.uniform(-30, 0)
+            src(c, "#CFE8F5", 0.85); rrect(c, ix - 26, iy - 26, 52, 46, 8); c.fill()
+    for b in range(n):
+        bx = (b - (n - 1) / 2) * 260
+        c.save(); c.translate(bx, -10)
+        src(c, "#BFE3F2", 0.30)                                                              # bag body
+        c.move_to(-110, 0); c.curve_to(-140, -120, -120, -260, -30, -300); c.line_to(30, -300)
+        c.curve_to(120, -260, 140, -120, 110, 0); c.close_path(); c.fill()
+        src(c, "#FFFFFF", 0.55); c.set_line_width(4)
+        c.move_to(-110, 0); c.curve_to(-140, -120, -120, -260, -30, -300); c.stroke()
+        src(c, "#4FA3C7", 0.35); c.rectangle(-118, -190, 236, 190); c.fill()                # water
+        src(c, "#E8E2D0"); c.move_to(-30, -300); c.line_to(-14, -340); c.line_to(14, -340); c.line_to(30, -300); c.fill()
+        rnd = random.Random(31 + b)
+        for k in range(per):                                                                # glass eels
+            ex = rnd.uniform(-85, 85); ey = rnd.uniform(-175, -20); ph = rnd.uniform(0, 6.3)
+            L = rnd.uniform(34, 52); d = 1 if rnd.random() < 0.5 else -1
+            src(c, "#F4FBFF", 0.75); c.set_line_width(3.2)
+            c.move_to(ex - d * L / 2, ey)
+            for j in range(1, 7):
+                px = ex - d * L / 2 + d * L * j / 6
+                py = ey + 6 * math.sin(t * 9 + ph + j * 1.1)
+                c.line_to(px, py)
+            c.stroke()
+            src(c, "#15171D"); c.arc(ex + d * L / 2, ey + 6 * math.sin(t * 9 + ph + 6.6), 2.6, 0, 6.3); c.fill()
+        c.restore()
+    c.restore()
+
+
+PROPS.update(slab=pr_slab, eels=pr_eels)

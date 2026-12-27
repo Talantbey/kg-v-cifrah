@@ -1,0 +1,565 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Старый ключ",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Утекли 33,7 млн аккаунтов — дверь открыл старый ключ 🔑\nВ ноябре 2025-го корейский интернет-гигант Coupang признал: данные 33,7 млн аккаунтов — имена, телефоны, адреса доставки — утекли, и утечка шла около пяти месяцев. По версии следствия, это сделал бывший сотрудник, который сам разрабатывал систему входа: он уехал в Китай, Корея ищет его через Интерпол. Глава компании ушёл в отставку, а суд вину подозреваемого не устанавливал.\nЕго выдадут? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #хакеры #утечкаданных #Корея #киберпреступление",
+ "youtube": {
+  "title": "Утекли 33 млн аккаунтов — дверь открыл старый ключ 🔑 #shorts",
+  "tags": [
+   "Coupang",
+   "Купанг",
+   "утечка данных",
+   "Южная Корея",
+   "хакеры",
+   "киберпреступление",
+   "Интерпол",
+   "персональные данные",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Утечка данных Coupang (Южная Корея): 33,7 млн аккаунтов, ~5 мес. незамеченно, обнаружено 11.2025; подозреваемый — бывший разработчик системы аутентификации, гражданин КНР, в Китае; Интерпол; CEO ушёл 10.12.2025; на 05.2026 не выдан (YouTube y11)",
+  "source": "Checked 2026-12-27: TechCrunch 01.12.2025 (33.7M accounts; names, emails, phones, shipping addresses, some order histories; no payment/login data; >5 months; first detected 4,500 accounts 18.11; former Chinese employee now abroad); Korea Times 10.02.2026 (govt: 33.67M records; names, emails; delivery page names, phones, addresses; 'clear management failure, not a sophisticated attack'; developed user authentication software; accessed after leaving); Reuters/The Star 10.02.2026 (stole internal signing key, fake login tokens, key not invalidated after he left 11.2024; 'more of a management problem than an advanced attack'; arrest warrant issued in December per justice minister; no payment/login data); Fortune/Bloomberg 10.12.2025 (CEO Park Dae-jun stepped down; developer working on the authentication system; returned to China; nearly two-thirds of people affected; five months); Infosecurity Magazine (Chinese national former employee; 4,500 accounts reported 20.11; raid; resignation 10.12); BankInfoSecurity 16.01.2026 (Interpol red notice; 33.7M; met him in China); Korea Herald 26.01.2026 (stolen security key; repatriation requested via Interpol, no response); Money Today 18.02.2026 (signing key + forged electronic access pass; red notice no response; China has never extradited its nationals to Korea); Segye 13.05.2026 (six months on, suspect not returned; no decision on closing; developer of authentication system). Suspect not named (unconvicted)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "33,7 МЛН|АККАУНТОВ",
+   "subtitle": "Сеул · 30.11.2025",
+   "status": "В РОЗЫСКЕ",
+   "bg": "city",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "УТЕЧКА"
+    }
+   ],
+   "parts": [
+    [
+     "Пять месяцев кто-то листал чужие адреса.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "alert": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 33700000,
+    "label": "АККАУНТОВ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Тридцать три миллиона аккаунтов.",
+     "[33,7 млн] аккаунтов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 9,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "label": "ПОЧТИ 2/3 СТРАНЫ",
+    "y": 0.28
+   },
+   "props": [],
+   "parts": [
+    [
+     "Почти две трети страны.",
+     "Почти {две трети} страны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.4
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — дверь открыл старый ключ.",
+     "Дверь открыл {старый ключ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. УТЕЧКА",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 6,
+     "x": 0.5,
+     "s": 0.5,
+     "pose": "walk"
+    }
+   ],
+   "parts": [
+    [
+     "Южная Корея. Интернет-гигант Купанг.",
+     "[Южная Корея]. Интернет-гигант [Coupang]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "office",
+   "figs": [],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "НОЯБРЬ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "Ноябрь двадцать пятого. Тревога.",
+     "Ноябрь [2025-го]. {Тревога}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "alert",
+     "text": "4 500"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "4 500",
+    "label": "СНАЧАЛА ДУМАЮТ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Сначала думают: четыре с половиной тысячи.",
+     "Сначала думают: [4500]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 4500,
+    "to": 33700000,
+    "label": "НА САМОМ ДЕЛЕ",
+    "y": 0.26
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "А на деле — тридцать три миллиона.",
+     "А на деле — {33,7 млн}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "parcel",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.4,
+     "text": "ДОСТАВКА"
+    }
+   ],
+   "info": {
+    "k": "list",
+    "items": [
+     "ИМЕНА",
+     "ТЕЛЕФОНЫ",
+     "АДРЕСА"
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Имена, телефоны, адреса доставки.",
+     "[Имена], [телефоны], [адреса]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кто это сделал?",
+     "Но {кто} это сделал?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. КЛЮЧ",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия — бывший сотрудник.",
+     "По версии следствия — {бывший сотрудник}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.65,
+     "y": 0.8,
+     "s": 0.8,
+     "mode": "code"
+    }
+   ],
+   "parts": [
+    [
+     "Он сам строил систему входа.",
+     "Он сам строил [систему входа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ],
+     "move": 70
+    }
+   ],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.7,
+     "y": 0.3,
+     "s": 0.7
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Уволился. Но, по версии следствия, унёс ключ.",
+     "Уволился. Но {унёс ключ}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "text": "ДОСТУП",
+     "sub": "ПОДДЕЛКА",
+     "fake": true
+    }
+   ],
+   "parts": [
+    [
+     "Ключом подделывали пропуска в аккаунты.",
+     "Ключом подделывали {пропуска}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "council",
+   "mood": "night",
+   "props": [],
+   "parts": [
+    [
+     "Власти: это не гениальная атака.",
+     "Власти: это {не гениальная} атака."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ПРОВАЛ",
+   "stamp_at": 0.25,
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Это провал самой компании.",
+     "Это {провал} самой компании."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "cam": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "briefcase",
+      "tie"
+     ],
+     "move": 60,
+     "dir": -1
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": "10",
+    "m": "ДЕКАБРЯ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Глава компании уходит в отставку.",
+     "Глава компании [уходит в отставку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. РОЗЫСК",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.72,
+      0.3,
+      "СЕУЛ"
+     ],
+     [
+      0.3,
+      0.22,
+      "КИТАЙ"
+     ]
+    ],
+    "label": "УЕХАЛ"
+   },
+   "parts": [
+    [
+     "А подозреваемый уже в Китае.",
+     "А подозреваемый — {в Китае}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "board",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.75,
+     "text": "ИНТЕРПОЛ"
+    }
+   ],
+   "parts": [
+    [
+     "Корея ищет его через Интерпол.",
+     "Розыск — через [Интерпол]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но Китай своих граждан Корее не выдаёт.",
+     "Китай своих граждан {не выдаёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.75,
+     "text": "НЕ ВЫДАН"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Весной двадцать шестого — всё ещё не вернули.",
+     "Весна [2026-го]: {не вернули}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.6,
+     "y": 0.55,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Вину суд пока не устанавливал.",
+     "Вину суд {не устанавливал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.3
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Его выдадут? Пиши: да или нет.",
+     "Его выдадут? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
