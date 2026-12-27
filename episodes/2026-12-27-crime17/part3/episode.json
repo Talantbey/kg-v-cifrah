@@ -1,0 +1,442 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото по накладной",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото по накладной — часть 3 из 3\nАрест в том же аэропорту, признание и рассказ о том, как делили слитки: 30 на 70. Потом — странная история о похищении в Пакистане. На скамье — сотрудник склада, который вину не признаёт; решение судьи ждут в конце января 2027-го, приговора нет, бывший менеджер в розыске.\nСотрудник склада — соучастник или его подставили? Соучастник или подставили 👇 Начало — в части 1.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #золото #аэропорт #канада #расследование",
+ "package": {
+  "title": "Золото по накладной — часть 3",
+  "source": "Toronto Pearson airport gold heist, 17.04.2023 (Peel police 'Project 24K'). Cross-checked 2026-12-27: CBC 17.04.2024 (amp.cbc.ca/lite/story/1.7176041: 400 kg pure gold ~C$20M + ~C$2.5M foreign currency, total $22.5M; five-tonne truck; fraudulent waybill duplicate of seafood shipment from day before; 19 charges; 2 Air Canada employees (one suspended, one ex-manager resigned); $430,000 cash, six gold bracelets ~$89,000, smelting pots, casts, moulds; 'They needed people inside Air Canada'; gold believed melted and sold locally and internationally; Pennsylvania traffic stop Sept 2023, 65 firearms in rental car, 2 converted to fully automatic, ghost guns, allegedly bound for Canada); Global News 17.04.2024 (6,600 bars >$20M, $2.5M cash, landed 15:56, cargo facility 18:32, waybill duplicate of seafood shipment picked up day before, printed at Air Canada cargo printer, forklift loaded container, Brink's ~21:30, 9 people, $430k, 6 bracelets); CTV 17.04.2024 (6,600 bars, about $20M, $2.5M foreign currency, Project 24K, 9 suspects, 19 charges, 3 Canada-wide warrants, one in US custody, guns bought with proceeds, near Chambersburg PA, 65 illegal firearms); CBC plea story (US driver pleaded guilty in Middle District of Pennsylvania to conspiracy to traffic firearms); ABC News 13.01.2026 (6,600 bars, Zurich refinery, five-ton truck, duplicate seafood waybill, Brink's arrived, inside job, co-organizer arrested 12.01.2026 at Pearson on flight from Dubai, gold not recovered); Yahoo/National Post 04.11.2026 (co-organizer arrested at Pearson from Dubai 12.01.2026, pleaded guilty to theft over $5,000, sentenced April 2026 to 4 years, 30% / 70% split with ex-Air Canada insider, day parole denied 04.11.2026); CP24/Canadian Press 13.10 & 19.10.2026 and The Canadian Wire 14.10.2026 (key witness: took 30% of boxes of one-ounce bars, partner 70%, 'That's the deal we made'; claims men in police uniforms abducted him in Pakistan and he handed over remaining gold and cash; 4 years, $22M restitution over 40 years; ex-manager wanted on Canada-wide warrant, believed in India); CP24 02.11.2026 and ConnectFM 03.11.2026 (trial of current cargo employee, theft over $5,000 + conspiracy, not guilty plea; Crown: his profile used to print doctored waybill; defence: ex-manager misused his user ID and password; no stolen money in his accounts or home; verdict expected late January 2027). Status 27.12.2026: no verdict for the accused employee; ex-manager at large; most gold not recovered. Names of unconvicted people not used; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ПО НАКЛАДНОЙ",
+   "subtitle": "ТОРОНТО, КАНАДА · 17.04.2023",
+   "status": "СУД",
+   "parts": [
+    [
+     "Его берут в том же аэропорту, откуда пропало золото.",
+     ""
+    ]
+   ],
+   "bg": "airport",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.4,
+     "s": 0.8,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.72,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "6600",
+    "label": "СЛИТКОВ",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Торонто. Шесть тысяч шестьсот слитков золота.",
+     "[Торонто]. [6600] слитков [золота]."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.2,
+     "text": "НАКЛАДНАЯ",
+     "sub": "КОПИЯ",
+     "empty": false
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Их увезли по фальшивой накладной.",
+     "Увезли по {фальшивой накладной}."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "props": [],
+   "bg": "board",
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "И он расскажет, как делили добычу.",
+     "Он расскажет, [как делили]."
+    ]
+   ]
+  },
+  {
+   "bg": "court",
+   "sticker": "1. ПРИЗНАНИЕ",
+   "type": "shot",
+   "parts": [
+    [
+     "Задержанный признаёт вину в краже.",
+     "Он {признаёт вину}."
+    ]
+   ]
+  },
+  {
+   "info": {
+    "k": "big",
+    "text": "4 ГОДА",
+    "label": "ВЕСНА 2026",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Весной суд даёт ему четыре года.",
+     "Приговор — [4 года]."
+    ]
+   ]
+  },
+  {
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 22000000,
+    "suf": " $",
+    "label": "ВЕРНУТЬ ЗА 40 ЛЕТ",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "И двадцать два миллиона долга — на сорок лет.",
+     "[22 млн $] вернуть за [40 лет]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.7,
+     "n": 3
+    },
+    {
+     "k": "goldbars",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "30 / 70",
+    "label": "ДОЛИ",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Себе — тридцать процентов. Менеджеру — семьдесят.",
+     "Себе — [30%]. Менеджеру — [70%]."
+    ]
+   ]
+  },
+  {
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "type": "shot",
+   "parts": [
+    [
+     "А где его доля?",
+     "А где {его доля}?"
+    ]
+   ]
+  },
+  {
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.2,
+      "ТОРОНТО"
+     ],
+     [
+      0.7,
+      0.3,
+      "ПАКИСТАН"
+     ]
+    ],
+    "label": ""
+   },
+   "mood": "danger",
+   "type": "shot",
+   "parts": [
+    [
+     "По его словам, в Пакистане его похитили.",
+     "По его словам — {похищение} в Пакистане."
+    ]
+   ]
+  },
+  {
+   "bg": "street",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.35,
+     "s": 0.8,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.65,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "red"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Люди в полицейской форме.",
+     "Люди в {полицейской форме}."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "whoosh",
+   "type": "shot",
+   "parts": [
+    [
+     "Он отдал им остаток золота и денег.",
+     "Отдал [остаток] золота."
+    ]
+   ]
+  },
+  {
+   "bg": "court",
+   "props": [],
+   "mood": "night",
+   "sticker": "2. СУД",
+   "type": "shot",
+   "parts": [
+    [
+     "На скамье — сотрудник склада. Вину не признаёт.",
+     "На скамье — [сотрудник склада]. Вину {не признаёт}."
+    ]
+   ]
+  },
+  {
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ПРОФИЛЬ"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Обвинение: накладную печатали под его профилем.",
+     "Накладная — под {его профилем}."
+    ]
+   ]
+  },
+  {
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ЛОГИН"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Защита: его логином воспользовался бывший менеджер.",
+     "Защита: логином воспользовался [менеджер]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.35,
+   "type": "shot",
+   "parts": [
+    [
+     "И денег у него не нашли.",
+     "Денег у него [не нашли]."
+    ]
+   ]
+  },
+  {
+   "bg": "court",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 27,
+    "m": "ДЕКАБРЯ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "sfx": "heart",
+   "type": "shot",
+   "parts": [
+    [
+     "На декабрь двадцать шестого приговора нет.",
+     "На [декабрь 2026] — {приговора нет}."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "type": "shot",
+   "parts": [
+    [
+     "Решение судьи ждут в конце января.",
+     "Решение — [в конце января 2027]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "text": "РОЗЫСК"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4,
+   "type": "shot",
+   "parts": [
+    [
+     "Менеджер в розыске. Возможно, в Индии.",
+     "Менеджер — {в розыске}. Возможно, в [Индии]."
+    ]
+   ]
+  },
+  {
+   "props": [
+    {
+     "k": "nugget",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.3,
+     "missing": true
+    }
+   ],
+   "mood": "night",
+   "type": "shot",
+   "parts": [
+    [
+     "А почти всё золото так и не нашли.",
+     "Золото [так и не нашли]."
+    ]
+   ]
+  },
+  {
+   "bg": "warehouse",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "warm"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Соучастник или его подставили? Пиши: соучастник или подставили.",
+     "[Соучастник] или [подставили]?"
+    ]
+   ]
+  }
+ ]
+}

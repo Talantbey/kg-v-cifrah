@@ -1,0 +1,553 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото по накладной",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото по накладной — часть 1 из 3\nТоронто, апрель 2023-го. Рейс из Цюриха привозит 6600 золотых слитков — 400 кг чистого золота. Вечером к складу Air Canada подъезжает грузовик, водитель показывает накладную, и контейнер спокойно грузят. Когда приезжает инкассатор, груза уже нет, а накладная оказывается копией чужой бумаги для морепродуктов.\nКак думаете, что найдёт полиция в багажнике? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #золото #аэропорт #канада #расследование",
+ "package": {
+  "title": "Золото по накладной — часть 1",
+  "source": "Toronto Pearson airport gold heist, 17.04.2023 (Peel police 'Project 24K'). Cross-checked 2026-12-27: CBC 17.04.2024 (amp.cbc.ca/lite/story/1.7176041: 400 kg pure gold ~C$20M + ~C$2.5M foreign currency, total $22.5M; five-tonne truck; fraudulent waybill duplicate of seafood shipment from day before; 19 charges; 2 Air Canada employees (one suspended, one ex-manager resigned); $430,000 cash, six gold bracelets ~$89,000, smelting pots, casts, moulds; 'They needed people inside Air Canada'; gold believed melted and sold locally and internationally; Pennsylvania traffic stop Sept 2023, 65 firearms in rental car, 2 converted to fully automatic, ghost guns, allegedly bound for Canada); Global News 17.04.2024 (6,600 bars >$20M, $2.5M cash, landed 15:56, cargo facility 18:32, waybill duplicate of seafood shipment picked up day before, printed at Air Canada cargo printer, forklift loaded container, Brink's ~21:30, 9 people, $430k, 6 bracelets); CTV 17.04.2024 (6,600 bars, about $20M, $2.5M foreign currency, Project 24K, 9 suspects, 19 charges, 3 Canada-wide warrants, one in US custody, guns bought with proceeds, near Chambersburg PA, 65 illegal firearms); CBC plea story (US driver pleaded guilty in Middle District of Pennsylvania to conspiracy to traffic firearms); ABC News 13.01.2026 (6,600 bars, Zurich refinery, five-ton truck, duplicate seafood waybill, Brink's arrived, inside job, co-organizer arrested 12.01.2026 at Pearson on flight from Dubai, gold not recovered); Yahoo/National Post 04.11.2026 (co-organizer arrested at Pearson from Dubai 12.01.2026, pleaded guilty to theft over $5,000, sentenced April 2026 to 4 years, 30% / 70% split with ex-Air Canada insider, day parole denied 04.11.2026); CP24/Canadian Press 13.10 & 19.10.2026 and The Canadian Wire 14.10.2026 (key witness: took 30% of boxes of one-ounce bars, partner 70%, 'That's the deal we made'; claims men in police uniforms abducted him in Pakistan and he handed over remaining gold and cash; 4 years, $22M restitution over 40 years; ex-manager wanted on Canada-wide warrant, believed in India); CP24 02.11.2026 and ConnectFM 03.11.2026 (trial of current cargo employee, theft over $5,000 + conspiracy, not guilty plea; Crown: his profile used to print doctored waybill; defence: ex-manager misused his user ID and password; no stolen money in his accounts or home; verdict expected late January 2027). Status 27.12.2026: no verdict for the accused employee; ex-manager at large; most gold not recovered. Names of unconvicted people not used; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ПО НАКЛАДНОЙ",
+   "subtitle": "ТОРОНТО, КАНАДА · 17.04.2023",
+   "status": "СУД",
+   "parts": [
+    [
+     "Водитель протягивает бумажку — и ему грузят золото.",
+     ""
+    ]
+   ],
+   "bg": "warehouse",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.22,
+     "s": 0.8,
+     "acc": [
+      "note",
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.68,
+     "y": 0.87,
+     "s": 0.75,
+     "col": "#DCE3EE",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "6600",
+    "label": "ЗОЛОТЫХ СЛИТКОВ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "type": "shot",
+   "parts": [
+    [
+     "Шесть тысяч шестьсот золотых слитков.",
+     "[6600] золотых слитков."
+    ]
+   ]
+  },
+  {
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 400,
+    "suf": " КГ",
+    "label": "ВЕС",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Четыреста килограммов чистого золота.",
+     "[400 кг] чистого [золота]."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "А полиция уверена: помогал кто-то свой.",
+     "Помогал кто-то {свой}."
+    ]
+   ]
+  },
+  {
+   "bg": "sky",
+   "props": [],
+   "sticker": "1. РЕЙС",
+   "info": {
+    "k": "date",
+    "d": 17,
+    "m": "АПРЕЛЯ",
+    "year": 2023,
+    "y": 0.26
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Апрель двадцать третьего. Рейс из Цюриха.",
+     "[Апрель 2023]. Рейс из [Цюриха]."
+    ]
+   ]
+  },
+  {
+   "bg": "airport",
+   "info": {
+    "k": "clock",
+    "time": "15:56",
+    "y": 0.24
+   },
+   "sfx": "whoosh",
+   "type": "shot",
+   "parts": [
+    [
+     "Самолёт садится в Торонто.",
+     "Посадка в [Торонто]."
+    ]
+   ]
+  },
+  {
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.7,
+     "closed": true,
+     "col": "#5A6578",
+     "text": "ЦЕННЫЙ ГРУЗ"
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "18:32",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Груз везут на склад Эйр Канада.",
+     "Груз — на склад [Air Canada]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.35,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 4
+    },
+    {
+     "k": "money",
+     "x": 0.72,
+     "y": 0.84,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "22,5 МЛН $",
+    "label": "ЗОЛОТО И ВАЛЮТА",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "С валютой — двадцать два с половиной миллиона долларов.",
+     "С валютой — [22,5 млн $]."
+    ]
+   ]
+  },
+  {
+   "sticker": "2. ГРУЗОВИК",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.25,
+     "y": 0.87,
+     "s": 0.7,
+     "closed": true,
+     "col": "#5A6578",
+     "text": "ЦЕННЫЙ ГРУЗ"
+    },
+    {
+     "k": "trailer",
+     "x": 0.72,
+     "y": 0.87,
+     "s": 0.75,
+     "col": "#DCE3EE",
+     "dir": -1
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "Но первым приезжает грузовик.",
+     "Но первым — {грузовик}."
+    ]
+   ]
+  },
+  {
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.8,
+     "acc": [
+      "note",
+      "cap"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.75,
+     "y": 0.87,
+     "s": 0.75,
+     "col": "#DCE3EE",
+     "dir": -1
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Водитель показывает накладную.",
+     "Водитель — [накладная]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3,
+     "text": "НАКЛАДНАЯ",
+     "sub": "AIR CANADA CARGO",
+     "empty": false
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Бумага в порядке. Вопросов нет.",
+     "Бумага [в порядке]."
+    ]
+   ]
+  },
+  {
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "container",
+     "x": 0.32,
+     "y": 0.87,
+     "s": 0.7,
+     "closed": true,
+     "col": "#5A6578",
+     "text": "ЦЕННЫЙ ГРУЗ"
+    },
+    {
+     "k": "trailer",
+     "x": 0.75,
+     "y": 0.87,
+     "s": 0.75,
+     "col": "#DCE3EE",
+     "dir": -1
+    }
+   ],
+   "sfx": "boom",
+   "type": "shot",
+   "parts": [
+    [
+     "Погрузчик выносит контейнер.",
+     "Погрузчик выносит [контейнер]."
+    ]
+   ]
+  },
+  {
+   "bg": "road",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.75,
+     "col": "#DCE3EE",
+     "dir": -1
+    }
+   ],
+   "sfx": "whoosh",
+   "type": "shot",
+   "parts": [
+    [
+     "И грузовик уезжает в ночь.",
+     "Грузовик {уезжает}."
+    ]
+   ]
+  },
+  {
+   "bg": "warehouse",
+   "sticker": "3. ПРОПАЖА",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.55,
+     "y": 0.87,
+     "s": 0.75,
+     "text": "BRINK'S"
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "21:30",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Около половины десятого приезжает инкассатор.",
+     "Около [21:30] — [инкассатор]."
+    ]
+   ]
+  },
+  {
+   "props": [],
+   "info": null,
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "type": "shot",
+   "parts": [
+    [
+     "А контейнера нет.",
+     "А контейнера {нет}."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.45,
+     "y": 0.72,
+     "s": 1.2,
+     "text": "НАКЛАДНАЯ",
+     "sub": "AIR CANADA CARGO",
+     "empty": false
+    },
+    {
+     "k": "magnifier",
+     "x": 0.68,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Накладную проверяют.",
+     "Накладную [проверяют]."
+    ]
+   ]
+  },
+  {
+   "props": [
+    {
+     "k": "ticket",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.3,
+     "text": "SEAFOOD",
+     "sub": "ВЧЕРАШНЯЯ ПАРТИЯ",
+     "empty": false
+    }
+   ],
+   "stamp": "КОПИЯ",
+   "stamp_at": 0.4,
+   "type": "shot",
+   "parts": [
+    [
+     "Это копия. От вчерашней партии морепродуктов.",
+     "Это {копия}. От [морепродуктов]."
+    ]
+   ]
+  },
+  {
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ПЕЧАТЬ"
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "А напечатали её внутри грузового отдела.",
+     "Напечатана {внутри} [Air Canada]."
+    ]
+   ]
+  },
+  {
+   "bg": "board",
+   "props": [],
+   "type": "shot",
+   "parts": [
+    [
+     "Детектив: им нужны были люди внутри.",
+     "Им нужны были [люди внутри]."
+    ]
+   ]
+  },
+  {
+   "bg": "road",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.72,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "type": "shot",
+   "parts": [
+    [
+     "В сентябре. Пенсильвания, США.",
+     "[Сентябрь]. [Пенсильвания, США]."
+    ]
+   ]
+  },
+  {
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.75,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "car",
+     "x": 0.3,
+     "y": 0.87,
+     "s": 0.8
+    },
+    {
+     "k": "police",
+     "x": 0.78,
+     "y": 0.87,
+     "s": 0.8
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция останавливает арендованную машину.",
+     "Полиция останавливает [машину]."
+    ]
+   ]
+  },
+  {
+   "figs": [],
+   "props": [
+    {
+     "k": "trunk",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.9,
+     "closed": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "type": "shot",
+   "parts": [
+    [
+     "Офицер открывает багажник…",
+     "Офицер открывает {багажник}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

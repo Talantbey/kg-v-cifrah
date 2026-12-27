@@ -1,0 +1,472 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото по накладной",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото по накладной — часть 2 из 3\n65 стволов в арендованной машине в Пенсильвании — и, по версии следствия, след ведёт к золоту из аэропорта Торонто. Полиция объявляет о 9 подозреваемых, среди них двое из Air Canada. Нашли браслеты, наличные и тигли для плавки, а золото, похоже, переплавили. И вот в Пирсоне садится самолёт из Дубая…\nВаша версия — уйдёт он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про ограбления.\n\n#криминал #реальныеистории #truecrime #ограбление #золото #аэропорт #канада #расследование",
+ "package": {
+  "title": "Золото по накладной — часть 2",
+  "source": "Toronto Pearson airport gold heist, 17.04.2023 (Peel police 'Project 24K'). Cross-checked 2026-12-27: CBC 17.04.2024 (amp.cbc.ca/lite/story/1.7176041: 400 kg pure gold ~C$20M + ~C$2.5M foreign currency, total $22.5M; five-tonne truck; fraudulent waybill duplicate of seafood shipment from day before; 19 charges; 2 Air Canada employees (one suspended, one ex-manager resigned); $430,000 cash, six gold bracelets ~$89,000, smelting pots, casts, moulds; 'They needed people inside Air Canada'; gold believed melted and sold locally and internationally; Pennsylvania traffic stop Sept 2023, 65 firearms in rental car, 2 converted to fully automatic, ghost guns, allegedly bound for Canada); Global News 17.04.2024 (6,600 bars >$20M, $2.5M cash, landed 15:56, cargo facility 18:32, waybill duplicate of seafood shipment picked up day before, printed at Air Canada cargo printer, forklift loaded container, Brink's ~21:30, 9 people, $430k, 6 bracelets); CTV 17.04.2024 (6,600 bars, about $20M, $2.5M foreign currency, Project 24K, 9 suspects, 19 charges, 3 Canada-wide warrants, one in US custody, guns bought with proceeds, near Chambersburg PA, 65 illegal firearms); CBC plea story (US driver pleaded guilty in Middle District of Pennsylvania to conspiracy to traffic firearms); ABC News 13.01.2026 (6,600 bars, Zurich refinery, five-ton truck, duplicate seafood waybill, Brink's arrived, inside job, co-organizer arrested 12.01.2026 at Pearson on flight from Dubai, gold not recovered); Yahoo/National Post 04.11.2026 (co-organizer arrested at Pearson from Dubai 12.01.2026, pleaded guilty to theft over $5,000, sentenced April 2026 to 4 years, 30% / 70% split with ex-Air Canada insider, day parole denied 04.11.2026); CP24/Canadian Press 13.10 & 19.10.2026 and The Canadian Wire 14.10.2026 (key witness: took 30% of boxes of one-ounce bars, partner 70%, 'That's the deal we made'; claims men in police uniforms abducted him in Pakistan and he handed over remaining gold and cash; 4 years, $22M restitution over 40 years; ex-manager wanted on Canada-wide warrant, believed in India); CP24 02.11.2026 and ConnectFM 03.11.2026 (trial of current cargo employee, theft over $5,000 + conspiracy, not guilty plea; Crown: his profile used to print doctored waybill; defence: ex-manager misused his user ID and password; no stolen money in his accounts or home; verdict expected late January 2027). Status 27.12.2026: no verdict for the accused employee; ex-manager at large; most gold not recovered. Names of unconvicted people not used; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ПО НАКЛАДНОЙ",
+   "subtitle": "ТОРОНТО, КАНАДА · 17.04.2023",
+   "status": "СУД",
+   "parts": [
+    [
+     "В багажнике — шестьдесят пять стволов.",
+     ""
+    ]
+   ],
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "smg",
+     "x": 0.35,
+     "y": 0.72,
+     "s": 0.8
+    },
+    {
+     "k": "smg",
+     "x": 0.62,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "info": {
+    "k": "big",
+    "text": "65",
+    "label": "СТВОЛОВ В МАШИНЕ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "type": "shot",
+   "parts": [
+    [
+     "Два переделаны в автоматические.",
+     "[2] — {автоматические}."
+    ]
+   ]
+  },
+  {
+   "bg": "airport",
+   "mood": "night",
+   "info": null,
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Торонто, двадцать третий. Из аэропорта увезли золото.",
+     "[Торонто, 2023]. Из аэропорта — [золото]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "22,5 МЛН $",
+    "label": "ЗОЛОТО И ВАЛЮТА",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "На двадцать два с половиной миллиона.",
+     "На [22,5 млн $]."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "При чём тут оружие?",
+     "При чём тут {оружие}?"
+    ]
+   ]
+  },
+  {
+   "bg": "board",
+   "props": [],
+   "type": "shot",
+   "parts": [
+    [
+     "По версии следствия, его купили на деньги от золота.",
+     "По версии следствия — на [деньги от золота]."
+    ]
+   ]
+  },
+  {
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.45,
+      0.38,
+      "ПЕНСИЛЬВАНИЯ"
+     ],
+     [
+      0.4,
+      0.14,
+      "КАНАДА"
+     ]
+    ],
+    "label": "ПО ВЕРСИИ ATF"
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "И везли в Канаду.",
+     "И везли [в Канаду]."
+    ]
+   ]
+  },
+  {
+   "bg": "court",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.9
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Водитель позже признал вину в США.",
+     "Водитель {признал вину} в США."
+    ]
+   ]
+  },
+  {
+   "bg": "board",
+   "props": [],
+   "sticker": "1. ПРОЕКТ 24K",
+   "info": {
+    "k": "people",
+    "n": 9,
+    "label": "ПОДОЗРЕВАЕМЫЕ",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Через год — девять подозреваемых, девятнадцать обвинений.",
+     "Через год — [9] подозреваемых, [19] обвинений."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "badge",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1,
+     "text": "CARGO",
+     "sub": "AIR CANADA"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Двое — из Эйр Канада.",
+     "Двое — из [Air Canada]."
+    ]
+   ]
+  },
+  {
+   "bg": "warehouse",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.75,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.75,
+     "acc": [
+      "tie"
+     ],
+     "rim": "red"
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Сотрудник склада и бывший менеджер.",
+     "[Склад] и [бывший менеджер]."
+    ]
+   ]
+  },
+  {
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.75,
+     "acc": [
+      "tie",
+      "bag"
+     ],
+     "move": 90,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "Но менеджер уже уволился. И уехал.",
+     "Менеджер {уволился и уехал}."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "sticker": "2. НАХОДКИ",
+   "props": [
+    {
+     "k": "bracelet",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "Что нашли? Шесть золотых браслетов.",
+     "[6] золотых браслетов."
+    ]
+   ]
+  },
+  {
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 430000,
+    "suf": " $",
+    "label": "НАЛИЧНЫЕ",
+    "y": 0.24
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Четыреста тридцать тысяч наличными.",
+     "[430 000 $] наличными."
+    ]
+   ]
+  },
+  {
+   "info": null,
+   "props": [
+    {
+     "k": "torch",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8
+    },
+    {
+     "k": "nugget",
+     "x": 0.62,
+     "y": 0.84,
+     "s": 1.1,
+     "melted": true
+    }
+   ],
+   "type": "shot",
+   "parts": [
+    [
+     "И тигли для плавки золота.",
+     "И {тигли для плавки}."
+    ]
+   ]
+  },
+  {
+   "bg": "board",
+   "props": [],
+   "sfx": "heart",
+   "type": "shot",
+   "parts": [
+    [
+     "Полиция уверена: золото переплавили и продали.",
+     "Золото {переплавили} и [продали]."
+    ]
+   ]
+  },
+  {
+   "bg": "black",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "text": "РОЗЫСК"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.35,
+   "type": "shot",
+   "parts": [
+    [
+     "Трое — в розыске по всей Канаде.",
+     "Трое — {в розыске}."
+    ]
+   ]
+  },
+  {
+   "bg": "sky",
+   "props": [],
+   "sticker": "3. ДУБАЙ",
+   "info": {
+    "k": "date",
+    "d": 12,
+    "m": "ЯНВАРЯ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "type": "shot",
+   "parts": [
+    [
+     "Январь двадцать шестого. Рейс из Дубая.",
+     "[Январь 2026]. Рейс из [Дубая]."
+    ]
+   ]
+  },
+  {
+   "bg": "airport",
+   "info": null,
+   "sfx": "whoosh",
+   "type": "shot",
+   "parts": [
+    [
+     "Самолёт садится в том же Пирсоне.",
+     "Посадка — в том же [Пирсоне]."
+    ]
+   ]
+  },
+  {
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "acc": [
+      "bag"
+     ],
+     "move": 60,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "type": "shot",
+   "parts": [
+    [
+     "На борту — один из тех, кого ищут.",
+     "На борту — {один из разыскиваемых}."
+    ]
+   ]
+  },
+  {
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.45,
+     "s": 0.95,
+     "acc": [
+      "bag"
+     ],
+     "move": 40,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.75,
+     "y": 0.6,
+     "s": 0.8,
+     "text": "ПАСПОРТ"
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "heart",
+   "type": "shot",
+   "parts": [
+    [
+     "Он идёт к паспортному контролю…",
+     "Он идёт к {паспортному контролю}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
