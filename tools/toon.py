@@ -8064,8 +8064,11 @@ def _slab_one(c, t, col, grade, ph):
     label(c, str(grade), 58, -246, 34, C["red"], HEADF, shadow=False)
     src(c, col); rrect(c, -76, -220, 152, 206, 8); c.fill()                                 # the card
     src(c, "#FFFFFF", 0.85); rrect(c, -64, -208, 128, 110, 6); c.fill()
-    src(c, mix(col, "#FFFFFF", 0.35)); c.arc(0, -153, 40, 0, 6.3); c.fill()                 # generic creature blob
-    src(c, "#15171D"); c.arc(-14, -160, 6, 0, 6.3); c.fill(); c.arc(14, -160, 6, 0, 6.3); c.fill()
+    src(c, mix(col, "#FFFFFF", 0.35)); c.move_to(0, -198)                                   # generic star emblem
+    for j in range(1, 10):
+        r = 44 if j % 2 == 0 else 18; a = -math.pi / 2 + j * math.pi / 5
+        c.line_to(r * math.cos(a), -153 + r * math.sin(a))
+    c.close_path(); c.fill()
     src(c, "#FFFFFF", 0.8)
     for k in range(3):
         c.rectangle(-60, -86 + k * 18, 120 - k * 30, 7); c.fill()
