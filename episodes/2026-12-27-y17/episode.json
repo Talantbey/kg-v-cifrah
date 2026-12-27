@@ -1,0 +1,640 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Матисс из библиотеки",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "В последний день выставки из библиотеки унесли Матисса 🖼️\n7 декабря 2025-го двое вооружённых мужчин вошли в библиотеку имени Мариу ди Андради в Сан-Паулу и за несколько минут унесли 13 работ: 8 гравюр Матисса и 5 гравюр Портинари. В августе 2026-го полиция нашла все гравюры Матисса в доме в Сан-Бернарду-ду-Кампу, а пять работ Портинари так и не найдены. Приговора по делу пока нет.\nНайдут ли Портинари? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #Матисс #искусство #Бразилия",
+ "youtube": {
+  "title": "В последний день выставки из библиотеки унесли Матисса 🖼️ #shorts",
+  "tags": [
+   "ограбление",
+   "Матисс",
+   "Портинари",
+   "кража картин",
+   "Сан-Паулу",
+   "Бразилия",
+   "библиотека",
+   "искусство",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Ограбление библиотеки Мариу ди Андради (Сан-Паулу), 07.12.2025: 8 гравюр Матисса и 5 Портинари; Матисс найден 13.08.2026 в Сан-Бернарду-ду-Кампу, Портинари не найдены (YouTube y17)",
+  "source": "Checked 2026-12-27: CBS/AFP 08.12.2025 (two armed thieves, Sunday, held up a guard and an elderly couple, 8 Matisse + 5 Portinari engravings from 'Menino de Engenho' 1959, last day of MAM exhibition, one suspect arrested); IstoÉ Dinheiro/Estadão 08.12.2025 (morning of Sunday 7 Dec, exhibition 'Do livro ao museu', 13 works, suspect arrested, insurance); CNN Brasil 08.12.2025 (exhibition until Sunday, day of crime; held up elderly couple and a guard; fled on foot); InfoMoney 08.12.2025; Metrópoles 08.12.2025 (fled toward Anhangabaú metro); PublishNews 29.01.2026 (last day; fled through front door; 1st suspect arrested 8 Dec, 2nd on 18 Dec; Interpol notified); Band 22.05.2026 (alleged mastermind arrested, believed planning another theft at Instituto Ruy Barbosa); Diário do Grande ABC 13.08.2026 (all 8 Matisse found in a house in central São Bernardo do Campo; >R$1 million; man arrested in flagrante for receptação, firearm; alleged mastermind held since April 2026 in another case — attempt to bribe a security agent at a federal institute in Rio; Portinari not found); Forbes Brasil/Reuters 14.08.2026 (Matisse recovered in São Bernardo, >R$1 million, Portinari suspected sold); SBT News 13.08.2026 (recovery; Portinari not found; mastermind arrested by PF in April in another case). No charge/trial/conviction found as of 27.12.2026."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "13 РАБОТ|ЗА МИНУТЫ",
+   "subtitle": "Сан-Паулу · 07.12.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "library",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.35,
+     "s": 0.55,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.68,
+     "y": 0.72,
+     "s": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "Двое с оружием уносят Матисса из библиотеки.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.3,
+     "y": 0.62,
+     "s": 0.55,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.7,
+     "y": 0.62,
+     "s": 0.55,
+     "empty": false
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Восемь гравюр Матисса и пять — Портинари.",
+     "[8] Матисса и [5] — Портинари."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — часть ищут до сих пор.",
+     "Часть ищут {до сих пор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ВЫСТАВКА",
+   "bg": "city",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.5,
+      0.3,
+      "САН-ПАУЛУ"
+     ]
+    ],
+    "label": "БРАЗИЛИЯ"
+   },
+   "parts": [
+    [
+     "Бразилия, Сан-Паулу.",
+     "[Бразилия], Сан-Паулу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "library",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "warm"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "hat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Библиотека имени Мариу ди Андради.",
+     "Библиотека [Мариу ди Андради]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": "7",
+    "m": "ДЕКАБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Седьмое декабря. Последний день выставки.",
+     "[7 декабря]. Последний день выставки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "library",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "red",
+     "move": 60,
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "move": 60,
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Входят двое. Они вооружены.",
+     "Входят двое. Они {вооружены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "hands_up",
+     "x": 0.25,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.55,
+     "s": 0.55,
+     "rim": "cool",
+     "acc": [
+      "hat"
+     ]
+    },
+    {
+     "k": "woman",
+     "pose": "hands_up",
+     "x": 0.72,
+     "s": 0.55,
+     "rim": "cool"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Охрана и пожилая пара — под прицелом.",
+     "Охрана и пара — {под прицелом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "bg": "museum",
+   "empty": 1,
+   "figs": [],
+   "props": [],
+   "stamp": "ОГРАБЛЕНИЕ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Работы снимают со стен.",
+     "Работы — {со стен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.9,
+     "open": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.55,
+     "s": 0.55,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.75,
+     "s": 0.55,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "И уходят пешком — через главный вход.",
+     "Уходят пешком — через [главный вход]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но одну ошибку они уже сделали.",
+     "Но ошибка — {уже сделана}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. КАМЕРЫ",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.2
+    }
+   ],
+   "parts": [
+    [
+     "Но их снимают камеры.",
+     "Их снимают [камеры]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "На следующий день — первый арест.",
+     "Через день — {арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "fx": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.22,
+     "y": 0.66,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.78,
+     "y": 0.66,
+     "s": 0.4
+    }
+   ],
+   "parts": [
+    [
+     "Но картин у задержанного нет.",
+     "Но картин — {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ЗАКАЗЧИК",
+   "bg": "board",
+   "sfx": "riser",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Следы ведут к предполагаемому заказчику.",
+     "Следы ведут к [заказчику]."
+    ]
+   ],
+   "props": []
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "АПРЕЛЬ",
+    "label": "2026 · РИО-ДЕ-ЖАНЕЙРО",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.6
+    }
+   ],
+   "parts": [
+    [
+     "В апреле его задерживают — по другому делу.",
+     "Апрель — задержан {по другому делу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "13",
+    "m": "АВГУСТА",
+    "year": 2026,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Через восемь месяцев.",
+     "Через [8 месяцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.55,
+     "rim": "cool",
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Полиция входит в дом под Сан-Паулу.",
+     "Полиция входит в [дом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.3,
+     "y": 0.6,
+     "s": 0.45,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.7,
+     "y": 0.6,
+     "s": 0.45,
+     "empty": false
+    }
+   ],
+   "stamp": "НАЙДЕНО",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Внутри — все восемь гравюр Матисса.",
+     "Внутри — все [8] Матиссов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.7,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "R$ 1 000 000+",
+    "label": "ОЦЕНКА ПОЛИЦИИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Оценка — больше миллиона реалов.",
+     "Больше [1 000 000] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.7
+    }
+   ],
+   "parts": [
+    [
+     "Мужчину в доме задерживают.",
+     "Мужчина в доме — {задержан}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.22,
+     "y": 0.66,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.4
+    },
+    {
+     "k": "frame",
+     "x": 0.78,
+     "y": 0.66,
+     "s": 0.4
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "А пять работ Портинари так и не нашли.",
+     "[5] Портинари — {не найдены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "props": [],
+   "parts": [
+    [
+     "Приговора по делу пока нет.",
+     "Приговора — {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.55
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли Портинари? Пиши: да или нет.",
+     "Найдут? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
