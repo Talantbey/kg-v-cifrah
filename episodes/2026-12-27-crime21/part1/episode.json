@@ -1,0 +1,822 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Покер с мафией",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Покер с мафией — часть 1 из 3\nНью-Йорк, подпольный покер для богатых. Приманка — бывшие звёзды НБА, ради которых новички садятся за стол. За одно лето один игрок теряет 1,8 млн долларов — и, по версии следствия, против него играет вся комната.\nКак думаете, откуда они знали чужие карты? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит покер.\n\n#криминал #реальныеистории #truecrime #покер #мафия #нба #мошенничество #расследование",
+ "package": {
+  "title": "Покер с мафией — часть 1",
+  "source": "Rigged Mafia-backed poker games case (EDNY, unsealed 23.10.2025). Cross-checked 2026-12-27: ESPN 24.10.2025 (espn.com/espn/betting/story/_/id/46714179: 31 indictments; Bonanno, Gambino, Genovese; began April 2019; Manhattan games 147 Lexington Ave and 80 Washington Place; at least $7.15M losses; John Doe No.1 lost $1.8M June–July 2023; altered shufflers read card order and relayed it to off-site operator; X-ray tables, hidden cameras in chip trays, card analyzers, marked cards read with special contact lenses or glasses; 'quarterback' at table; signals: tap arm/wrist = best hand, touch $1,000 chip = another inside player, sometimes let victims win; face cards = former pro athletes; victim 'starstruck', 'acted like he wanted Chauncey to have his money'; Nov 2022 assault over debt, fall 2023 extortion invoking mob ties; laundering via shell companies; coach's attorney: intend to fight charges); Yahoo/Business Insider (same three families, 2019 start, >$7M, $1.8M single victim, bugged shufflers predict best hand, info to off-site operators who phone associate at table, chin/wrist signals, special lenses, shell companies, 'goons'); Casino Reports 08.09.2026 (Billups and 30 others; pleaded not guilty Nov 2025; trial moved from 30.11.2026 to 08.03.2027, Judge Ramon E. Reyes Jr.); poker.pro 11–12.12.2026 (arrests 23.10.2025; original 31 defendants; Damon Jones guilty plea 28.04.2026; 19 of 31 pleaded or agreed by 14.07.2026; trial originally 02.11.2026; jury selection 08.03.2027; Billups denies wrongdoing, presumed innocent); CBS/ABC7/Washington Times 28.04.2026 (ex-NBA player Damon Jones first to plead guilty); NBC News / CasinoBeats 15.07.2026 (a dozen more defendants plead guilty). Status 27.12.2026: coach has pleaded not guilty, no verdict; jury selection set for 08.03.2027. Names of unconvicted people not used in the video; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОКЕР|С МАФИЕЙ",
+   "subtitle": "НЬЮ-ЙОРК, США · 23.10.2025",
+   "status": "СУД",
+   "bg": "pokerroom",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "pot": true
+    }
+   ],
+   "parts": [
+    [
+     "Новичок проигрывает в покер миллион восемьсот тысяч долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "boom",
+   "cam": "shake",
+   "mood": "danger",
+   "frame": "close",
+   "parts": [
+    [
+     "А против него играет вся комната.",
+     "Против него — {вся комната}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "chips",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "n": 6,
+     "glow": true
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "7+ МЛН $",
+    "label": "ПОТЕРИ ЖЕРТВ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Всего жертвы потеряют больше семи миллионов долларов.",
+     "Жертвы потеряют [7+ млн $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "props": [],
+   "info": null,
+   "sfx": "riser",
+   "parts": [
+    [
+     "А за этими играми — три мафиозных клана.",
+     "За играми — {3 клана мафии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ИГРА",
+   "mood": "night",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "2019",
+    "label": "НЬЮ-ЙОРК",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Нью-Йорк. Две тысячи девятнадцатый.",
+     "[Нью-Йорк]. [2019]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true
+    }
+   ],
+   "parts": [
+    [
+     "Подпольный покер в квартирах Манхэттена.",
+     "Подпольный [покер]. [Манхэттен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "riser",
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но проигрыш здесь — не случайность.",
+     "Проигрыш — {не случайность}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПРИМАНКА",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "ball",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "bounce": true
+    }
+   ],
+   "parts": [
+    [
+     "Приманка — звёзды спорта.",
+     "Приманка — [звёзды спорта]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 1.15,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "ball",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.6,
+     "bounce": true
+    }
+   ],
+   "parts": [
+    [
+     "Бывшие игроки эн-бэ-а.",
+     "Бывшие игроки [НБА]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "pcards",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "cards": [
+      "K♥",
+      "Q♠",
+      "J♦"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "В схеме их зовут «лицами».",
+     "Их зовут [«лицами»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.8,
+     "name": "СВОИ",
+     "msgs": [
+      [
+       "Он ослеплён звездой",
+       "in"
+      ],
+      [
+       "Хочет отдать ему деньги",
+       "out"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Свои переписываются: он ослеплён звездой.",
+     "Пишут: он [ослеплён звездой]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "parts": [
+    [
+     "Он будто сам хочет отдать звезде деньги.",
+     "Сам хочет [отдать деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СТОЛ",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "За столом все свои. Кроме одного.",
+     "Все {свои}. Кроме [одного]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.72
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Один из своих — «квотербек».",
+     "Один из них — [«квотербек»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.8,
+     "name": "ОПЕРАТОР",
+     "num": "••• ••• ••"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Ему тайно сообщают, у кого лучшая карта.",
+     "Ему сообщают: у кого [лучшая карта]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.75
+   ],
+   "parts": [
+    [
+     "Стук по запястью — сильная рука у него.",
+     "Стук по [запястью] — сильная рука."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "pot": true
+    }
+   ],
+   "parts": [
+    [
+     "Иногда жертве даже дают выиграть.",
+     "Жертве {дают} выиграть."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "−1,8 МЛН $",
+    "label": "ОДИН ИГРОК · ЛЕТО 2023",
+    "y": 0.3
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Лето двадцать третьего. Минус миллион восемьсот.",
+     "Лето [2023]. Минус [1,8 млн $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "pcards",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "cards": [
+      "A♠",
+      "A♥"
+     ],
+     "back": true
+    }
+   ],
+   "sfx": "riser",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но откуда они знают чужие карты?",
+     "Откуда они знают {чужие карты}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Ответ — прямо на столе.",
+     "Ответ — [на столе]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.82
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Под зелёным сукном…",
+     "Под {сукном}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

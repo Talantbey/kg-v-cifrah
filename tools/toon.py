@@ -8134,3 +8134,281 @@ def pr_eels(c, x, y, s, t, o):
 
 
 PROPS.update(slab=pr_slab, eels=pr_eels)
+
+
+# --- crime21 2026-12-27: «Покер с мафией» (rigged Mafia poker games with NBA figures, New York, 2019–2025) ---------
+def bg_pokerroom(ctx, t, cam, sc):
+    """Private high-stakes poker room at night: dark wood panelling, a tall window with a Manhattan skyline, a bar shelf
+    with bottles, a hanging green-shaded lamp throwing a cone of warm light down onto the middle (ground 1660). Put a
+    `pokertable` prop (front: true) in the middle and seated figures behind it."""
+    with Layer(ctx, cam, 0.1) as c:
+        src(c, "#140F14"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        for k in range(-3, 12):                                                      # wood panels
+            src(c, "#1E1519" if k % 2 else "#191216"); c.rectangle(k * 130, 300, 130, 1360); c.fill()
+            src(c, "#2A1D20"); c.rectangle(k * 130, 300, 6, 1360); c.fill()
+        src(c, "#2B1F18"); c.rectangle(-400, 1180, W + 800, 20); c.fill()
+        src(c, "#070B16"); c.rectangle(90, 420, 330, 620); c.fill()                     # window with skyline
+        g = cairo.LinearGradient(0, 420, 0, 1040)
+        g.add_color_stop_rgb(0, *hexc("#0B1530")[:3]); g.add_color_stop_rgb(1, *hexc("#24345E")[:3])
+        c.set_source(g); c.rectangle(100, 430, 310, 600); c.fill()
+        rnd = random.Random(5)
+        bx = 100
+        while bx < 410:
+            bw = rnd.choice((30, 40, 55)); bh = rnd.randint(160, 480)
+            src(c, "#0A1022"); c.rectangle(bx, 1030 - bh, bw, bh); c.fill()
+            for wy in range(int(1030 - bh) + 14, 1020, 26):
+                for wx in range(int(bx) + 6, int(bx + bw) - 6, 12):
+                    if rnd.random() < 0.35:
+                        src(c, C["win"], 0.8); c.rectangle(wx, wy, 5, 9); c.fill()
+            bx += bw + 4
+        c.set_line_width(14); src(c, "#3A2A1C"); c.rectangle(93, 423, 324, 614); c.stroke()
+        c.set_line_width(8); c.move_to(255, 423); c.line_to(255, 1037); c.stroke(); c.move_to(93, 730); c.line_to(417, 730); c.stroke()
+        src(c, "#2B1F18"); c.rectangle(660, 700, 330, 16); c.fill(); c.rectangle(660, 900, 330, 16); c.fill()   # bar shelf
+        for i in range(7):
+            col = ("#3D6B4A", "#7A3A22", "#C9A56E", "#3A4F7A")[i % 4]
+            for sy in (700, 900):
+                bxx = 680 + i * 44
+                src(c, col, 0.85); rrect(c, bxx, sy - 110, 30, 110, 8); c.fill(); c.rectangle(bxx + 10, sy - 140, 10, 34); c.fill()
+                src(c, "#FFFFFF", 0.18); c.rectangle(bxx + 5, sy - 100, 5, 80); c.fill()
+        glow(c, 825, 820, 260, C["warm"], 0.08)
+    with Layer(ctx, cam, 0.5) as c:
+        lx = 540                                                                        # hanging lamp + light cone
+        src(c, "#0A0A0A"); c.rectangle(lx - 3, 0, 6, 560); c.fill()
+        g = cairo.LinearGradient(0, 600, 0, 1560)
+        g.add_color_stop_rgba(0, *rgb("#FFE3A8", 0.30)); g.add_color_stop_rgba(1, *rgb("#FFE3A8", 0.0))
+        c.set_source(g); c.move_to(lx - 150, 610); c.line_to(lx + 150, 610); c.line_to(lx + 470, 1560); c.line_to(lx - 470, 1560)
+        c.close_path(); c.fill()
+        src(c, "#1F5A3A"); c.move_to(lx - 170, 620); c.curve_to(lx - 150, 540, lx + 150, 540, lx + 170, 620); c.close_path(); c.fill()
+        src(c, "#2F7A52"); c.move_to(lx - 150, 600); c.curve_to(lx - 120, 560, lx + 120, 560, lx + 150, 600); c.stroke()
+        src(c, "#FFF3C4"); c.save(); c.scale(1, 0.25); c.arc(lx, 620 * 4, 120, 0, 6.3); c.restore(); c.fill()
+        glow(c, lx, 640, 300, C["warm"], 0.25)
+        rnd = random.Random(9)                                                          # cigar smoke
+        for k in range(6):
+            ph = (t * 0.08 + k / 6) % 1
+            src(c, "#C9CFD8", 0.05 * (1 - ph)); c.arc(lx - 200 + rnd.random() * 400, 1200 - ph * 500, 80 + ph * 90, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.8) as c:
+        src(c, "#0C0809"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, "#5A1E22", 0.6); c.rectangle(-400, 1660, W + 800, 10); c.fill()
+
+
+def _pcard(c, x, y, w, rank, suit, back=False, mark=False, t=0.0, rot=0.0):
+    """One playing card centred at x, y, width w (height 1.4 w)."""
+    h = w * 1.4
+    c.save(); c.translate(x, y); c.rotate(math.radians(rot))
+    src(c, "#000000", 0.3); rrect(c, -w / 2 + 5, -h / 2 + 7, w, h, w * 0.09); c.fill()
+    if back:
+        src(c, "#F3EEE2"); rrect(c, -w / 2, -h / 2, w, h, w * 0.09); c.fill()
+        src(c, "#A3262A"); rrect(c, -w / 2 + w * 0.07, -h / 2 + w * 0.07, w * 0.86, h - w * 0.14, w * 0.06); c.fill()
+        c.set_line_width(max(1, w * 0.02)); src(c, "#F3EEE2", 0.5)
+        for k in range(-6, 7):
+            c.move_to(-w / 2 + w * 0.07 + k * w * 0.14, -h / 2 + w * 0.07); c.line_to(-w / 2 + w * 0.07 + k * w * 0.14 + w * 0.6, h / 2 - w * 0.07); c.stroke()
+        if mark:
+            a = 0.55 + 0.45 * math.sin(t * 6)
+            glow(c, w * 0.22, -h * 0.3, w * 0.35, "#39FF8C", 0.7 * a)
+            label(c, rank + suit, w * 0.22, -h * 0.3 + w * 0.09, w * 0.24, "#7CFFB4", HEADF, a=a, shadow=False)
+    else:
+        src(c, "#FBF8F0"); rrect(c, -w / 2, -h / 2, w, h, w * 0.09); c.fill()
+        col = C["red"] if suit in ("♥", "♦") else C["ink"]
+        label(c, rank, -w * 0.3, -h / 2 + w * 0.3, w * 0.26, col, HEADF, shadow=False)
+        label(c, suit, -w * 0.3, -h / 2 + w * 0.52, w * 0.2, col, "DejaVu Sans", shadow=False)
+        label(c, suit, 0, w * 0.22, w * 0.62, col, "DejaVu Sans", shadow=False)
+    c.restore()
+
+
+def _chipstack(c, x, y, r, n, col):
+    for k in range(n):
+        yy = y - k * r * 0.22
+        src(c, "#000000", 0.35); c.save(); c.translate(x, yy + r * 0.05); c.scale(1, 0.35); c.arc(0, 0, r, 0, 6.3); c.restore(); c.fill()
+        src(c, col); c.save(); c.translate(x, yy); c.scale(1, 0.35); c.arc(0, 0, r, 0, 6.3); c.restore(); c.fill()
+        src(c, "#FFFFFF", 0.8); c.set_line_width(r * 0.12); c.save(); c.translate(x, yy); c.scale(1, 0.35)
+        c.set_dash([r * 0.3, r * 0.3]); c.arc(0, 0, r * 0.94, 0, 6.3); c.restore(); c.stroke(); c.set_dash([])
+
+
+def pr_pokertable(c, x, y, s, t, o):
+    """Oval green-felt poker table seen from the front and slightly above, with a wooden rail, chip stacks and five
+    community cards; y = level of the felt centre. Use "front": true to put it in front of seated figures.
+    o.cards: list of five «A♠»-style strings (default A♠ K♥ 7♣ 7♦ 2♠); o.hide: number of cards still face down;
+    o.xray: a cyan scan band sweeps under the felt and shows glowing card outlines and a hidden sensor;
+    o.cam: a blinking red hidden-camera dot in the chip tray; o.pot: big pile of chips in the middle."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.45); c.save(); c.translate(0, 230); c.scale(1, 0.18); c.arc(0, 0, 560, 0, 6.3); c.restore(); c.fill()
+    src(c, "#1A0F0A"); c.rectangle(-330, 60, 40, 200); c.fill(); c.rectangle(290, 60, 40, 200); c.fill()   # legs
+    src(c, "#3A2418"); c.save(); c.scale(1, 0.34); c.arc(0, 0, 560, 0, 6.3); c.restore(); c.fill()           # rail
+    src(c, "#2A180F"); c.save(); c.translate(0, 34); c.scale(1, 0.34); c.arc(0, 0, 560, 0, math.pi); c.restore(); c.fill()
+    src(c, "#3A2418"); c.save(); c.scale(1, 0.34); c.arc(0, 0, 560, 0, math.pi); c.restore(); c.fill()
+    src(c, "#0F6B3E"); c.save(); c.scale(1, 0.34); c.arc(0, 0, 500, 0, 6.3); c.restore(); c.fill()           # felt
+    g = cairo.RadialGradient(0, -20, 0, 0, -20, 480)
+    g.add_color_stop_rgba(0, *rgb("#3FBF7A", 0.45)); g.add_color_stop_rgba(1, *rgb("#3FBF7A", 0.0))
+    c.save(); c.scale(1, 0.34); c.set_source(g); c.arc(0, 0, 500, 0, 6.3); c.restore(); c.fill()
+    c.set_line_width(4); src(c, "#E8D9A0", 0.5); c.save(); c.scale(1, 0.34); c.arc(0, 0, 380, 0, 6.3); c.restore(); c.stroke()
+    cards = o.get("cards") or ["A♠", "K♥", "7♣", "7♦", "2♠"]
+    hide = int(o.get("hide", 0))
+    if o.get("xray"):
+        ph = (t * 0.6) % 1
+        bx = -500 + ph * 1000
+        c.save(); c.scale(1, 0.34); c.arc(0, 0, 500, 0, 6.3); c.restore(); c.clip()
+        src(c, "#0A2A3A", 0.75); c.rectangle(-520, -200, 1040, 400); c.fill()
+        c.set_line_width(3); src(c, "#5FE3FF", 0.5)
+        for gx in range(-480, 500, 60):
+            c.move_to(gx, -200); c.line_to(gx, 200); c.stroke()
+        src(c, "#5FE3FF", 0.25); c.rectangle(bx - 60, -200, 120, 400); c.fill()
+        src(c, "#5FE3FF"); c.rectangle(bx - 3, -200, 6, 400); c.fill()
+        src(c, "#9BF0FF", 0.9); rrect(c, -60, 70, 120, 40, 8); c.fill()            # hidden sensor
+        glow(c, 0, 90, 90, "#5FE3FF", 0.6 * (0.5 + 0.5 * math.sin(t * 8)))
+        c.reset_clip()
+    for i, cd in enumerate(cards[:5]):
+        rank, suit = cd[:-1], cd[-1]
+        _pcard(c, -210 + i * 105, -40, 88, rank, suit, back=(i >= 5 - hide), t=t)
+        if o.get("xray"):
+            c.set_line_width(4); src(c, "#5FE3FF", 0.9); rrect(c, -210 + i * 105 - 44, -40 - 62, 88, 124, 8); c.stroke()
+    _chipstack(c, -380, 40, 34, 6, C["red"]); _chipstack(c, -320, 70, 34, 4, "#1D1D1D"); _chipstack(c, 360, 50, 34, 7, "#2E5FB8")
+    _chipstack(c, 410, 80, 34, 3, C["yel"])
+    if o.get("pot"):
+        for k, (px, py, col, n) in enumerate(((-70, 70, C["red"], 5), (0, 85, "#1D1D1D", 7), (70, 70, C["yel"], 6), (-30, 110, "#2E5FB8", 4), (40, 112, C["red"], 3))):
+            _chipstack(c, px, py, 30, n, col)
+        glow(c, 0, 80, 200, C["yel"], 0.2)
+    if o.get("cam"):
+        src(c, "#111111"); rrect(c, -110, 50, 220, 50, 8); c.fill()                   # chip tray at the dealer
+        for k in range(6):
+            src(c, (C["red"], "#1D1D1D", C["yel"])[k % 3]); c.rectangle(-100 + k * 28, 57, 22, 36); c.fill()
+        on = (t * 2) % 1 < 0.5
+        src(c, "#2A2E38"); c.arc(84, 75, 18, 0, 6.3); c.fill()
+        glow(c, 84, 75, 80 if on else 30, C["red"], 0.95 if on else 0.4)
+        src(c, C["red"]); c.arc(84, 75, 9, 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_shuffler(c, x, y, s, t, o):
+    """Automatic card-shuffling machine: black box with a chrome lid, a card slot where a deck slides in, a green status
+    LED; y = bottom. o.spy: a small red LED blinks and radio waves fly up-right out of it (the machine secretly reports
+    the order of the cards); o.xray: the casing turns see-through and shows a hidden circuit board with a camera eye;
+    o.text: label on the front (default «AUTO SHUFFLE»)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 300, 0, 6.3); c.restore(); c.fill()
+    src(c, "#15171D"); rrect(c, -260, -300, 520, 300, 30); c.fill()
+    src(c, "#2A2E38"); rrect(c, -260, -300, 520, 70, 30); c.fill()
+    src(c, "#9BA4B2"); rrect(c, -230, -330, 460, 50, 20); c.fill()
+    src(c, "#C9CFD8"); rrect(c, -230, -330, 460, 18, 10); c.fill()
+    src(c, "#05060A"); rrect(c, -120, -318, 240, 22, 6); c.fill()                       # slot
+    k = (t * 0.7) % 1                                                                    # deck sliding in
+    for i in range(6):
+        src(c, "#F3EEE2" if i % 2 else "#E6DFCF"); rrect(c, -100, -330 - 90 * (1 - k) - i * 4, 200, 14, 3); c.fill()
+    src(c, "#A3262A"); rrect(c, -100, -334 - 90 * (1 - k) - 24, 200, 12, 3); c.fill()
+    label(c, o.get("text", "AUTO SHUFFLE"), 0, -130, 40, "#C9CFD8", HEADF, shadow=False)
+    src(c, "#39FF8C"); c.arc(-200, -60, 10, 0, 6.3); c.fill(); glow(c, -200, -60, 30, "#39FF8C", 0.6)
+    if o.get("xray"):
+        src(c, "#0A2A3A", 0.85); rrect(c, -240, -280, 480, 260, 24); c.fill()
+        src(c, "#1F6B3A"); rrect(c, -170, -240, 340, 170, 10); c.fill()
+        c.set_line_width(4); src(c, C["yel"], 0.8)
+        for i in range(6):
+            c.move_to(-150, -220 + i * 26); c.line_to(-40, -220 + i * 26); c.line_to(-20, -200 + i * 20); c.stroke()
+        src(c, "#111111"); c.arc(90, -160, 46, 0, 6.3); c.fill()
+        src(c, "#3A5FA8"); c.arc(90, -160, 28, 0, 6.3); c.fill(); src(c, "#FFFFFF", 0.8); c.arc(80, -170, 8, 0, 6.3); c.fill()
+        glow(c, 90, -160, 120, "#5FE3FF", 0.35 + 0.2 * math.sin(t * 6))
+        c.set_line_width(5); src(c, "#5FE3FF", 0.9); rrect(c, -240, -280, 480, 260, 24); c.stroke()
+    if o.get("spy") or o.get("xray"):
+        on = (t * 3) % 1 < 0.5
+        src(c, C["red"] if on else "#5A1010"); c.arc(200, -60, 10, 0, 6.3); c.fill()
+        if on:
+            glow(c, 200, -60, 40, C["red"], 0.8)
+        for i in range(3):
+            ph = (t * 1.2 + i / 3) % 1
+            c.set_line_width(10 * (1 - ph) + 2); src(c, C["red"], 0.9 * (1 - ph))
+            c.arc(230, -340, 60 + ph * 260, math.radians(-80), math.radians(10)); c.stroke()
+    c.restore()
+
+
+def pr_pcards(c, x, y, s, t, o):
+    """Fan of big playing cards held up; y = centre. o.cards: list of «A♠»-style strings (default A♠ A♥);
+    o.back: show the backs; o.marked: backs carry glowing hidden marks (rank+suit), as seen through special lenses."""
+    cards = o.get("cards") or ["A♠", "A♥"]
+    n = len(cards)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i, cd in enumerate(cards):
+        rot = (i - (n - 1) / 2) * 12
+        dx = (i - (n - 1) / 2) * 120
+        _pcard(c, dx, abs(i - (n - 1) / 2) * 18, 220, cd[:-1], cd[-1], back=bool(o.get("back") or o.get("marked")),
+               mark=bool(o.get("marked")), t=t + i * 0.3, rot=rot)
+    c.restore()
+
+
+def pr_chips(c, x, y, s, t, o):
+    """Stacks of poker chips; y = bottom. o.n: number of stacks (default 5); o.glow: warm money glow."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = int(o.get("n", 5))
+    cols = (C["red"], "#1D1D1D", C["yel"], "#2E5FB8", "#F3EEE2")
+    if o.get("glow"):
+        glow(c, 0, -80, 380, C["yel"], 0.3)
+    for i in range(n):
+        dx = (i - (n - 1) / 2) * 95
+        _chipstack(c, dx, -(i % 2) * 20, 44, 6 + (i * 3) % 7, cols[i % 5])
+    c.restore()
+
+
+def pr_eye(c, x, y, s, t, o):
+    """Stylised close-up of an eye (no face) behind a glowing contact lens that sees hidden marks; y = centre.
+    o.lens: show the green glowing lens ring and a scanning shimmer."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A1E22"); c.save(); c.scale(1, 0.55); c.arc(0, 0, 300, 0, 6.3); c.restore(); c.fill()
+    src(c, "#F3EEE2"); c.move_to(-260, 0); c.curve_to(-120, -150, 120, -150, 260, 0); c.curve_to(120, 150, -120, 150, -260, 0)
+    c.close_path(); c.fill()
+    c.save(); c.move_to(-260, 0); c.curve_to(-120, -150, 120, -150, 260, 0); c.curve_to(120, 150, -120, 150, -260, 0); c.clip()
+    dx = 30 * math.sin(t * 1.3)
+    src(c, "#3A5F7A"); c.arc(dx, 0, 100, 0, 6.3); c.fill()
+    src(c, "#0A0F1A"); c.arc(dx, 0, 44, 0, 6.3); c.fill()
+    src(c, "#FFFFFF", 0.85); c.arc(dx - 30, -30, 16, 0, 6.3); c.fill()
+    if o.get("lens"):
+        a = 0.6 + 0.4 * math.sin(t * 5)
+        c.set_line_width(14); src(c, "#39FF8C", 0.8 * a); c.arc(dx, 0, 112, 0, 6.3); c.stroke()
+        glow(c, dx, 0, 180, "#39FF8C", 0.35 * a)
+        ph = (t * 0.8) % 1
+        src(c, "#7CFFB4", 0.35); c.rectangle(-260 + ph * 520, -150, 30, 300); c.fill()
+    c.restore()
+    c.set_line_width(10); src(c, "#0A0607")
+    c.move_to(-260, 0); c.curve_to(-120, -150, 120, -150, 260, 0); c.stroke()
+    for k in range(7):                                                                   # lashes
+        a = math.pi * (0.15 + k * 0.7 / 6)
+        bx, by = -math.cos(a) * 200, -95 - math.sin(a) * 15
+        c.move_to(bx, by); c.line_to(bx * 1.15, by - 50); c.stroke()
+    c.restore()
+
+
+def pr_ball(c, x, y, s, t, o):
+    """Orange basketball with seams, slowly spinning; y = centre. o.bounce: bounces up and down."""
+    yy = y - (abs(math.sin(t * 4)) * 120 * s if o.get("bounce") else 0)
+    c.save(); c.translate(x, yy); c.scale(s, s)
+    src(c, "#000000", 0.3); c.save(); c.translate(0, 170 + (y - yy) / max(s, 0.01)); c.scale(1, 0.15); c.arc(0, 0, 130, 0, 6.3); c.restore(); c.fill()
+    c.rotate(t * 0.8)
+    src(c, "#E0772A"); c.arc(0, 0, 150, 0, 6.3); c.fill()
+    g = cairo.RadialGradient(-50, -50, 10, 0, 0, 160)
+    g.add_color_stop_rgba(0, 1, 1, 1, 0.25); g.add_color_stop_rgba(1, 0, 0, 0, 0.35)
+    c.set_source(g); c.arc(0, 0, 150, 0, 6.3); c.fill()
+    c.set_line_width(9); src(c, "#2A1408")
+    c.move_to(-150, 0); c.line_to(150, 0); c.stroke(); c.move_to(0, -150); c.line_to(0, 150); c.stroke()
+    c.arc(-210, 0, 150, -0.78, 0.78); c.stroke(); c.arc(210, 0, 150, math.pi - 0.78, math.pi + 0.78); c.stroke()
+    c.restore()
+
+
+def pr_gavel(c, x, y, s, t, o):
+    """Judge's gavel on a round sound block; y = bottom of the block. o.hit: the gavel strikes repeatedly."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.15); c.arc(0, 0, 220, 0, 6.3); c.restore(); c.fill()
+    src(c, "#3A2418"); c.save(); c.translate(0, -40); c.scale(1, 0.3); c.arc(0, 0, 170, 0, 6.3); c.restore(); c.fill()
+    src(c, "#2A180F"); c.rectangle(-170, -40, 340, 40); c.fill()
+    src(c, "#5A3A24"); c.save(); c.translate(0, -40); c.scale(1, 0.3); c.arc(0, 0, 150, 0, 6.3); c.restore(); c.fill()
+    ang = -35
+    if o.get("hit"):
+        ph = (t * 1.4) % 1
+        ang = -35 + 30 * (math.sin(ph * math.pi) if ph < 0.8 else 0)
+    c.save(); c.translate(260, -60); c.rotate(math.radians(ang))
+    src(c, "#6A4428"); rrect(c, -330, -16, 300, 32, 12); c.fill()
+    src(c, "#7A5030"); rrect(c, -420, -60, 120, 120, 18); c.fill()
+    src(c, C["yel"], 0.8); c.rectangle(-400, -60, 14, 120); c.fill(); c.rectangle(-334, -60, 14, 120); c.fill()
+    c.restore()
+    c.restore()
+
+
+BGS.update(pokerroom=bg_pokerroom)
+GROUND.update(pokerroom=1660)
+PROPS.update(pokertable=pr_pokertable, shuffler=pr_shuffler, pcards=pr_pcards, chips=pr_chips, eye=pr_eye, ball=pr_ball,
+             gavel=pr_gavel)

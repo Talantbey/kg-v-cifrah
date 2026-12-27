@@ -1,0 +1,600 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Покер с мафией",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Покер с мафией — часть 3 из 3\nОблава ФБР: больше 30 задержанных — люди трёх мафиозных кланов, действующий тренер НБА и бывший игрок. Бывший игрок и больше половины обвиняемых признали вину, тренер вину не признаёт. На декабрь 2026-го приговора ему нет, отбор присяжных назначен на 8 марта 2027-го.\nСел бы ты за стол со звездой? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто любит покер.\n\n#криминал #реальныеистории #truecrime #покер #мафия #нба #мошенничество #расследование",
+ "package": {
+  "title": "Покер с мафией — часть 3",
+  "source": "Rigged Mafia-backed poker games case (EDNY, unsealed 23.10.2025). Cross-checked 2026-12-27: ESPN 24.10.2025 (espn.com/espn/betting/story/_/id/46714179: 31 indictments; Bonanno, Gambino, Genovese; began April 2019; Manhattan games 147 Lexington Ave and 80 Washington Place; at least $7.15M losses; John Doe No.1 lost $1.8M June–July 2023; altered shufflers read card order and relayed it to off-site operator; X-ray tables, hidden cameras in chip trays, card analyzers, marked cards read with special contact lenses or glasses; 'quarterback' at table; signals: tap arm/wrist = best hand, touch $1,000 chip = another inside player, sometimes let victims win; face cards = former pro athletes; victim 'starstruck', 'acted like he wanted Chauncey to have his money'; Nov 2022 assault over debt, fall 2023 extortion invoking mob ties; laundering via shell companies; coach's attorney: intend to fight charges); Yahoo/Business Insider (same three families, 2019 start, >$7M, $1.8M single victim, bugged shufflers predict best hand, info to off-site operators who phone associate at table, chin/wrist signals, special lenses, shell companies, 'goons'); Casino Reports 08.09.2026 (Billups and 30 others; pleaded not guilty Nov 2025; trial moved from 30.11.2026 to 08.03.2027, Judge Ramon E. Reyes Jr.); poker.pro 11–12.12.2026 (arrests 23.10.2025; original 31 defendants; Damon Jones guilty plea 28.04.2026; 19 of 31 pleaded or agreed by 14.07.2026; trial originally 02.11.2026; jury selection 08.03.2027; Billups denies wrongdoing, presumed innocent); CBS/ABC7/Washington Times 28.04.2026 (ex-NBA player Damon Jones first to plead guilty); NBC News / CasinoBeats 15.07.2026 (a dozen more defendants plead guilty). Status 27.12.2026: coach has pleaded not guilty, no verdict; jury selection set for 08.03.2027. Names of unconvicted people not used in the video; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОКЕР|С МАФИЕЙ",
+   "subtitle": "НЬЮ-ЙОРК, США · 23.10.2025",
+   "status": "СУД",
+   "bg": "city",
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.9,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.66,
+     "s": 0.85,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.8,
+     "y": 0.87,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "За один день ФБР задерживает больше тридцати человек.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "fx": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Нью-Йорк. Подпольный покер. Шесть лет схемы.",
+     "[Нью-Йорк]. Покер. [6 лет] схемы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ОБЛАВА",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "31",
+    "label": "ОБВИНЯЕМЫЙ · 23.10.2025",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.6
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Тридцать один обвиняемый.",
+     "[31] обвиняемый."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "props": [],
+   "mood": "danger",
+   "parts": [
+    [
+     "Среди них — люди трёх мафиозных кланов.",
+     "Люди [3 кланов] мафии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "figs": [],
+   "props": [],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но главный шок — другое имя.",
+     "Главный шок — {другое имя}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 1.15,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [
+    {
+     "k": "ball",
+     "x": 0.76,
+     "y": 0.8,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Действующий главный тренер команды эн-бэ-а.",
+     "Действующий [тренер НБА]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.7
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Его задерживают в тот же день.",
+     "Задержан [в тот же день]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "И ещё бывший игрок эн-бэ-а.",
+     "И [бывший игрок НБА]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "pcards",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "cards": [
+      "K♠",
+      "Q♥"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, оба — «лица» схемы.",
+     "Оба — [«лица»] схемы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ОБВИНЕНИЕ",
+   "bg": "office",
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "text": "ПОКЕР И МАФИЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Обвинение — мошенничество и отмывание денег.",
+     "{Мошенничество}. {Отмывание}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.45,
+     "s": 1.15,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Тренер вину не признаёт.",
+     "Тренер вину [не признаёт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СДЕЛКИ",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.85,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 0.65,
+     "y": 0.75,
+     "s": 1.0,
+     "text": "ПРИЗНАЮ"
+    }
+   ],
+   "parts": [
+    [
+     "А другие обвиняемые начинают сдаваться.",
+     "Другие — {сдаются}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "ВИНОВЕН",
+    "label": "БЫВШИЙ ИГРОК НБА · АПРЕЛЬ 2026",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Бывший игрок признаёт вину.",
+     "Бывший игрок — [признаёт вину]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 31,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "label": "ПРИЗНАЛИ ВИНУ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "К лету — больше половины обвиняемых.",
+     "К лету — [больше половины]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.15,
+     "acc": [
+      "tie"
+     ],
+     "rim": "warm"
+    }
+   ],
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но тренер стоит на своём.",
+     "Но тренер [стоит на своём]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.62,
+     "y": 0.84,
+     "s": 1.1,
+     "hit": true
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Суд уже дважды переносили.",
+     "Суд {дважды} переносили."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "НЕТ",
+    "label": "ПРИГОВОР · ДЕКАБРЬ 2026",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "На декабрь двадцать шестого приговора тренеру нет.",
+     "Декабрь [2026]: приговора {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 8,
+    "m": "МАРТА",
+    "year": 2027,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Отбор присяжных — восьмого марта двадцать седьмого.",
+     "Присяжные — [8 марта 2027]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.62,
+     "y": 0.84,
+     "s": 1.1
+    }
+   ],
+   "stamp": "СУД",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "До приговора он считается невиновным.",
+     "До приговора — [невиновен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "pot": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Сел бы ты за стол со звездой? Пиши: да или нет.",
+     "Сел бы со звездой? [Да] или [нет]?"
+    ]
+   ]
+  }
+ ]
+}

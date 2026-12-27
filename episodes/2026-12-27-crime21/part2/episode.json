@@ -1,0 +1,642 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Покер с мафией",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Покер с мафией — часть 2 из 3\nКак, по версии следствия, подкручивали игры: автомат для тасования, который считывал колоду, стол с «рентгеном», камера в лотке с фишками и краплёные карты под особые линзы. За играми — три мафиозных клана. В октябре 2025-го ФБР начинает действовать.\nВаша версия — чьё имя окажется в списке? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит покер.\n\n#криминал #реальныеистории #truecrime #покер #мафия #нба #мошенничество #расследование",
+ "package": {
+  "title": "Покер с мафией — часть 2",
+  "source": "Rigged Mafia-backed poker games case (EDNY, unsealed 23.10.2025). Cross-checked 2026-12-27: ESPN 24.10.2025 (espn.com/espn/betting/story/_/id/46714179: 31 indictments; Bonanno, Gambino, Genovese; began April 2019; Manhattan games 147 Lexington Ave and 80 Washington Place; at least $7.15M losses; John Doe No.1 lost $1.8M June–July 2023; altered shufflers read card order and relayed it to off-site operator; X-ray tables, hidden cameras in chip trays, card analyzers, marked cards read with special contact lenses or glasses; 'quarterback' at table; signals: tap arm/wrist = best hand, touch $1,000 chip = another inside player, sometimes let victims win; face cards = former pro athletes; victim 'starstruck', 'acted like he wanted Chauncey to have his money'; Nov 2022 assault over debt, fall 2023 extortion invoking mob ties; laundering via shell companies; coach's attorney: intend to fight charges); Yahoo/Business Insider (same three families, 2019 start, >$7M, $1.8M single victim, bugged shufflers predict best hand, info to off-site operators who phone associate at table, chin/wrist signals, special lenses, shell companies, 'goons'); Casino Reports 08.09.2026 (Billups and 30 others; pleaded not guilty Nov 2025; trial moved from 30.11.2026 to 08.03.2027, Judge Ramon E. Reyes Jr.); poker.pro 11–12.12.2026 (arrests 23.10.2025; original 31 defendants; Damon Jones guilty plea 28.04.2026; 19 of 31 pleaded or agreed by 14.07.2026; trial originally 02.11.2026; jury selection 08.03.2027; Billups denies wrongdoing, presumed innocent); CBS/ABC7/Washington Times 28.04.2026 (ex-NBA player Damon Jones first to plead guilty); NBC News / CasinoBeats 15.07.2026 (a dozen more defendants plead guilty). Status 27.12.2026: coach has pleaded not guilty, no verdict; jury selection set for 08.03.2027. Names of unconvicted people not used in the video; roles only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОКЕР|С МАФИЕЙ",
+   "subtitle": "НЬЮ-ЙОРК, США · 23.10.2025",
+   "status": "СУД",
+   "bg": "pokerroom",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Под сукном покерного стола спрятан рентген.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [],
+   "props": [
+    {
+     "k": "ball",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "bounce": true
+    }
+   ],
+   "parts": [
+    [
+     "Нью-Йорк. Покер со звёздами эн-бэ-а.",
+     "[Нью-Йорк]. Покер со звёздами [НБА]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "pot": true
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Шесть лет здесь проигрывают только чужие.",
+     "[6 лет] проигрывают только {чужие}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "МАШИНКА",
+     "СТОЛ",
+     "ЛИНЗЫ"
+    ],
+    "y": 0.3
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "И у этой схемы три глаза.",
+     "У схемы — {3 глаза}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. МАШИНКА",
+   "info": null,
+   "props": [
+    {
+     "k": "shuffler",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2
+    }
+   ],
+   "parts": [
+    [
+     "Первое — автомат для тасования карт.",
+     "Первое — [автомат-тасовщик]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "shuffler",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Он считывает порядок карт в колоде.",
+     "Считывает [порядок карт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "code",
+     "text": "♠ ♥ ♦ ♣"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.22,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "И передаёт его человеку далеко от стола.",
+     "И передаёт — [далеко от стола]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "riser",
+   "mood": "danger",
+   "cam": "shake",
+   "parts": [
+    [
+     "Тот уже знает, кто выиграет раздачу.",
+     "Он знает, кто [выиграет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.8,
+     "name": "СВОЙ",
+     "num": "••• ••• ••",
+     "mode": "active",
+     "time": "00:07"
+    }
+   ],
+   "parts": [
+    [
+     "И подаёт сигнал своему за столом.",
+     "Сигнал — [своему] за столом."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СТОЛ",
+   "bg": "pokerroom",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.2,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.6,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.8,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true
+    }
+   ],
+   "parts": [
+    [
+     "Второе — сам стол.",
+     "Второе — [сам стол]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "xray": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Рентген видит карты сквозь сукно.",
+     "Видит карты [сквозь сукно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "pokertable",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.95,
+     "front": true,
+     "cam": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "А в лотке с фишками — скрытая камера.",
+     "В лотке — {скрытая камера}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ЛИНЗЫ",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "pcards",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "cards": [
+      "A♠",
+      "K♦",
+      "Q♣"
+     ],
+     "marked": true
+    }
+   ],
+   "parts": [
+    [
+     "Третье — краплёные карты.",
+     "Третье — {краплёные} карты."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "eye",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1,
+     "lens": true
+    }
+   ],
+   "parts": [
+    [
+     "Метки видно через особые линзы или очки.",
+     "Видно через [линзы] или [очки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.85,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кто прикрывает эти игры?",
+     "Но кто их [прикрывает]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "По версии следствия — кланы Бонанно, Гамбино и Дженовезе.",
+     "[Бонанно]. [Гамбино]. [Дженовезе]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.3,
+     "s": 0.85,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.65,
+     "s": 0.95,
+     "acc": [
+      "hat",
+      "coat"
+     ],
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Должникам угрожают.",
+     "Должникам {угрожают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "chips",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.2,
+     "n": 6,
+     "glow": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 7,
+    "pre": "",
+    "suf": "+ МЛН $",
+    "label": "ДОБЫЧА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Добыча — больше семи миллионов долларов.",
+     "Добыча — [7+ млн $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.87,
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Октябрь двадцать пятого. ФБР начинает действовать.",
+     "[Октябрь 2025]. {ФБР} начинает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "fx": [],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А в списке на арест — имя, которого не ждал никто.",
+     "В списке — имя, которого {не ждал никто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "ball",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его знает каждый фанат баскетбола…",
+     "Его знает каждый [фанат баскетбола]…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
