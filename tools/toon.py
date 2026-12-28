@@ -4571,6 +4571,8 @@ def pr_vitrine(c, x, y, s, t, o):
         pr_nugget(c, 0, -372, 0.85, t, {})
     elif item == "nuggets":
         pr_nugget(c, 0, -372, 0.55, t, {"n": 3})
+    else:
+        _vitrine_item(c, item, t)
     # glass box
     src(c, "#BFE3FF", 0.10); c.rectangle(-190, -720, 380, 360); c.fill()
     src(c, "#DFF2FF", 0.55); c.set_line_width(4); c.rectangle(-190, -720, 380, 360); c.stroke()
@@ -4587,7 +4589,57 @@ def pr_vitrine(c, x, y, s, t, o):
     c.restore()
 
 
-PROPS.update(helmet=pr_helmet, bracelet=pr_bracelet, vitrine=pr_vitrine)
+
+
+def pr_porcelain(c, x, y, s, t, o):
+    """Blue-and-white Chinese porcelain; y = bottom; o.kind = vase|plate (plate stands on a small stand)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    white, blue, dark = "#F2F4F8", "#2B4FA8", "#1A2F6B"
+    if o.get("kind", "vase") == "plate":
+        src(c, "#5A3A22"); c.move_to(-60, 0); c.line_to(60, 0); c.line_to(35, -40); c.line_to(-35, -40); c.close_path(); c.fill()
+        cy = -170; R = 150
+        glow(c, 0, cy, 260, "#9FC2FF", 0.12)
+        src(c, white); c.arc(0, cy, R, 0, 2 * math.pi); c.fill()
+        src(c, blue); c.set_line_width(14); c.arc(0, cy, R - 14, 0, 2 * math.pi); c.stroke()
+        c.set_line_width(5); c.arc(0, cy, R - 40, 0, 2 * math.pi); c.stroke()
+        # central lotus / waves
+        for k in range(8):
+            a = k * math.pi / 4 + t * 0.0
+            src(c, blue); c.save(); c.translate(0, cy); c.rotate(a)
+            c.move_to(0, 0); c.curve_to(22, -30, 18, -70, 0, -88); c.curve_to(-18, -70, -22, -30, 0, 0); c.fill(); c.restore()
+        src(c, dark); c.arc(0, cy, 22, 0, 2 * math.pi); c.fill()
+        src(c, "#FFFFFF", 0.5); c.arc(-60, cy - 70, 26, 0, 2 * math.pi); c.fill()
+    else:
+        glow(c, 0, -170, 260, "#9FC2FF", 0.12)
+        def body():
+            c.move_to(-50, 0); c.curve_to(-140, -60, -150, -210, -70, -280)
+            c.curve_to(-40, -300, -40, -330, -60, -350); c.line_to(60, -350)
+            c.curve_to(40, -330, 40, -300, 70, -280); c.curve_to(150, -210, 140, -60, 50, 0); c.close_path()
+        src(c, white); body(); c.fill()
+        c.save(); body(); c.clip()
+        src(c, blue); c.rectangle(-160, -255, 320, 14); c.fill(); c.rectangle(-160, -40, 320, 12); c.fill()
+        for k in range(5):
+            xx = -100 + k * 50
+            c.move_to(xx, -90); c.curve_to(xx - 20, -140, xx + 30, -180, xx + 10, -220); c.set_line_width(9); c.stroke()
+            c.arc(xx + 10, -150, 14, 0, 2 * math.pi); c.fill()
+        src(c, dark); c.rectangle(-70, -350, 140, 16); c.fill()
+        c.restore()
+        src(c, "#FFFFFF", 0.45); c.move_to(-95, -230); c.curve_to(-115, -170, -110, -110, -80, -60); c.set_line_width(10); c.stroke()
+    c.restore()
+
+
+def _vitrine_item(c, item, t):
+    if item == "vase":
+        pr_porcelain(c, 0, -362, 0.85, t, {"kind": "vase"})
+        return True
+    if item == "plates":
+        pr_porcelain(c, -95, -362, 0.48, t, {"kind": "plate"})
+        pr_porcelain(c, 95, -362, 0.48, t, {"kind": "plate"})
+        pr_porcelain(c, 0, -362, 0.5, t, {"kind": "vase"})
+        return True
+    return False
+
+PROPS.update(helmet=pr_helmet, bracelet=pr_bracelet, vitrine=pr_vitrine, porcelain=pr_porcelain)
 
 
 # ============================================================ crime21 2026-12-16 (New Orleans jail escape, 2025): a jail cell

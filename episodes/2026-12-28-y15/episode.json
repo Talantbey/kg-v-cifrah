@@ -1,0 +1,502 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Три сокровища",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Из музея взяли всего 3 вещи — на 6,5 млн евро 🏺\nВ ночь на 4 сентября 2025-го воры разбили окно Национального музея фарфора Адриена Дюбуше во французском Лиможе и унесли три китайских предмета — два блюда XIV и XV веков и вазу XVIII века, все со статусом национального сокровища. Страховая стоимость — больше 6,5 млн евро. Охрана приехала быстро, но в зале уже никого не было. Год спустя об арестах не сообщалось.\nВернут ли сокровища? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #музей #Франция #фарфор",
+ "youtube": {
+  "title": "Из музея взяли всего 3 вещи — на 6,5 млн евро 🏺 #shorts",
+  "tags": [
+   "ограбление музея",
+   "Лимож",
+   "Франция",
+   "китайский фарфор",
+   "национальное сокровище",
+   "кража",
+   "музей фарфора",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Кража трёх предметов китайского фарфора (2 блюда Цзиндэчжэнь XIV и XV вв., ваза XVIII в.; «национальные сокровища») из Национального музея Адриена Дюбуше, Лимож, ночь 3→4.09.2025; страховая стоимость >6,5 млн €, первая оценка 9,5 млн €; арестов не сообщалось (YouTube y15)",
+  "source": "Checked 2026-12-28: CBS/AFP 04.09.2025 (small hours of Thursday; alarm ~3:15 per source close to case; broke a window on the front; two dishes 14th/15th c. and 18th c. vase; first estimate ~€9.5m ($11m); police arrived quickly, thieves gone; mayor: collectors 'giving orders to steal'); La Télé/Keystone-ATS 04.09.2025 (three objects classified Trésors nationaux; Jingdezhen blue-and-white dishes 14th–15th c. + 18th c. vase; insurance value >€6.5m; prosecutor Émilie Abrantes: alarm raised very quickly, perpetrators had fled; mayor: cannot be sold legitimately, only to collectors working with organised crime); Brut/AFP (same; >€6.5m insurance, first estimate €9.5m; window broken ~03:15; inquiry for aggravated theft of cultural property in organised group, SIPJ Limoges + OCBC; no guards injured; Culture Minister Dati thanked police); ORF/APA 04.09.2025 (three pieces, >€6.5m insurance value); ArtDependence 05.09.2025 (window smashed; police arrived quickly); France 3 via titrespresse 03.09.2026 (one year on: 'le traumatisme n'est pas dépassé', securing works begun); cambriolages.org 04.09.2026 (low reliability aggregator: 'aucune interpellation à ce stade'). No names of suspects (none known)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "6,5 МЛН €|ЗА 3 ВЕЩИ",
+   "subtitle": "Лимож · 04.09.2025",
+   "status": "В РОЗЫСКЕ",
+   "bg": "museum",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.85,
+     "item": "vase"
+    }
+   ],
+   "parts": [
+    [
+     "Ночью в музее фарфора разбивают окно.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "porcelain",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0,
+     "kind": "vase"
+    }
+   ],
+   "sfx": "boom",
+   "info": {
+    "k": "big",
+    "text": "3 ВЕЩИ",
+    "label": "ВСЕГО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Но берут всего три вещи.",
+     "Но берут {всего 3} вещи."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "porcelain",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0,
+     "kind": "plate"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 6500000,
+    "suf": " €",
+    "label": "СТРАХОВКА — БОЛЬШЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Их страховка — больше шести с половиной миллионов евро.",
+     "Страховка — больше [6,5 млн €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — продать их почти невозможно.",
+     "Продать их {почти невозможно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. НОЧЬ",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.3,
+     "y": 0.88,
+     "s": 0.6,
+     "item": "plates"
+    },
+    {
+     "k": "vitrine",
+     "x": 0.74,
+     "y": 0.88,
+     "s": 0.6,
+     "item": "vase"
+    }
+   ],
+   "parts": [
+    [
+     "Франция, Лимож. Национальный музей фарфора.",
+     "[Франция], Лимож. Музей {фарфора}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "4",
+    "m": "СЕНТЯБРЯ",
+    "year": 2025,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Ночь на четвёртое сентября двадцать пятого.",
+     "Ночь на [4 сентября 2025-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "alarm",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "text": "ТРЕВОГА"
+    }
+   ],
+   "info": {
+    "k": "clock",
+    "time": "03:15",
+    "y": 0.26
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "Около трёх пятнадцати — сигнализация.",
+     "Около [03:15] — {сигнализация}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.95,
+     "broken": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Воры разбили окно на фасаде.",
+     "Воры {разбили окно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "bg": "museum",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "run",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "cool",
+     "move": 120
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Охрана прибегает быстро. Но поздно.",
+     "Охрана — быстро. Но {поздно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "В зале уже никого.",
+     "В зале — {никого}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ДОБЫЧА",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "porcelain",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.8,
+     "kind": "plate"
+    },
+    {
+     "k": "porcelain",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.8,
+     "kind": "plate"
+    }
+   ],
+   "parts": [
+    [
+     "Что пропало? Два китайских блюда.",
+     "Что пропало? [Два блюда] из Китая."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": {
+    "k": "list",
+    "items": [
+     "XIV ВЕК",
+     "XV ВЕК"
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Четырнадцатый и пятнадцатый век.",
+     "[XIV] и [XV] век."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "porcelain",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.1,
+     "kind": "vase"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И ваза восемнадцатого века.",
+     "И ваза [XVIII века]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6,
+     "item": "plates"
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "×3",
+    "label": "НАЦИОНАЛЬНЫЕ СОКРОВИЩА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Все три — национальные сокровища Франции.",
+     "Все 3 — [национальные сокровища]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "porcelain",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.0,
+     "kind": "vase"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 6500000,
+    "to": 9500000,
+    "suf": " €",
+    "label": "ПЕРВАЯ ОЦЕНКА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Первая оценка — девять с половиной миллионов.",
+     "Первая оценка — [9,5 млн €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кому такое продать?",
+     "Но {кому} такое продать?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ЗАКАЗ",
+   "mood": "night",
+   "bg": "townhall",
+   "props": [],
+   "parts": [
+    [
+     "Мэр Лиможа: легально — никому.",
+     "Мэр: легально — {никому}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "mansion",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.7,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "По его словам, такие кражи заказывают коллекционеры.",
+     "Кражи {заказывают} коллекционеры."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "badge",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "text": "OCBC",
+     "sub": "КУЛЬТУРНЫЕ ЦЕННОСТИ"
+    }
+   ],
+   "parts": [
+    [
+     "Дело ведёт спецслужба по краже культурных ценностей.",
+     "Дело ведут спецы по {культурным ценностям}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.75,
+     "text": "ФАРФОР"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Год спустя об арестах не сообщалось.",
+     "Год спустя — {арестов нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "item": "none"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Вернут ли сокровища? Пиши: да или нет.",
+     "Вернут ли сокровища? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
