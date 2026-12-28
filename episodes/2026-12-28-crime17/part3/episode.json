@@ -1,0 +1,431 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Хранительница ключей",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Хранительница ключей — часть 3 из 3\nНа суде бывшая сотрудница банка сама называет сумму: до 1,8 млрд иен — около 11 млн долларов, около ста пострадавших. Обвинение просит 12 лет, защита — 5. Суд в Токио даёт 9 лет, банки Японии запрещают хранить наличные в ячейках, а в марте 2026-го Высокий суд оставляет приговор в силе.\nВиновата только она — или и банк, который 4,5 года ничего не замечал? Она или банк 👇 Начало — в части 1.\nОтправь тому, кто хранит деньги в ячейке.\n\n#криминал #реальныеистории #truecrime #кража #банк #япония #приговор #золото",
+ "package": {
+  "title": "Хранительница ключей — часть 3",
+  "source": "MUFG Bank safe-deposit-box thefts (Nerima incl. former Ekoda branch, and Tamagawa branch, Tokyo). Cross-checked 2026-12-28: MUFG releases 22.11.2024 (bk.mufg.jp/news/admin/news1122.pdf: discovered 31.10.2024; branch employee responsible for safe-deposit box management opened boxes without authorisation; ~60 box holders affected at 2 branches; value 'about 1–2 billion yen' (時価十数億円); April 2020–Oct 2024; dismissed) and 14.01.2025 (news0114.pdf: arrest 14.01.2025 for theft; deputy branch manager; dismissed 14.11.2024; mainly diverted to FX; covered shortfalls with other customers' stolen assets 他のお客さま資産で補填; on unexpected visits powered off the box system to feign a breakdown; spare keys to be centralised at HQ); Japan Today/Kyodo (spare key at Nerima; bank learned Oct 31 after client inquiry; fired Nov 14; ~4.5 years; >1bn yen, ~60 customers; gold sold to pawnshops and buyers; FX and horse racing); AP via ABC News/Washington Times (Japan's largest bank; >1bn yen ~60 clients, discovered end of October; CEO Junichi Hanzawa: 'shaken the very foundation of our banking business'; pay cuts; arrest Tuesday); Jiji via nippon.com 16.12.2024 (CEO apology), 24.03.2026 (Tokyo High Court upheld 9 years); Japan Times 15.01.2025 and 05.02.2025 (arrest 14.01.2025, ~20 kg gold ≈260m yen of two Nerima customers; >=60 customers 1.7bn yen; pawned gold, refilled boxes on customers' check days; >=1bn yen lost in FX), Japan Times article/630314 & 631404 (indictment: 29 gold ingots ≈333m yen + ≈61m yen cash, six customers, March 2023–Oct 2024; in court she said she stole 1.7–1.8bn yen from ~100 people; prosecutors: off-hours, turned off PC so access records would not remain; ~1.4bn yen damage to 70 customers since 2020; 12 years sought, defence 5 (mentally unstable); guilty plea; verdict 06.10.2025), Nation Thailand/Jiji 18.09.2025 (12 years sought; FX and horse racing; off-hours, PC off); AFP via eNCA and The Star 07.10.2025 (9 years, judge Hironobu Ono: 'so heinous that they have rarely been seen before'; gambling addiction; JBA June 2025 guidelines: cash cannot be stored in boxes; bank retrieved only a portion); Bloomberg 06.10.2025 (9 years); tokyonewsmedia.com/archives/20187 (二審も懲役9年, Tokyo High Court 24 March 2026, appeal dismissed; 全銀協 June 2025 cash rule); agora-web.jp/?p=491301 (transfers of valuables, 'box breakdown' excuse). Defendant convicted (name differs across sources: Imamura/Yamazaki) — name not used, role only. Status 28.12.2026: latest reported ruling — Tokyo High Court 24.03.2026 upheld 9 years."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ИЗ ЯЧЕЕК",
+   "subtitle": "ТОКИО, ЯПОНИЯ · 31.10.2024",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.7,
+     "y": 0.84,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "На суде банкирша признаётся: украла почти два миллиарда иен.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.5,
+   "figs": [],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Токио. Она годами обчищала ячейки клиентов.",
+     "[Токио]. Она годами обчищала [ячейки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "¥1,8 МЛРД",
+    "label": "≈ $11 МЛН · ПО ЕЁ СЛОВАМ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Это около одиннадцати миллионов долларов.",
+     "Это около [11 млн $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 10,
+    "label": "≈ 100 КЛИЕНТОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Пострадавших — около ста человек.",
+     "Пострадавших — около [100]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "1. СУД",
+   "bg": "bank",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Вину она признаёт полностью.",
+     "Вину [признаёт полностью]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "12 ЛЕТ",
+    "label": "ПРОСИТ ОБВИНЕНИЕ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Обвинение просит двенадцать лет.",
+     "Обвинение: [12 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "5 ЛЕТ",
+    "label": "ПРОСИТ ЗАЩИТА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Защита — пять: она была нестабильна.",
+     "Защита — [5]: она была {нестабильна}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но у судьи свой счёт.",
+     "Но у судьи — {свой счёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 6,
+    "m": "ОКТЯБРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Шестое октября двадцать пятого.",
+     "[6 октября 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0,
+     "hit": true
+    }
+   ],
+   "parts": [
+    [
+     "Судья: такое встречается крайне редко.",
+     "Судья: такое [крайне редко]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "stamp": "9 ЛЕТ",
+   "stamp_at": 0.25,
+   "cam": "shake",
+   "parts": [
+    [
+     "Девять лет тюрьмы.",
+     "{9 лет} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "bank",
+   "sticker": "2. БАНК",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Глава банка приносит извинения.",
+     "Глава банка — [извинения]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "city",
+   "figs": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А банки Японии меняют правила.",
+     "Банки [Японии] меняют правила."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.0,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "stamp": "ЗАПРЕТ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Наличные в ячейках теперь хранить нельзя.",
+     "Наличные в ячейках — {нельзя}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "sfx": "riser",
+   "stamp": null,
+   "props": [],
+   "sticker": "3. АПЕЛЛЯЦИЯ",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Она обжалует срок: слишком суров.",
+     "Обжалует: срок {слишком суров}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 24,
+    "m": "МАРТА",
+    "year": 2026,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Март двадцать шестого. Высокий суд Токио.",
+     "[Март 2026]. Высокий суд [Токио]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "stamp": "В СИЛЕ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Жалоба отклонена. Девять лет в силе.",
+     "Отклонена. [9 лет] {в силе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "boxes",
+   "open_boxes": 0.3,
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "На декабрь двадцать шестого это последнее решение суда.",
+     "На [декабрь 2026] — последнее решение."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А выдала её одна жалоба клиента.",
+     "Выдала её [одна жалоба]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Виновата только она — или и банк? Пиши: она или банк.",
+     "[Она] или [банк]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

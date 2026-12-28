@@ -1,0 +1,490 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Хранительница ключей",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Хранительница ключей — часть 1 из 3\nТокио, октябрь 2024-го. Клиент крупнейшего банка Японии открывает свою ячейку — и понимает, что там не всё. Проверка находит пропажи у десятков клиентов: наличные и золотые слитки, больше миллиарда иен за четыре с половиной года. Банк открывает журнал ячеек — и находит там пустоту.\nКак думаете, кто открывал чужие ячейки? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто хранит ценности в банке.\n\n#криминал #реальныеистории #truecrime #кража #банк #япония #золото #расследование",
+ "package": {
+  "title": "Хранительница ключей — часть 1",
+  "source": "MUFG Bank safe-deposit-box thefts (Nerima incl. former Ekoda branch, and Tamagawa branch, Tokyo). Cross-checked 2026-12-28: MUFG releases 22.11.2024 (bk.mufg.jp/news/admin/news1122.pdf: discovered 31.10.2024; branch employee responsible for safe-deposit box management opened boxes without authorisation; ~60 box holders affected at 2 branches; value 'about 1–2 billion yen' (時価十数億円); April 2020–Oct 2024; dismissed) and 14.01.2025 (news0114.pdf: arrest 14.01.2025 for theft; deputy branch manager; dismissed 14.11.2024; mainly diverted to FX; covered shortfalls with other customers' stolen assets 他のお客さま資産で補填; on unexpected visits powered off the box system to feign a breakdown; spare keys to be centralised at HQ); Japan Today/Kyodo (spare key at Nerima; bank learned Oct 31 after client inquiry; fired Nov 14; ~4.5 years; >1bn yen, ~60 customers; gold sold to pawnshops and buyers; FX and horse racing); AP via ABC News/Washington Times (Japan's largest bank; >1bn yen ~60 clients, discovered end of October; CEO Junichi Hanzawa: 'shaken the very foundation of our banking business'; pay cuts; arrest Tuesday); Jiji via nippon.com 16.12.2024 (CEO apology), 24.03.2026 (Tokyo High Court upheld 9 years); Japan Times 15.01.2025 and 05.02.2025 (arrest 14.01.2025, ~20 kg gold ≈260m yen of two Nerima customers; >=60 customers 1.7bn yen; pawned gold, refilled boxes on customers' check days; >=1bn yen lost in FX), Japan Times article/630314 & 631404 (indictment: 29 gold ingots ≈333m yen + ≈61m yen cash, six customers, March 2023–Oct 2024; in court she said she stole 1.7–1.8bn yen from ~100 people; prosecutors: off-hours, turned off PC so access records would not remain; ~1.4bn yen damage to 70 customers since 2020; 12 years sought, defence 5 (mentally unstable); guilty plea; verdict 06.10.2025), Nation Thailand/Jiji 18.09.2025 (12 years sought; FX and horse racing; off-hours, PC off); AFP via eNCA and The Star 07.10.2025 (9 years, judge Hironobu Ono: 'so heinous that they have rarely been seen before'; gambling addiction; JBA June 2025 guidelines: cash cannot be stored in boxes; bank retrieved only a portion); Bloomberg 06.10.2025 (9 years); tokyonewsmedia.com/archives/20187 (二審も懲役9年, Tokyo High Court 24 March 2026, appeal dismissed; 全銀協 June 2025 cash rule); agora-web.jp/?p=491301 (transfers of valuables, 'box breakdown' excuse). Defendant convicted (name differs across sources: Imamura/Yamazaki) — name not used, role only. Status 28.12.2026: latest reported ruling — Tokyo High Court 24.03.2026 upheld 9 years."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ИЗ ЯЧЕЕК",
+   "subtitle": "ТОКИО, ЯПОНИЯ · 31.10.2024",
+   "status": "ПРИГОВОР",
+   "bg": "boxes",
+   "open_boxes": 0.15,
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Клиент открывает банковскую ячейку. А там пусто.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "open_boxes": 0.5,
+   "sfx": "boom",
+   "cam": "shake",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 60,
+    "pre": "≈",
+    "label": "ПОСТРАДАВШИХ КЛИЕНТОВ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Таких клиентов — около шестидесяти.",
+     "Таких клиентов — около [60]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "¥1 МЛРД+",
+    "label": "ПРОПАЛО ИЗ ЯЧЕЕК",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 4
+    }
+   ],
+   "parts": [
+    [
+     "Пропало больше миллиарда иен.",
+     "Пропало больше [1 млрд иен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "info": null,
+   "sticker": "1. БАНК",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Токио. Крупнейший банк Японии.",
+     "[Токио]. Крупнейший банк [Японии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.0,
+   "sticker": null,
+   "frame": "close",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.35,
+     "y": 0.62,
+     "s": 0.8
+    },
+    {
+     "k": "key",
+     "x": 0.68,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Ячейку открывают два ключа.",
+     "Ячейку открывают [2 ключа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.25,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.72,
+     "y": 0.6,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Один — у клиента. Второй — у банка.",
+     "Один — у [клиента]. Второй — у [банка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто же открыл чужие ячейки?",
+     "Кто открыл {чужие} ячейки?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "parts": [
+    [
+     "Досмотри: ответ никто не ждал.",
+     "Ответ [никто не ждал]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "mood": "night",
+   "props": [],
+   "sticker": "2. ЖАЛОБА",
+   "sfx": "tick",
+   "info": {
+    "k": "date",
+    "d": 31,
+    "m": "ОКТЯБРЯ",
+    "year": 2024,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тридцать первое октября двадцать четвёртого.",
+     "[31 октября 2024]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Клиент жалуется: в ячейке не всё.",
+     "Клиент: в ячейке {не всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.25,
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Банк начинает проверку.",
+     "Банк начинает [проверку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "open_boxes": 0.55,
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    },
+    {
+     "k": "money",
+     "x": 0.75,
+     "y": 0.84,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Пропали наличные и золотые слитки.",
+     "Пропали [наличные] и [слитки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "4,5 ГОДА",
+    "label": "АПРЕЛЬ 2020 — ОКТЯБРЬ 2024",
+    "y": 0.24
+   },
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Четыре с половиной года.",
+     "[4,5 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "n": 5,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "И никто ничего не замечал.",
+     "Никто {ничего} не замечал."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.1,
+   "figs": [],
+   "sticker": "3. КЛЮЧИ",
+   "props": [
+    {
+     "k": "key",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Запасные ключи клиентов хранит банк.",
+     "Запасные ключи [хранит банк]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Под контролем одного ответственного.",
+     "Под контролем [одного] ответственного."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ЖУРНАЛ ЯЧЕЕК"
+    }
+   ],
+   "parts": [
+    [
+     "Проверка открывает журнал системы.",
+     "Проверка открывает [журнал]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "09:14 ЯЧЕЙКА 112",
+     "11:02 ЯЧЕЙКА 87",
+     "15:40 ЯЧЕЙКА 203"
+    ],
+    "done": 0,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Каждое открытие ячейки там записано.",
+     "Каждое открытие — [записано]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ПОИСК..."
+    }
+   ],
+   "parts": [
+    [
+     "Сверяют дни краж.",
+     "Сверяют дни {краж}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "boom",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ЗАПИСЕЙ НЕТ"
+    }
+   ],
+   "parts": [
+    [
+     "А там — ни одной записи.",
+     "А там — {ни одной записи}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.4,
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто-то открывал ячейки — и не оставлял следов.",
+     "Кто-то {не оставлял следов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "heart",
+   "frame": "close",
+   "parts": [
+    [
+     "И этот кто-то — совсем рядом.",
+     "Этот кто-то — {совсем рядом}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

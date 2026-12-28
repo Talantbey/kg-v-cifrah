@@ -1,0 +1,513 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Хранительница ключей",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Хранительница ключей — часть 2 из 3\nЯчейки клиентов обчищала та, кто должна была их охранять, — заместитель управляющего с запасными ключами. Когда клиенты приходили проверить ячейки, она перекладывала туда чужие ценности, а при внезапном визите выключала систему: «техника сломалась». Золото уходило в ломбарды, деньги — на валютные торги и скачки. А на суде она сама называет настоящую сумму.\nВаша версия — сколько она украла на самом деле? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто доверяет банкам.\n\n#криминал #реальныеистории #truecrime #кража #банк #япония #золото #мошенничество",
+ "package": {
+  "title": "Хранительница ключей — часть 2",
+  "source": "MUFG Bank safe-deposit-box thefts (Nerima incl. former Ekoda branch, and Tamagawa branch, Tokyo). Cross-checked 2026-12-28: MUFG releases 22.11.2024 (bk.mufg.jp/news/admin/news1122.pdf: discovered 31.10.2024; branch employee responsible for safe-deposit box management opened boxes without authorisation; ~60 box holders affected at 2 branches; value 'about 1–2 billion yen' (時価十数億円); April 2020–Oct 2024; dismissed) and 14.01.2025 (news0114.pdf: arrest 14.01.2025 for theft; deputy branch manager; dismissed 14.11.2024; mainly diverted to FX; covered shortfalls with other customers' stolen assets 他のお客さま資産で補填; on unexpected visits powered off the box system to feign a breakdown; spare keys to be centralised at HQ); Japan Today/Kyodo (spare key at Nerima; bank learned Oct 31 after client inquiry; fired Nov 14; ~4.5 years; >1bn yen, ~60 customers; gold sold to pawnshops and buyers; FX and horse racing); AP via ABC News/Washington Times (Japan's largest bank; >1bn yen ~60 clients, discovered end of October; CEO Junichi Hanzawa: 'shaken the very foundation of our banking business'; pay cuts; arrest Tuesday); Jiji via nippon.com 16.12.2024 (CEO apology), 24.03.2026 (Tokyo High Court upheld 9 years); Japan Times 15.01.2025 and 05.02.2025 (arrest 14.01.2025, ~20 kg gold ≈260m yen of two Nerima customers; >=60 customers 1.7bn yen; pawned gold, refilled boxes on customers' check days; >=1bn yen lost in FX), Japan Times article/630314 & 631404 (indictment: 29 gold ingots ≈333m yen + ≈61m yen cash, six customers, March 2023–Oct 2024; in court she said she stole 1.7–1.8bn yen from ~100 people; prosecutors: off-hours, turned off PC so access records would not remain; ~1.4bn yen damage to 70 customers since 2020; 12 years sought, defence 5 (mentally unstable); guilty plea; verdict 06.10.2025), Nation Thailand/Jiji 18.09.2025 (12 years sought; FX and horse racing; off-hours, PC off); AFP via eNCA and The Star 07.10.2025 (9 years, judge Hironobu Ono: 'so heinous that they have rarely been seen before'; gambling addiction; JBA June 2025 guidelines: cash cannot be stored in boxes; bank retrieved only a portion); Bloomberg 06.10.2025 (9 years); tokyonewsmedia.com/archives/20187 (二審も懲役9年, Tokyo High Court 24 March 2026, appeal dismissed; 全銀協 June 2025 cash rule); agora-web.jp/?p=491301 (transfers of valuables, 'box breakdown' excuse). Defendant convicted (name differs across sources: Imamura/Yamazaki) — name not used, role only. Status 28.12.2026: latest reported ruling — Tokyo High Court 24.03.2026 upheld 9 years."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ИЗ ЯЧЕЕК",
+   "subtitle": "ТОКИО, ЯПОНИЯ · 31.10.2024",
+   "status": "ПРИГОВОР",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.8,
+     "mode": "alert",
+     "text": "ВЫКЛ"
+    }
+   ],
+   "parts": [
+    [
+     "Сотрудница банка выключает компьютер — и идёт к чужим ячейкам.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.45,
+   "figs": [],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Токио. Из ячеек банка годами пропадает золото.",
+     "[Токио]. Из ячеек пропадает [золото]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "sticker": "1. ЗАМ",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Это заместитель управляющего отделением.",
+     "Это [заместитель управляющего]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "boxes",
+   "open_boxes": 0.0,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.35,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "key",
+     "x": 0.68,
+     "y": 0.6,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "И хранит запасные ключи клиентов.",
+     "И хранит [запасные ключи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "clock",
+    "time": "21:40",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.8,
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Она приходит вне рабочих часов.",
+     "Приходит [вне рабочих часов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ВЫКЛ"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "И выключает компьютер, чтобы не было записей.",
+     "Выключает ПК — {записей нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "mood": "night",
+   "props": [],
+   "sticker": "2. ФОКУС",
+   "sfx": "riser",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "move": 40,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Но клиенты приходят проверить ячейки.",
+     "Но клиенты приходят [проверить]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "boxes",
+   "open_boxes": 0.2,
+   "figs": [],
+   "frame": "close",
+   "parts": [
+    [
+     "А в ячейке — пусто.",
+     "А в ячейке — {пусто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.45,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.6,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Тогда она перекладывает туда чужие ценности.",
+     "Она перекладывает [чужие ценности]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Одних обворовывает, чтобы прикрыть других.",
+     "Одних {обворовывает} — прикрыть других."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "А если клиент приходит без предупреждения…",
+     "А если клиент — [без предупреждения]…"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "alarm",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9,
+     "text": "СИСТЕМА"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Она обесточивает систему ячеек.",
+     "Она {обесточивает} систему."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "СБОЙ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "И говорит: техника сломалась.",
+     "«Техника [сломалась]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ДЕНЬГИ",
+   "bg": "black",
+   "stamp": null,
+   "mood": "night",
+   "props": [
+    {
+     "k": "shopfront",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "text": "ЛОМБАРД"
+    }
+   ],
+   "parts": [
+    [
+     "Слитки уходят в ломбарды и скупщикам.",
+     "Слитки — в [ломбарды]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "FX  −¥"
+    }
+   ],
+   "parts": [
+    [
+     "Деньги — на валютные торги.",
+     "Деньги — на [валютные торги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "СТАВКА"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "И на ставки на скачки.",
+     "И на {ставки на скачки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "boxes",
+   "open_boxes": 0.5,
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но одна жалоба рушит всё.",
+     "Но одна [жалоба] рушит всё."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red"
+    }
+   ],
+   "stamp": "УВОЛЕНА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "В ноябре её увольняют.",
+     "В [ноябре] её {увольняют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 14,
+    "m": "ЯНВАРЯ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Четырнадцатого января — арест.",
+     "[14 января] — {арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 20,
+    "suf": " КГ",
+    "label": "ЗОЛОТЫХ СЛИТКОВ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "За двадцать килограммов золота.",
+     "За [20 кг] золота."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но на суде звучит другая цифра.",
+     "Но на суде — {другая цифра}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "heart",
+   "frame": "close",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Она сама называет, сколько украла.",
+     "Она сама называет — {сколько}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
