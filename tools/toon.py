@@ -8719,3 +8719,113 @@ def pr_banknote(c, x, y, s, t, o):
 
 
 PROPS.update(printer=pr_printer, banknote=pr_banknote)
+
+
+# ---- 2026-12-28 crime21: fake embassy — waving flag, diplomatic number plate, brass nameplate, doctored photo ----
+def pr_flag(c, x, y, s, t, o):
+    """Flagpole with a waving flag; y = bottom of the pole. o.cols: list of 2–3 stripe colours (invented flag, default
+    blue/white/blue with a star), o.h: pole height in px at s=1 (default 700)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    H = o.get("h", 700)
+    src(c, "#C9D0DC"); c.rectangle(-7, -H, 14, H); c.fill()
+    src(c, C["yel"]); c.arc(0, -H - 8, 14, 0, 6.3); c.fill()
+    cols = o.get("cols", ["#2E5BD8", "#F3EEE2", "#2E5BD8"])
+    fw, fh = 330, 210
+    n = len(cols)
+    for k, col in enumerate(cols):
+        src(c, col)
+        y0 = -H + 10 + k * fh / n
+        c.move_to(7, y0)
+        steps = 14
+        for i in range(steps + 1):
+            u = i / steps
+            c.line_to(7 + u * fw, y0 + 16 * u * math.sin(u * 5 - t * 5))
+        for i in range(steps, -1, -1):
+            u = i / steps
+            c.line_to(7 + u * fw, y0 + fh / n + 16 * u * math.sin(u * 5 - t * 5) + 0.5)
+        c.close_path(); c.fill()
+    src(c, C["yel"]); u = 0.3
+    sx, sy = 7 + u * fw, -H + 10 + fh / 2 + 16 * u * math.sin(u * 5 - t * 5)
+    c.move_to(sx, sy - 34)
+    for i in range(1, 10):
+        a = -math.pi / 2 + i * math.pi / 5
+        r = 34 if i % 2 == 0 else 14
+        c.line_to(sx + r * math.cos(a), sy + r * math.sin(a))
+    c.close_path(); c.fill()
+    c.restore()
+
+
+def pr_dplate(c, x, y, s, t, o):
+    """Big blue diplomatic number plate with white letters (o.text, default «CD 31 001»), o.fake: a red diagonal
+    «ФАЛЬШИВКА» band; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -4)) + 0.02 * math.sin(t * 2)); c.scale(s, s)
+    glow(c, 0, 0, 420, "#2E6BFF", 0.2)
+    src(c, "#000000", 0.4); rrect(c, -330, -95, 670, 210, 22); c.fill()
+    src(c, "#F3EEE2"); rrect(c, -340, -110, 680, 220, 22); c.fill()
+    src(c, "#1F49B8"); rrect(c, -326, -96, 652, 192, 16); c.fill()
+    label(c, o.get("text", "CD 31 001"), 0, 40, 112, "#FFFFFF", HEADF, shadow=False)
+    if o.get("fake"):
+        c.save(); c.rotate(-0.22)
+        src(c, C["red"], 0.9); c.rectangle(-380, -36, 760, 72); c.fill()
+        label(c, "ФАЛЬШИВКА", 0, 22, 54, "#FFFFFF", HEADF, shadow=False)
+        c.restore()
+    c.restore()
+
+
+def pr_plaque(c, x, y, s, t, o):
+    """Polished brass nameplate on a wall; o.text: lines split by «|» (first line large); y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 480, C["warm"], 0.22)
+    src(c, "#000000", 0.45); rrect(c, -350, -170, 712, 352, 20); c.fill()
+    g = cairo.LinearGradient(-360, -180, 360, 180)
+    g.add_color_stop_rgb(0, *hexc("#F7D27A")[:3]); g.add_color_stop_rgb(0.5, *hexc("#B8862E")[:3]); g.add_color_stop_rgb(1, *hexc("#E8BE5E")[:3])
+    c.set_source(g); rrect(c, -360, -180, 720, 360, 20); c.fill()
+    src(c, "#5A3E10", 0.8); c.set_line_width(6); rrect(c, -336, -156, 672, 312, 12); c.stroke()
+    for sx, sy in ((-320, -140), (320, -140), (-320, 140), (320, 140)):
+        src(c, "#6B4A14"); c.arc(sx, sy, 9, 0, 6.3); c.fill()
+    # shine sweep
+    ph = (t * 0.5) % 1.6
+    c.save(); rrect(c, -360, -180, 720, 360, 20); c.clip()
+    src(c, "#FFFFFF", 0.25); c.move_to(-500 + ph * 800, -200); c.line_to(-430 + ph * 800, -200); c.line_to(-530 + ph * 800, 200); c.line_to(-600 + ph * 800, 200); c.close_path(); c.fill()
+    c.restore()
+    lines = o.get("text", "ЕГО ПРЕВОСХОДИТЕЛЬСТВО|ПОСОЛ").split("|")
+    yy = -70 + (3 - len(lines)) * 35
+    for i, ln in enumerate(lines):
+        sz = min(54 if i == 0 else 40, 740 / max(1, len(ln)))
+        label(c, ln, 0, yy + 18, sz, "#3A2608", HEADF, shadow=False)
+        yy += 82
+    c.restore()
+
+
+def pr_dphoto(c, x, y, s, t, o):
+    """Framed 'official' photo: two faceless men in suits shaking hands in front of flags; o.fake: the photo splits
+    along a jagged seam after 0.4 s (a doctored montage); o.text: caption; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", 3))); c.scale(s, s)
+    src(c, "#000000", 0.4); c.rectangle(-300, -230, 610, 480); c.fill()
+    src(c, "#3A2A1C"); c.rectangle(-310, -240, 620, 480); c.fill()
+    src(c, "#EFE7D6"); c.rectangle(-285, -215, 570, 430); c.fill()
+    split = 26 * sm(p(t, 0.4, 0.9)) if o.get("fake") else 0
+    for side in (-1, 1):
+        c.save(); c.translate(side * split, 0)
+        c.rectangle(-265 if side < 0 else 0, -195, 265, 330); c.clip()
+        g = cairo.LinearGradient(0, -195, 0, 135)
+        g.add_color_stop_rgb(0, *hexc("#4A5A7A" if side < 0 else "#6A5A48")[:3]); g.add_color_stop_rgb(1, *hexc("#1E2638" if side < 0 else "#2E261E")[:3])
+        c.set_source(g); c.rectangle(-265, -195, 530, 330); c.fill()
+        fc = ("#2E5BD8", "#F3EEE2") if side < 0 else ("#E5262A", "#F3EEE2")
+        for k in range(2):
+            src(c, fc[k]); c.rectangle(side * 180 - 40, -170 + k * 40, 80, 40); c.fill()
+        draw_person(c, side * 90, 360, 460, "stand", 0.0, -side, ("tie",), "man", col="#0E0F14", rim="none")
+        c.restore()
+    if o.get("fake") and split > 1:
+        src(c, C["red"], 0.9); c.set_line_width(6)
+        c.move_to(0, -200)
+        for i in range(1, 9):
+            c.line_to((-14 if i % 2 else 14), -200 + i * 42)
+        c.stroke()
+    src(c, "#EFE7D6"); c.rectangle(-285, 135, 570, 80); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 190, 34, C["ink"], HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(flag=pr_flag, dplate=pr_dplate, plaque=pr_plaque, dphoto=pr_dphoto)

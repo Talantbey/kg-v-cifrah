@@ -1,0 +1,548 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Посол несуществующей страны",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Посол несуществующей страны — часть 2 из 3\nОбыск в «посольстве» Вестарктики: дипломатические паспорта, фальшивые номера, печати разных стран и миллионы рупий наличными. А на стенах — фото «консула» с мировыми лидерами. По версии следствия, всё это нужно было, чтобы обещать людям работу за границей. Но у защиты — совсем другая версия.\nВаша версия — мошенник или просто чудак? 👇 Начало — в части 1, финал — в части 3.\nОтправь другу, который поверил бы такому «послу».\n\n#криминал #реальныеистории #truecrime #мошенничество #дипломат #индия #обыск #новости",
+ "package": {
+  "title": "Посол несуществующей страны — часть 2",
+  "source": "Fake 'Westarctica' embassy, Kavi Nagar, Ghaziabad (UP), India. Cross-checked 2026-12-28: ThePrint/PTI 23.07.2025 (theprint.in/india/up-stf-busts-fake-embassy-in-ghaziabad-man-running-west-arctica-consulate-held/2699370: UP STF Noida unit, ADG Amitabh Yash; rented house; 'West Arctica', Saborga, Poulvia, Lodonia; 4 vehicles fake diplomatic plates; 12 forged diplomatic passports; 34 rubber stamps; forged MEA seal documents; 2 fake press cards; 2 PAN cards; Rs 44.7 lakh cash + foreign currency; 18 fake diplomatic plates; shell companies docs; morphed photos with PM, president; job placements abroad racket; suspected hawala via shell companies; 2011 satellite phone case; past links to Chandraswami and Adnan Khashoggi; FIR Kavi Nagar PS); Onmanorama 23.07.2025 (rented bungalow in upscale Kavi Nagar; same seizures; 34 counterfeit seals; morphed photos used to convince people; Westarctica unrecognised micronation in Antarctica); Tribune India 23–24.07.2025 (raid 22 July; bungalow customised to resemble an embassy, flags, 'His Excellency HV Jain' signage, blue diplomatic plates; luxury watches; operating since ~2016; victims promised jobs/deals/visas for fees, none materialised; hawala via shell companies; went unnoticed by authorities); Business Standard 23.07.2025 (Yash: 'Twelve fake diplomatic passports'; morphed photos with top politicians; 2011 case); AP via PBS NewsHour 23.07.2025 (rented residential building; four cars; flags; ~4.5 million rupees ($52,095) + foreign currencies; fake seals of foreign ministry and nearly three dozen countries; doctored photos with world leaders; allegedly duped people for money promising overseas employment; suspected money laundering via shell companies abroad); India TV 27.07.2025 (nameplate 'Grand Duchy of Westarctica – His Excellency H.V. Jain, Honorary Consul'; rented two-storey house; operating since 2017; Westarctica self-proclaimed micronation in Antarctica not recognised by any sovereign country; luxury watches); LiveLaw 16.04.2026 (Harshvardhan Jain vs State of UP, 2026 LiveLaw (AB) 220, Allahabad HC, Justice Ashutosh Srivastava: bail; arrested by UP-STF July 2025; chargesheet filed u/s 318(4), 319, 336(3), 338, 340(2), 341(1) BNS; further custodial interrogation not required; defence: Indian passport genuine, other passports/plates 'novelty souvenirs' from micronations (Seborga, Lostisland, West Artica), photos with leaders authentic, 22 dormant registered entities, no FIR alleging duping; only nameplate 'Royal Advisor'); SCC Online 20.04.2026 (2026 SCC OnLine All 2793, order 02.04.2026, bail on personal bond and two sureties; chargesheet submitted; CDI 'Club Diplomatique International' souvenir plates per defence; FIR: hoisted flags and diplomatic plates to defraud). Accused not convicted — name not used (role only: «консул»/«посол»). Status 28.12.2026: latest reported development — bail by Allahabad HC (April 2026), chargesheet filed; no verdict reported."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОСОЛ|НИОТКУДА",
+   "subtitle": "ГАЗИАБАД, ИНДИЯ · 22.07.2025",
+   "status": "АРЕСТ",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.3,
+     "y": 0.66,
+     "s": 1.1199999999999999,
+     "text": "DIPLOMAT",
+     "r": -12,
+     "col": "#1F3A7A"
+    },
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.19,
+     "text": "DIPLOMAT",
+     "r": 2
+    },
+    {
+     "k": "passport",
+     "x": 0.7,
+     "y": 0.66,
+     "s": 1.1199999999999999,
+     "text": "DIPLOMAT",
+     "r": 12,
+     "col": "#1E5A3A"
+    }
+   ],
+   "parts": [
+    [
+     "В шкафу — двенадцать дипломатических паспортов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "boom",
+   "cam": "shake",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 12,
+    "label": "ДИППАСПОРТОВ",
+    "y": 0.16
+   },
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.3,
+     "y": 0.76,
+     "s": 0.8,
+     "text": "DIPLOMAT",
+     "r": -12,
+     "col": "#1F3A7A"
+    },
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.85,
+     "text": "DIPLOMAT",
+     "r": 2
+    },
+    {
+     "k": "passport",
+     "x": 0.7,
+     "y": 0.76,
+     "s": 0.8,
+     "text": "DIPLOMAT",
+     "r": 12,
+     "col": "#1E5A3A"
+    }
+   ],
+   "parts": [
+    [
+     "Паспорта стран, которых нет на карте.",
+     "Паспорта стран, которых {нет на карте}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Индия. Обыск в «посольстве» Вестарктики.",
+     "[Индия]. Обыск в «посольстве» Вестарктики."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.7,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Досмотри: главная находка — в конце.",
+     "Досмотри: [главная] находка — в конце."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "dplate",
+     "x": 0.5,
+     "y": 0.34,
+     "s": 1.05,
+     "text": "CD 31 018",
+     "fake": true
+    }
+   ],
+   "sticker": "1. НОМЕРА",
+   "parts": [
+    [
+     "Ещё восемнадцать фальшивых дипломатических номеров.",
+     "Ещё [18] {фальшивых} дипломатических номеров."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "sticker": null,
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 34,
+    "label": "ПЕЧАТИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Тридцать четыре печати стран и компаний.",
+     "[34] печати стран и компаний."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "stamp": "ПОДДЕЛКА",
+   "stamp_at": 0.3,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "text": "МИД"
+    }
+   ],
+   "parts": [
+    [
+     "Поддельные печати МИД Индии.",
+     "{Поддельные} печати МИД Индии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "sticker": "2. ДЕНЬГИ",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "≈ $52 000",
+    "label": "НАЛИЧНЫМИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Наличные — почти четыре с половиной миллиона рупий.",
+     "Наличные — почти [4,5 млн рупий]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.4,
+     "s": 0.75,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А потом сыщики смотрят на стены.",
+     "А потом сыщики смотрят на {стены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "dphoto",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.85,
+     "text": "ОФИЦИАЛЬНЫЙ ВИЗИТ"
+    }
+   ],
+   "parts": [
+    [
+     "На фото он рядом с мировыми лидерами.",
+     "На фото он рядом с [мировыми лидерами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dphoto",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.85,
+     "fake": true,
+     "text": "ОФИЦИАЛЬНЫЙ ВИЗИТ"
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "По версии полиции — это монтаж.",
+     "По версии полиции — это {монтаж}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "3. ЗАЧЕМ",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 0.7,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия — обещал работу за границей.",
+     "По версии следствия — обещал [работу за границей]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.55,
+     "y": 0.8,
+     "s": 0.6,
+     "n": 2
+    }
+   ],
+   "parts": [
+    [
+     "За деньги. Но работы не было.",
+     "За [деньги]. Но работы {не было}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.66,
+      0.22,
+      "ИНДИЯ"
+     ],
+     [
+      0.45,
+      0.14,
+      "?"
+     ],
+     [
+      0.25,
+      0.2,
+      "?"
+     ]
+    ],
+    "label": "ФИРМЫ-ПУСТЫШКИ"
+   },
+   "parts": [
+    [
+     "Деньги, по подозрению, шли через фирмы-пустышки.",
+     "Деньги, по подозрению, шли через {фирмы-пустышки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "И тут всплывает его прошлое.",
+     "И тут всплывает его {прошлое}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "В 2011-м — дело о спутниковом телефоне.",
+     "[2011]-й: дело о {спутниковом телефоне}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "parts": [
+    [
+     "Полиция говорит и о связях с торговцем оружием.",
+     "Полиция говорит о связях с {торговцем оружием}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.7,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "red",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.7,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "«Консула» арестовывают.",
+     "«Консула» {арестовывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "frame": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "red",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "fx": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но в суде звучит совсем другая версия.",
+     "Но в суде звучит {совсем другая} версия."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Его защита заявляет…",
+     "Его защита {заявляет}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

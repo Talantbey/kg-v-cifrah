@@ -1,0 +1,514 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Посол несуществующей страны",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Посол несуществующей страны — часть 3 из 3\nЗащита уверяет: паспорта и номера — сувениры микрогосударств, а встречи с лидерами — настоящие. Обвинение настаивает: мошенничество и подделка документов. В апреле 2026-го Высокий суд Аллахабада отпускает «консула» под залог. Приговора пока нет — он считается невиновным.\nМошенник или чудак с сувенирами? Пиши 👇 Начало — в части 1.\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #мошенничество #суд #индия #дипломат #новости",
+ "package": {
+  "title": "Посол несуществующей страны — часть 3",
+  "source": "Fake 'Westarctica' embassy, Kavi Nagar, Ghaziabad (UP), India. Cross-checked 2026-12-28: ThePrint/PTI 23.07.2025 (theprint.in/india/up-stf-busts-fake-embassy-in-ghaziabad-man-running-west-arctica-consulate-held/2699370: UP STF Noida unit, ADG Amitabh Yash; rented house; 'West Arctica', Saborga, Poulvia, Lodonia; 4 vehicles fake diplomatic plates; 12 forged diplomatic passports; 34 rubber stamps; forged MEA seal documents; 2 fake press cards; 2 PAN cards; Rs 44.7 lakh cash + foreign currency; 18 fake diplomatic plates; shell companies docs; morphed photos with PM, president; job placements abroad racket; suspected hawala via shell companies; 2011 satellite phone case; past links to Chandraswami and Adnan Khashoggi; FIR Kavi Nagar PS); Onmanorama 23.07.2025 (rented bungalow in upscale Kavi Nagar; same seizures; 34 counterfeit seals; morphed photos used to convince people; Westarctica unrecognised micronation in Antarctica); Tribune India 23–24.07.2025 (raid 22 July; bungalow customised to resemble an embassy, flags, 'His Excellency HV Jain' signage, blue diplomatic plates; luxury watches; operating since ~2016; victims promised jobs/deals/visas for fees, none materialised; hawala via shell companies; went unnoticed by authorities); Business Standard 23.07.2025 (Yash: 'Twelve fake diplomatic passports'; morphed photos with top politicians; 2011 case); AP via PBS NewsHour 23.07.2025 (rented residential building; four cars; flags; ~4.5 million rupees ($52,095) + foreign currencies; fake seals of foreign ministry and nearly three dozen countries; doctored photos with world leaders; allegedly duped people for money promising overseas employment; suspected money laundering via shell companies abroad); India TV 27.07.2025 (nameplate 'Grand Duchy of Westarctica – His Excellency H.V. Jain, Honorary Consul'; rented two-storey house; operating since 2017; Westarctica self-proclaimed micronation in Antarctica not recognised by any sovereign country; luxury watches); LiveLaw 16.04.2026 (Harshvardhan Jain vs State of UP, 2026 LiveLaw (AB) 220, Allahabad HC, Justice Ashutosh Srivastava: bail; arrested by UP-STF July 2025; chargesheet filed u/s 318(4), 319, 336(3), 338, 340(2), 341(1) BNS; further custodial interrogation not required; defence: Indian passport genuine, other passports/plates 'novelty souvenirs' from micronations (Seborga, Lostisland, West Artica), photos with leaders authentic, 22 dormant registered entities, no FIR alleging duping; only nameplate 'Royal Advisor'); SCC Online 20.04.2026 (2026 SCC OnLine All 2793, order 02.04.2026, bail on personal bond and two sureties; chargesheet submitted; CDI 'Club Diplomatique International' souvenir plates per defence; FIR: hoisted flags and diplomatic plates to defraud). Accused not convicted — name not used (role only: «консул»/«посол»). Status 28.12.2026: latest reported development — bail by Allahabad HC (April 2026), chargesheet filed; no verdict reported."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОСОЛ|НИОТКУДА",
+   "subtitle": "ГАЗИАБАД, ИНДИЯ · 22.07.2025",
+   "status": "ОБВИНЕНИЕ",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.3,
+     "y": 0.66,
+     "s": 1.1199999999999999,
+     "text": "DIPLOMAT",
+     "r": -12,
+     "col": "#1F3A7A"
+    },
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.19,
+     "text": "DIPLOMAT",
+     "r": 2
+    },
+    {
+     "k": "passport",
+     "x": 0.7,
+     "y": 0.66,
+     "s": 1.1199999999999999,
+     "text": "DIPLOMAT",
+     "r": 12,
+     "col": "#1E5A3A"
+    }
+   ],
+   "parts": [
+    [
+     "Защита говорит: эти паспорта — сувениры.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dplate",
+     "x": 0.5,
+     "y": 0.34,
+     "s": 1.05,
+     "text": "CDI 31"
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "А номера на машинах — клубные значки.",
+     "А номера на машинах — [клубные значки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Индия. Полиция нашла «посольство» несуществующей страны.",
+     "[Индия]. Полиция нашла «посольство» {несуществующей} страны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ],
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Досмотри до конца — там решение суда.",
+     "Досмотри до конца — там [решение суда]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "sticker": "1. ЗАЩИТА",
+   "parts": [
+    [
+     "Защита: его индийский паспорт — настоящий.",
+     "Защита: его индийский паспорт — [настоящий]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.3,
+     "y": 0.25,
+     "s": 0.8,
+     "text": "DIPLOMAT",
+     "r": -12,
+     "col": "#1F3A7A"
+    },
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.25,
+     "s": 0.85,
+     "text": "DIPLOMAT",
+     "r": 2
+    },
+    {
+     "k": "passport",
+     "x": 0.7,
+     "y": 0.25,
+     "s": 0.8,
+     "text": "DIPLOMAT",
+     "r": 12,
+     "col": "#1E5A3A"
+    }
+   ],
+   "parts": [
+    [
+     "Остальное — сувениры микрогосударств.",
+     "Остальное — [сувениры] микрогосударств."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "dphoto",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.85,
+     "text": "ОФИЦИАЛЬНЫЙ ВИЗИТ"
+    }
+   ],
+   "parts": [
+    [
+     "А встречи с лидерами — подлинные.",
+     "А встречи с лидерами — [подлинные]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 22,
+    "label": "ФИРМЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двадцать две фирмы — законные, просто не работают.",
+     "[22] фирмы — законные, просто {не работают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "sticker": "2. ОБВИНЕНИЕ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.75,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но обвинение стоит на своём.",
+     "Но обвинение {стоит на своём}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    },
+    {
+     "k": "car",
+     "x": 0.75,
+     "y": 0.92,
+     "s": 0.7
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Флаги и номера — чтобы обманывать людей.",
+     "Флаги и номера — чтобы {обманывать} людей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "list",
+    "items": [
+     "МОШЕННИЧЕСТВО",
+     "ПОДДЕЛКА",
+     "ФАЛЬШИВЫЕ БУМАГИ"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Обвинение: мошенничество и подделка документов.",
+     "Обвинение: {мошенничество} и {подделка} документов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Месяцы он проводит под стражей.",
+     "[Месяцы] он проводит под стражей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sticker": "3. СУД",
+   "info": {
+    "k": "date",
+    "d": 2,
+    "m": "АПРЕЛЬ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Апрель 2026-го. Высокий суд.",
+     "[Апрель 2026]-го. Высокий суд."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "sticker": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "sfx": "heart",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "Судья принимает решение.",
+     "Судья принимает {решение}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "parts": [
+    [
+     "Следствие закончено. Держать под стражей незачем.",
+     "Следствие [закончено]. Держать под стражей незачем."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ],
+     "move": 60
+    }
+   ],
+   "stamp": "ПОД ЗАЛОГОМ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "«Консул» выходит под залог.",
+     "«Консул» выходит под [залог]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "stamp": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Защита настаивает: обмана не было.",
+     "Защита настаивает: обмана [не было]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "?",
+    "label": "ПРИГОВОР",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "На декабрь 2026-го о приговоре не сообщалось.",
+     "На [декабрь 2026]-го о приговоре {не сообщалось}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Пока суд не решил — он невиновен.",
+     "Пока суд не решил — он [невиновен]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Мошенник или чудак с сувенирами? Пиши: мошенник или чудак.",
+     "[Мошенник] или [чудак]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

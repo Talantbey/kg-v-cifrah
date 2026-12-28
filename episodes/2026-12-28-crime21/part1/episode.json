@@ -1,0 +1,563 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Посол несуществующей страны",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Посол несуществующей страны — часть 1 из 3\nИндия, город рядом с Дели. У ворот арендованного особняка — флаги, на двери — табличка «Его превосходительство, почётный консул», у входа — машины с дипломатическими номерами. Только страну, которую представляет хозяин, не признаёт ни одно государство: она «находится» на льдах Антарктиды. Летом 2025-го к дому приезжает полиция — и начинается обыск.\nКак думаете, что нашли в шкафу «консула»? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит странные истории.\n\n#криминал #реальныеистории #truecrime #мошенничество #дипломат #индия #расследование #новости",
+ "package": {
+  "title": "Посол несуществующей страны — часть 1",
+  "source": "Fake 'Westarctica' embassy, Kavi Nagar, Ghaziabad (UP), India. Cross-checked 2026-12-28: ThePrint/PTI 23.07.2025 (theprint.in/india/up-stf-busts-fake-embassy-in-ghaziabad-man-running-west-arctica-consulate-held/2699370: UP STF Noida unit, ADG Amitabh Yash; rented house; 'West Arctica', Saborga, Poulvia, Lodonia; 4 vehicles fake diplomatic plates; 12 forged diplomatic passports; 34 rubber stamps; forged MEA seal documents; 2 fake press cards; 2 PAN cards; Rs 44.7 lakh cash + foreign currency; 18 fake diplomatic plates; shell companies docs; morphed photos with PM, president; job placements abroad racket; suspected hawala via shell companies; 2011 satellite phone case; past links to Chandraswami and Adnan Khashoggi; FIR Kavi Nagar PS); Onmanorama 23.07.2025 (rented bungalow in upscale Kavi Nagar; same seizures; 34 counterfeit seals; morphed photos used to convince people; Westarctica unrecognised micronation in Antarctica); Tribune India 23–24.07.2025 (raid 22 July; bungalow customised to resemble an embassy, flags, 'His Excellency HV Jain' signage, blue diplomatic plates; luxury watches; operating since ~2016; victims promised jobs/deals/visas for fees, none materialised; hawala via shell companies; went unnoticed by authorities); Business Standard 23.07.2025 (Yash: 'Twelve fake diplomatic passports'; morphed photos with top politicians; 2011 case); AP via PBS NewsHour 23.07.2025 (rented residential building; four cars; flags; ~4.5 million rupees ($52,095) + foreign currencies; fake seals of foreign ministry and nearly three dozen countries; doctored photos with world leaders; allegedly duped people for money promising overseas employment; suspected money laundering via shell companies abroad); India TV 27.07.2025 (nameplate 'Grand Duchy of Westarctica – His Excellency H.V. Jain, Honorary Consul'; rented two-storey house; operating since 2017; Westarctica self-proclaimed micronation in Antarctica not recognised by any sovereign country; luxury watches); LiveLaw 16.04.2026 (Harshvardhan Jain vs State of UP, 2026 LiveLaw (AB) 220, Allahabad HC, Justice Ashutosh Srivastava: bail; arrested by UP-STF July 2025; chargesheet filed u/s 318(4), 319, 336(3), 338, 340(2), 341(1) BNS; further custodial interrogation not required; defence: Indian passport genuine, other passports/plates 'novelty souvenirs' from micronations (Seborga, Lostisland, West Artica), photos with leaders authentic, 22 dormant registered entities, no FIR alleging duping; only nameplate 'Royal Advisor'); SCC Online 20.04.2026 (2026 SCC OnLine All 2793, order 02.04.2026, bail on personal bond and two sureties; chargesheet submitted; CDI 'Club Diplomatique International' souvenir plates per defence; FIR: hoisted flags and diplomatic plates to defraud). Accused not convicted — name not used (role only: «консул»/«посол»). Status 28.12.2026: latest reported development — bail by Allahabad HC (April 2026), chargesheet filed; no verdict reported."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПОСОЛ|НИОТКУДА",
+   "subtitle": "ГАЗИАБАД, ИНДИЯ · 22.07.2025",
+   "status": "АРЕСТ",
+   "bg": "mansion",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "У ворот особняка — флаг страны, которой нет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sfx": "boom",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 4,
+    "label": "МАШИНЫ С ДИПНОМЕРАМИ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "И четыре машины с дипломатическими номерами.",
+     "И [4] машины с {дипломатическими} номерами."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "plaque",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.95,
+     "text": "ЕГО ПРЕВОСХОДИТЕЛЬСТВО|ПОЧЁТНЫЙ КОНСУЛ|ВЕСТАРКТИКА"
+    }
+   ],
+   "parts": [
+    [
+     "На двери: «Его превосходительство, почётный консул».",
+     "На двери: «[Его превосходительство], почётный консул»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ],
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Досмотри до конца. Главное спрятано внутри.",
+     "Досмотри до конца. [Главное] спрятано внутри."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [],
+   "props": [],
+   "sticker": "1. ДОМ",
+   "parts": [
+    [
+     "Индия. Газиабад — рядом с Дели.",
+     "[Индия]. Газиабад — рядом с [Дели]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "sticker": null,
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "Богатый район. Дом снят в аренду.",
+     "Богатый район. Дом снят в [аренду]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "frame": null,
+   "props": [],
+   "sticker": "2. СТРАНА",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.66,
+      0.12,
+      "ИНДИЯ"
+     ],
+     [
+      0.45,
+      0.3,
+      "АНТАРКТИДА"
+     ]
+    ],
+    "label": "ВЕСТАРКТИКА"
+   },
+   "parts": [
+    [
+     "Хозяин называет себя консулом Вестарктики.",
+     "Хозяин — консул [Вестарктики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "fx": [
+    "snow"
+   ],
+   "sticker": null,
+   "info": null,
+   "parts": [
+    [
+     "Это «государство» на льдах Антарктиды.",
+     "Это «государство» на льдах [Антарктиды]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "info": {
+    "k": "big",
+    "text": "0",
+    "label": "СТРАН ПРИЗНАЛИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Ни одна страна его не признаёт.",
+     "[Ни одна] страна его не признаёт."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но это не единственная его страна.",
+     "Но это {не единственная} его страна."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "list",
+    "items": [
+     "ВЕСТАРКТИКА",
+     "СЕБОРГА",
+     "ПОУЛВИЯ",
+     "ЛОДОНИЯ"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Ещё Себорга, Поулвия и Лодония.",
+     "Ещё [Себорга], [Поулвия] и [Лодония]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "info": null,
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    },
+    {
+     "k": "car",
+     "x": 0.75,
+     "y": 0.92,
+     "s": 0.7
+    }
+   ],
+   "sticker": "3. ПОСОЛЬСТВО",
+   "parts": [
+    [
+     "Флаги, таблички, машины — как у посольства.",
+     "Флаги, таблички, машины — как у [посольства]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": null,
+   "props": [
+    {
+     "k": "dplate",
+     "x": 0.5,
+     "y": 0.34,
+     "s": 1.1,
+     "text": "CD 31 001"
+    }
+   ],
+   "parts": [
+    [
+     "На машинах — синие дипломатические номера.",
+     "На машинах — {синие} дипломатические номера."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 0.75,
+     "rim": "warm",
+     "acc": [
+      "tie",
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Так продолжается годами.",
+     "Так продолжается [годами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "parts": [
+    [
+     "Власти ничего не замечают.",
+     "Власти {ничего} не замечают."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "frame": null,
+   "figs": [],
+   "props": [],
+   "sfx": "heart",
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "ИЮЛЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А летом 2025-го всё меняется.",
+     "А летом [2025]-го всё меняется."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "mood": "danger",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.45,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "К дому едет спецподразделение полиции.",
+     "К дому едет {спецподразделение} полиции."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "mansion",
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.12,
+     "y": 0.8,
+     "s": 0.8
+    },
+    {
+     "k": "flag",
+     "x": 0.7,
+     "y": 0.8,
+     "s": 0.8,
+     "cols": [
+      "#F3EEE2",
+      "#2E5BD8"
+     ]
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.7,
+     "rim": "red",
+     "move": 50
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.15,
+     "s": 0.65,
+     "rim": "red",
+     "move": 50
+    }
+   ],
+   "parts": [
+    [
+     "Полицейские у ворот. Флаги ещё висят.",
+     "{Полицейские} у ворот. Флаги ещё висят."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.2
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Дверь «посольства» открывается.",
+     "Дверь «[посольства]» открывается."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.4,
+     "s": 0.75,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Начинается обыск.",
+     "Начинается {обыск}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Сыщики открывают шкаф.",
+     "Сыщики открывают {шкаф}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "parts": [
+    [
+     "И не верят своим глазам.",
+     "И {не верят} своим глазам."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
