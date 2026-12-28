@@ -8668,3 +8668,54 @@ def pr_necklace(c, x, y, s, t, o):
 
 
 PROPS.update(escooter=pr_escooter, necklace=pr_necklace)
+
+
+# ---- 2026-12-28 y21: colour printer pushing out banknote sheets, a single banknote ----
+def _note(c, w, h, col="#E9B35A", text="50 000"):
+    src(c, col); rrect(c, -w / 2, -h / 2, w, h, 6); c.fill()
+    src(c, "#000000", 0.18); c.set_line_width(4); rrect(c, -w / 2 + 8, -h / 2 + 8, w - 16, h - 16, 4); c.stroke()
+    src(c, "#FFFFFF", 0.35); c.arc(-w * 0.26, 0, h * 0.28, 0, 6.3); c.fill()
+    label(c, text, w * 0.12, h * 0.14, h * 0.34, "#5A3A10", HEADF, shadow=False)
+
+
+def pr_printer(c, x, y, s, t, o):
+    """Office colour printer on a desk pushing out sheets of orange banknotes; y = bottom (desk top).
+    o.text: banknote value text (default «50 000»)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -200, 380, C["warm"], 0.16)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.1); c.arc(0, 0, 320, 0, 6.3); c.restore(); c.fill()
+    src(c, "#D6DAE2"); rrect(c, -260, -230, 520, 230, 24); c.fill()
+    src(c, "#B5BAC6"); c.rectangle(-260, -120, 520, 18); c.fill()
+    src(c, "#2A3045"); c.rectangle(-200, -150, 400, 22); c.fill()                       # output slot
+    for k, col in enumerate(("#29C4E8", "#E83D8F", "#F2D230", "#222222")):
+        src(c, col); c.arc(150 + k * 24, -190, 8, 0, 6.3); c.fill()
+    src(c, "#5BE37A"); c.arc(-210, -190, 9, 0, 6.3); c.fill()
+    # sheet coming out
+    ph = (t * 0.7) % 1
+    c.save(); c.translate(0, -140 + 150 * ph)
+    src(c, "#F4EFE3"); c.rectangle(-170, 0, 340, 170); c.fill()
+    for r in range(2):
+        for k in range(2):
+            c.save(); c.translate(-80 + k * 160, 45 + r * 80); _note(c, 150, 70, text=o.get("text", "50 000")); c.restore()
+    c.restore()
+    src(c, "#C4C8D2"); c.rectangle(-220, -160, 440, 20); c.fill()
+    # stack on the desk
+    for j in range(5):
+        c.save(); c.translate(330, -20 - j * 14); _note(c, 220, 100, text=o.get("text", "50 000")); c.restore()
+    c.restore()
+
+
+def pr_banknote(c, x, y, s, t, o):
+    """One big orange banknote (generic, no real design), o.text value (default «50 000»), o.fake: a red «FAKE» band
+    and smudged colours; y = centre."""
+    c.save(); c.translate(x, y); c.rotate(math.radians(o.get("r", -6)) + 0.03 * math.sin(t * 2)); c.scale(s, s)
+    glow(c, 0, 0, 380, C["yel"], 0.18)
+    _note(c, 640, 300, "#C9B08A" if o.get("fake") else "#E9B35A", o.get("text", "50 000"))
+    if o.get("fake"):
+        src(c, "#6B5A40", 0.35)
+        for k in range(6):
+            c.arc(-250 + k * 100, -60 + 40 * math.sin(k), 40, 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(printer=pr_printer, banknote=pr_banknote)
