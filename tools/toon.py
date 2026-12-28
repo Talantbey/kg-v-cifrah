@@ -8464,3 +8464,146 @@ BGS.update(pokerroom=bg_pokerroom)
 GROUND.update(pokerroom=1660)
 PROPS.update(pokertable=pr_pokertable, shuffler=pr_shuffler, pcards=pr_pcards, chips=pr_chips, eye=pr_eye, ball=pr_ball,
              gavel=pr_gavel)
+
+
+# ---- 2026-12-28 y17: toy store / toy brick box / pasta / refund receipt ----
+BRICK_COLS = ("#D93A2B", "#F2C230", "#2F6FD1", "#3AA655", "#F28A2E", "#EDEDED")
+
+
+def _brick(c, x, y, w, h, col, studs=2):
+    """Generic toy building brick seen from the side (with studs on top); x, y = top-left."""
+    src(c, col); rrect(c, x, y, w, h, 5); c.fill()
+    src(c, "#000000", 0.18); c.rectangle(x, y + h * 0.72, w, h * 0.28); c.fill()
+    sw = w / studs
+    for k in range(studs):
+        sx = x + sw * k + sw * 0.18
+        src(c, col); rrect(c, sx, y - h * 0.22, sw * 0.64, h * 0.26, 3); c.fill()
+        src(c, "#FFFFFF", 0.25); c.rectangle(sx + 3, y - h * 0.2, sw * 0.14, h * 0.2); c.fill()
+
+
+def _pasta(c, x, y, sz, ang):
+    """One fusilli-like pasta piece."""
+    c.save(); c.translate(x, y); c.rotate(ang)
+    src(c, "#E9C46A"); rrect(c, -sz * 0.9, -sz * 0.28, sz * 1.8, sz * 0.56, sz * 0.25); c.fill()
+    src(c, "#C99A3A"); c.set_line_width(max(2, sz * 0.09))
+    for k in range(-2, 3):
+        c.move_to(k * sz * 0.34 - sz * 0.12, -sz * 0.26); c.line_to(k * sz * 0.34 + sz * 0.12, sz * 0.26); c.stroke()
+    c.restore()
+
+
+def bg_store(ctx, t, cam, sc):
+    """Big-box store toy aisle at night-time lighting: shelves full of colourful boxes on both sides, ceiling lights,
+    a red sign band (sc 'sign', default «ИГРУШКИ»)."""
+    rnd = random.Random(sc.get("seed", 5))
+    with Layer(ctx, cam, 0.3) as c:
+        src(c, "#121A2C"); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        for k in range(4):
+            lx = 140 + k * 270
+            src(c, "#E8F0FF", 0.85); c.rectangle(lx - 90, 120, 180, 16); c.fill()
+            glow(c, lx, 140, 260, "#CFE0FF", 0.14)
+        src(c, "#B3261E"); c.rectangle(-400, 230, W + 800, 110); c.fill()
+        label(c, sc.get("sign", "ИГРУШКИ"), W / 2, 312, 78, "#FFFFFF", HEADF)
+    with Layer(ctx, cam, 0.55) as c:
+        for side in (0, 1):
+            x0 = -60 if side == 0 else W - 360
+            src(c, "#2A3247"); c.rectangle(x0, 380, 420, 1300); c.fill()
+            for row in range(6):
+                sy = 420 + row * 210
+                src(c, "#59627A"); c.rectangle(x0, sy + 180, 420, 16); c.fill()
+                bx = x0 + 10
+                while bx < x0 + 400:
+                    bw = rnd.choice((70, 90, 110, 130)); bh = rnd.choice((110, 140, 170))
+                    col = rnd.choice(BRICK_COLS[:5] + ("#7A4FD1", "#1FA3A3"))
+                    src(c, col); c.rectangle(bx, sy + 180 - bh, bw - 6, bh); c.fill()
+                    src(c, "#FFFFFF", 0.35); c.rectangle(bx + 8, sy + 180 - bh + 12, bw - 22, 14); c.fill()
+                    bx += bw
+        src(c, "#1A2134"); c.move_to(360, 1680); c.line_to(W - 360, 1680); c.line_to(W / 2 + 60, 700); c.line_to(W / 2 - 60, 700); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#0B101C"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        src(c, "#FFFFFF", 0.05); c.rectangle(-400, 1660, W + 800, 6); c.fill()
+
+
+def pr_toybox(c, x, y, s, t, o):
+    """Big toy brick-set box (generic, no brand) with a picture of a brick tower on the front; y = bottom.
+    o.text: big title on the box (default «КОНСТРУКТОР»); o.price: price tag (e.g. «$500»); o.open: lid tilts up and the
+    contents show — o.fill = "bricks" (default) or "pasta"; o.n: several boxes in a row; o.tape: «ВОЗВРАТ» sticker."""
+    n = int(o.get("n", 1))
+    for i in range(n):
+        dx = (i - (n - 1) / 2) * 470 * s
+        c.save(); c.translate(x + dx, y); c.scale(s, s)
+        glow(c, 0, -230, 380, C["warm"], 0.14)
+        src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 260, 0, 6.3); c.restore(); c.fill()
+        src(c, "#1F5FBF"); c.rectangle(-210, -420, 420, 420); c.fill()
+        src(c, "#174A96"); c.rectangle(-210, -420, 420, 40); c.fill()
+        src(c, "#F2C230"); c.rectangle(-210, -380, 420, 70); c.fill()
+        label(c, o.get("text", "КОНСТРУКТОР"), 0, -330, 44, "#1F2A44", HEADF, shadow=False)
+        # picture: a little brick tower
+        src(c, "#7FB2F0"); c.rectangle(-170, -290, 340, 250); c.fill()
+        cols = BRICK_COLS
+        for r in range(4):
+            for k in range(3 - (r % 2)):
+                bx = -120 + k * 80 + (r % 2) * 40
+                _brick(c, bx, -90 - r * 48, 76, 40, cols[(r * 3 + k) % len(cols)])
+        if o.get("price"):
+            src(c, "#FFFFFF"); c.save(); c.translate(150, -60); c.rotate(-0.25); rrect(c, -70, -32, 140, 64, 10); c.fill()
+            label(c, o["price"], 0, 16, 40, C["red"], HEADF, shadow=False); c.restore()
+        if o.get("open"):
+            k = sm((t - 0.2) / 0.5) if t >= 0 else 1
+            # interior
+            src(c, "#0E1626"); c.move_to(-210, -420); c.line_to(210, -420); c.line_to(170, -480); c.line_to(-170, -480); c.close_path(); c.fill()
+            rnd = random.Random(7 + i)
+            if o.get("fill", "bricks") == "pasta":
+                for j in range(26):
+                    _pasta(c, rnd.uniform(-170, 170), -440 - rnd.uniform(0, 40) - 30 * k, rnd.uniform(26, 34), rnd.uniform(-1.4, 1.4))
+            else:
+                for j in range(12):
+                    _brick(c, rnd.uniform(-180, 120), -470 - rnd.uniform(0, 50) - 30 * k, 60, 32, rnd.choice(cols))
+            # open flaps
+            src(c, "#2A6FD6"); c.move_to(-210, -420); c.line_to(-280, -520 * k - 420 * (1 - k) + 0); c.line_to(-230, -530 * k - 420 * (1 - k)); c.line_to(-150, -420); c.close_path(); c.fill()
+            c.move_to(210, -420); c.line_to(280, -520 * k - 420 * (1 - k)); c.line_to(230, -530 * k - 420 * (1 - k)); c.line_to(150, -420); c.close_path(); c.fill()
+        if o.get("tape"):
+            c.save(); c.rotate(-0.18)
+            src(c, C["red"]); c.rectangle(-240, -250, 480, 80); c.fill()
+            label(c, o["tape"], 0, -190, 50, "#FFFFFF", HEADF, shadow=False); c.restore()
+        c.restore()
+
+
+def pr_pastabag(c, x, y, s, t, o):
+    """Clear plastic bag of dry spiral pasta with a plain label (o.text, default «ПАСТА»); y = bottom."""
+    c.save(); c.translate(x, y); c.rotate(0.05 * math.sin(t * 2)); c.scale(s, s)
+    glow(c, 0, -200, 300, C["yel"], 0.14)
+    src(c, "#DCE6F0", 0.35); c.move_to(-170, 0); c.line_to(170, 0); c.line_to(150, -400); c.line_to(-150, -400); c.close_path(); c.fill()
+    rnd = random.Random(3)
+    for j in range(40):
+        _pasta(c, rnd.uniform(-130, 130), rnd.uniform(-330, -25), rnd.uniform(24, 30), rnd.uniform(-1.5, 1.5))
+    src(c, "#DCE6F0", 0.6); c.rectangle(-150, -430, 300, 40); c.fill()
+    src(c, "#FFFFFF"); rrect(c, -110, -230, 220, 90, 10); c.fill()
+    label(c, o.get("text", "ПАСТА"), 0, -170, 42, "#2B3A5A", HEADF, shadow=False)
+    c.restore()
+
+
+def pr_receipt(c, x, y, s, t, o):
+    """Long paper store receipt with dotted lines; o.text = headline (default «ВОЗВРАТ»), o.sum = total line
+    (e.g. «+$499,99»); y = centre."""
+    c.save(); c.translate(x, y); c.rotate(o.get("r", 0.06)); c.scale(s, s)
+    glow(c, 0, 0, 340, C["warm"], 0.15)
+    src(c, "#F4F1E8"); c.move_to(-160, -320)
+    for k in range(9):
+        c.line_to(-160 + k * 40 + 20, -335); c.line_to(-160 + (k + 1) * 40, -320)
+    c.line_to(160, 320)
+    for k in range(9):
+        c.line_to(160 - k * 40 - 20, 335); c.line_to(160 - (k + 1) * 40, 320)
+    c.close_path(); c.fill()
+    label(c, o.get("text", "ВОЗВРАТ"), 0, -240, 52, "#1F2A44", HEADF, shadow=False)
+    src(c, "#8A8F9C")
+    for k in range(6):
+        c.rectangle(-120, -170 + k * 50, 160 - (k % 3) * 30, 10); c.fill()
+        c.rectangle(70, -170 + k * 50, 50, 10); c.fill()
+    src(c, "#1F2A44"); c.rectangle(-130, 150, 260, 4); c.fill()
+    label(c, o.get("sum", "+$499"), 0, 240, 64, "#2E8B57", HEADF, shadow=False)
+    c.restore()
+
+
+BGS.update(store=bg_store)
+GROUND.update(store=1660)
+PROPS.update(toybox=pr_toybox, pastabag=pr_pastabag, receipt=pr_receipt)
