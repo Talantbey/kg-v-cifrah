@@ -8607,3 +8607,64 @@ def pr_receipt(c, x, y, s, t, o):
 BGS.update(store=bg_store)
 GROUND.update(store=1660)
 PROPS.update(toybox=pr_toybox, pastabag=pr_pastabag, receipt=pr_receipt)
+
+
+# ---- 2026-12-28 y19: e-scooter with rider, diamond necklace on a velvet bust ----
+def pr_escooter(c, x, y, s, t, o):
+    """Electric kick scooter seen from the side, y = ground; o.rider: faceless standing rider silhouette in a jacket and
+    cap; o.dir: 1|-1; o.rim: rim-light colour key (warm|cool|red); motion via `move`."""
+    d = o.get("dir", 1)
+    c.save(); c.translate(x, y); c.scale(s * d, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.1); c.arc(0, 0, 230, 0, 6.3); c.restore(); c.fill()
+    for wx in (-150, 150):
+        src(c, "#05070C"); c.arc(wx, -45, 45, 0, 6.3); c.fill()
+        src(c, "#3A4766"); c.arc(wx, -45, 16, 0, 6.3); c.fill()
+    src(c, "#1B2235"); rrect(c, -170, -82, 300, 26, 10); c.fill()                       # deck
+    c.set_line_width(16); src(c, "#252E46"); c.move_to(150, -45); c.line_to(120, -330); c.stroke()  # stem
+    c.move_to(80, -330); c.line_to(170, -330); c.stroke()                              # handlebar
+    src(c, "#9FD8FF"); c.arc(132, -300, 8, 0, 6.3); c.fill()
+    glow(c, 140, -300, 60, "#9FD8FF", 0.35)
+    if o.get("rider"):
+        rim = C.get(o.get("rim", "cool"), C["cool"])
+        lean = 0.12
+        c.save(); c.translate(-20, -82); c.rotate(lean)
+        src(c, rim, 0.9)
+        rrect(c, -48, -330, 96, 210, 30); c.fill()
+        src(c, C["sil"])
+        rrect(c, -42, -324, 84, 200, 26); c.fill()                                     # torso
+        rrect(c, -34, -130, 28, 130, 10); c.fill(); rrect(c, 6, -130, 28, 130, 10); c.fill()   # legs
+        c.arc(0, -378, 46, 0, 6.3); c.fill()                                            # head
+        rrect(c, -50, -430, 100, 30, 10); c.fill(); rrect(c, 0, -418, 80, 14, 6); c.fill()   # cap + visor
+        c.set_line_width(24); c.move_to(20, -300); c.line_to(140, -250); c.stroke()     # arm to bar
+        c.restore()
+    c.restore()
+
+
+def pr_necklace(c, x, y, s, t, o):
+    """Dark velvet display bust with a sparkling diamond necklace and a big yellow centre stone; y = bottom.
+    o.missing: the necklace is gone (only a faint outline); o.text: tag under it."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, -260, 380, C["warm"], 0.2)
+    src(c, "#6A2848"); c.move_to(-210, 0); c.curve_to(-210, -150, -120, -200, -70, -240); c.line_to(-70, -420)
+    c.curve_to(-70, -470, 70, -470, 70, -420); c.line_to(70, -240); c.curve_to(120, -200, 210, -150, 210, 0); c.close_path(); c.fill()
+    src(c, "#3A1426"); c.rectangle(-240, -10, 480, 30); c.fill()
+    if o.get("missing"):
+        c.set_line_width(3); c.set_dash([10, 10]); src(c, "#FFFFFF", 0.35)
+        c.arc(0, -300, 120, 0.25 * math.pi, 0.75 * math.pi); c.stroke(); c.set_dash([])
+    else:
+        for k in range(15):
+            a = 0.2 * math.pi + k * (0.6 * math.pi / 14)
+            gx, gy = 120 * math.cos(a), -300 + 120 * math.sin(a)
+            tw_ = 0.5 + 0.5 * math.sin(t * 6 + k)
+            src(c, "#EAF4FF"); c.arc(gx, gy, 11, 0, 6.3); c.fill()
+            glow(c, gx, gy, 26, "#FFFFFF", 0.35 * tw_)
+        src(c, "#F5C842"); c.move_to(0, -150); c.line_to(-30, -185); c.line_to(0, -215); c.line_to(30, -185); c.close_path(); c.fill()
+        glow(c, 0, -185, 90, "#F5C842", 0.4 + 0.2 * math.sin(t * 4))
+        src(c, "#FFF3B0"); c.move_to(0, -205); c.line_to(-12, -185); c.line_to(0, -170); c.close_path(); c.fill()
+    if o.get("text"):
+        src(c, C["paper"]); rrect(c, -130, 40, 260, 60, 8); c.fill()
+        label(c, o["text"], 0, 82, 30, "#1F2A44", HEADF, shadow=False)
+    c.restore()
+
+
+PROPS.update(escooter=pr_escooter, necklace=pr_necklace)

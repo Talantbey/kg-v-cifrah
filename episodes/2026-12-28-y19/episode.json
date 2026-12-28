@@ -1,0 +1,593 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Налёт на TEFAF",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Четверо в костюмах разбили витрины — среди бела дня 💎\n28 июня 2022-го на ярмарке искусства TEFAF в Маастрихте четверо мужчин молотками разбили витрины лондонского ювелира и уехали на электросамокатах. По данным полиции, добыча — около 40 млн евро. Три бриллианта позже нашли в Израиле, Гонконге и Ботсване. В октябре 2026-го пятерых подозреваемых из Сербии внесли в список самых разыскиваемых в ЕС; их не задержали.\nПоймают ли их? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #бриллианты #Нидерланды #Европол",
+ "youtube": {
+  "title": "Четверо в костюмах разбили витрины — среди бела дня 💎 #shorts",
+  "tags": [
+   "ограбление",
+   "TEFAF",
+   "Маастрихт",
+   "Нидерланды",
+   "бриллианты",
+   "ожерелье",
+   "Европол",
+   "в розыске",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Вооружённое ограбление стенда Symbolic & Chase на ярмарке TEFAF, Маастрихт, 28.06.2022 ~11:30; ~€40 млн (по данным полиции/OM); 3 бриллианта найдены (Израиль, Гонконг 2024; Ботсвана 2026); 5 подозреваемых из Сербии в EU Most Wanted с 29.10.2026, награда €20 000 (YouTube y19)",
+  "source": "Checked 2026-12-28: politie.nl case file TEFAF (broad daylight; four men in suits; hammers; Symbolic & Chase, London; jewellery incl. extremely valuable necklace; nobody hurt; tens of millions; one jewel recovered 03.2023; two diamonds from necklace recovered 2024 Israel and Hong Kong; €20,000 OM reward; £500,000 insurer reward); The Art Newspaper 28.06.2022 (evacuated ~11:30; several men, one appeared to hold a gun; mallet; Symbolic & Chase; two Belgians arrested on A2 — outcome not reported, not used); NL Times 28.06.2022 (four men in sport coats, caps, glasses; armed; no one hurt); NL Times 29.05.2024 (two diamonds Israel/Hong Kong; fifth suspect, a woman); DutchNews 29.10.2026 (5 Serbian suspects, 4 men + 1 woman, Europol most wanted; ~€40m per Europol; smashed glass cabinets with sledgehammers; what looked like guns, held bystanders back; fled on electric scooters; diamonds recovered Hong Kong, Israel, Botswana; believed in Niš/Belgrade; Serbia refuses extradition; €20,000 reward); NL Times 05.11.2026 (~€40m per police/OM; e-scooters; Serbia does not extradite own citizens; 3 diamonds incl. Botswana; 20+ tips, no arrest); Brussels Times 30.10.2026 (EU Most Wanted; Botswana find this year; €20,000). No suspect names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "40 МЛН €|СРЕДИ БЕЛА ДНЯ",
+   "subtitle": "Маастрихт · 28.06.2022",
+   "status": "В РОЗЫСКЕ",
+   "bg": "jeweller",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "hat",
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "swing": true
+    }
+   ],
+   "parts": [
+    [
+     "Четверо мужчин в костюмах достают молотки.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "stage",
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.45,
+     "n": 7
+    }
+   ],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Вокруг — сотни гостей ярмарки искусства.",
+     "Вокруг — {сотни гостей} ярмарки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "necklace",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 40000000,
+    "suf": " €",
+    "label": "ДОБЫЧА — ОКОЛО",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Добыча — около сорока миллионов евро.",
+     "Добыча — около [40 млн евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — следы ведут через три страны.",
+     "Досмотри — следы ведут через [3 страны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЯРМАРКА",
+   "bg": "museum",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.42,
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Нидерланды, Маастрихт. Ярмарка ТЕФАФ.",
+     "[Нидерланды], Маастрихт. Ярмарка [TEFAF]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": "28",
+    "m": "ИЮНЯ",
+    "year": 2022,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Двадцать восьмое июня двадцать второго, утро.",
+     "[28 июня 2022-го], утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "museum",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "cap",
+      "tie"
+     ],
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "hat",
+      "tie"
+     ],
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.6,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ],
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.8,
+     "s": 0.6,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ],
+     "move": 60
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Четверо пришли как гости — в пиджаках и кепках.",
+     "Пришли как гости — в {пиджаках и кепках}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. НАЛЁТ",
+   "frame": null,
+   "bg": "jeweller",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.25,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap",
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "necklace",
+     "x": 0.68,
+     "y": 0.8,
+     "s": 0.85
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Цель — стенд лондонского ювелира.",
+     "Цель — стенд [лондонского ювелира]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.85,
+     "item": "bracelet",
+     "broken": true
+    },
+    {
+     "k": "mallet",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.0,
+     "swing": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Молотки бьют по стеклу витрин.",
+     "Молотки — {по стеклу витрин}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.7,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "hat"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Двое держат людей на расстоянии.",
+     "Двое держат людей {на расстоянии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "pistol",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "У них что-то похожее на оружие.",
+     "Что-то {похожее на оружие}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "run",
+     "x": 0.5,
+     "s": 0.42,
+     "n": 7,
+     "move": -80
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Ярмарку срочно эвакуируют.",
+     "Ярмарку {эвакуируют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "vitrine",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "item": "none",
+     "broken": true
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Пострадавших, к счастью, нет.",
+     "Пострадавших — [нет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "escooter",
+     "x": 0.12,
+     "y": 0.88,
+     "s": 0.95,
+     "rider": true,
+     "rim": "red",
+     "move": 110
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А налётчики уезжают на электросамокатах.",
+     "Уезжают на {электросамокатах}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "black",
+   "props": [
+    {
+     "k": "necklace",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "missing": true,
+     "text": "ПРОПАЛО"
+    }
+   ],
+   "parts": [
+    [
+     "Главная добыча — ожерелье с бриллиантами.",
+     "Главное — [ожерелье с бриллиантами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.16,
+      "ИЗРАИЛЬ"
+     ],
+     [
+      0.8,
+      0.22,
+      "ГОНКОНГ"
+     ],
+     [
+      0.45,
+      0.38,
+      "БОТСВАНА"
+     ]
+    ],
+    "label": "НАЙДЕНЫ 3 КАМНЯ"
+   },
+   "parts": [
+    [
+     "Камни из него всплывают по всему миру.",
+     "Камни всплывают {по всему миру}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.75,
+     "text": "EU MOST WANTED"
+    }
+   ],
+   "info": null,
+   "parts": [
+    [
+     "Октябрь двадцать шестого. Европол ищет пятерых.",
+     "Октябрь [2026-го]. Европол ищет {пятерых}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 5,
+    "label": "ПОДОЗРЕВАЕМЫЕ",
+    "hl": [
+     4
+    ],
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Четверо мужчин и женщина, граждане Сербии.",
+     "Четверо мужчин и женщина из {Сербии}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "passport",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "SRBIJA"
+    }
+   ],
+   "stamp": "В РОЗЫСКЕ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "А своих граждан Сербия не выдаёт.",
+     "А своих Сербия {не выдаёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "20 000 €",
+    "label": "НАГРАДА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "За подсказку — двадцать тысяч евро.",
+     "За подсказку — [20 000 евро]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "jeweller",
+   "props": [
+    {
+     "k": "necklace",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.85,
+     "missing": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Поймают ли их? Пиши: да или нет.",
+     "Поймают ли их? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
