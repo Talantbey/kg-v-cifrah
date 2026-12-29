@@ -1,0 +1,515 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Клиенты-призраки",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Клиенты-призраки — часть 1 из 3\nНью-Йорк, 2021-й. Крупнейший банк Америки покупает стартап «Фрэнк» за 175 миллионов долларов — ради 4,25 миллиона молодых клиентов. Только на деле их около 300 тысяч. Банк просит список, главный инженер отказывается подделывать данные — и основательница звонит профессору математики.\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто верит красивым цифрам.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #стартап #банк #нью-йорк",
+ "package": {
+  "title": "Клиенты-призраки — часть 1",
+  "source": "Frank (FAFSA start-up) / JPMorgan Chase fraud, United States v. Charlie Javice & Olivier Amar (SDNY). Cross-checked 2026-12-29: DOJ SDNY press release 29.09.2025 (Frank founded ~2017, FAFSA platform; claimed 4.25 million users, actually ~300,000; director of engineering raised legality concerns, Javice: 'We don't want to end up in orange jumpsuits', declined; outside data scientist hired; third-party vendor confirmed 'over 4.25 million rows'; 4.5 million students bought for $105,000 and later given to JPMC for marketing; Javice got >$21m for equity + $20m retention promised; convicted March 2025 of conspiracy, wire, bank, securities fraud; 85 months, restitution $287,501,078, forfeiture $22,360,977.48); Wikipedia 'Charlie Javice' (sold Sept 2021 for $175m; Queens College math professor paid $18,000; charged April 2023; convicted 28.03.2025 all four counts; JPMorgan forced to pay her legal fees after Delaware ruling; 24.03.2026 new-trial bid rejected; released on bond); Fortune 30.09.2025 (>4m claimed vs ~300,000; data scientist synthetic list; very low delivery and open rates; 7 years); Fortune 03.02.2023 (only 28% of emails delivered, 1.1% opened; unnamed data science professor; Acxiom verification); FinTech Futures 12.01.2023 (400,000 emails, 28% delivered, 1% opened; professor paid $18,000; ASL Marketing list 4.5m for $105,000); ForensisGroup case study (updated 07.2026: 4,265,085 synthetic records; signed 08.08.2021, closed 14.09.2021; July 2022 test campaign ~400,000; fired for cause ~04.11.2022; Delaware suit 22.12.2022; appeal pending in 2nd Circuit 25-2895 as of 21.07.2026); Bloomberg Law 02.07.2026 (Delaware magistrate: JPMorgan must keep paying, $74m in fees); NY Sun 30.09.2025 and Prisonpedia (free on bail pending appeal). Javice convicted and widely reported -> named; co-defendant, engineer, professor not named (roles only). Status used: July 2026 — free on bail, appeal pending."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "4 МИЛЛИОНА|ПРИЗРАКОВ",
+   "subtitle": "НЬЮ-ЙОРК, США · 28.03.2025",
+   "status": "ПРИГОВОР",
+   "bg": "bank",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "n": 6
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Банк покупает четыре миллиона клиентов. Но почти все — призраки.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "sfx": "boom",
+   "cam": "shake",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 175,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ЦЕНА СДЕЛКИ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "Цена — сто семьдесят пять миллионов долларов.",
+     "Цена — [$175 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "props": [],
+   "sticker": "1. СТАРТАП",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Нью-Йорк. Стартап под названием «Фрэнк».",
+     "[Нью-Йорк]. Стартап [«Фрэнк»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "АНКЕТА СТУДЕНТА"
+    }
+   ],
+   "parts": [
+    [
+     "Он помогает студентам просить деньги на учёбу.",
+     "Помогает [студентам] с деньгами на учёбу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Основательница — Чарли Джавис.",
+     "Основательница — [Чарли Джавис]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "frame": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.72,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Двадцать первый. Его покупает Джей-Пи Морган.",
+     "[2021]. Его покупает [JPMorgan]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 4250000,
+    "label": "ПОЛЬЗОВАТЕЛЕЙ «ФРЭНКА»",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Она обещает: больше четырёх миллионов.",
+     "У нас — [4 250 000] клиентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но в этой цифре — подвох.",
+     "Но в цифре — {подвох}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 14,
+    "hl": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "label": "ЖИВОЙ — 1 ИЗ 14",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "На самом деле их около трёхсот тысяч.",
+     "На деле — около [300 тыс.]"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "×14",
+    "label": "РАЗНИЦА",
+    "y": 0.26
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "В четырнадцать раз меньше.",
+     "В {14 раз} меньше."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СПИСОК",
+   "info": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1,
+     "text": "СПИСОК: ???"
+    }
+   ],
+   "parts": [
+    [
+     "Банк просит список. А его нет.",
+     "Банк просит [список]. А его {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Досмотри: её выдаст одна рассылка.",
+     "Её выдаст [одна рассылка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "3. ПРОСЬБА",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.8,
+     "rim": "warm",
+     "move": 60,
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.8,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Она идёт к инженеру.",
+     "Она идёт к [инженеру]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.8,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Просит сделать искусственных клиентов.",
+     "Сделай [искусственных] клиентов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Инженер спрашивает: а это законно?",
+     "А это {законно}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "sfx": "riser",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "И слышит: мы не хотим в тюремные робы.",
+     "Мы не хотим в {тюремные робы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool"
+    }
+   ],
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Он отказывается.",
+     "Он {отказывается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Тогда она звонит профессору математики.",
+     "Звонит [профессору математики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "code",
+     "text": "КЛИЕНТЫ: 0"
+    }
+   ],
+   "parts": [
+    [
+     "Профессор открывает пустую таблицу.",
+     "Открывает [пустую таблицу]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "heart",
+   "frame": "close",
+   "parts": [
+    [
+     "В ней нет ни одного человека.",
+     "В ней — {ни одного} человека."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "НУЖНО: 4 250 000"
+    }
+   ],
+   "parts": [
+    [
+     "А банку нужны четыре миллиона. Срочно.",
+     "Банку нужны [4 млн]. {Срочно}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

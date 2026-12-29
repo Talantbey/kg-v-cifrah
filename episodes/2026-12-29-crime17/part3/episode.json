@@ -1,0 +1,521 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Клиенты-призраки",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Клиенты-призраки — часть 3 из 3\nИз 400 000 писем доходит 28 %, открывают около 1 %. Увольнение, иск банка, уголовное дело — и в марте 2025-го присяжные признают основательницу виновной по всем четырём пунктам: 85 месяцев тюрьмы и 287 миллионов возмещения. На июль 2026-го она на свободе под залогом и ждёт апелляцию.\nСемь лет — это мало или много? Пиши: мало или много 👇 Начало — в части 1.\nОтправь тому, кто думает, что банки всё проверяют.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #суд #приговор #банк",
+ "package": {
+  "title": "Клиенты-призраки — часть 3",
+  "source": "Frank (FAFSA start-up) / JPMorgan Chase fraud, United States v. Charlie Javice & Olivier Amar (SDNY). Cross-checked 2026-12-29: DOJ SDNY press release 29.09.2025 (Frank founded ~2017, FAFSA platform; claimed 4.25 million users, actually ~300,000; director of engineering raised legality concerns, Javice: 'We don't want to end up in orange jumpsuits', declined; outside data scientist hired; third-party vendor confirmed 'over 4.25 million rows'; 4.5 million students bought for $105,000 and later given to JPMC for marketing; Javice got >$21m for equity + $20m retention promised; convicted March 2025 of conspiracy, wire, bank, securities fraud; 85 months, restitution $287,501,078, forfeiture $22,360,977.48); Wikipedia 'Charlie Javice' (sold Sept 2021 for $175m; Queens College math professor paid $18,000; charged April 2023; convicted 28.03.2025 all four counts; JPMorgan forced to pay her legal fees after Delaware ruling; 24.03.2026 new-trial bid rejected; released on bond); Fortune 30.09.2025 (>4m claimed vs ~300,000; data scientist synthetic list; very low delivery and open rates; 7 years); Fortune 03.02.2023 (only 28% of emails delivered, 1.1% opened; unnamed data science professor; Acxiom verification); FinTech Futures 12.01.2023 (400,000 emails, 28% delivered, 1% opened; professor paid $18,000; ASL Marketing list 4.5m for $105,000); ForensisGroup case study (updated 07.2026: 4,265,085 synthetic records; signed 08.08.2021, closed 14.09.2021; July 2022 test campaign ~400,000; fired for cause ~04.11.2022; Delaware suit 22.12.2022; appeal pending in 2nd Circuit 25-2895 as of 21.07.2026); Bloomberg Law 02.07.2026 (Delaware magistrate: JPMorgan must keep paying, $74m in fees); NY Sun 30.09.2025 and Prisonpedia (free on bail pending appeal). Javice convicted and widely reported -> named; co-defendant, engineer, professor not named (roles only). Status used: July 2026 — free on bail, appeal pending."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "4 МИЛЛИОНА|ПРИЗРАКОВ",
+   "subtitle": "НЬЮ-ЙОРК, США · 28.03.2025",
+   "status": "ПРИГОВОР",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ДОСТАВЛЕНО: 28%"
+    }
+   ],
+   "parts": [
+    [
+     "Из четырёхсот тысяч писем доходит меньше трети.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Нью-Йорк. Банк купил стартап «Фрэнк».",
+     "[JPMorgan] купил «Фрэнк» за [$175 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "people",
+    "n": 14,
+    "hl": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "label": "ЖИВОЙ — 1 ИЗ 14",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "За четыре миллиона клиентов, которых почти не было.",
+     "За [4 млн] клиентов, которых {не было}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 100,
+    "to": 28,
+    "suf": "%",
+    "label": "ПИСЕМ ДОШЛО",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Дошло всего двадцать восемь процентов.",
+     "Доставлено — всего [28%]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "1%",
+    "label": "ОТКРЫЛИ ПИСЬМО",
+    "y": 0.26
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Открыли — около одного процента.",
+     "Открыли — около {1%}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "sticker": "1. ПРОВЕРКА",
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Банк начинает копать.",
+     "Банк начинает [копать]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "bank",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "red",
+     "move": -50,
+     "dir": -1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "stamp": "УВОЛЕНА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Ноябрь двадцать второго. Джавис увольняют.",
+     "[Ноябрь 2022]. Джавис {уволена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "hit": true
+    }
+   ],
+   "parts": [
+    [
+     "Банк подаёт на неё в суд.",
+     "Банк подаёт [в суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Потом — уголовное дело.",
+     "[Апрель 2023] — {уголовное} дело."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "fx": [],
+   "sticker": "2. СУД",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "На суде выступает тот самый профессор.",
+     "Выступает [тот самый профессор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Он рассказывает, как делал людей из ничего.",
+     "Как делал людей [из ничего]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "date",
+    "d": 28,
+    "m": "МАРТА",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Двадцать восьмое марта двадцать пятого.",
+     "[28 марта 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "n": 6
+    }
+   ],
+   "stamp": "ВИНОВНА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Вердикт присяжных: виновна.",
+     "Вердикт: {виновна} по [4] пунктам."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "figs": [],
+   "bg": "black",
+   "mood": "danger",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но и это ещё не всё.",
+     "Но это {не всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "85 МЕС.",
+    "label": "БОЛЬШЕ 7 ЛЕТ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Сентябрь. Восемьдесят пять месяцев тюрьмы.",
+     "[85 месяцев] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 287,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ВОЗМЕЩЕНИЕ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "И вернуть двести восемьдесят семь миллионов.",
+     "Вернуть [$287 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "bank",
+   "props": [],
+   "sfx": "heart",
+   "frame": "close",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "А её адвокатов всё это время оплачивал банк.",
+     "Её адвокатов оплачивал {банк}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.1,
+     "text": "ДОГОВОР: $175 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "Так требовал договор.",
+     "Так требовал [договор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.35,
+     "s": 0.85,
+     "rim": "warm",
+     "move": 40,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "На июль двадцать шестого она на свободе под залогом.",
+     "На [июль 2026] — на свободе [под залогом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "И ждёт решения по апелляции.",
+     "И ждёт [апелляцию]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ДОСТАВЛЕНО: 28%"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "А выдала её одна рекламная рассылка.",
+     "Выдала её [одна рассылка]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Семь лет — это мало или много? Пиши: мало или много.",
+     "[Мало] или [много]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

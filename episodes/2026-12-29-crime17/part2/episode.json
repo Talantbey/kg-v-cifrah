@@ -1,0 +1,543 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Клиенты-призраки",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Клиенты-призраки — часть 2 из 3\nИз пустой таблицы появляются 4 265 085 «клиентов» — за гонорар в 18 000 долларов. Проверщик считает строки, но не людей, и сделка на 175 миллионов закрыта. А когда банк просит данные для рекламы, в ход идёт купленный список студентов. Первая рассылка — и отчёт, которому не верят.\nВаша версия — получится у неё или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит истории про аферы.\n\n#криминал #реальныеистории #truecrime #мошенничество #афера #стартап #банк #данные",
+ "package": {
+  "title": "Клиенты-призраки — часть 2",
+  "source": "Frank (FAFSA start-up) / JPMorgan Chase fraud, United States v. Charlie Javice & Olivier Amar (SDNY). Cross-checked 2026-12-29: DOJ SDNY press release 29.09.2025 (Frank founded ~2017, FAFSA platform; claimed 4.25 million users, actually ~300,000; director of engineering raised legality concerns, Javice: 'We don't want to end up in orange jumpsuits', declined; outside data scientist hired; third-party vendor confirmed 'over 4.25 million rows'; 4.5 million students bought for $105,000 and later given to JPMC for marketing; Javice got >$21m for equity + $20m retention promised; convicted March 2025 of conspiracy, wire, bank, securities fraud; 85 months, restitution $287,501,078, forfeiture $22,360,977.48); Wikipedia 'Charlie Javice' (sold Sept 2021 for $175m; Queens College math professor paid $18,000; charged April 2023; convicted 28.03.2025 all four counts; JPMorgan forced to pay her legal fees after Delaware ruling; 24.03.2026 new-trial bid rejected; released on bond); Fortune 30.09.2025 (>4m claimed vs ~300,000; data scientist synthetic list; very low delivery and open rates; 7 years); Fortune 03.02.2023 (only 28% of emails delivered, 1.1% opened; unnamed data science professor; Acxiom verification); FinTech Futures 12.01.2023 (400,000 emails, 28% delivered, 1% opened; professor paid $18,000; ASL Marketing list 4.5m for $105,000); ForensisGroup case study (updated 07.2026: 4,265,085 synthetic records; signed 08.08.2021, closed 14.09.2021; July 2022 test campaign ~400,000; fired for cause ~04.11.2022; Delaware suit 22.12.2022; appeal pending in 2nd Circuit 25-2895 as of 21.07.2026); Bloomberg Law 02.07.2026 (Delaware magistrate: JPMorgan must keep paying, $74m in fees); NY Sun 30.09.2025 and Prisonpedia (free on bail pending appeal). Javice convicted and widely reported -> named; co-defendant, engineer, professor not named (roles only). Status used: July 2026 — free on bail, appeal pending."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "4 МИЛЛИОНА|ПРИЗРАКОВ",
+   "subtitle": "НЬЮ-ЙОРК, США · 28.03.2025",
+   "status": "ПРИГОВОР",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "code",
+     "text": "+4 265 085"
+    }
+   ],
+   "parts": [
+    [
+     "Из пустой таблицы рождаются четыре миллиона человек.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "dir": -1
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Нью-Йорк. Банк покупает стартап «Фрэнк».",
+     "[Нью-Йорк]. [JPMorgan] покупает «Фрэнк»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "people",
+    "n": 14,
+    "hl": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "label": "ЖИВОЙ — 1 ИЗ 14",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Обещано четыре миллиона клиентов. Есть — триста тысяч.",
+     "Обещано [4 млн]. Есть — {300 тыс.}"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "1. ТАБЛИЦА",
+   "figs": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ИМЯ",
+     "ФАМИЛИЯ",
+     "ПОЧТА",
+     "ТЕЛЕФОН"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "code",
+     "text": "ГЕНЕРАЦИЯ..."
+    }
+   ],
+   "parts": [
+    [
+     "Профессор берётся за заказ.",
+     "Профессор берётся за [заказ]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": {
+    "k": "counter",
+    "from": 300000,
+    "to": 4265085,
+    "label": "СТРОК В ТАБЛИЦЕ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "code",
+     "text": "+4 265 085"
+    }
+   ],
+   "parts": [
+    [
+     "Строк — больше четырёх миллионов.",
+     "Строк — [4 265 085]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "$18 000",
+    "label": "ЗА ПРИДУМАННЫХ ЛЮДЕЙ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 2
+    }
+   ],
+   "parts": [
+    [
+     "Его гонорар — восемнадцать тысяч долларов.",
+     "Гонорар — [$18 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но список ещё должен пройти проверку.",
+     "Но впереди — {проверка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "sticker": "2. ПРОВЕРКА",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Банк нанимает компанию-проверщика.",
+     "Банк нанимает [проверщика]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "СТРОК: 4 250 000+"
+    }
+   ],
+   "parts": [
+    [
+     "Проверщик считает строки. Всё сходится.",
+     "Считает строки. [Всё сходится]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "heart",
+   "mood": "danger",
+   "parts": [
+    [
+     "Но людей никто не проверяет.",
+     "Людей {никто} не проверяет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "night",
+   "bg": "bank",
+   "props": [],
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.72,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "briefcase"
+     ],
+     "dir": -1
+    }
+   ],
+   "stamp": "ПРОДАНО",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Сентябрь двадцать первого. Сделка закрыта.",
+     "[Сентябрь 2021]. Сделка [закрыта]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 21,
+    "pre": "$",
+    "suf": " МЛН+",
+    "label": "ЕЁ ДОЛЯ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 4
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Джавис получает больше двадцати одного миллиона.",
+     "Её доля — [$21 млн+]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "bank",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "И обещают ещё двадцать.",
+     "И ещё [$20 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. РАССЫЛКА",
+   "mood": "danger",
+   "sfx": "riser",
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "ok",
+     "text": "ДАННЫЕ КЛИЕНТОВ?"
+    }
+   ],
+   "parts": [
+    [
+     "Но банк просит данные клиентов.",
+     "Банк просит {данные клиентов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "mood": "night",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Тогда в ход идёт другой список.",
+     "В ход идёт [другой список]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "$105 000",
+    "label": "КУПЛЕННЫЙ СПИСОК",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "4 500 000 СТУДЕНТОВ"
+    }
+   ],
+   "parts": [
+    [
+     "Четыре с половиной миллиона студентов — за сто пять тысяч.",
+     "[4,5 млн] студентов — за [$105 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "cool",
+     "n": 6
+    }
+   ],
+   "parts": [
+    [
+     "Люди настоящие. Только не клиенты «Фрэнка».",
+     "Люди [настоящие]. Но {не клиенты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "figs": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 400000,
+    "label": "ПИСЕМ ОТПРАВЛЕНО",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Банк запускает рассылку: четыреста тысяч писем.",
+     "Рассылка: [400 000] писем."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "code",
+     "text": "ОТЧЁТ..."
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Банк открывает отчёт.",
+     "Банк открывает [отчёт]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "cam": "shake",
+   "sfx": "boom",
+   "frame": "close",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "И не верит своим глазам.",
+     "И {не верит} глазам."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
