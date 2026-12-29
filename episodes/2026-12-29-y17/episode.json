@@ -1,0 +1,484 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "25 миллионов за 12 секунд",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "За 12 секунд из ботов на Ethereum ушло 25 млн долларов ⏱️\nПо версии обвинения, в апреле 2023-го два брата-выпускника MIT заманили торговых ботов сделками-приманками и использовали ошибку в программе сети. В мае 2024-го их арестовали, в ноябре 2025-го присяжные не смогли прийти к решению, а в ноябре 2026-го судья вынесла оправдательное решение: обман не доказан.\nУмный ход или кража? Пиши: ход или кража 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #крипта #Ethereum #суд #хакеры",
+ "youtube": {
+  "title": "За 12 секунд забрали $25 млн в крипте — а потом был суд ⏱️ #shorts",
+  "tags": [
+   "крипта",
+   "Ethereum",
+   "криптовалюта",
+   "MIT",
+   "боты",
+   "суд",
+   "оправдание",
+   "мошенничество",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "MEV-boost exploit, Ethereum, April 2023: ~$25M from MEV/sandwich bots in ~12 s; arrests May 2024 (SDNY: wire fraud, conspiracy, money laundering conspiracy); mistrial Nov 2025 (jury deadlocked); judgment of acquittal 16.11.2026, Judge Jessica Clarke (SDNY). Defendants acquitted — no names (YouTube y17)",
+  "source": "Checked 2026-12-29: The Block 08.11.2025 (April 2023; ~12 seconds; $25M; MEV-Boost relay flaw; charges wire fraud, conspiracy, money laundering conspiracy; four-week SDNY trial; mistrial — jury could not agree how to apply the law; Judge Jessica G. Clarke); BleepingComputer 17.11.2026 (about 12 seconds, ~$25M; preparing since December 2022, bait transactions; arrested May 2024 in Boston and New York; up to 20 years per count; allegedly rejected requests to return funds; acquittal: Government failed to prove material misrepresentations); Cointelegraph 17.11.2026 (judge acquits, April 2023, $25M from Ethereum trading bots, 'did not amount to false promises'); Bloomberg Law 16.11.2026 (acquitted, avoid retrial). Defendants acquitted: no names used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "$25 МЛН|ЗА 12 СЕКУНД",
+   "subtitle": "США · 16.11.2026",
+   "status": "ОПРАВДАНЫ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "-$25 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "За двенадцать секунд — двадцать пять миллионов долларов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.32,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.68,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "sfx": "boom",
+   "parts": [
+    [
+     "По версии обвинения — два брата из MIT.",
+     "По версии обвинения — два брата из [MIT]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — финал тебя удивит.",
+     "Досмотри — финал {удивит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ПРИМАНКА",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "АПРЕЛЬ 2023",
+    "label": "ETHEREUM",
+    "y": 0.28
+   },
+   "bg": "map",
+   "parts": [
+    [
+     "Апрель двадцать третьего года.",
+     "Апрель [2023-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "code",
+     "text": "ETHEREUM"
+    }
+   ],
+   "parts": [
+    [
+     "В Эфириуме круглосуточно торгуют боты.",
+     "В [Ethereum] торгуют {боты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "С ДЕКАБРЯ 2022",
+    "label": "ИЗУЧАЛИ БОТОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "По версии следствия, их изучали с декабря.",
+     "Изучали ботов с [декабря 2022-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.25,
+     "s": 0.6,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.66,
+     "y": 0.82,
+     "s": 0.9,
+     "mode": "code",
+     "text": "BAIT"
+    }
+   ],
+   "parts": [
+    [
+     "А потом подбросили им сделки-приманки.",
+     "А потом — сделки-{приманки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. 12 СЕКУНД",
+   "figs": [],
+   "props": [],
+   "bg": "black",
+   "mood": "danger",
+   "info": {
+    "k": "timer",
+    "from": "00:12",
+    "to": "00:00",
+    "label": "ОДИН БЛОК",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Боты клюнули.",
+     "Боты {клюнули}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.7,
+     "alert": true
+    }
+   ],
+   "parts": [
+    [
+     "Братья использовали ошибку в программе сети.",
+     "Использовали {ошибку} в программе сети."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "REORDER"
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "И переставили сделки в свою пользу.",
+     "И переставили сделки {в свою пользу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 25000000,
+    "pre": "$",
+    "label": "ЗА 12 СЕКУНД",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Двенадцать секунд — двадцать пять миллионов долларов.",
+     "[12] секунд — [$25 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "По версии обвинения, вернуть деньги они отказались.",
+     "Вернуть деньги — {отказались}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СУД",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "bg": "city",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.6,
+     "move": 60,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Май двадцать четвёртого. Арест.",
+     "Май [2024-го]. {Арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "court",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ДО 20 ЛЕТ",
+    "label": "ЗА КАЖДУЮ СТАТЬЮ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Обвинение — мошенничество и отмывание.",
+     "{Мошенничество} и {отмывание}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 12,
+    "label": "ПРИСЯЖНЫЕ"
+   },
+   "parts": [
+    [
+     "Ноябрь двадцать пятого. Присяжные в тупике.",
+     "Ноябрь [2025-го]. Присяжные {в тупике}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "hit": true
+    }
+   ],
+   "stamp": "ТУПИК",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Прокуроры требуют новый суд.",
+     "Прокуроры требуют [новый суд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут — неожиданный поворот.",
+     "И тут — {поворот}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "mood": "night",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "stamp": "ОПРАВДАНЫ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Ноябрь двадцать шестого. Судья оправдывает обоих.",
+     "Ноябрь [2026-го]. Судья [оправдывает] обоих."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Обман, по её словам, не доказан.",
+     "Обман {не доказан}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "mode": "ok",
+     "text": "$25 000 000"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Умный ход или кража? Пиши: ход или кража.",
+     "Умный ход или кража? Пиши: [ход] или {кража}."
+    ]
+   ]
+  }
+ ]
+}
