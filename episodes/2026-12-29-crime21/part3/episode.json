@@ -1,0 +1,508 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королевы в пробирках",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королевы в пробирках — часть 3 из 3\nВ рулонах и пробирках — больше 2200 живых муравьёв. Следствие связывает пассажира с прошлогодним делом. Его предполагаемый поставщик, по версии обвинения, продавал муравьёв по 100 шиллингов, а за границей они стоят до 100 долларов. 15 апреля 2026-го пассажир признаёт вину: год тюрьмы и штраф. Кениец вину не признаёт, его дело продолжается.\nГод тюрьмы за муравьёв — это слишком? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто думает, что контрабанда — это только золото.\n\n#криминал #реальныеистории #truecrime #контрабанда #кения #муравьи #суд #новости",
+ "package": {
+  "title": "Королевы в пробирках — часть 3",
+  "source": "Kenya ant smuggling (Messor cephalotes). Cross-checked 2026-12-29: AP via ABC News / CTV (05.04.2025 two Belgian 19-year-olds arrested at a guest house in Nakuru county with 5,000 ants in 2,244 test tubes filled with cotton wool to survive for months; valued 1m shillings ($7,700); markets in Europe and Asia; Kenyan + Vietnamese caught in Nairobi with ~400 ants; KWS: shift from iconic large mammals to lesser-known species; teens said collecting for fun, didn't know illegal; 07.05.2025 fine 1m shillings or 12 months); Euronews 15.04/07.05.2025 (guest house in Naivasha, charges 15.04, magistrate at court of Nairobi airport, lawyer: did not know illegal; pets; not a few but thousands); Brussels Times (biopiracy, test tubes and syringes, pleaded guilty, 'naive', hobby). 2026: Reuters via The Star Malaysia 12.03.2026 (arrest Tue 10.03.2026 at JKIA, 27, 2,238 ants: 1,948 in test tubes + rest in three rolls of soft tissue paper; evaded arrest in Kenya in 2025); Africanews 12.03.2026 (security check boarding flight to China; may be linked to network dismantled last year); Washington Times 12.03.2026 (accused of overseeing 2025 scheme, got away then); Newser (alleged mastermind, Reuters); sentence 15.04.2026: CP24/AFP (pleaded guilty, 1 year jail + fine 1m shillings, judge: 'not an entirely honest person', 'stiff deterrent sentence', rising cases; ants up to ~$100 each abroad; to be referred home after term; Kenyan co-accused, 35, pleaded not guilty, case ongoing), AP via WTOP (pleaded guilty to wildlife possession without licence; co-accused released on cash bail; KES 60,000 for 600 ants), The Star Kenya/BBC 16.04.2026 (KES 10,000 per 100 ants; supplier out on bail), Africanews 15.04.2026 (up to $100 per ant; supplier pleaded not guilty). Teens and Chinese national convicted but not named (roles only); supplier unconvicted - not named. Status used: April 2026."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВЫ|В ПРОБИРКАХ",
+   "subtitle": "КЕНИЯ · 05.04.2025",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "n": 1,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Из рулона бумаги выползают живые муравьи.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ],
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "Найроби, март двадцать шестого. Аэропорт.",
+     "[Найроби, март 2026]. Аэропорт."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.75,
+     "n": 3,
+     "open": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300,
+    "label": "В РУЛОНАХ",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "В трёх рулонах — триста муравьёв.",
+     "В [3] рулонах — [300] муравьёв."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.75,
+     "n": 8,
+     "rows": 2
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1948,
+    "label": "В ПРОБИРКАХ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "А в пробирках — ещё тысяча девятьсот сорок восемь.",
+     "В пробирках — ещё [1948]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.2,
+     "n": 18
+    }
+   ],
+   "stamp": "ИЗЪЯТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Всего — больше двух тысяч двухсот.",
+     "Всего — [2200+]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но главное — кто этот пассажир.",
+     "Главное — {кто он}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. СВЯЗЬ",
+   "parts": [
+    [
+     "По версии следствия, он связан с прошлогодним делом.",
+     "По версии следствия — связан с [делом 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ],
+     "dir": 1
+    }
+   ],
+   "sfx": "boom",
+   "frame": "close",
+   "parts": [
+    [
+     "Это тот, кто тогда ушёл.",
+     "Это тот, кто {тогда ушёл}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "office",
+   "sticker": "2. ПОСТАВЩИК",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ],
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "Обвиняют и кенийца.",
+     "Обвиняют и [кенийца]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6,
+     "n": 6,
+     "rows": 1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.75,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ],
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "По версии обвинения, он продавал муравьёв.",
+     "По версии обвинения — [продавал] муравьёв."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "n": 1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "100 KSh",
+    "label": "ЦЕНА В КЕНИИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "В Кении — сто шиллингов за штуку.",
+     "В Кении — [100 шиллингов] за штуку."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "$100",
+    "label": "ЗА ГРАНИЦЕЙ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А за границей — до ста долларов.",
+     "За границей — до [$100]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4
+    }
+   ],
+   "sfx": "boom",
+   "mood": "danger",
+   "parts": [
+    [
+     "Разница — больше чем в сто раз.",
+     "Разница — {в 100+ раз}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.74,
+     "s": 0.55,
+     "swing": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.38,
+     "s": 0.9,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "sticker": "3. СУД",
+   "info": {
+    "k": "date",
+    "d": 15,
+    "m": "АПРЕЛЬ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Пятнадцатое апреля. Суд в Найроби.",
+     "[15 апреля]. Суд в Найроби."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [],
+     "dir": 1
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Пассажир признаёт вину.",
+     "Пассажир [признаёт вину]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.38,
+     "s": 0.9,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.74,
+     "s": 0.55,
+     "swing": true
+    }
+   ],
+   "sfx": "heart",
+   "frame": "close",
+   "parts": [
+    [
+     "Судья: он не до конца честен.",
+     "Судья: «{не до конца честен}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Нужен жёсткий приговор — чтобы другие боялись.",
+     "Нужен [жёсткий] приговор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "figs": [],
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Год тюрьмы. И штраф — миллион шиллингов.",
+     "[1 год] тюрьмы + штраф [1 000 000] шиллингов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ],
+     "dir": 1
+    }
+   ],
+   "parts": [
+    [
+     "Кениец вину не признаёт. Он под залогом.",
+     "Кениец вину {не признаёт}. Под [залогом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 1
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "На апрель двадцать шестого его дело ещё в суде.",
+     "На [апрель 2026] его дело — ещё {в суде}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 12
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Год тюрьмы за муравьёв — это слишком? Пиши: да или нет.",
+     "Год за муравьёв — {слишком}? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}

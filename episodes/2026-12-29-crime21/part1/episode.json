@@ -1,0 +1,568 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королевы в пробирках",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королевы в пробирках — часть 1 из 3\nКения, апрель 2025-го. В гостевом доме у озера Найваша полиция находит двух 19-летних туристов из Бельгии и тысячи пробирок с ватой — внутри 5000 живых муравьёв. Ещё 400 — в квартире в Найроби. Власти называют это биопиратством, и дело уходит в суд.\nКак думаете, что решит судья: тюрьма или штраф? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит странные истории.\n\n#криминал #реальныеистории #truecrime #контрабанда #кения #муравьи #суд #новости",
+ "package": {
+  "title": "Королевы в пробирках — часть 1",
+  "source": "Kenya ant smuggling (Messor cephalotes). Cross-checked 2026-12-29: AP via ABC News / CTV (05.04.2025 two Belgian 19-year-olds arrested at a guest house in Nakuru county with 5,000 ants in 2,244 test tubes filled with cotton wool to survive for months; valued 1m shillings ($7,700); markets in Europe and Asia; Kenyan + Vietnamese caught in Nairobi with ~400 ants; KWS: shift from iconic large mammals to lesser-known species; teens said collecting for fun, didn't know illegal; 07.05.2025 fine 1m shillings or 12 months); Euronews 15.04/07.05.2025 (guest house in Naivasha, charges 15.04, magistrate at court of Nairobi airport, lawyer: did not know illegal; pets; not a few but thousands); Brussels Times (biopiracy, test tubes and syringes, pleaded guilty, 'naive', hobby). 2026: Reuters via The Star Malaysia 12.03.2026 (arrest Tue 10.03.2026 at JKIA, 27, 2,238 ants: 1,948 in test tubes + rest in three rolls of soft tissue paper; evaded arrest in Kenya in 2025); Africanews 12.03.2026 (security check boarding flight to China; may be linked to network dismantled last year); Washington Times 12.03.2026 (accused of overseeing 2025 scheme, got away then); Newser (alleged mastermind, Reuters); sentence 15.04.2026: CP24/AFP (pleaded guilty, 1 year jail + fine 1m shillings, judge: 'not an entirely honest person', 'stiff deterrent sentence', rising cases; ants up to ~$100 each abroad; to be referred home after term; Kenyan co-accused, 35, pleaded not guilty, case ongoing), AP via WTOP (pleaded guilty to wildlife possession without licence; co-accused released on cash bail; KES 60,000 for 600 ants), The Star Kenya/BBC 16.04.2026 (KES 10,000 per 100 ants; supplier out on bail), Africanews 15.04.2026 (up to $100 per ant; supplier pleaded not guilty). Teens and Chinese national convicted but not named (roles only); supplier unconvicted - not named. Status used: April 2026."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВЫ|В ПРОБИРКАХ",
+   "subtitle": "КЕНИЯ · 05.04.2025",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 6,
+     "rows": 1
+    }
+   ],
+   "parts": [
+    [
+     "В пробирках с ватой шевелятся живые муравьи.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.75,
+     "n": 8,
+     "rows": 2
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 5000,
+    "label": "ЖИВЫХ МУРАВЬЁВ",
+    "y": 0.22
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Их пять тысяч.",
+     "Их [5000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.5,
+     "n": 1
+    }
+   ],
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: самый главный — ещё на свободе.",
+     "Самый {главный} — ещё на свободе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "river",
+   "mood": "night",
+   "props": [],
+   "sticker": "1. НАЙВАША",
+   "info": {
+    "k": "date",
+    "d": 5,
+    "m": "АПРЕЛЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Кения, апрель двадцать пятого.",
+     "[Кения], [апрель 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    },
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.62,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "move": 40
+    }
+   ],
+   "sfx": "siren",
+   "mood": "danger",
+   "parts": [
+    [
+     "Полиция входит в гостевой дом.",
+     "Полиция входит в [гостевой дом]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.36,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "cap"
+     ],
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.64,
+     "s": 0.82,
+     "rim": "cool",
+     "acc": [
+      "bag"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Внутри — двое туристов из Бельгии.",
+     "Внутри — двое туристов из [Бельгии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "19",
+    "label": "ЛЕТ КАЖДОМУ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Им по девятнадцать лет.",
+     "Им по [19] лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "frame": null,
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 1.2,
+     "n": 5,
+     "rows": 1
+    }
+   ],
+   "parts": [
+    [
+     "Вата держит их живыми месяцами.",
+     "Вата держит их живыми [месяцами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.6,
+     "n": 1
+    }
+   ],
+   "sticker": "2. ДОБЫЧА",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Это рыжий муравей-жнец из Восточной Африки.",
+     "Рыжий [муравей-жнец] из Восточной Африки."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$7 700",
+    "label": "1 000 000 ШИЛЛИНГОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Власти оценили их в миллион шиллингов.",
+     "Оценка — [1 000 000] шиллингов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но кому нужны муравьи?",
+     "Но кому нужны {муравьи}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.14,
+      "ЕВРОПА"
+     ],
+     [
+      0.52,
+      0.38,
+      "КЕНИЯ"
+     ],
+     [
+      0.78,
+      0.18,
+      "АЗИЯ"
+     ]
+    ],
+    "label": "КУДА ВЕЗЛИ"
+   },
+   "parts": [
+    [
+     "Их ждут покупатели в Европе и Азии.",
+     "Покупатели — в [Европе] и [Азии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.3,
+     "n": 14
+    }
+   ],
+   "parts": [
+    [
+     "Там их держат дома, как питомцев.",
+     "Их держат как [питомцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "sticker": "3. НАЙРОБИ",
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "А в Найроби — ещё одна квартира.",
+     "В [Найроби] — ещё одна квартира."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": null,
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [],
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Кениец, вьетнамец и ещё четыреста муравьёв.",
+     "Кениец, вьетнамец и ещё [400] муравьёв."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.4,
+     "n": 1
+    }
+   ],
+   "stamp": "БИОПИРАТСТВО",
+   "stamp_at": 0.3,
+   "mood": "danger",
+   "parts": [
+    [
+     "Власти называют это биопиратством.",
+     "Это — {биопиратство}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.2,
+     "n": 1
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Раньше — крупные звери. Теперь — насекомые.",
+     "Раньше — звери. Теперь — {насекомые}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.36,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "cap"
+     ],
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.64,
+     "s": 0.82,
+     "rim": "warm",
+     "acc": [],
+     "dir": -1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но у туристов есть объяснение.",
+     "Но у них есть [объяснение]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "Мы не знали, что это запрещено.",
+     "Мы не знали, что {запрещено}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.38,
+     "s": 0.9,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.74,
+     "s": 0.55,
+     "swing": true
+    }
+   ],
+   "sticker": "4. СУД",
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "МАЙ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Седьмое мая. Суд в Найроби.",
+     "[7 мая]. Суд в Найроби."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "frame": "close",
+   "parts": [
+    [
+     "Судья смотрит на подростков.",
+     "Судья смотрит на [подростков]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Тюрьма — или свобода?",
+     "{Тюрьма} — или [свобода]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Она открывает папку. И читает…",
+     "Она открывает папку. И {читает…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -5175,6 +5175,43 @@ def pr_tubes(c, x, y, s, t, o):
 PROPS.update(ant=pr_ant, tubes=pr_tubes)
 
 
+def pr_tissue(c, x, y, s, t, o):
+    """Roll(s) of soft white tissue paper lying on their side; y = bottom. o.n -> rolls side by side (default 1);
+    o.open: the front roll is partly unrolled and live ants crawl out of its core."""
+    n = int(o.get("n", 1))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(n):
+        ox = (i - (n - 1) / 2) * 250
+        c.save(); c.translate(ox, 0)
+        # body of the roll (cylinder seen from the front-side)
+        g = cairo.LinearGradient(0, -220, 0, 0)
+        g.add_color_stop_rgba(0, *rgb("#FFFFFF")); g.add_color_stop_rgba(1, *rgb("#BFC6D2"))
+        rrect(c, -100, -220, 200, 220, 30); c.set_source(g); c.fill()
+        src(c, "#9AA3B3", 0.6); c.set_line_width(3)
+        for k in range(5):
+            c.move_to(-100, -190 + k * 40); c.line_to(100, -190 + k * 40); c.stroke()
+        # end face with the core
+        src(c, "#F2F4F8"); c.save(); c.translate(100, -110); c.scale(0.38, 1); c.arc(0, 0, 110, 0, 6.3); c.restore(); c.fill()
+        src(c, "#B9A27A"); c.save(); c.translate(100, -110); c.scale(0.38, 1); c.arc(0, 0, 40, 0, 6.3); c.restore(); c.fill()
+        src(c, "#3A2A18"); c.save(); c.translate(100, -110); c.scale(0.38, 1); c.arc(0, 0, 30, 0, 6.3); c.restore(); c.fill()
+        c.restore()
+    if o.get("open"):
+        ox = ((n - 1) / 2) * 250
+        # an unrolled sheet trailing on the ground
+        src(c, "#EEF1F6"); c.move_to(ox - 100, 0); c.line_to(ox - 420, 10); c.line_to(ox - 400, -30); c.line_to(ox - 100, -40); c.close_path(); c.fill()
+        import random
+        rnd = random.Random(3)
+        for i in range(9):
+            k = (t * 0.35 + i / 9.0) % 1.0
+            ax = ox + 100 + 40 * k + rnd.uniform(-30, 30) - 520 * k * (i % 2)
+            ay = -110 + rnd.uniform(-60, 60) + 120 * k
+            pr_ant(c, ax, ay, 0.22, t + i * 0.5, {"rot": rnd.uniform(-160, 160)})
+    c.restore()
+
+
+PROPS.update(tissue=pr_tissue)
+
+
 def pr_duffel(c, x, y, s, t, o):
     """Big zipped canvas laundry bag strapped on a four-wheel luggage trolley; y = ground. o.xray: the canvas turns
     see-through and shows a curled-up hidden man inside (red glow); o.roll: wheels turn and the bag bobs; o.dir."""

@@ -1,0 +1,548 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Королевы в пробирках",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Королевы в пробирках — часть 2 из 3\nБельгийцам дают выбор: миллион шиллингов штрафа или год тюрьмы. Но одного человека в суде нет — по версии следствия, именно он стоял за схемой. Через 10 месяцев в аэропорту Найроби пассажир, который летит в Китай, проходит досмотр, и в его сумке находят три рулона бумаги.\nВаша версия — что внутри и кто этот пассажир? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит странные истории.\n\n#криминал #реальныеистории #truecrime #контрабанда #кения #муравьи #суд #новости",
+ "package": {
+  "title": "Королевы в пробирках — часть 2",
+  "source": "Kenya ant smuggling (Messor cephalotes). Cross-checked 2026-12-29: AP via ABC News / CTV (05.04.2025 two Belgian 19-year-olds arrested at a guest house in Nakuru county with 5,000 ants in 2,244 test tubes filled with cotton wool to survive for months; valued 1m shillings ($7,700); markets in Europe and Asia; Kenyan + Vietnamese caught in Nairobi with ~400 ants; KWS: shift from iconic large mammals to lesser-known species; teens said collecting for fun, didn't know illegal; 07.05.2025 fine 1m shillings or 12 months); Euronews 15.04/07.05.2025 (guest house in Naivasha, charges 15.04, magistrate at court of Nairobi airport, lawyer: did not know illegal; pets; not a few but thousands); Brussels Times (biopiracy, test tubes and syringes, pleaded guilty, 'naive', hobby). 2026: Reuters via The Star Malaysia 12.03.2026 (arrest Tue 10.03.2026 at JKIA, 27, 2,238 ants: 1,948 in test tubes + rest in three rolls of soft tissue paper; evaded arrest in Kenya in 2025); Africanews 12.03.2026 (security check boarding flight to China; may be linked to network dismantled last year); Washington Times 12.03.2026 (accused of overseeing 2025 scheme, got away then); Newser (alleged mastermind, Reuters); sentence 15.04.2026: CP24/AFP (pleaded guilty, 1 year jail + fine 1m shillings, judge: 'not an entirely honest person', 'stiff deterrent sentence', rising cases; ants up to ~$100 each abroad; to be referred home after term; Kenyan co-accused, 35, pleaded not guilty, case ongoing), AP via WTOP (pleaded guilty to wildlife possession without licence; co-accused released on cash bail; KES 60,000 for 600 ants), The Star Kenya/BBC 16.04.2026 (KES 10,000 per 100 ants; supplier out on bail), Africanews 15.04.2026 (up to $100 per ant; supplier pleaded not guilty). Teens and Chinese national convicted but not named (roles only); supplier unconvicted - not named. Status used: April 2026."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "КОРОЛЕВЫ|В ПРОБИРКАХ",
+   "subtitle": "КЕНИЯ · 05.04.2025",
+   "status": "ПРИГОВОР",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "tubes",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 7,
+     "rows": 1
+    }
+   ],
+   "parts": [
+    [
+     "Судья говорит: они взяли не пару жуков. Тысячи.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.2,
+     "n": 16
+    }
+   ],
+   "parts": [
+    [
+     "Кения, двадцать пятый. Двое бельгийцев и пять тысяч муравьёв.",
+     "[Кения, 2025]. Двое бельгийцев и [5000] муравьёв."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.7,
+     "y": 0.74,
+     "s": 0.55,
+     "swing": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.38,
+     "s": 0.9,
+     "rim": "cool",
+     "dir": 1,
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "info": {
+    "k": "date",
+    "d": 7,
+    "m": "МАЙ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "sticker": "1. ПРИГОВОР",
+   "parts": [
+    [
+     "Седьмое мая. Приговор.",
+     "[7 мая]. Приговор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$7 700",
+    "label": "ШТРАФ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Штраф — миллион шиллингов.",
+     "Штраф — [1 000 000] шиллингов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": null,
+   "props": [],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Или двенадцать месяцев тюрьмы.",
+     "Или {12 месяцев} тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [],
+     "dir": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Тот же выбор — у кенийца и вьетнамца.",
+     "Тот же выбор — у [кенийца] и [вьетнамца]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ],
+     "dir": 1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но одного человека в суде нет.",
+     "Но одного — {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.85,
+     "text": "ОРГАНИЗАТОР?"
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия — это организатор.",
+     "По версии следствия — [организатор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "bg": "street",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.3,
+     "s": 0.72,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ],
+     "dir": 1,
+     "move": 70
+    }
+   ],
+   "cam": "shake",
+   "parts": [
+    [
+     "Тогда его не поймали.",
+     "Тогда его {не поймали}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "sticker": "2. ЦЕНА",
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0,
+     "n": 1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$100",
+    "label": "ЗА ОДНОГО МУРАВЬЯ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "А муравьи за границей стоят до ста долларов.",
+     "За границей — до [$100] за штуку."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "ant",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.3,
+     "n": 16
+    }
+   ],
+   "parts": [
+    [
+     "Одна королева — это целая будущая колония.",
+     "Одна [королева] — целая колония."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "bg": "city",
+   "sfx": "heart",
+   "mood": "night",
+   "parts": [
+    [
+     "Почти год — тишина.",
+     "Почти [год] — тишина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "sticker": "3. АЭРОПОРТ",
+   "info": {
+    "k": "date",
+    "d": 10,
+    "m": "МАРТ",
+    "year": 2026,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Март двадцать шестого. Аэропорт Найроби.",
+     "[Март 2026]. Аэропорт [Найроби]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "bag"
+     ],
+     "dir": 1,
+     "move": 30
+    }
+   ],
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Пассажир летит в Китай.",
+     "Рейс — в [Китай]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "27",
+    "label": "ЛЕТ ПАССАЖИРУ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Ему двадцать семь лет.",
+     "Ему [27] лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.34,
+     "s": 0.82,
+     "rim": "cool",
+     "acc": [
+      "bag"
+     ],
+     "dir": 1
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.68,
+     "s": 0.85,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "suitcase",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.6
+    }
+   ],
+   "parts": [
+    [
+     "Досмотр. Обычная проверка багажа.",
+     "Досмотр. [Обычная] проверка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Сумку открывают.",
+     "Сумку {открывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3,
+     "open": false
+    }
+   ],
+   "parts": [
+    [
+     "Внутри — три рулона мягкой бумаги.",
+     "[3] рулона мягкой бумаги."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3,
+     "open": false
+    },
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.35,
+     "s": 0.8
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Зачем везти бумагу в Китай?",
+     "Зачем {бумага} в Китай?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.6,
+     "y": 0.68,
+     "s": 0.4,
+     "n": 1
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "hold",
+     "x": 0.5,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Сотрудник берёт один рулон.",
+     "Сотрудник берёт [рулон]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "cam": "shake",
+   "parts": [
+    [
+     "Начинает разматывать.",
+     "Начинает {разматывать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "tissue",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2,
+     "n": 1,
+     "open": false
+    }
+   ],
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "А внутри что-то шевелится…",
+     "А внутри что-то {шевелится…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
