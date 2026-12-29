@@ -1,0 +1,471 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Роскошь из Instagram",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Больше 2 млн подписчиков следили за его роскошной жизнью в Дубае 💸\nИнстаграм-блогера Хашпаппи задержали в Дубае в июне 2020-го и передали США. В 2021-м он признал вину в сговоре с целью отмывания денег: среди жертв — юридическая фирма в Нью-Йорке и человек из Катара, искавший кредит на строительство школы. В ноябре 2022-го суд в Лос-Анджелесе дал ему 11 лет и 3 месяца и обязал вернуть 1,7 млн долларов.\nВеришь роскоши из Instagram? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #мошенничество #Дубай #Instagram #приговор",
+ "youtube": {
+  "title": "За его роскошью в Instagram следили 2 млн человек — и не только они 👀 #shorts",
+  "tags": [
+   "Хашпаппи",
+   "Hushpuppi",
+   "Дубай",
+   "Instagram",
+   "блогер",
+   "мошенничество",
+   "отмывание денег",
+   "приговор",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Ramon Abbas 'Hushpuppi' (convicted): arrested in Dubai June 2020 (raid on his residence), extradited to the US; pleaded guilty April 2021 to conspiracy to engage in money laundering; sentenced 07.11.2022 in Los Angeles to 135 months; restitution $1.7M ($922,857 NY law firm, $809,983 Qatar victim who sought a loan to build a school); prosecutors: conspired to launder >$300M in 18 months, much intended loss not materialized (YouTube y21)",
+  "source": "Checked 2026-12-29: NBC News 08.11.2022 (more than 2 million Instagram followers; arrested 2020 in Dubai; pleaded guilty April 2021 to conspiracy to engage in money laundering; 135 months; $1.7M restitution: $922,857 law firm, $809,983 victim in Qatar who sought a $15M loan to build a school; NY law firm nearly $923,000; conspired to launder over $300M in 18 months, much not materialized); Al Jazeera 08.11.2022 (same figures); The National 08.11.2022 (arrested June 2020 when police raided the Versace hotel residence where he lived; 2.3M Instagram; extradited to the US; 11 years and three months; Judge Otis Wright; attempted to steal more than $1.1M from a person who wanted to fund a school in Qatar); The National 19.07.2023 (arrested June 2020 in UAE with 10 others). Convicted — alias used."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "2 МЛН|ПОДПИСЧИКОВ",
+   "subtitle": "Дубай · 07.11.2022",
+   "status": "ПРИГОВОР",
+   "bg": "villa",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "col": "#E8B923",
+     "shine": true
+    }
+   ],
+   "parts": [
+    [
+     "Два миллиона подписчиков следят за его роскошной жизнью.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "watch",
+     "x": 0.3,
+     "y": 0.66,
+     "s": 0.7
+    },
+    {
+     "k": "handbag",
+     "x": 0.72,
+     "y": 0.8,
+     "s": 0.7
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 2000000,
+    "pre": "> ",
+    "label": "ПОДПИСЧИКОВ В INSTAGRAM",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Часы, сумки, суперкары, лучшие отели.",
+     "Часы, сумки, [суперкары], отели."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "villa",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.7,
+     "scene": "none",
+     "text": "LIVE"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но за ним следят не только фанаты.",
+     "Но следят {не только фанаты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — чем закончилась эта роскошь.",
+     "Досмотри — чем {закончилось}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ДУБАЙ",
+   "bg": "villa",
+   "mood": "night",
+   "props": [
+    {
+     "k": "supercar",
+     "x": 0.55,
+     "y": 0.9,
+     "s": 0.75,
+     "col": "#E8B923"
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.22,
+     "s": 0.55,
+     "rim": "warm",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Блогер по прозвищу Хашпаппи живёт в Дубае.",
+     "Блогер [Хашпаппи] живёт в {Дубае}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.6,
+     "y": 0.9,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "run",
+     "x": 0.25,
+     "s": 0.55,
+     "rim": "cool",
+     "move": 90
+    }
+   ],
+   "stamp": "РЕЙД",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Июнь двадцатого. Полиция врывается в его апартаменты.",
+     "Июнь [2020-го]. Полиция — в {апартаментах}."
+    ]
+   ],
+   "alarm": true
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Его задерживают, а потом передают США.",
+     "Задержан — и передан {США}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СХЕМЫ",
+   "bg": "board",
+   "mood": "night",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Следователи разбирают его схемы.",
+     "Следователи разбирают {схемы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.55,
+      0.22,
+      "КАТАР"
+     ],
+     [
+      0.68,
+      0.15,
+      "ДУБАЙ"
+     ]
+    ],
+    "label": ""
+   },
+   "parts": [
+    [
+     "Человек из Катара ищет кредит на школу.",
+     "Человек из [Катара] ищет кредит на {школу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "transfer",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.7,
+     "amount": "$809 983",
+     "dest": "МОШЕННИКАМ"
+    }
+   ],
+   "parts": [
+    [
+     "Вместо кредита — потерянные деньги.",
+     "Вместо кредита — {потери}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 922857,
+    "pre": "$",
+    "label": "ЮРФИРМА В НЬЮ-ЙОРКЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Юридическая фирма в Нью-Йорке теряет почти миллион.",
+     "Юрфирма в Нью-Йорке — почти [$1 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.6,
+     "n": 5
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но это лишь малая часть.",
+     "Но это лишь {малая часть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 300000000,
+    "pre": "> $",
+    "label": "ЗА 18 МЕСЯЦЕВ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Прокуроры: он сговорился отмыть больше трёхсот миллионов.",
+     "Сговор — больше чем на [$300 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Правда, большая часть так и не дошла.",
+     "Большая часть {не дошла}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ПРИГОВОР",
+   "bg": "court",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "АПРЕЛЬ 2021",
+    "label": "ПРИЗНАЛ ВИНУ",
+    "y": 0.27
+   },
+   "parts": [
+    [
+     "Апрель двадцать первого. Он признаёт вину.",
+     "Апрель [2021-го]. Признаёт {вину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "hit": true
+    }
+   ],
+   "parts": [
+    [
+     "Ноябрь двадцать второго. Суд в Лос-Анджелесе.",
+     "Ноябрь [2022-го]. Суд в {Лос-Анджелесе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "props": [],
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.35,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Одиннадцать лет и три месяца тюрьмы.",
+     "[11 лет и 3 месяца] тюрьмы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.6,
+     "n": 4
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1700000,
+    "pre": "$",
+    "label": "ВЕРНУТЬ ЖЕРТВАМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "И вернуть жертвам миллион семьсот тысяч долларов.",
+     "И вернуть жертвам [$1,7 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "villa",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.7,
+     "scene": "none"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Веришь роскоши из Инстаграма? Пиши: да или нет.",
+     "Веришь роскоши из Instagram? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
