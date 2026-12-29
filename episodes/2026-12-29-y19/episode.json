@@ -1,0 +1,500 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "56 тонн масла за одну ночь",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "За одну ночь из маслобойни в Испании исчезли 56 тонн оливкового масла 🫒\nВ конце августа 2023-го, на пике цен из-за засухи, неизвестные вывезли из семейной маслобойни в провинции Кордова масло высшего сорта примерно на 500 000 евро — цистернами и почти без следов. В октябре Гражданская гвардия нашла масло в соседней маслобойне и задержала двоих; ещё трое под следствием. О приговоре не сообщалось.\nМасло — новое золото? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #Испания #оливковоемасло #кража",
+ "youtube": {
+  "title": "За одну ночь из маслобойни исчезли 56 тонн масла 🫒 #shorts",
+  "tags": [
+   "оливковое масло",
+   "Испания",
+   "кража",
+   "ограбление",
+   "Кордова",
+   "Гражданская гвардия",
+   "жидкое золото",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Olive oil theft, Almazara Marín Serrano El Lagar, Carcabuey (Córdoba), night of 30.08.2023: 56,000 kg (early estimate 50,000–60,000 l) of EVOO, ~€500,000; Guardia Civil 29.10.2023: two detained (former employee of the robbed mill + owner of a nearby mill where the oil was found with falsified documents), three more investigated; oil immobilised (YouTube y19)",
+  "source": "Checked 2026-12-29: Ministerio del Interior / Guardia Civil release 29.10.2023 (two detained for stealing 56 t EVOO from a mill in Carcabuey; investigation from end of August; thieves knew the tanks and machinery and chose the EVOO tank; oil found in a nearby almazara, immobilised and sealed; its owner falsified documentation; former employee detained; three more investigated); Directo al Paladar 30.10.2023 (56 t, ~€500,000, forced an entrance door at night, tanks connected to tanker trucks, all 56 t seized); Ultima Hora/Europa Press 31.08.2023 (night of Wednesday, 50,000–60,000 l, manager: cut the power, knew the alarm, put hoses back, ~€500,000 at market price); ESdiario 31.08.2023 (two tanker trucks, 'sin derramar ni una gota'); Euro Weekly News 29.10.2023 (two arrested, former worker + owner of an oil company, 56 t); Bloomberg 06.09.2023 (~50,000 l, €500,000, prices at a record after drought); Olive Oil Times 18.09.2023 (Carcabuey, €500,000; a major supermarket chain bought 1,200 anti-robbery collars). No names."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "56 ТОНН|МАСЛА ЗА НОЧЬ",
+   "subtitle": "Кордова, Испания · 30.08.2023",
+   "status": "АРЕСТ",
+   "bg": "warehouse",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "text": "AOVE",
+     "level": 0.05
+    }
+   ],
+   "parts": [
+    [
+     "За ночь исчезают пятьдесят шесть тонн масла.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "oilbottle",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 500000,
+    "pre": "≈ €",
+    "label": "ОЛИВКОВОЕ МАСЛО ВЫСШЕГО СОРТА",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Оливкового, высшего сорта — на полмиллиона.",
+     "Высшего сорта — на [€500 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "level": 0.05,
+     "hose": true
+    }
+   ],
+   "parts": [
+    [
+     "И на полу — ни одной пролитой капли.",
+     "И на полу — {ни капли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри — где потом нашли это масло.",
+     "Досмотри — где нашли {масло}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. НОЧЬ",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.2,
+      "МАДРИД"
+     ],
+     [
+      0.42,
+      0.36,
+      "КОРДОВА"
+     ]
+    ],
+    "label": "КОНЕЦ АВГУСТА 2023"
+   },
+   "parts": [
+    [
+     "Испания, конец августа двадцать третьего.",
+     "Испания, август [2023-го]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "РЕКОРД",
+    "label": "ЦЕНЫ НА ОЛИВКОВОЕ МАСЛО",
+    "y": 0.28
+   },
+   "props": [
+    {
+     "k": "oilbottle",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "Засуха. Цены на масло бьют рекорды.",
+     "Засуха. Цены — {рекорд}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "oilbottle",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.75,
+     "n": 3,
+     "tag": true
+    }
+   ],
+   "parts": [
+    [
+     "В магазинах на бутылки вешают защиту от краж.",
+     "На бутылках — [защита от краж]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.7,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Ночью вскрывают дверь семейной маслобойни.",
+     "Ночью вскрывают {дверь} маслобойни."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЦИСТЕРНЫ",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.35,
+     "y": 0.92,
+     "s": 0.75,
+     "text": "AOVE",
+     "hose": true
+    }
+   ],
+   "parts": [
+    [
+     "К бакам подключают шланги.",
+     "К бакам — {шланги}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "road",
+   "props": [
+    {
+     "k": "tanker",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.75,
+     "dir": 1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "2 ЦИСТЕРНЫ",
+    "label": "ЖДУТ СНАРУЖИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Снаружи ждут грузовики-цистерны.",
+     "Снаружи ждут [2 цистерны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "text": "AOVE",
+     "drain": true,
+     "hose": true
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Берут только лучшее — масло экстра-класса.",
+     "Берут только [лучшее]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 0.8,
+     "level": 0.05
+    }
+   ],
+   "parts": [
+    [
+     "По словам хозяев, даже шланги вернули.",
+     "Даже шланги — {на месте}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "По версии следствия, воры отлично знали оборудование.",
+     "Воры {знали} оборудование."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "road",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.55,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.55,
+     "move": 60,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Гражданская гвардия проверяет маслобойни вокруг.",
+     "Гвардия проверяет {маслобойни} вокруг."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "2 МЕСЯЦА",
+    "label": "ОКТЯБРЬ 2023",
+    "y": 0.3
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Через два месяца — находка.",
+     "Через [2 месяца] — {находка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "oiltank",
+     "x": 0.3,
+     "y": 0.92,
+     "s": 0.65
+    },
+    {
+     "k": "oiltank",
+     "x": 0.72,
+     "y": 0.92,
+     "s": 0.65
+    }
+   ],
+   "stamp": "НАЙДЕНО",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "В соседней маслобойне — все пятьдесят шесть тонн.",
+     "В соседней маслобойне — все [56 тонн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0,
+     "text": "ДОКУМЕНТЫ"
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, документы на масло подделали.",
+     "Документы — {подделаны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.5,
+   "parts": [
+    [
+     "Задержаны бывший работник и хозяин той маслобойни.",
+     "Задержаны {бывший работник} и {хозяин}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "court",
+   "mood": "night",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "ЕЩЁ ПОД СЛЕДСТВИЕМ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Ещё трое под следствием. О приговоре не сообщалось.",
+     "Ещё [3] под следствием. Приговора — {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "oilbottle",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.8,
+     "n": 3
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Масло — новое золото? Пиши: да или нет.",
+     "Масло — новое золото? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

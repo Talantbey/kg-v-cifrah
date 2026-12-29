@@ -8920,3 +8920,100 @@ def bg_ranch(ctx, t, cam, sc):
 BGS.update(ranch=bg_ranch)
 GROUND.update(ranch=1660)
 PROPS.update(cow=pr_cow)
+
+
+def pr_oiltank(c, x, y, s, t, o):
+    """Tall stainless-steel storage tank of an olive-oil mill, with a sight glass showing the golden oil level;
+    y = ground. o.text: plate on the tank (e.g. «AOVE»); o.level 0..1 (default 0.85); o.drain: the level falls to
+    ~0.05 over 2 s; o.hose: a black hose runs from the bottom valve off to the right."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 230, 0, 6.3); c.fill(); c.restore()
+    W, H = 300, 760
+    g = cairo.LinearGradient(-W / 2, 0, W / 2, 0)
+    for st_, col in ((0, "#5E6878"), (0.3, "#C9D2DE"), (0.45, "#F2F5F9"), (0.7, "#9AA5B5"), (1, "#4A5363")):
+        g.add_color_stop_rgb(st_, *rgb(col)[:3])
+    c.set_source(g); c.rectangle(-W / 2, -H - 60, W, H); c.fill()
+    c.save(); c.scale(1, 0.25); c.arc(0, (-H - 60) / 0.25, W / 2, 3.1416, 6.2832); c.restore(); c.set_source(g); c.fill()
+    src(c, "#2C3646")
+    for lx in (-W / 2 + 20, W / 2 - 40):
+        c.rectangle(lx, -62, 20, 62); c.fill()
+    src(c, "#000000", 0.18)
+    for k in range(1, 4):
+        c.rectangle(-W / 2, -H - 60 + k * H / 4, W, 4); c.fill()
+    lev = float(o.get("level", 0.85))
+    if o.get("drain"):
+        lev = lev + (0.05 - lev) * min(1.0, max(0.0, (t - 0.3) / 2.0))
+    gx, gy0, gh = W / 2 - 70, -H - 20, H - 80
+    src(c, "#10151F"); rrect(c, gx, gy0, 34, gh, 14); c.fill()
+    src(c, "#E0B12E"); rrect(c, gx + 5, gy0 + gh * (1 - lev), 24, gh * lev - 4, 10); c.fill()
+    glow(c, gx + 17, gy0 + gh * (1 - lev), 40, "#FFD34D", 0.35)
+    if o.get("text"):
+        src(c, "#1E2A3E"); rrect(c, -110, -H / 2 - 110, 170, 80, 10); c.fill()
+        label(c, o["text"], -25, -H / 2 - 70, 44, "#FFD34D", HEADF, shadow=False)
+    src(c, "#3A4352"); c.rectangle(-20, -95, 40, 40); c.fill()
+    if o.get("hose"):
+        src(c, "#0B0E14"); c.set_line_width(26)
+        c.move_to(20, -75); c.curve_to(200, -60, 260, -10, 600, -20); c.stroke()
+    c.restore()
+
+
+def pr_tanker(c, x, y, s, t, o):
+    """Night tanker truck (cylindrical steel tank + cab), side view; y = ground; o.dir; o.text on the tank;
+    o.drive: wheels turn and the truck bobs; o.lights: headlight glow."""
+    c.save(); c.translate(x, y + (3 * math.sin(t * 18) if o.get("drive") else 0)); c.scale(s * o.get("dir", 1), s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, 560, 0, 6.3); c.fill(); c.restore()
+    L, R = -480, 220
+    src(c, "#2C3646"); c.rectangle(L, -110, R - L + 40, 24); c.fill()
+    g = cairo.LinearGradient(0, -420, 0, -110)
+    for st_, col in ((0, "#6F7A8C"), (0.3, "#DDE3EC"), (0.55, "#A6B0BF"), (1, "#4A5363")):
+        g.add_color_stop_rgb(st_, *rgb(col)[:3])
+    c.set_source(g); rrect(c, L, -420, R - L, 300, 150); c.fill()
+    src(c, "#000000", 0.15)
+    for k in (L + 180, L + 360, L + 540):
+        c.rectangle(k, -420, 6, 300); c.fill()
+    src(c, "#3A4352"); c.rectangle(L + 120, -446, 420, 24); c.fill()
+    if o.get("text"):
+        label(c, o["text"], (L + R) / 2, -262, 58, "#2A3446", HEADF, shadow=False)
+    src(c, "#2A4E8C"); rrect(c, R + 30, -340, 210, 270, 20); c.fill()
+    src(c, "#14223F"); c.rectangle(R + 115, -315, 105, 95); c.fill()
+    src(c, "#1B3566"); c.rectangle(R + 30, -110, 230, 40); c.fill()
+    for wx in (L + 80, L + 200, R - 20, R + 90, R + 200):
+        src(c, "#000000"); c.arc(wx, -44, 46, 0, 6.3); c.fill()
+        src(c, "#3A4766"); c.arc(wx, -44, 17, 0, 6.3); c.fill()
+        if o.get("drive"):
+            src(c, "#7A869E"); a = t * 9
+            c.rectangle(wx + 30 * math.cos(a) - 4, -44 + 30 * math.sin(a) - 4, 8, 8); c.fill()
+    if o.get("lights", True):
+        glow(c, R + 250, -125, 70, "#FFF3C4", 0.8)
+    glow(c, L - 2, -130, 26, C["red"], 0.85)
+    c.restore()
+
+
+def pr_oilbottle(c, x, y, s, t, o):
+    """Glass bottle of golden olive oil with an olive sprig on the label; y = bottom. o.n: a row of n bottles;
+    o.tag: a red plastic anti-theft collar on the neck; o.text: label text (default «AOVE»)."""
+    n = int(o.get("n", 1))
+    for i in range(n):
+        bx = x + (i - (n - 1) / 2) * 190 * s
+        c.save(); c.translate(bx, y); c.scale(s, s)
+        glow(c, 0, -260, 220, "#FFC83D", 0.18)
+        g = cairo.LinearGradient(-80, 0, 80, 0)
+        for st_, col in ((0, "#6B4E07"), (0.35, "#E0B12E"), (0.5, "#FFE07A"), (1, "#7A5A0A")):
+            g.add_color_stop_rgb(st_, *rgb(col)[:3])
+        c.set_source(g); rrect(c, -75, -400, 150, 400, 26); c.fill()
+        c.move_to(-75, -390); c.curve_to(-75, -470, -26, -480, -26, -540); c.line_to(26, -540)
+        c.curve_to(26, -480, 75, -470, 75, -390); c.close_path(); c.set_source(g); c.fill()
+        src(c, "#1F3A22"); c.rectangle(-30, -600, 60, 64); c.fill()
+        src(c, "#F4EEDC"); rrect(c, -64, -300, 128, 170, 10); c.fill()
+        src(c, "#4E7A2E")
+        for k in range(4):
+            c.save(); c.translate(-20 + k * 14, -250 + k * 8); c.rotate(-0.6); c.scale(1, 0.4); c.arc(0, 0, 22, 0, 6.3); c.restore(); c.fill()
+        src(c, "#2B3A17"); c.arc(26, -228, 10, 0, 6.3); c.fill()
+        label(c, o.get("text", "AOVE"), 0, -160, 34, "#2A3446", HEADF, shadow=False)
+        if o.get("tag"):
+            src(c, "#D8332B"); rrect(c, -44, -520, 88, 50, 12); c.fill()
+            src(c, "#FFFFFF", 0.8); c.arc(0, -495, 8, 0, 6.3); c.fill()
+        c.restore()
+
+
+PROPS.update(oiltank=pr_oiltank, tanker=pr_tanker, oilbottle=pr_oilbottle)
