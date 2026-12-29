@@ -1,7 +1,11 @@
-# YouTube Shorts — recent crime news (6 a day) — runbook
+# YouTube Shorts — recent crime news (1 a day) — runbook
 
-User's wish (2026-12-15): on YouTube, **6 videos a day** about **real crime news of recent years**, in **Russian**,
-each **one Short of 45–60 s** (a complete story, no parts), in the same 2D animated look as Instagram
+**User's wish (2026-12-29): only ONE YouTube Short a day** (slot `y17`, 17:00 Asia/Bishkek), because the Windsor.ai plan
+allows 1 YouTube upload a day. One scheduled run a day («YouTube crime news — 1 Short a day (17:00)», ~13:47) makes it and
+uploads it after the limit resets at 14:00 Bishkek; batch A (y11/y13/y15) is turned off and batch B makes only y17.
+
+The Short is about **real crime news of recent years**, in **Russian** (until 2026-12-29 there were 6 a day),
+**one Short of 45–60 s** (a complete story, no parts), in the same 2D animated look as Instagram
 (`theme: toon`, tools/toon.py; read RUNBOOK.md for the format, script rules, look and tools — this file only lists
 what is different).
 The «crime skin» (case-file cover, police tape, evidence tags — see RUNBOOK.md, Visual rules) applies here too;
@@ -9,9 +13,9 @@ set the cover `"status"` to the case's current status and write the cover `subti
 
 - Channel: the YouTube channel connected in Windsor.ai (connector `youtube`, account id **`144664`**, channel
   «TechNews AI», UCgSbuiojhUCrQfJbIrI19Bw — the user may rename it; the id stays).
-- Schedule (Asia/Bishkek): **11:00, 13:00, 15:00, 17:00, 19:00, 21:00**. Two scheduled runs a day each make three:
-  batch A → slots `y11`, `y13`, `y15`; batch B → slots `y17`, `y19`, `y21`. Videos are uploaded right away as
-  **scheduled** (private + `publish_at`), so a run does not have to wait for the slot time.
+- Schedule (Asia/Bishkek): **17:00 only** (slot `y17`) since 2026-12-29. Old schedule (until 2026-12-29):
+  11:00, 13:00, 15:00, 17:00, 19:00, 21:00 in two batches of three. The video is uploaded as **scheduled**
+  (private + `publish_at` 17:00) right after 14:01, so the run does not have to wait for the slot time.
 - Files: `episodes/YYYY-MM-DD-yHH/episode.json` (+ caption.txt etc.), video `videos/YYYY-MM-DD-yHH.mp4`;
   log every upload in `episodes-youtube.md`.
 - Instagram (night.mare.share, spy stories, RUNBOOK.md) is a separate workflow — don't touch it.
