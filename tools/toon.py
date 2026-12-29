@@ -8829,3 +8829,94 @@ def pr_dphoto(c, x, y, s, t, o):
 
 
 PROPS.update(flag=pr_flag, dplate=pr_dplate, plaque=pr_plaque, dphoto=pr_dphoto)
+
+
+# ---- 2026-12-29 y13: cow (real or «ghost» outline), night ranch with feedlot pens ----
+def _cow_path(c):
+    """Side-view stylised cow outline (facing right), feet at y = 0, about 520 wide x 330 tall."""
+    c.move_to(-230, -250)                       # rump top
+    c.curve_to(-120, -275, 80, -270, 150, -255)  # back
+    c.line_to(190, -280); c.line_to(205, -310); c.line_to(215, -282)   # ear/horn
+    c.curve_to(250, -280, 275, -250, 285, -215)  # forehead
+    c.curve_to(295, -185, 290, -160, 265, -155)  # muzzle
+    c.curve_to(235, -150, 215, -170, 200, -190)  # jaw
+    c.curve_to(185, -165, 170, -150, 160, -140)  # neck/dewlap
+    c.line_to(160, -10); c.line_to(160, 0); c.line_to(128, 0); c.line_to(125, -110)   # front leg
+    c.line_to(95, -110); c.line_to(92, 0); c.line_to(62, 0); c.line_to(60, -118)        # 2nd front leg
+    c.curve_to(0, -112, -90, -112, -140, -118)   # belly
+    c.line_to(-142, 0); c.line_to(-172, 0); c.line_to(-175, -120)                      # hind leg
+    c.line_to(-198, -125); c.line_to(-200, 0); c.line_to(-230, 0); c.line_to(-232, -140)  # 2nd hind leg
+    c.curve_to(-250, -170, -252, -220, -230, -250)
+    c.close_path()
+
+
+def pr_cow(c, x, y, s, t, o):
+    """Faceless side-view cow, y = ground. o.n = herd in a row (default 1, spaced, slightly smaller towards the back);
+    o.ghost: translucent pale-blue «ghost cattle» with a dashed outline that gently bobs and flickers;
+    o.dir: 1|-1; o.tag: draw a yellow ear tag; o.spots (default True for real cows)."""
+    n = int(o.get("n", 1)); d = o.get("dir", 1); ghost = o.get("ghost")
+    gap = 560
+    for i in range(n):
+        cx = (i - (n - 1) / 2) * gap
+        c.save(); c.translate(x + cx * s, y); sc = s * (1 - 0.06 * abs(i - (n - 1) / 2)); c.scale(sc * d, sc)
+        if ghost:
+            bob = 10 * math.sin(t * 2.2 + i * 1.3)
+            a = 0.62 + 0.12 * math.sin(t * 3.1 + i)
+            c.translate(0, -18 + bob)
+            glow(c, 20, -170, 320, "#9FD8FF", 0.22)
+            _cow_path(c); src(c, "#CFEFFF", a * 0.7); c.fill_preserve()
+            c.set_dash([18, 12], t * 40); c.set_line_width(7); src(c, "#E8F6FF", a + 0.3); c.stroke(); c.set_dash([])
+        else:
+            src(c, "#000000", 0.4); c.save(); c.scale(1, 0.08); c.arc(0, 0, 260, 0, 6.3); c.restore(); c.fill()
+            _cow_path(c); src(c, "#E9E4DA"); c.fill_preserve(); c.set_line_width(5); src(c, "#1A1C24"); c.stroke()
+            if o.get("spots", True):
+                src(c, "#1A1C24")
+                for (sx, sy, rx, ry) in ((-150, -200, 60, 40), (-20, -225, 75, 35), (70, -170, 50, 38), (-100, -150, 35, 22)):
+                    c.save(); c.translate(sx, sy); c.scale(rx, ry); c.arc(0, 0, 1, 0, 6.3); c.restore(); c.fill()
+            src(c, "#E8A0A0"); c.save(); c.translate(272, -168); c.scale(20, 14); c.arc(0, 0, 1, 0, 6.3); c.restore(); c.fill()
+            src(c, "#1A1C24"); c.set_line_width(8); c.move_to(-238, -235); c.curve_to(-270, -200, -268, -140, -262, -110); c.stroke()
+        if o.get("tag"):
+            src(c, "#F2C14E"); rrect(c, 206, -292, 26, 30, 5); c.fill()
+        c.restore()
+
+
+def bg_ranch(ctx, t, cam, sc):
+    """Night cattle ranch: starry sky with moon, distant hills, a red barn with a lit window and a feed silo,
+    wooden feedlot fences across the ground (sc 'pens': False to hide the near fence)."""
+    with Layer(ctx, cam, 0.15) as c:
+        g = cairo.LinearGradient(0, 0, 0, 1500)
+        g.add_color_stop_rgb(0, *rgb("#070B18")[:3]); g.add_color_stop_rgb(1, *rgb("#1C2742")[:3])
+        c.set_source(g); c.rectangle(-400, -400, W + 800, H + 800); c.fill()
+        stars(c, t, 90, 900, seed=11)
+        moon(c, W - 230, 300, 70)
+    with Layer(ctx, cam, 0.35) as c:
+        src(c, "#141C30")
+        c.move_to(-400, 1350); c.curve_to(200, 1150, 500, 1250, 760, 1200); c.curve_to(980, 1160, 1200, 1260, W + 400, 1220)
+        c.line_to(W + 400, H + 400); c.line_to(-400, H + 400); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.55) as c:
+        bx, by = 170, 1420
+        src(c, "#6E1E1E"); c.move_to(bx, by); c.line_to(bx, by - 260); c.line_to(bx + 170, by - 380); c.line_to(bx + 340, by - 260)
+        c.line_to(bx + 340, by); c.close_path(); c.fill()
+        src(c, "#3E1010"); c.move_to(bx - 20, by - 250); c.line_to(bx + 170, by - 400); c.line_to(bx + 360, by - 250); c.line_to(bx + 340, by - 250)
+        c.line_to(bx + 170, by - 375); c.line_to(bx, by - 250); c.close_path(); c.fill()
+        src(c, "#E9E4DA", 0.85); c.set_line_width(8)
+        c.rectangle(bx + 110, by - 170, 120, 170); c.stroke(); c.move_to(bx + 110, by - 170); c.line_to(bx + 230, by); c.stroke()
+        c.move_to(bx + 230, by - 170); c.line_to(bx + 110, by); c.stroke()
+        src(c, "#FFD27A"); c.rectangle(bx + 140, by - 300, 60, 50); c.fill(); glow(c, bx + 170, by - 275, 120, C["warm"], 0.25)
+        src(c, "#5A6478"); c.rectangle(bx + 380, by - 420, 110, 420); c.fill()
+        c.save(); c.translate(bx + 435, by - 420); c.scale(55, 40); c.arc(0, 0, 1, math.pi, 0); c.restore(); src(c, "#6C778C"); c.fill()
+        src(c, "#2A3245"); c.rectangle(-400, by, W + 800, 40); c.fill()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#0D1220"); c.rectangle(-400, 1660, W + 800, 600); c.fill()
+        if sc.get("pens", True):
+            src(c, "#4A3A2A")
+            for k in range(-1, 9):
+                px = k * 150
+                c.rectangle(px, 1500, 18, 170); c.fill()
+            for yy in (1530, 1590):
+                c.rectangle(-400, yy, W + 800, 14); c.fill()
+
+
+BGS.update(ranch=bg_ranch)
+GROUND.update(ranch=1660)
+PROPS.update(cow=pr_cow)
