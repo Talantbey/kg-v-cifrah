@@ -1,0 +1,596 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "«Проверка» из Центробанка",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Среди бела дня в Бангалоре инкассаторов остановили люди, назвавшиеся проверкой из Центробанка, и увезли 71 млн рупий 🚐\nПо версии следствия, налёт продумали изнутри: среди девяти обвиняемых — действующий полицейский и сотрудники инкассаторской компании. Большую часть денег нашли, обвинение передано в суд, приговора пока нет.\nЕсли вину докажут — полицейского судить строже? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #ограбление #инкассаторы #Индия #мошенники",
+ "youtube": {
+  "title": "Остановили инкассаторов как «проверка» — и увезли 71 млн рупий 🚐 #shorts",
+  "tags": [
+   "ограбление",
+   "инкассаторы",
+   "Индия",
+   "Бангалор",
+   "Центробанк",
+   "фальшивая проверка",
+   "полицейский",
+   "суд",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Bengaluru ATM cash van robbery, 19.11.2025: gang posing as RBI officials, Rs 7.11 crore (~$800,000) from a CMS Info Systems van; arrests within ~54 h; serving constable, ex-CMS employee, CMS fleet in-charge among accused; chargesheet vs 9 accused, 1328 pages, 12.02.2026; no verdict reported (YouTube y17). Accused not convicted — no names. Same case was on Instagram 2026-12-24 crime21; first time on YouTube.",
+  "source": "Checked 2026-12-30: The News Minute 20.11.2025 (daylight heist, gang posing as RBI officials, Toyota Innova, staff moved to robbers' car, cash shifted at Dairy Circle flyover, fake plate of a Swift, Rs 7.11 crore); Deccan Herald 23.11.2025 'How Bengaluru police cracked the Rs 7.11 crore heist in 54 hours' (afternoon of 19 Nov, posed as RBI officials asking to inspect the van, 200 police in 11 teams, number plates changed, constable / ex-employee / fleet manager, Rs 6.29 crore recovered); WION 26.11.2025 (posed as RBI officials to check paperwork, custodian and guards made to sit in SUV, 200+ personnel, constable among arrested, Rs 5.76 crore recovered at first arrests); Deccan Herald 12–13.02.2026 and The News Minute 13.02.2026 (chargesheet 12.02.2026, 1328 pages, 9 accused, ex-CMS employee = main planner, serving constable, CMS fleet in-charge; plan to spend in Goa casinos; police recovered most of the money); Gulf News/IANS 19.11.2025 (Rs 7.11 crore); Wikipedia citing BBC (~$800,000). No reports of verdict found 2026-12-30."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "«ПРОВЕРКА»|НА 71 МЛН",
+   "subtitle": "БАНГАЛОР, ИНДИЯ · 19.11.2025",
+   "status": "СУД",
+   "bg": "street",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 0.95,
+     "drive": true
+    },
+    {
+     "k": "idcard",
+     "x": 0.72,
+     "y": 0.42,
+     "s": 0.7,
+     "text": "ПРОВЕРКА",
+     "sub": "ЦЕНТРОБАНК"
+    }
+   ],
+   "parts": [
+    [
+     "Инкассаторов останавливает «проверка» из Центробанка.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "cashbox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 3,
+     "open": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 71,
+    "suf": " МЛН",
+    "label": "РУПИЙ ≈ $800 000",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "В фургоне — почти восемьсот тысяч долларов.",
+     "В фургоне — почти [$800 000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Один подозреваемый тебя удивит.",
+     "Один подозреваемый тебя {удивит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. ПРОВЕРКА",
+   "info": {
+    "k": "date",
+    "d": 19,
+    "m": "НОЯБРЯ",
+    "year": 2025,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Бангалор, Индия. Девятнадцатое ноября.",
+     "Бангалор, Индия. [19 ноября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.95,
+     "drive": true,
+     "move": 40
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Днём фургон везёт деньги в банкоматы.",
+     "Днём фургон везёт [деньги] в банкоматы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.3,
+     "y": 0.86,
+     "s": 0.95
+    },
+    {
+     "k": "car",
+     "x": 0.78,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И тут дорогу перекрывает машина.",
+     "И тут дорогу {перекрывает} машина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.0,
+     "text": "ПРОВЕРКА",
+     "sub": "ЦЕНТРОБАНК"
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "«Мы из Центробанка».",
+     "«Мы из {Центробанка}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "Нужна проверка документов.",
+     "Нужна {проверка} документов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "sticker": "2. ЭСТАКАДА",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.28,
+     "s": 0.75,
+     "acc": [
+      "cap"
+     ],
+     "rim": "warm",
+     "dir": 1,
+     "move": 60
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.14,
+     "s": 0.8,
+     "rim": "red",
+     "dir": 1,
+     "move": 60
+    }
+   ],
+   "parts": [
+    [
+     "Охрану пересаживают в их машину.",
+     "Охрану пересаживают в {их машину}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bridge",
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.28,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true
+    },
+    {
+     "k": "cashbox",
+     "x": 0.75,
+     "y": 0.86,
+     "s": 0.6,
+     "n": 2
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.58,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "На эстакаде деньги перекладывают к себе.",
+     "На эстакаде деньги — {к себе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 0.95,
+     "open": true,
+     "empty": true
+    },
+    {
+     "k": "car",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": 1,
+     "drive": true,
+     "move": 260
+    }
+   ],
+   "cam": "shake",
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И исчезают.",
+     "И {исчезают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "dir": -1
+    }
+   ],
+   "stamp": "ФАЛЬШИВКА",
+   "stamp_at": 0.35,
+   "sfx": "riser",
+   "parts": [
+    [
+     "А номера на их машине — чужие.",
+     "Номера на машине — {чужие}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "sticker": "3. ОХОТА",
+   "info": {
+    "k": "people",
+    "n": 10,
+    "label": "200+ ПОЛИЦЕЙСКИХ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "police",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.9,
+     "dir": -1
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "run",
+     "x": 0.25,
+     "s": 0.6,
+     "rim": "cool",
+     "move": 80
+    }
+   ],
+   "parts": [
+    [
+     "На поиски — больше двухсот полицейских.",
+     "На поиски — больше [200] полицейских."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Меньше чем через три дня — первые аресты.",
+     "Меньше [3 дней] — первые {аресты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "И тут — главный сюрприз.",
+     "И тут — главный {сюрприз}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "mood": "danger",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Среди обвиняемых — действующий полицейский.",
+     "Среди обвиняемых — {полицейский}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.7,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "cashvan",
+     "x": 0.66,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "И бывший сотрудник инкассаторов.",
+     "И [бывший сотрудник] инкассаторов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "chips",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "glow": true
+    }
+   ],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.36,
+      "БАНГАЛОР"
+     ],
+     [
+      0.62,
+      0.18,
+      "ГОА"
+     ]
+    ],
+    "label": "ПЛАН",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "По версии следствия — на казино в Гоа.",
+     "По версии следствия — {казино} в Гоа."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "cashbox",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 3,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Большую часть денег полиция нашла.",
+     "Большую часть денег — [нашли]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "1328 СТР.",
+    "label": "ДЕЛО В СУДЕ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Обвиняемых — девять.",
+     "Обвиняемых — [9]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "hit": true
+    }
+   ],
+   "stamp": "СУД",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "Приговора пока нет.",
+     "Приговора {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Если докажут — полицейскому строже? Пиши: да или нет.",
+     "Полицейскому строже? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}
