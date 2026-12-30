@@ -9054,3 +9054,116 @@ def pr_oilbottle(c, x, y, s, t, o):
 
 
 PROPS.update(oiltank=pr_oiltank, tanker=pr_tanker, oilbottle=pr_oilbottle)
+
+
+# ============================================================ crime21 2026-12-30 (escape from Milan's Opera prison, 2025):
+# knotted bedsheet rope, taped broom-handle pole, file + hacksaw, a bush with a modern pistol thrown into it
+
+def pr_sheets(c, x, y, s, t, o):
+    """Rope of knotted white bedsheets hanging from (x, y) straight down, o.len px (default 900), knots every ~150 px,
+    gently swaying; o.drop: it unrolls downward over the first 0.8 s."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    L = o.get("len", 900) * (sm(p(t, 0.0, 0.8)) if o.get("drop") else 1.0)
+    sway = 14 * math.sin(t * 1.6)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    pts = []
+    n = 24
+    for i in range(n + 1):
+        yy = L * i / n
+        pts.append((sway * (yy / max(L, 1)) ** 1.5 + 6 * math.sin(i * 1.3), yy))
+    for w, col, a in ((34, "#000000", 0.35), (28, "#E9EEF6", 1.0), (8, "#B8C3D6", 0.7)):
+        c.set_line_width(w); src(c, col, a)
+        c.move_to(*pts[0])
+        for q in pts[1:]:
+            c.line_to(*q)
+        c.stroke()
+    k = 150
+    yy = 60
+    while yy < L - 20:
+        i = int(yy / L * n); px = pts[min(i, n)][0]
+        src(c, "#DCE3EE"); c.arc(px, yy, 26, 0, 6.3); c.fill()
+        src(c, "#9AA7BD"); c.arc(px + 4, yy + 4, 12, 0, 6.3); c.fill()
+        src(c, "#E9EEF6"); c.move_to(px - 10, yy + 18); c.line_to(px - 40, yy + 70); c.line_to(px - 18, yy + 70)
+        c.close_path(); c.fill()
+        yy += k
+    c.restore()
+
+
+def pr_pole(c, x, y, s, t, o):
+    """Long pole of three broom handles joined with silver tape, a bent hook at the top; (x, y) = bottom end;
+    o.angle in degrees from vertical (default 12, leaning right); o.len (default 1100); o.hook (default True)."""
+    c.save(); c.translate(x, y); c.scale(s, s); c.rotate(math.radians(o.get("angle", 12)))
+    L = o.get("len", 1100)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for i, col in enumerate(("#B5793A", "#C98B45", "#A86D33")):
+        y0, y1 = -L * i / 3, -L * (i + 1) / 3
+        c.set_line_width(20); src(c, col); c.move_to(0, y0 - 4); c.line_to(0, y1 + 4); c.stroke()
+        c.set_line_width(6); src(c, "#E7B57A", 0.5); c.move_to(-5, y0 - 10); c.line_to(-5, y1 + 10); c.stroke()
+    for i in (1, 2):
+        yy = -L * i / 3
+        src(c, "#C9CFD8"); rrect(c, -18, yy - 30, 36, 60, 6); c.fill()
+        src(c, "#8C95A3"); c.rectangle(-18, yy - 10, 36, 4); c.fill(); c.rectangle(-18, yy + 8, 36, 4); c.fill()
+    if o.get("hook", True):
+        c.set_line_width(12); src(c, "#7E8796")
+        c.move_to(0, -L); c.line_to(0, -L - 50); c.curve_to(0, -L - 110, 70, -L - 110, 70, -L - 50); c.stroke()
+    c.restore()
+
+
+def pr_saw(c, x, y, s, t, o):
+    """A hacksaw and a flat file crossed, lying on a dark cloth; metal dust glitters; y = centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#1B2233"); rrect(c, -300, -150, 600, 300, 30); c.fill()
+    c.save(); c.rotate(-0.25)
+    c.set_line_width(12); src(c, "#5A6374"); c.move_to(-230, -40); c.line_to(-230, -110); c.line_to(200, -110)
+    c.line_to(200, -40); c.stroke()
+    src(c, "#C9D2DE"); c.rectangle(-230, -50, 430, 18); c.fill()
+    src(c, "#9AA4B4")
+    for i in range(30):
+        xx = -226 + i * 14; c.move_to(xx, -32); c.line_to(xx + 7, -22); c.line_to(xx + 14, -32); c.close_path(); c.fill()
+    src(c, C["red"]); rrect(c, 180, -90, 70, 110, 18); c.fill()
+    c.restore()
+    c.save(); c.rotate(0.35)
+    src(c, "#8E98A8"); rrect(c, -200, 30, 330, 34, 6); c.fill()
+    src(c, "#6C7686")
+    for i in range(22):
+        c.rectangle(-195 + i * 15, 30, 3, 34); c.fill()
+    src(c, "#3A2A1C"); rrect(c, 130, 22, 120, 50, 14); c.fill()
+    c.restore()
+    rnd = random.Random(3)
+    for _ in range(26):
+        a = 0.3 + 0.7 * abs(math.sin(t * 3 + rnd.random() * 6))
+        src(c, "#E8EEF8", a * 0.8); c.arc(rnd.uniform(-260, 260), rnd.uniform(60, 130), rnd.uniform(2, 5), 0, 6.3); c.fill()
+    c.restore()
+
+
+def pr_bushgun(c, x, y, s, t, o):
+    """Dark roadside bush (y = ground) with a modern black pistol lying half-hidden in it; o.flash: a torch beam
+    sweeps over it and the pistol gets a red outline after 0.4 s."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rnd = random.Random(5)
+    for i in range(16):
+        bx = rnd.uniform(-300, 300); by = -rnd.uniform(40, 260); r = rnd.uniform(90, 150)
+        c.set_source_rgb(*mix("#17321F", "#0B1C12", rnd.random())[:3]); c.arc(bx, by, r, 0, 6.3); c.fill()
+    for i in range(40):
+        bx = rnd.uniform(-330, 330); by = -rnd.uniform(20, 360)
+        src(c, "#2D5A37", 0.7); c.save(); c.translate(bx, by); c.rotate(rnd.uniform(0, 6.3))
+        c.scale(1, 0.45); c.arc(0, 0, 22, 0, 6.3); c.fill(); c.restore()
+    # pistol
+    c.save(); c.translate(-20, -120); c.rotate(-0.2)
+    src(c, "#05070B"); rrect(c, -110, -40, 220, 50, 10); c.fill()
+    c.move_to(30, 0); c.line_to(90, 0); c.line_to(110, 110); c.line_to(50, 110); c.close_path(); c.fill()
+    c.set_line_width(6); c.arc(20, 18, 22, 0.2, 2.8); c.stroke()
+    src(c, "#3A4250"); c.rectangle(-100, -34, 190, 6); c.fill()
+    if o.get("flash") and t > 0.4:
+        c.set_line_width(5); src(c, C["red"], 0.9)
+        rrect(c, -130, -60, 260, 190, 20); c.stroke()
+    c.restore()
+    if o.get("flash"):
+        k = sm(p(t, 0.0, 0.8))
+        g = cairo.RadialGradient(-20 + (1 - k) * 200, -140, 0, -20 + (1 - k) * 200, -140, 260)
+        g.add_color_stop_rgba(0, 1, 1, 0.85, 0.35); g.add_color_stop_rgba(1, 1, 1, 0.85, 0)
+        c.set_source(g); c.arc(-20 + (1 - k) * 200, -140, 260, 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(sheets=pr_sheets, pole=pr_pole, saw=pr_saw, bushgun=pr_bushgun)

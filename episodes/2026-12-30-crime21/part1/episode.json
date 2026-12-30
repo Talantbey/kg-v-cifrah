@@ -1,0 +1,554 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Мастер побегов",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Мастер побегов — часть 1 из 3\nТюрьма строгого режима Опера под Миланом, декабрь 2025-го. Заключённый, которого газеты зовут «Маг», готовит свой четвёртый побег: распиливает прутья, худеет, чтобы пролезть в щель, и спускается по связанным простыням. Впереди — шестиметровая стена.\nКак думаете, получится у него перелезть? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит истории о побегах.\n\n#криминал #реальныеистории #truecrime #побег #тюрьма #италия #испания #новости",
+ "package": {
+  "title": "Мастер побегов — часть 1",
+  "source": "Escape of an Albanian inmate (41, convicted: robberies/theft, sentence ends Oct 2048, press nickname 'il mago della fuga') from Opera prison, Milan, night 6-7 Dec 2025, and his arrest in Tarragona, Spain, Aug 2026. Cross-checked 2026-12-30: Euronews 08.12.2025 (max-security wing, sawed bars, knotted sheets, 6 m wall, shift change, nationwide manhunt, border controls, CCTV checked for outside help, 4th breakout: Terni 2009, Parma Feb 2013 with a lifer, 40 days search then found held in Belgium, escaped Belgian custody; UILPA: 1338 inmates/918 places, 533 officers vs 811 needed); Avvenire 08.12.2025, Sky TG24 08.12.2025, Il Giorno 08.12.2025 (shift change; Terni during a football match, recaptured after weeks; Lantin near Liège; nickname), Open 07/09.12.2025 (lost weight to pass a gap of a few cm; broom handles + tape to climb the 6 m wall; sheets from ~15 m; bunk found empty ~8 am; alarm reportedly did not sound; seen walking away on cameras; abandoned van on a tangenziale lay-by), Notizie.it 09.12.2025 (diet, broom-handle pole with tape and hook, ~15 m, van, cameras, alarm late), Il Giornale 08.12.2025 (file, discovered ~8 am at the round, sentence Oct 2048). Arrest: AGI 26.08.2026 (resisted, a companion wounded two officers, held pending extradition, scar on right cheek, 2048), The Olive Press 27.08.2026 (Policía Nacional, Campclar, Tarragona; fake ID; accompanied by other Albanians who tried to help; one injured two officers; another threw a pistol into bushes; held without bail at Mas Enric pending extradition), LaPresse 26.08.2026 (European arrest warrant, Tarragona judicial police, fugitive since Dec 2025), Notizie.it 26.08.2026 (Campclar, with fellow Albanians, false documents, recognised by tattoos and facial scar, pistol thrown into bushes and recovered, two officers assaulted, >8 months on the run, Mas Enric pending extradition). No later extradition report found on 2026-12-30 -> status as of August 2026. Convicted man, not named (nickname only); companions unconvicted, not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЧЕТВЁРТЫЙ|ПОБЕГ",
+   "subtitle": "МИЛАН · 07.12.2025",
+   "status": "В РОЗЫСКЕ",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.9,
+     "gap": true
+    },
+    {
+     "k": "sheets",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.0,
+     "len": 820
+    }
+   ],
+   "parts": [
+    [
+     "Решётка распилена. С окна свисают простыни.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "props": [],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Тюрьма Опера. Строгий режим.",
+     "Тюрьма [Опера]. {Строгий режим}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "info": {
+    "k": "big",
+    "text": "№4",
+    "label": "ПОБЕГ",
+    "y": 0.24
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: этот побег у него — четвёртый.",
+     "Этот побег у него — [четвёртый]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "mood": "night",
+   "sticker": "1. ОПЕРА",
+   "info": {
+    "k": "date",
+    "d": 6,
+    "m": "ДЕКАБРЬ",
+    "year": 2025,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Милан, декабрь двадцать пятого.",
+     "[Милан], [декабрь 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "sticker": null,
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Заключённому сорок один год.",
+     "Заключённому [41] год."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "frame": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "2048",
+    "label": "КОНЕЦ СРОКА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Сидеть ему до сорок восьмого года.",
+     "Сидеть до [2048] года."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.85,
+     "text": "«МАГ» СНОВА БЕЖАЛ?"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Газеты зовут его просто — «Маг».",
+     "Газеты зовут его [«Маг»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "sticker": "2. РЕШЁТКА",
+   "props": [
+    {
+     "k": "saw",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "В камере у него — пила и напильник.",
+     "Пила и [напильник]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": null,
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.85,
+     "gap": true
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Он распиливает прутья на окне.",
+     "Распиливает {прутья} на окне."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "parts": [
+    [
+     "Щель — всего несколько сантиметров.",
+     "Щель — всего [несколько см]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тогда он садится на диету.",
+     "И тогда — {диета}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.55,
+     "s": 0.9,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "parts": [
+    [
+     "Худеет, чтобы пролезть между прутьями.",
+     "Худеет, чтобы [пролезть]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "sticker": "3. НОЧЬ",
+   "fx": [
+    "fog"
+   ],
+   "sfx": "thunder",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.78,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 811,
+    "to": 533,
+    "label": "ОХРАННИКОВ ИЗ 811",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Охраны в тюрьме на треть меньше нормы.",
+     "Охраны на {треть} меньше нормы."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "cool",
+     "move": -60
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Ещё и пересменка у охраны.",
+     "И — {пересменка} охраны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "fx": [],
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.85,
+     "gap": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он протискивается в щель.",
+     "Протискивается в [щель]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "frame": null,
+   "props": [
+    {
+     "k": "sheets",
+     "x": 0.62,
+     "y": 0.0,
+     "s": 1.0,
+     "len": 1250,
+     "drop": true
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.62,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "warm",
+     "y": 0.5
+    }
+   ],
+   "parts": [
+    [
+     "Спускается по связанным простыням.",
+     "Спускается по [простыням]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "sheets",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.9,
+     "len": 900
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "15 М",
+    "label": "ВЫСОТА",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Высота — около пятнадцати метров.",
+     "Высота — около [15] метров."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "wall",
+   "info": null,
+   "props": [],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но впереди — главная преграда.",
+     "Но впереди — {главная преграда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "6 М",
+    "label": "СТЕНА",
+    "y": 0.2
+   },
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Стена. Шесть метров.",
+     "Стена. [6] метров."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "pole",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 0.95,
+     "angle": 0,
+     "len": 1100
+    }
+   ],
+   "parts": [
+    [
+     "А у него — палки от швабр и скотч.",
+     "Палки от [швабр] и [скотч]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "wall",
+   "frame": null,
+   "props": [
+    {
+     "k": "pole",
+     "x": 0.27,
+     "y": 0.865,
+     "s": 1.0,
+     "angle": 5,
+     "len": 1150
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.75,
+     "dir": 1,
+     "rim": "warm"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Шест упирается в край стены.",
+     "Шест — в {край стены}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "wall",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "pole",
+     "x": 0.27,
+     "y": 0.865,
+     "s": 1.0,
+     "angle": 5,
+     "len": 1150
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hands_up",
+     "x": 0.32,
+     "s": 0.6,
+     "dir": 1,
+     "rim": "warm",
+     "y": 0.56
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Он лезет вверх. В темноте.",
+     "Он лезет {вверх}. В темноте."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.3,
+    0.35
+   ],
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Рука уже на краю стены. И тут…",
+     "Рука на краю. {И тут…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

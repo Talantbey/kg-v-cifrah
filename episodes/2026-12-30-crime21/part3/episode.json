@@ -1,0 +1,467 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Мастер побегов",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Мастер побегов — часть 3 из 3\nТаррагона, август 2026-го: поддельные документы, пистолет в кустах и стычка с полицией. После восьми с лишним месяцев в бегах «Маг» снова за решёткой и ждёт выдачи Италии. Срок у него — до 2048 года.\nСбежит ли он в пятый раз? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто думает, что из тюрьмы строгого режима не сбежать.\n\n#криминал #реальныеистории #truecrime #побег #тюрьма #италия #испания #новости",
+ "package": {
+  "title": "Мастер побегов — часть 3",
+  "source": "Escape of an Albanian inmate (41, convicted: robberies/theft, sentence ends Oct 2048, press nickname 'il mago della fuga') from Opera prison, Milan, night 6-7 Dec 2025, and his arrest in Tarragona, Spain, Aug 2026. Cross-checked 2026-12-30: Euronews 08.12.2025 (max-security wing, sawed bars, knotted sheets, 6 m wall, shift change, nationwide manhunt, border controls, CCTV checked for outside help, 4th breakout: Terni 2009, Parma Feb 2013 with a lifer, 40 days search then found held in Belgium, escaped Belgian custody; UILPA: 1338 inmates/918 places, 533 officers vs 811 needed); Avvenire 08.12.2025, Sky TG24 08.12.2025, Il Giorno 08.12.2025 (shift change; Terni during a football match, recaptured after weeks; Lantin near Liège; nickname), Open 07/09.12.2025 (lost weight to pass a gap of a few cm; broom handles + tape to climb the 6 m wall; sheets from ~15 m; bunk found empty ~8 am; alarm reportedly did not sound; seen walking away on cameras; abandoned van on a tangenziale lay-by), Notizie.it 09.12.2025 (diet, broom-handle pole with tape and hook, ~15 m, van, cameras, alarm late), Il Giornale 08.12.2025 (file, discovered ~8 am at the round, sentence Oct 2048). Arrest: AGI 26.08.2026 (resisted, a companion wounded two officers, held pending extradition, scar on right cheek, 2048), The Olive Press 27.08.2026 (Policía Nacional, Campclar, Tarragona; fake ID; accompanied by other Albanians who tried to help; one injured two officers; another threw a pistol into bushes; held without bail at Mas Enric pending extradition), LaPresse 26.08.2026 (European arrest warrant, Tarragona judicial police, fugitive since Dec 2025), Notizie.it 26.08.2026 (Campclar, with fellow Albanians, false documents, recognised by tattoos and facial scar, pistol thrown into bushes and recovered, two officers assaulted, >8 months on the run, Mas Enric pending extradition). No later extradition report found on 2026-12-30 -> status as of August 2026. Convicted man, not named (nickname only); companions unconvicted, not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЧЕТВЁРТЫЙ|ПОБЕГ",
+   "subtitle": "МИЛАН · 07.12.2025",
+   "status": "АРЕСТ",
+   "bg": "street",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "bushgun",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.1,
+     "flash": true
+    }
+   ],
+   "parts": [
+    [
+     "Из кустов полиция достаёт выброшенный пистолет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "mood": "night",
+   "sfx": "siren",
+   "parts": [
+    [
+     "Испания, двадцать шестой. Беглеца из Милана настигают.",
+     "[Испания, 2026]. Беглеца {настигают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "text": "ДОКУМЕНТ",
+     "sub": "ДРУГОЕ ИМЯ",
+     "fake": true
+    }
+   ],
+   "parts": [
+    [
+     "Он показывает поддельные документы.",
+     "Документы — {поддельные}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 1.1,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но шрам на щеке не подделать.",
+     "Но [шрам] не подделать."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "frame": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.6,
+     "s": 0.8,
+     "dir": -1,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.78,
+     "dir": -1,
+     "rim": "warm"
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Спутники бросаются на полицейских.",
+     "Спутники бросаются на {полицию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "2",
+    "label": "ПОЛИЦЕЙСКИХ РАНЕНЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Двое полицейских ранены.",
+     "[2] полицейских ранены."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "info": null,
+   "props": [
+    {
+     "k": "bushgun",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 1.45,
+     "flash": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Кто-то швыряет пистолет в кусты.",
+     "Пистолет — в {кусты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.75
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.2,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm",
+     "move": 120
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Кто-то рвётся в толпу.",
+     "Рывок в {толпу}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.2
+    }
+   ],
+   "stamp": "ПОЙМАН",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Но «Маг» уже в наручниках.",
+     "«Маг» — в [наручниках]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 8,
+    "label": "МЕСЯЦЕВ В БЕГАХ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Больше восьми месяцев в бегах.",
+     "Больше [8] месяцев в бегах."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "УЛИКИ",
+   "info": {
+    "k": "list",
+    "items": [
+     "ФАЛЬШИВЫЕ ДОКУМЕНТЫ",
+     "ПИСТОЛЕТ В КУСТАХ"
+    ],
+    "done": 0,
+    "active": 0,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Первое: фальшивые документы.",
+     "Первое: [фальшивые документы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ФАЛЬШИВЫЕ ДОКУМЕНТЫ",
+     "ПИСТОЛЕТ В КУСТАХ"
+    ],
+    "done": 1,
+    "active": 1,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Второе: пистолет, найденный в кустах.",
+     "Второе: {пистолет} в кустах."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "sticker": null,
+   "info": null,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Суд оставляет его под стражей.",
+     "Под стражу — [без залога]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.3,
+      0.36,
+      "ТАРРАГОНА"
+     ],
+     [
+      0.62,
+      0.16,
+      "МИЛАН"
+     ]
+    ],
+    "label": "ЭКСТРАДИЦИЯ"
+   },
+   "parts": [
+    [
+     "Тюрьма Таррагоны. Он ждёт выдачи Италии.",
+     "Ждёт выдачи [Италии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но один вопрос ещё открыт.",
+     "Но один вопрос {открыт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "cctv",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 1.0,
+     "text": "ОПЕРА · ЗАПИСЬ"
+    }
+   ],
+   "parts": [
+    [
+     "Помогал ли ему кто-то в Опере?",
+     "Был ли {помощник}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "parts": [
+    [
+     "Следствие проверяло записи камер.",
+     "Следствие проверяло [камеры]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "frame": null,
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1338,
+    "label": "ЗАКЛЮЧЁННЫХ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "В Опере — тысяча триста тридцать восемь заключённых.",
+     "[1338] заключённых."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "918",
+    "label": "МЕСТ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "А мест — всего девятьсот восемнадцать.",
+     "А мест — всего {918}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "window",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.8,
+     "gap": false
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "На август двадцать шестого — он за решёткой.",
+     "[Август 2026] — за решёткой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "2048",
+    "label": "КОНЕЦ СРОКА",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Срок у него — до сорок восьмого года.",
+     "Срок — до [2048]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Сбежит ли он в пятый раз? Пиши: да или нет.",
+     "Сбежит в [пятый] раз? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}
