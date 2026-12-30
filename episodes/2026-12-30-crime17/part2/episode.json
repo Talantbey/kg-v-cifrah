@@ -1,0 +1,568 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шантаж на 20 миллионов",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шантаж на 20 миллионов — часть 2 из 3\nМошенники звонят от имени биржи и знают о человеке всё — адрес, цифры документов. Звонок фальшивый, деньги настоящие. Внутри компании находят подкупленных агентов, а шантажисты ставят условие: 20 миллионов — и всё останется тайной. Глава биржи включает камеру.\nВаша версия — заплатит он или нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто берёт трубку от «службы безопасности».\n\n#криминал #реальныеистории #truecrime #шантаж #хакеры #криптовалюта #мошенничество #биткоин",
+ "package": {
+  "title": "Шантаж на 20 миллионов — часть 2",
+  "source": "Coinbase insider data breach / $20M extortion (2025). Cross-checked 2026-12-30: Fortune 15.05.2025 (extortion email, $20M in bitcoin, threat to publish; data: addresses, phones, government IDs, partial bank & SSN; no log-in credentials or wallet access; <1% of monthly transacting users; bribed support agents in India, fired; $20M reward; working with US & international law enforcement); SecurityWeek 15.05.2025 (contact May 11 per SEC filing; names, addresses, phones, emails, last 4 SSN, masked bank numbers, ID images, balance snapshots; no passwords/2FA/private keys; rogue contractors in non-US support centers paid to copy data they could view; abuse detected months earlier, linked later; reimburse duped retail customers; new US support hub; cost estimate $180-400M; Armstrong: 'won't fund criminal activity'); Engadget 15/21.05.2025 (Maine AG filing: 69,461 customers, breach began 26.12.2024 and ran until 11.05.2025; $180-400M); Decrypt 15.05.2025 (India; Armstrong video: 'We are not going to pay your ransom', '$20 million award ... arrest and conviction', 'Now you have my answer'); The Block 27.12.2025 (former customer service agent arrested by Hyderabad Police; 69,461; Q2 cost $307M; 'Another one down and more still to come'; Indian police no public statement); CryptoSlate 28.12.2025 (arrest announced 27.12; $307M Q2 + $48M Q3 = $355M; Maine AG 69,461); Siasat 26-27.12.2025 (Hyderabad Police; cash offers to bribe employees to copy data from support tools; $20M reward fund). No names used (arrested person unnamed in sources; not convicted). Status used: last reliable report December 2025 — one former agent detained, no public charges or trial reported, organisers not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПЛАТИ|20 МИЛЛИОНОВ",
+   "subtitle": "США · 11.05.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "street",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.8,
+     "rim": "cool"
+    }
+   ],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.68,
+     "y": 0.6,
+     "s": 0.85,
+     "mode": "incoming",
+     "name": "COINBASE",
+     "num": "СЛУЖБА ПОДДЕРЖКИ"
+    }
+   ],
+   "parts": [
+    [
+     "Звонит «поддержка биржи» — и знает всё.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Двадцать пятый. Данные клиентов Койнбейс утекли.",
+     "[2025]. Данные клиентов [Coinbase] {утекли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 2.0,
+     "text": "СПИСОК: 69 461"
+    }
+   ],
+   "info": {
+    "k": "people",
+    "n": 12,
+    "hl": [
+     3,
+     7,
+     10
+    ],
+    "label": "В СПИСКЕ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Шестьдесят девять тысяч — в чужом списке.",
+     "[69 461] — в {чужом списке}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "1. ЗВОНОК",
+   "bg": "office",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.68,
+     "y": 0.6,
+     "s": 0.85,
+     "mode": "active",
+     "name": "COINBASE",
+     "num": "ИСХОДЯЩИЙ",
+     "wave": true
+    }
+   ],
+   "parts": [
+    [
+     "Мошенники звонят от имени биржи.",
+     "Мошенники звонят [от имени биржи]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0,
+     "text": "КЛИЕНТ",
+     "sub": "SSN •••• ••12"
+    }
+   ],
+   "parts": [
+    [
+     "Называют адрес. И цифры документов.",
+     "Называют [адрес]. И цифры [документов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "cool"
+    }
+   ],
+   "props": [],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Как не поверить? Они знают всё.",
+     "Как {не поверить}? Они знают всё."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "transfer",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.72,
+     "amount": "₿ 1,5",
+     "dest": "ПОЛУЧАТЕЛЬ: ???"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "И уговаривают перевести криптовалюту.",
+     "И уговаривают {перевести крипту}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.72,
+     "mode": "fake",
+     "name": "COINBASE",
+     "num": "СЛУЖБА ПОДДЕРЖКИ"
+    }
+   ],
+   "stamp": "ФЕЙК",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Звонок — фальшивый. Деньги — настоящие.",
+     "Звонок — {фальшивый}. Деньги — [настоящие]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "info": {
+    "k": "big",
+    "text": "???",
+    "label": "ОБМАНУТЫХ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Сколько поверило — биржа молчит.",
+     "Сколько поверило — {биржа молчит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "board",
+   "mood": "night",
+   "sticker": "2. КРОТЫ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.7,
+     "y": 0.62,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "А внутри биржи ищут, кто слил.",
+     "Внутри биржи ищут, [кто слил]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "office",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ПОДОЗРИТЕЛЬНО"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Система замечала странное ещё месяцы назад.",
+     "Система замечала странное [месяцы назад]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.66,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "code",
+     "text": "КОПИЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Агенты поддержки копировали лишнее.",
+     "Агенты поддержки {копировали лишнее}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "rim": "cool",
+     "move": -80,
+     "dir": -1,
+     "acc": [
+      "bag"
+     ]
+    }
+   ],
+   "props": [],
+   "stamp": "УВОЛЕН",
+   "stamp_at": 0.2,
+   "parts": [
+    [
+     "Их увольняют.",
+     "Их {увольняют}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "figs": [],
+   "mood": "danger",
+   "sfx": "riser",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ПЛАТИ $20 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "А шантажисты уже ставят условие.",
+     "А шантажисты ставят {условие}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ВЫБОР",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$20 МЛН",
+    "label": "ЦЕНА МОЛЧАНИЯ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Двадцать миллионов — и всё останется тайной.",
+     "[$20 млн] — и всё останется {тайной}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.2,
+     "text": "УТЕЧКА 69 461 КЛИЕНТА"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Отказ — и список увидит весь мир.",
+     "Отказ — и список увидит {весь мир}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 180,
+    "to": 400,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ОЦЕНКА УЩЕРБА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Ущерб — до четырёхсот миллионов.",
+     "Ущерб — до [$400 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "×20",
+    "label": "БОЛЬШЕ ВЫКУПА",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "В двадцать раз больше выкупа.",
+     "В [20 раз] больше выкупа."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Заплатить — кажется проще.",
+     "Заплатить — {кажется проще}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.75,
+     "y": 0.6,
+     "s": 0.7,
+     "scene": "none"
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Глава биржи садится перед камерой.",
+     "Глава биржи садится [перед камерой]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "sfx": "tick",
+   "cam": "shake",
+   "parts": [
+    [
+     "Включает запись.",
+     "Включает {запись}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Смотрит в объектив. И говорит шантажистам…",
+     "Смотрит в объектив. И говорит {шантажистам}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

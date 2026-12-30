@@ -1,0 +1,564 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шантаж на 20 миллионов",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шантаж на 20 миллионов — часть 1 из 3\nМай 2025-го. Крупнейшей криптобирже США приходит письмо: 20 миллионов долларов в биткоинах — или данные клиентов увидят все. Имена, адреса, фото паспортов 69 461 человека. Пароли целы — так откуда утечка? След ведёт в службу поддержки… а у клиентов начинают звонить телефоны.\nКак думаете, что будет дальше? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто держит деньги в крипте.\n\n#криминал #реальныеистории #truecrime #шантаж #хакеры #криптовалюта #мошенничество #биткоин",
+ "package": {
+  "title": "Шантаж на 20 миллионов — часть 1",
+  "source": "Coinbase insider data breach / $20M extortion (2025). Cross-checked 2026-12-30: Fortune 15.05.2025 (extortion email, $20M in bitcoin, threat to publish; data: addresses, phones, government IDs, partial bank & SSN; no log-in credentials or wallet access; <1% of monthly transacting users; bribed support agents in India, fired; $20M reward; working with US & international law enforcement); SecurityWeek 15.05.2025 (contact May 11 per SEC filing; names, addresses, phones, emails, last 4 SSN, masked bank numbers, ID images, balance snapshots; no passwords/2FA/private keys; rogue contractors in non-US support centers paid to copy data they could view; abuse detected months earlier, linked later; reimburse duped retail customers; new US support hub; cost estimate $180-400M; Armstrong: 'won't fund criminal activity'); Engadget 15/21.05.2025 (Maine AG filing: 69,461 customers, breach began 26.12.2024 and ran until 11.05.2025; $180-400M); Decrypt 15.05.2025 (India; Armstrong video: 'We are not going to pay your ransom', '$20 million award ... arrest and conviction', 'Now you have my answer'); The Block 27.12.2025 (former customer service agent arrested by Hyderabad Police; 69,461; Q2 cost $307M; 'Another one down and more still to come'; Indian police no public statement); CryptoSlate 28.12.2025 (arrest announced 27.12; $307M Q2 + $48M Q3 = $355M; Maine AG 69,461); Siasat 26-27.12.2025 (Hyderabad Police; cash offers to bribe employees to copy data from support tools; $20M reward fund). No names used (arrested person unnamed in sources; not convicted). Status used: last reliable report December 2025 — one former agent detained, no public charges or trial reported, organisers not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПЛАТИ|20 МИЛЛИОНОВ",
+   "subtitle": "США · 11.05.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 1.0,
+     "mode": "alert",
+     "text": "ПЛАТИ $20 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "Криптобирже приходит письмо: плати двадцать миллионов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 20,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "ВЫКУП",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "В биткоинах. Иначе данные клиентов увидят все.",
+     "В [биткоинах]. Иначе данные {увидят все}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sticker": "1. ПИСЬМО",
+   "sfx": "whoosh",
+   "info": {
+    "k": "date",
+    "d": 11,
+    "m": 5,
+    "year": 2025,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Одиннадцатое мая двадцать пятого года.",
+     "[11 мая 2025] года."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "info": null,
+   "sticker": null,
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Биржа — Койнбейс. Крупнейшая в Америке.",
+     "Биржа — [Coinbase]. Крупнейшая в [США]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "danger",
+   "sfx": "heart",
+   "props": [
+    {
+     "k": "idcard",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.0,
+     "text": "КЛИЕНТ",
+     "sub": "ДАННЫЕ ПОХИЩЕНЫ"
+    }
+   ],
+   "parts": [
+    [
+     "Шантажисты знают о клиентах всё.",
+     "Шантажисты знают о клиентах {всё}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ИМЯ",
+     "АДРЕС",
+     "ТЕЛЕФОН",
+     "ФОТО ПАСПОРТА"
+    ],
+    "done": 4,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Имена. Адреса. Телефоны. Фото паспортов.",
+     "Имена. Адреса. Телефоны. [Фото паспортов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "sfx": "tick",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 69461,
+    "label": "КЛИЕНТОВ В СПИСКЕ",
+    "y": 0.26
+   },
+   "figs": [
+    {
+     "k": "crowd",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "cool",
+     "n": 7
+    }
+   ],
+   "parts": [
+    [
+     "Под ударом — шестьдесят девять тысяч человек.",
+     "Под ударом — [69 461] человек."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [],
+   "bg": "vault",
+   "mood": "night",
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "lock",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но пароли целы. Ключи от кошельков — тоже.",
+     "Но [пароли целы]. [Ключи] от кошельков — тоже."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Как же данные ушли наружу?",
+     "Как данные {ушли наружу}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "Досмотри: ответ биржи удивит.",
+     "Ответ биржи {удивит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "frame": null,
+   "sticker": "2. СЛЕД",
+   "sfx": "whoosh",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.7,
+     "y": 0.62,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Безопасники смотрят назад.",
+     "Безопасники смотрят [назад]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 26,
+    "m": 12,
+    "year": 2024,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Утечка началась ещё двадцать шестого декабря.",
+     "Началась ещё [26 декабря 2024]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "4,5 МЕС.",
+    "label": "ДАННЫЕ УХОДЯТ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "parts": [
+    [
+     "Почти пять месяцев утечки.",
+     "Почти [5 месяцев] {утечки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "bg": "board",
+   "mood": "danger",
+   "sfx": "riser",
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "И след ведёт не к хакерам.",
+     "И след ведёт {не к хакерам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.28,
+     "s": 0.75,
+     "rim": "cool"
+    },
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.72,
+     "s": 0.75,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "mode": "ok",
+     "text": "ПОДДЕРЖКА"
+    }
+   ],
+   "parts": [
+    [
+     "Он ведёт в службу поддержки.",
+     "Он ведёт в [службу поддержки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.24,
+      "США"
+     ],
+     [
+      0.74,
+      0.3,
+      "ИНДИЯ"
+     ]
+    ],
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Агенты за рубежом, в Индии.",
+     "Агенты [за рубежом] — в [Индии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "mood": "danger",
+   "sfx": "heart",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "Им платят за копии данных клиентов.",
+     "Им {платят} за копии данных."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.4
+    }
+   ],
+   "bg": "black",
+   "stamp": "ПОДКУП",
+   "stamp_at": 0.25,
+   "parts": [
+    [
+     "Подкупленные агенты. Внутри компании.",
+     "Подкупленные агенты. {Внутри компании}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 2.2,
+     "text": "69 461 ИМЯ"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Теперь у кого-то есть список.",
+     "Теперь у кого-то есть {список}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "call",
+     "x": 0.7,
+     "y": 0.76,
+     "s": 0.7,
+     "mode": "incoming",
+     "name": "COINBASE",
+     "num": "СЛУЖБА ПОДДЕРЖКИ"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "И у клиента звонит телефон.",
+     "И у клиента {звонит телефон}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "frame": "close",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8,
+     "mode": "incoming",
+     "name": "COINBASE",
+     "num": "СЛУЖБА ПОДДЕРЖКИ"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "На экране — служба поддержки биржи.",
+     "На экране — {«поддержка биржи»}."
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

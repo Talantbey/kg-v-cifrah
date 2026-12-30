@@ -1,0 +1,488 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шантаж на 20 миллионов",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шантаж на 20 миллионов — часть 3 из 3\n«Мы не заплатим ваш выкуп» — и вместо выкупа биржа объявляет награду в 20 миллионов за помощь в аресте. Утечка обходится ей в сотни миллионов, обманутым клиентам обещают вернуть деньги. В декабре 2025-го полиция Хайдарабада задерживает бывшего агента поддержки. Приговора пока нет, заказчики не названы.\nА ты бы заплатил шантажистам? Да или нет 👇 Начало — в части 1.\nОтправь тому, кто думает, что его данные в безопасности.\n\n#криминал #реальныеистории #truecrime #шантаж #хакеры #криптовалюта #мошенничество #биткоин",
+ "package": {
+  "title": "Шантаж на 20 миллионов — часть 3",
+  "source": "Coinbase insider data breach / $20M extortion (2025). Cross-checked 2026-12-30: Fortune 15.05.2025 (extortion email, $20M in bitcoin, threat to publish; data: addresses, phones, government IDs, partial bank & SSN; no log-in credentials or wallet access; <1% of monthly transacting users; bribed support agents in India, fired; $20M reward; working with US & international law enforcement); SecurityWeek 15.05.2025 (contact May 11 per SEC filing; names, addresses, phones, emails, last 4 SSN, masked bank numbers, ID images, balance snapshots; no passwords/2FA/private keys; rogue contractors in non-US support centers paid to copy data they could view; abuse detected months earlier, linked later; reimburse duped retail customers; new US support hub; cost estimate $180-400M; Armstrong: 'won't fund criminal activity'); Engadget 15/21.05.2025 (Maine AG filing: 69,461 customers, breach began 26.12.2024 and ran until 11.05.2025; $180-400M); Decrypt 15.05.2025 (India; Armstrong video: 'We are not going to pay your ransom', '$20 million award ... arrest and conviction', 'Now you have my answer'); The Block 27.12.2025 (former customer service agent arrested by Hyderabad Police; 69,461; Q2 cost $307M; 'Another one down and more still to come'; Indian police no public statement); CryptoSlate 28.12.2025 (arrest announced 27.12; $307M Q2 + $48M Q3 = $355M; Maine AG 69,461); Siasat 26-27.12.2025 (Hyderabad Police; cash offers to bribe employees to copy data from support tools; $20M reward fund). No names used (arrested person unnamed in sources; not convicted). Status used: last reliable report December 2025 — one former agent detained, no public charges or trial reported, organisers not named."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ПЛАТИ|20 МИЛЛИОНОВ",
+   "subtitle": "США · 11.05.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.78,
+     "y": 0.55,
+     "s": 0.55,
+     "text": "$20 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "Шантажистам отвечают: двадцать миллионов — награда за вас.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "figs": [],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Двадцать пятый. Шантаж криптобиржи Койнбейс.",
+     "[2025]. Шантаж биржи [Coinbase]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": "1. ОТВЕТ",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.76,
+     "y": 0.6,
+     "s": 0.7,
+     "scene": "none"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Глава биржи записывает видео.",
+     "Глава биржи записывает [видео]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "frame": "close",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.95,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "«Мы не заплатим ваш выкуп».",
+     "«Мы {не заплатим} ваш выкуп»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 20,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "НАГРАДА",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Вместо выкупа — фонд на двадцать миллионов.",
+     "Вместо выкупа — фонд на [$20 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "wanted",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.6,
+     "text": "$20 000 000"
+    }
+   ],
+   "parts": [
+    [
+     "За сведения, которые приведут к аресту.",
+     "За сведения, что приведут к [аресту]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "bg": "court",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И к приговору.",
+     "И к [приговору]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "parts": [
+    [
+     "«Теперь вы знаете мой ответ».",
+     "«Теперь вы знаете [мой ответ]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "sfx": "riser",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Но платить всё равно придётся. Только не им.",
+     "Платить придётся. Только {не им}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "sticker": "2. ЦЕНА",
+   "props": [
+    {
+     "k": "transfer",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.72,
+     "amount": "ВОЗВРАТ",
+     "dest": "КЛИЕНТУ",
+     "status": "КОМПЕНСАЦИЯ"
+    }
+   ],
+   "parts": [
+    [
+     "Обманутым обещают вернуть деньги.",
+     "Обманутым клиентам — [вернуть деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 307,
+    "pre": "$",
+    "suf": " МЛН",
+    "label": "РАСХОДЫ БИРЖИ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "За квартал — триста семь миллионов.",
+     "За один квартал — [$307 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "×15",
+    "label": "БОЛЬШЕ ВЫКУПА",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "В пятнадцать раз больше выкупа.",
+     "В [15 раз] больше выкупа."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "3. ИНДИЯ",
+   "mood": "danger",
+   "sfx": "heart",
+   "bg": "map",
+   "props": [],
+   "parts": [
+    [
+     "А в декабре — новость из Индии.",
+     "А в декабре — новость из [Индии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "street",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.65,
+     "s": 0.8,
+     "rim": "red",
+     "dir": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.82,
+     "y": 0.86,
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "parts": [
+    [
+     "Хайдарабад. Задержан бывший агент поддержки.",
+     "[Хайдарабад]. Задержан бывший {агент поддержки}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "fx": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.4
+    }
+   ],
+   "figs": [],
+   "bg": "black",
+   "parts": [
+    [
+     "Его подозревают в связи с утечкой.",
+     "Его {подозревают} в связи с утечкой."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.72,
+     "name": "COINBASE CEO",
+     "msgs": [
+      [
+       "Ещё один пойман.",
+       "in"
+      ],
+      [
+       "И это не последний.",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Глава биржи пишет: «Ещё один пойман».",
+     "«Ещё один [пойман]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.2,
+   "bg": "board",
+   "parts": [
+    [
+     "«И это не последний».",
+     "«И это {не последний}»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "12.2025",
+    "label": "ПОСЛЕДНИЕ ДАННЫЕ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Последние известия — декабрь двадцать пятого.",
+     "Последние известия — [декабрь 2025]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Приговора нет. Заказчики не названы.",
+     "Приговора {нет}. Заказчики {не названы}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "bg": "court",
+   "figs": [],
+   "parts": [
+    [
+     "Задержанный считается невиновным до суда.",
+     "Невиновен, пока [суд] не решит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А ты бы заплатил шантажистам? Пиши: да или нет.",
+     "Заплатил бы? Пиши: [да] или [нет]."
+    ]
+   ]
+  }
+ ]
+}
