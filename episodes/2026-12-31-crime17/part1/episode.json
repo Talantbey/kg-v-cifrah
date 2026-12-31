@@ -1,0 +1,544 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шедевр над диваном",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шедевр над диваном — часть 1 из 3\nАргентина, август 2025-го. Голландские журналисты открывают объявление о продаже дома в Мар-дель-Плате — и видят на фото портрет, пропавший больше 80 лет назад. Через несколько часов объявление исчезает, а к дому едет полиция.\nКак думаете, что полиция найдёт на стене? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #искусство #кражакартины #аргентина #расследование #новости",
+ "package": {
+  "title": "Шедевр над диваном — часть 1",
+  "source": "Nazi-looted 'Portrait of a Lady' (Goudstikker collection, Amsterdam; forced sale 1940) found in a real-estate ad of the Mar del Plata house of the daughter of Friedrich Kadgien (Göring's financial adviser, fled to Argentina). Cross-checked 2026-12-31: Times of Israel 27.08.2025 (AD reporters; ad on Robles Casas & Campos site, portrait above a green sofa; ad pulled; Goudstikker died fleeing by sea 1940; forced sale of ~1000 works to Nazis incl. Göring; Kadgien adviser to Göring, fled to Argentina with paintings) + Times of Israel/AFP 03.09.2025 (4 searches on Mon 1 Sep, painting not found, 2 other 19th-c. artworks seized at the other daughter's home, house arrest 3 days, Interpol joined, collection >1000) + Euronews/AP 04.09.2025 (spotted in online ad, ad vanished within hours of AD story, raid found nothing, detained for concealment and obstruction, family handed painting over Wed 3 Sep at Mar del Plata federal court, 'missing for 80 years') + Art in Context 05.09.2026 (AD published 25.08.2025, Interpol report 25.08, search 26.08 found portrait removed and replaced; 4 properties 01.09 + house arrest; lawyer surrendered it 03.09; Jan 2026 experts: Giacomo Ceruti, not Ghislandi; 04.09.2026 judge approved agreement: proceedings suspended 2 years, not an acquittal, 2.4m pesos each to a maternal-children's hospital cooperative, renounced claim, return to heir) + ArtDependence 15.01.2026 (Ceruti; up to EUR 250k; tapestry replaced portrait; handed over after house arrest) + The Art Newspaper 07.09.2026 (aggravated concealment; agreement suspending proceedings, avoided trial; ~EUR 250k; heir = widow of dealer's only son; may be shown in Argentina first) + Buenos Aires Herald 07.09.2026 (plea bargain to avoid trial, 2 years probation, AR$4.8m donation to a hospital, Ceruti, showing in Argentina before return to the Netherlands). Status as of Sept 2026 (no later report found). Unconvicted couple and victims not named in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШЕДЕВР|НАД ДИВАНОМ",
+   "subtitle": "МАР-ДЕЛЬ-ПЛАТА · 25.08.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "study",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.655,
+     "s": 0.42
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Дом продают. А над диваном — краденый шедевр.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "listing",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6,
+     "zoom": true
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "80+ ЛЕТ",
+    "label": "В РОЗЫСКЕ",
+    "y": 0.2
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Его ищут больше восьмидесяти лет.",
+     "Его ищут больше [80 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: через сутки картина исчезнет снова.",
+     "Через сутки она {исчезнет снова}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ПОРТРЕТ",
+   "bg": "city",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1940",
+    "label": "АМСТЕРДАМ",
+    "y": 0.22
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Амстердам, сороковой год.",
+     "[Амстердам], [1940]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "mood": "danger",
+   "fx": [
+    "fog"
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.6,
+     "move": 70,
+     "rim": "red",
+     "acc": [
+      "coat",
+      "hat"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.05,
+     "s": 0.55,
+     "move": 70,
+     "rim": "red",
+     "acc": [
+      "coat",
+      "hat"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "В город входят нацисты.",
+     "В город входят {нацисты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "mood": "night",
+   "fx": [],
+   "figs": [],
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.8
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Известный арт-дилер бежит на корабле.",
+     "Арт-дилер {бежит} на корабле."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "sfx": "thunder",
+   "parts": [
+    [
+     "И погибает в пути.",
+     "И {погибает} в пути."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "museum",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1000,
+    "label": "КАРТИН",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "А его коллекция — около тысячи картин.",
+     "Коллекция — около [1000] картин."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.3,
+     "y": 0.55,
+     "s": 0.45
+    },
+    {
+     "k": "frame",
+     "x": 0.7,
+     "y": 0.55,
+     "s": 0.45
+    }
+   ],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.6,
+     "rim": "red",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "stamp": "ПРОДАНО",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Её распродают за бесценок. Нацистам.",
+     "За бесценок. {Нацистам}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "stamp": null,
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.65
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "XVIII ВЕК",
+    "label": "ПОРТРЕТ ДАМЫ",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Среди картин — портрет дамы.",
+     "Среди картин — [портрет дамы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "road",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.62,
+     "move": 70,
+     "rim": "red",
+     "acc": [
+      "hat",
+      "coat",
+      "briefcase"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Его получает финансист из окружения Геринга.",
+     "Финансист из окружения {Геринга}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "figs": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.58,
+      0.14,
+      "АМСТЕРДАМ"
+     ],
+     [
+      0.36,
+      0.38,
+      "АРГЕНТИНА"
+     ]
+    ],
+    "label": "ПОСЛЕ ВОЙНЫ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "После войны он бежит в Аргентину.",
+     "После войны — в [Аргентину]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но спустя десятилетия его выдаст одно фото.",
+     "Его выдаст {одно фото}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ОБЪЯВЛЕНИЕ",
+   "mood": "night",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "mode": "code"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Журналисты идут по его следу.",
+     "[Журналисты] идут по следу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "villa",
+   "props": [],
+   "parts": [
+    [
+     "Дом его дочери выставлен на продажу.",
+     "Дом дочери {продают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "listing",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6,
+     "zoom": true
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Над диваном — тот самый портрет.",
+     "Над диваном — {тот самый портрет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "frame": null,
+   "props": [
+    {
+     "k": "listing",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6,
+     "removed": true,
+     "removed_at": 0.4
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Газета пишет о находке — и объявление исчезает.",
+     "Статья в газете — и объявление {удалено}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОБЫСК",
+   "bg": "villa",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.9,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.6,
+     "move": 60,
+     "rim": "red"
+    }
+   ],
+   "parts": [
+    [
+     "Наутро полиция уже у дома.",
+     "Наутро {полиция} у дома."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "study",
+   "fx": [],
+   "props": [
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.12,
+     "s": 0.62,
+     "move": 80,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Они входят в гостиную.",
+     "Они входят в {гостиную}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.82
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Вот диван. Над ним — стена.",
+     "Вот диван. Над ним — {стена}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "cam": "shake",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.7,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Полицейский поднимает глаза. А там…",
+     "Поднимает глаза. {А там…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

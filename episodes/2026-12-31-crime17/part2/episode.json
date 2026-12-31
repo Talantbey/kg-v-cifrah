@@ -1,0 +1,506 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шедевр над диваном",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шедевр над диваном — часть 2 из 3\nНад диваном вместо портрета — гобелен. Четыре обыска, две изъятые картины, домашний арест для дочери нацистского чиновника и её мужа — а главного полотна всё нет. Пока в прокуратуру не приходит адвокат пары.\nВаша версия — что он принёс? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит детективы.\n\n#криминал #реальныеистории #truecrime #искусство #кражакартины #аргентина #расследование #новости",
+ "package": {
+  "title": "Шедевр над диваном — часть 2",
+  "source": "Nazi-looted 'Portrait of a Lady' (Goudstikker collection, Amsterdam; forced sale 1940) found in a real-estate ad of the Mar del Plata house of the daughter of Friedrich Kadgien (Göring's financial adviser, fled to Argentina). Cross-checked 2026-12-31: Times of Israel 27.08.2025 (AD reporters; ad on Robles Casas & Campos site, portrait above a green sofa; ad pulled; Goudstikker died fleeing by sea 1940; forced sale of ~1000 works to Nazis incl. Göring; Kadgien adviser to Göring, fled to Argentina with paintings) + Times of Israel/AFP 03.09.2025 (4 searches on Mon 1 Sep, painting not found, 2 other 19th-c. artworks seized at the other daughter's home, house arrest 3 days, Interpol joined, collection >1000) + Euronews/AP 04.09.2025 (spotted in online ad, ad vanished within hours of AD story, raid found nothing, detained for concealment and obstruction, family handed painting over Wed 3 Sep at Mar del Plata federal court, 'missing for 80 years') + Art in Context 05.09.2026 (AD published 25.08.2025, Interpol report 25.08, search 26.08 found portrait removed and replaced; 4 properties 01.09 + house arrest; lawyer surrendered it 03.09; Jan 2026 experts: Giacomo Ceruti, not Ghislandi; 04.09.2026 judge approved agreement: proceedings suspended 2 years, not an acquittal, 2.4m pesos each to a maternal-children's hospital cooperative, renounced claim, return to heir) + ArtDependence 15.01.2026 (Ceruti; up to EUR 250k; tapestry replaced portrait; handed over after house arrest) + The Art Newspaper 07.09.2026 (aggravated concealment; agreement suspending proceedings, avoided trial; ~EUR 250k; heir = widow of dealer's only son; may be shown in Argentina first) + Buenos Aires Herald 07.09.2026 (plea bargain to avoid trial, 2 years probation, AR$4.8m donation to a hospital, Ceruti, showing in Argentina before return to the Netherlands). Status as of Sept 2026 (no later report found). Unconvicted couple and victims not named in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШЕДЕВР|НАД ДИВАНОМ",
+   "subtitle": "МАР-ДЕЛЬ-ПЛАТА · 25.08.2025",
+   "status": "АРЕСТ",
+   "bg": "study",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.655,
+     "s": 0.42,
+     "tapestry": true
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Над диваном вместо шедевра висит гобелен.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "villa",
+   "fx": [
+    "siren"
+   ],
+   "props": [
+    {
+     "k": "police",
+     "x": 0.75,
+     "y": 0.9,
+     "s": 0.6
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.6,
+     "move": 60,
+     "rim": "red"
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Аргентина. Полиция ищет портрет, украденный нацистами.",
+     "Полиция ищет портрет, {украденный нацистами}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.655,
+     "s": 0.42,
+     "tapestry": true
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "stamp": "ПУСТО",
+   "stamp_at": 0.45,
+   "cam": "shake",
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Но картины в доме уже нет.",
+     "Но картины {уже нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: через неделю всё перевернётся.",
+     "Через [неделю] всё {перевернётся}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ХОЗЯЕВА",
+   "bg": "villa",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 0.62,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.66,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Хозяйка дома — дочь того самого чиновника.",
+     "Хозяйка — [дочь чиновника]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "board",
+   "figs": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Версия следствия: картину спрятали.",
+     "Версия следствия: картину {спрятали}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но у семьи не один дом.",
+     "Но у семьи — {не один дом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЧЕТЫРЕ АДРЕСА",
+   "bg": "map",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "4",
+    "label": "ОБЫСКА",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Первое сентября. Четыре обыска за день.",
+     "[1 сентября]. [4] обыска за день."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "street",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "walk",
+     "x": 0.2,
+     "s": 0.55,
+     "move": 60,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "В доме второй дочери — старые картины.",
+     "У второй дочери — {старые картины}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "figs": [],
+   "props": [
+    {
+     "k": "frame",
+     "x": 0.32,
+     "y": 0.6,
+     "s": 0.45,
+     "empty": false
+    },
+    {
+     "k": "frame",
+     "x": 0.68,
+     "y": 0.6,
+     "s": 0.45,
+     "empty": false
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "2",
+    "label": "ИЗЪЯТО",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Две из них изымают на экспертизу.",
+     "[2] картины — на экспертизу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "study",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.655,
+     "s": 0.42,
+     "tapestry": true
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Но главного портрета нигде нет.",
+     "Но главного портрета {нигде нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. АРЕСТ",
+   "bg": "villa",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.42,
+     "s": 0.62,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.66,
+     "rim": "red"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.85,
+     "s": 0.66,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Пару отправляют под домашний арест.",
+     "Пара — под {домашний арест}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия — укрывательство краденого.",
+     "Версия следствия — {укрывательство}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "К поискам подключается Интерпол.",
+     "К поискам — [Интерпол]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "timer",
+    "from": "72:00",
+    "to": "48:00",
+    "label": "ДОМАШНИЙ АРЕСТ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Домашний арест — на трое суток.",
+     "Арест — на [72 часа]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "clock",
+    "time": "23:59",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Часы идут. Картины нет.",
+     "Часы идут. {Картины нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут защита делает ход.",
+     "И тут — {ход защиты}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 3,
+    "m": "СЕНТЯБРЬ",
+    "year": 2025,
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Третье сентября. Прокуратура.",
+     "[3 сентября]. Прокуратура."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.15,
+     "s": 0.62,
+     "move": 80,
+     "rim": "cool",
+     "acc": [
+      "tie",
+      "briefcase"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Туда приходит адвокат пары.",
+     "Приходит {адвокат пары}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.45,
+     "s": 0.66,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И приходит он не с пустыми руками.",
+     "Он {не с пустыми руками}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "danger",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "door",
+     "x": 0.7,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Он входит к прокурорам. И передаёт им…",
+     "Входит. И передаёт им{…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

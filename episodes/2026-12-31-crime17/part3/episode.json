@@ -1,0 +1,482 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Шедевр над диваном",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Шедевр над диваном — часть 3 из 3\nСемья сама отдаёт портрет, вывезенный нацистами из Амстердама. Эксперты называют другого автора, а в сентябре 2026-го суд в Мар-дель-Плате одобряет сделку: пара отказывается от картины, дело приостановлено на два года, приговора нет. Портрет вернут наследнице владельца.\nСправедливо или слишком мягко? Ваш ответ 👇 Начало — в части 1.\nОтправь тому, кто следит за громкими делами.\n\n#криминал #реальныеистории #truecrime #искусство #кражакартины #аргентина #расследование #новости",
+ "package": {
+  "title": "Шедевр над диваном — часть 3",
+  "source": "Nazi-looted 'Portrait of a Lady' (Goudstikker collection, Amsterdam; forced sale 1940) found in a real-estate ad of the Mar del Plata house of the daughter of Friedrich Kadgien (Göring's financial adviser, fled to Argentina). Cross-checked 2026-12-31: Times of Israel 27.08.2025 (AD reporters; ad on Robles Casas & Campos site, portrait above a green sofa; ad pulled; Goudstikker died fleeing by sea 1940; forced sale of ~1000 works to Nazis incl. Göring; Kadgien adviser to Göring, fled to Argentina with paintings) + Times of Israel/AFP 03.09.2025 (4 searches on Mon 1 Sep, painting not found, 2 other 19th-c. artworks seized at the other daughter's home, house arrest 3 days, Interpol joined, collection >1000) + Euronews/AP 04.09.2025 (spotted in online ad, ad vanished within hours of AD story, raid found nothing, detained for concealment and obstruction, family handed painting over Wed 3 Sep at Mar del Plata federal court, 'missing for 80 years') + Art in Context 05.09.2026 (AD published 25.08.2025, Interpol report 25.08, search 26.08 found portrait removed and replaced; 4 properties 01.09 + house arrest; lawyer surrendered it 03.09; Jan 2026 experts: Giacomo Ceruti, not Ghislandi; 04.09.2026 judge approved agreement: proceedings suspended 2 years, not an acquittal, 2.4m pesos each to a maternal-children's hospital cooperative, renounced claim, return to heir) + ArtDependence 15.01.2026 (Ceruti; up to EUR 250k; tapestry replaced portrait; handed over after house arrest) + The Art Newspaper 07.09.2026 (aggravated concealment; agreement suspending proceedings, avoided trial; ~EUR 250k; heir = widow of dealer's only son; may be shown in Argentina first) + Buenos Aires Herald 07.09.2026 (plea bargain to avoid trial, 2 years probation, AR$4.8m donation to a hospital, Ceruti, showing in Argentina before return to the Netherlands). Status as of Sept 2026 (no later report found). Unconvicted couple and victims not named in the video."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ШЕДЕВР|НАД ДИВАНОМ",
+   "subtitle": "МАР-ДЕЛЬ-ПЛАТА · 25.08.2025",
+   "status": "СУД",
+   "bg": "office",
+   "mood": "night",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.3,
+     "s": 0.62,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.64,
+     "y": 0.58,
+     "s": 0.45
+    }
+   ],
+   "parts": [
+    [
+     "Адвокат сам приносит прокурорам краденый портрет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "listing",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6,
+     "zoom": true
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Аргентина. Краденый нацистами шедевр нашли в объявлении.",
+     "Шедевр нашли в {объявлении} о продаже дома."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    }
+   ],
+   "stamp": "НАЙДЕН",
+   "stamp_at": 0.4,
+   "cam": "shake",
+   "parts": [
+    [
+     "И вот семья отдаёт его сама.",
+     "Семья {отдаёт} его сама."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "stamp": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: эксперты удивят ещё раз.",
+     "Эксперты [удивят] ещё раз."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЭКСПЕРТИЗА",
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "ГИСЛАНДИ?",
+    "label": "АВТОР ПО КАТАЛОГУ",
+    "y": 0.2
+   },
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.5
+    },
+    {
+     "k": "magnifier",
+     "x": 0.64,
+     "y": 0.72,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Автором считали итальянца Гисланди.",
+     "Автор — [Гисланди]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ЧЕРУТИ",
+    "label": "НАСТОЯЩИЙ АВТОР",
+    "y": 0.2
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "В январе вердикт: автор — Джакомо Черути.",
+     "[Январь 2026]: автор — [Черути]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 250000,
+    "suf": " €",
+    "label": "ОЦЕНКА",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Оценка — около двухсот пятидесяти тысяч евро.",
+     "Оценка — около [250 тыс. €]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но что будет с теми, кто его прятал?",
+     "А что с теми, {кто прятал}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СУД",
+   "bg": "court",
+   "props": [],
+   "mood": "night",
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.58,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.62,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Дочь чиновника и её муж — обвиняемые.",
+     "Дочь и муж — {обвиняемые}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Обвинение — укрывательство краденого искусства.",
+     "Обвинение — {укрывательство}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "date",
+    "d": 4,
+    "m": "СЕНТЯБРЬ",
+    "year": 2026,
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Сентябрь двадцать шестого. Суд.",
+     "[Сентябрь 2026]. Суд."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0,
+     "text": "СОГЛАШЕНИЕ"
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.25,
+     "s": 0.55,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.6,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Пара заключает сделку с обвинением.",
+     "Пара идёт на [сделку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "list",
+    "items": [
+     "ОТКАЗ ОТ КАРТИНЫ",
+     "2 ГОДА НАДЗОРА",
+     "ДЕНЬГИ БОЛЬНИЦЕ"
+    ],
+    "done": 0,
+    "active": 1,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Первое: отказ от любых прав на картину.",
+     "1. {Отказ} от прав на картину."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ОТКАЗ ОТ КАРТИНЫ",
+     "2 ГОДА НАДЗОРА",
+     "ДЕНЬГИ БОЛЬНИЦЕ"
+    ],
+    "done": 0,
+    "active": 2,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Второе: два года под надзором.",
+     "2. [2 года] под надзором."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "list",
+    "items": [
+     "ОТКАЗ ОТ КАРТИНЫ",
+     "2 ГОДА НАДЗОРА",
+     "ДЕНЬГИ БОЛЬНИЦЕ"
+    ],
+    "done": 0,
+    "active": 3,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Третье: пожертвование больнице.",
+     "3. Пожертвование [больнице]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "court",
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Это не оправдание. Но и не приговор.",
+     "Не {оправдание}. И не {приговор}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "mood": "night",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    }
+   ],
+   "stamp": "ВЕРНУТЬ",
+   "stamp_at": 0.45,
+   "parts": [
+    [
+     "А портрет вернут наследнице владельца.",
+     "Портрет вернут [наследнице]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.4
+    }
+   ],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 5,
+     "x": 0.5,
+     "s": 0.4,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Сначала его покажут в Аргентине.",
+     "Сначала — показ в [Аргентине]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "mallet",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "На сентябрь двадцать шестого — дело приостановлено.",
+     "[Сентябрь 2026] — дело {приостановлено}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "study",
+   "figs": [],
+   "props": [
+    {
+     "k": "portrait",
+     "x": 0.5,
+     "y": 0.655,
+     "s": 0.42
+    },
+    {
+     "k": "sofa",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Справедливо или слишком мягко? Пиши в комментариях.",
+     "[Справедливо] или {слишком мягко}? Пиши!"
+    ]
+   ]
+  }
+ ]
+}

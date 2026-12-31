@@ -9252,3 +9252,50 @@ def pr_bales(c, x, y, s, t, o):
 
 
 PROPS.update(narcosub=pr_narcosub, bales=pr_bales)
+
+
+# --- crime17 2026-12-31: «Шедевр над диваном» (Nazi-looted portrait in a Mar del Plata real-estate ad) -----------
+def pr_listing(c, x, y, s, t, o):
+    """Smartphone showing a real-estate ad: «ПРОДАЁТСЯ ДОМ» bar, a living-room photo with a gold-framed portrait over a
+    green sofa, text lines and a button; y = centre. o.tapestry: a tapestry hangs instead of the portrait;
+    o.zoom: a pulsing red circle around the portrait; o.removed: «ОБЪЯВЛЕНИЕ УДАЛЕНО» covers the screen (fades in
+    after o.removed_at s, default 0.3); o.text: caption under the phone."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 440, C["yel"], 0.16)
+    src(c, "#0B0E14"); rrect(c, -200, -390, 400, 780, 50); c.fill()
+    c.set_line_width(5); src(c, "#3A4250"); rrect(c, -200, -390, 400, 780, 50); c.stroke()
+    c.save(); rrect(c, -180, -360, 360, 720, 32); c.clip()
+    src(c, "#F2EEE6"); c.paint()
+    src(c, "#1F6E5A"); c.rectangle(-180, -360, 360, 90); c.fill()
+    label(c, "ПРОДАЁТСЯ ДОМ", 0, -312, 38, "#FFFFFF", HEADF, shadow=False)
+    # photo of the living room
+    c.save(); c.rectangle(-165, -255, 330, 300); c.clip()
+    g = cairo.LinearGradient(0, -255, 0, 45); g.add_color_stop_rgb(0, *hexc("#D8C29A")[:3]); g.add_color_stop_rgb(1, *hexc("#B79E74")[:3])
+    c.set_source(g); c.paint()
+    src(c, "#8C6E4A"); c.rectangle(-165, 0, 330, 45); c.fill()
+    pr_portrait(c, 0, -150, 0.3, t, {"glow": False, "tapestry": o.get("tapestry")})
+    pr_sofa(c, 0, 30, 0.42, t, {})
+    if o.get("zoom") and not o.get("tapestry"):
+        k = 0.5 + 0.5 * math.sin(t * 6)
+        src(c, C["red"], 0.6 + 0.4 * k); c.set_line_width(7); c.arc(0, -150, 105 + 6 * k, 0, 6.3); c.stroke()
+    c.restore()
+    for i, w_ in enumerate((300, 240, 280, 180)):
+        src(c, "#B9B2A6"); rrect(c, -150, 75 + i * 42, w_, 18, 9); c.fill()
+    src(c, "#1F6E5A"); rrect(c, -150, 255, 300, 64, 18); c.fill()
+    label(c, "ПОДРОБНЕЕ", 0, 288, 30, "#FFFFFF", HEADF, shadow=False)
+    if o.get("removed"):
+        a = sm(p(t, float(o.get("removed_at", 0.3)), 0.35))
+        src(c, "#14080A", 0.93 * a); c.paint()
+        if a > 0.05:
+            src(c, C["red"], a); c.arc(0, -60, 70, 0, 6.3); c.set_line_width(12); c.stroke()
+            c.move_to(-48, -108); c.line_to(48, -12); c.stroke()
+            label(c, "ОБЪЯВЛЕНИЕ", 0, 60, 40, "#FFFFFF", HEADF, a=a, shadow=False)
+            label(c, "УДАЛЕНО", 0, 110, 46, C["red"], HEADF, a=a, shadow=False)
+    c.restore()
+    src(c, "#05070D"); rrect(c, -50, -378, 100, 22, 11); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 480, 56, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(listing=pr_listing)
