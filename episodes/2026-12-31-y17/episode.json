@@ -1,0 +1,569 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Подлодка с 9 тоннами",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "Посреди Атлантики, в шторм, полиция Португалии остановила самодельную полупогружную лодку — внутри было почти 9 тонн кокаина 🌊\nЭто крупнейший улов кокаина в истории страны. Четверых членов экипажа задержали, а сама лодка ушла на дно вместе с частью груза. О приговоре пока не сообщалось.\nНайдут ли тех, кто отправил лодку? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кокаин #контрабанда #Португалия #Азоры #подлодка",
+ "youtube": {
+  "title": "Посреди океана нашли подлодку — внутри 9 тонн кокаина 🌊 #shorts",
+  "tags": [
+   "подлодка",
+   "наркоподлодка",
+   "кокаин",
+   "контрабанда",
+   "Азорские острова",
+   "Португалия",
+   "рекорд",
+   "шторм",
+   "полиция",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Operation Adamastor, Portugal, 23–24.01.2026: semi-submersible ('narco sub') stopped ~230 nautical miles from the Azores in storm conditions; ~9 t (NCA: 8.8 t) of cocaine in 300 bales; 4 crew (3 Colombians, 1 Venezuelan) arrested; the vessel sank with 35 bales, 265 recovered; biggest cocaine seizure ever in Portugal; PJ with Navy, Air Force, UK NCA, US DEA/JIATF-S via MAOC-N; 'hundreds of millions of euros'. No verdict reported (YouTube y17). Crew not convicted — no names.",
+  "source": "Checked 2026-12-31: CBS News/AFP 26.01.2026 'Narco sub sinks with drugs on board after record amount of cocaine seized off the Azores' (nearly 9 t, 300 packages, sank with 35, 3 Colombians + 1 Venezuelan, ~230 nm, biggest seizure ever in Portugal, navy/air force/UK/US help, difficult weather); Euronews 26.01.2026 (nearly nine tonnes, 230 nm, 300 packages, 35 sank, 'hundreds of millions of euros', originated in Latin America); UK NCA 27.01.2026 'NCA helps stop £710m worth of cocaine entering Europe' (8.8 t, 300 bales, stopped Saturday in storm conditions in international waters ~230 nm from the Azores, four men arrested, MAOC-N, DEA, JIATF-S); Renascença 25.01.2026 (Operação Adamastor, PJ/UNCTE, 300 fardos, 3 Colombians + 1 Venezuelan, to appear at Ponta Delgada court, DIAP Açores); Notícias ao Minuto 25.01.2026 (PJ director Artur Vaz: near nine tonnes, 265 bales recovered, 35 sank, homemade craft with much technology, very adverse sea); Semana (Colombia) Jan 2026 (likely sailed from Colombia, largest ever seizure, crew rescued before sinking). No verdict found 2026-12-31."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "9 ТОНН|В ПОДЛОДКЕ",
+   "subtitle": "АЗОРСКИЕ ОСТРОВА · 24.01.2026",
+   "status": "АРЕСТ",
+   "bg": "sea",
+   "beach": false,
+   "mood": "night",
+   "fx": [
+    "rain"
+   ],
+   "figs": [],
+   "props": [
+    {
+     "k": "narcosub",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.05,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "В самодельной подлодке — почти девять тонн кокаина.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "bales",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4,
+     "rows": 3
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "РЕКОРД",
+    "label": "ДЛЯ ВСЕЙ ПОРТУГАЛИИ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это рекорд для всей Португалии.",
+     "Это [рекорд] для всей Португалии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А в финале лодка уйдёт на дно.",
+     "А в финале лодка уйдёт {на дно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "sticker": "1. ОКЕАН",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 24,
+    "m": "ЯНВАРЯ",
+    "year": 2026,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Атлантический океан. Январь.",
+     "Атлантический океан. [Январь 2026]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "narcosub",
+     "x": 0.42,
+     "y": 0.78,
+     "s": 1.05,
+     "move": 30
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "По волнам ползёт странная лодка.",
+     "По волнам ползёт {странная} лодка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "Над водой — только узкая спина.",
+     "Над водой — только узкая {спина}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "radius",
+    "x": 0.5,
+    "yy": 0.28,
+    "label": "РАДАР"
+   },
+   "parts": [
+    [
+     "Её почти не видно на радаре.",
+     "Её почти {не видно} на радаре."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.22,
+      0.38,
+      "ЛАТ. АМЕРИКА"
+     ],
+     [
+      0.72,
+      0.16,
+      "АЗОРЫ"
+     ]
+    ],
+    "label": "МАРШРУТ",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Она идёт из Латинской Америки.",
+     "Идёт из [Латинской Америки]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "info": {
+    "k": "people",
+    "n": 4,
+    "label": "ЭКИПАЖ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "narcosub",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.05
+    }
+   ],
+   "parts": [
+    [
+     "На борту — четверо мужчин.",
+     "На борту — [4] мужчин."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ШТОРМ",
+   "info": null,
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "mood": "danger",
+   "sfx": "thunder",
+   "cam": "shake",
+   "parts": [
+    [
+     "А в океане бушует шторм.",
+     "А в океане бушует {шторм}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "230",
+    "label": "МОРСКИХ МИЛЬ ДО АЗОР",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "До Азорских островов — двести тридцать миль.",
+     "До Азорских островов — [230] миль."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "info": null,
+   "fx": [
+    "rain"
+   ],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.75,
+     "y": 0.8,
+     "s": 0.55,
+     "dir": -1
+    },
+    {
+     "k": "narcosub",
+     "x": 0.25,
+     "y": 0.82,
+     "s": 0.55
+    }
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Полиция, флот и авиация идут на перехват.",
+     "Полиция, флот и авиация — на {перехват}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.4,
+   "parts": [
+    [
+     "Экипаж задерживают.",
+     "Экипаж {задерживают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "bales",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "n": 4,
+     "rows": 3,
+     "text": "300"
+    }
+   ],
+   "parts": [
+    [
+     "А внутри — триста тюков.",
+     "А внутри — [300] тюков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "beach": false,
+   "fx": [
+    "rain"
+   ],
+   "props": [
+    {
+     "k": "narcosub",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.05,
+     "xray": true
+    }
+   ],
+   "parts": [
+    [
+     "Груз начинают вытаскивать.",
+     "Груз начинают {вытаскивать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ДНО",
+   "mood": "danger",
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "props": [
+    {
+     "k": "narcosub",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.05,
+     "sink": true
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "И тут лодка начинает тонуть.",
+     "И тут лодка начинает {тонуть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "bales",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "n": 3,
+     "rows": 2,
+     "wet": true
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 35,
+    "label": "ТЮКОВ УШЛИ НА ДНО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "С ней на дно уходят тридцать пять тюков.",
+     "На дно уходят [35] тюков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "265",
+    "label": "ТЮКОВ СПАСЛИ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "bales",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "n": 4,
+     "rows": 3
+    }
+   ],
+   "parts": [
+    [
+     "Остальные двести шестьдесят пять достали.",
+     "Остальные [265] — достали."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "СОТНИ МЛН €",
+    "label": "ЦЕНА ГРУЗА",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Такой груз стоит сотни миллионов евро.",
+     "Это [сотни миллионов] евро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.2,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.6,
+     "s": 0.6,
+     "rim": "cool"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.8,
+     "s": 0.6,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Задержаны трое колумбийцев и венесуэлец.",
+     "Задержаны [3] колумбийца и венесуэлец."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Дело ведёт прокуратура Азорских островов.",
+     "Дело ведёт прокуратура [Азор]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8,
+     "hit": true
+    }
+   ],
+   "parts": [
+    [
+     "О приговоре пока не сообщалось.",
+     "О приговоре {пока не сообщалось}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли тех, кто отправил лодку? Пиши: да или нет.",
+     "Найдут заказчиков? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

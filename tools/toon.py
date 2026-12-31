@@ -9167,3 +9167,88 @@ def pr_bushgun(c, x, y, s, t, o):
 
 
 PROPS.update(sheets=pr_sheets, pole=pr_pole, saw=pr_saw, bushgun=pr_bushgun)
+
+
+def pr_narcosub(c, x, y, s, t, o):
+    """Low homemade drug-smuggling semi-submersible ("narco sub") in side view: a long grey-green fibreglass hull that
+    barely rises above the waves, a small cockpit hump with a slit window, an exhaust pipe and an antenna; y = water line.
+    o.dir: 1|-1; o.xray: the hull turns see-through and shows stacked bales inside (yellow glow); o.sink: from 0.2 s the
+    hull tilts nose-down and slides under the water line over ~1.6 s (only the part above the water is drawn);
+    o.wake: white foam trail behind it (default True)."""
+    d = o.get("dir", 1)
+    k = sm(p(t, 0.2, 1.8)) if o.get("sink") else 0.0
+    c.save(); c.translate(x, y + 5 * math.sin(t * 1.6)); c.scale(s * d, s)
+    # clip to above the water line
+    c.save(); c.rectangle(-900, -600, 1800, 600 - 4); c.clip()
+    c.translate(0, 150 * k); c.rotate(0.22 * k)
+    hull = "#3E5048"
+    src(c, hull)
+    c.move_to(-470, 0); c.curve_to(-470, -40, -420, -62, -340, -66); c.line_to(300, -66)
+    c.curve_to(400, -64, 470, -40, 520, 0); c.close_path(); c.fill()
+    # cockpit hump
+    c.move_to(-120, -64); c.curve_to(-100, -130, 40, -132, 70, -64); c.close_path(); c.fill()
+    src(c, "#0B0F12"); rrect(c, -60, -112, 90, 16, 6); c.fill()
+    glow(c, -15, -104, 40, C["warm"], 0.35 + 0.1 * math.sin(t * 5))
+    # exhaust pipe + antenna
+    src(c, "#1A211E"); c.rectangle(-330, -120, 16, 58); c.fill()
+    c.set_line_width(4); c.move_to(160, -66); c.line_to(160, -170); c.stroke()
+    glow(c, 160, -172, 18, C["red"], 0.7 if (t * 1.4) % 1 < 0.5 else 0.15)
+    # seams
+    c.set_line_width(3); src(c, "#4E5E57")
+    c.move_to(-440, -30); c.line_to(490, -30); c.stroke()
+    for xx in (-250, -60, 130, 300):
+        c.move_to(xx, -64); c.line_to(xx, -4); c.stroke()
+    if o.get("xray"):
+        a = sm(p(t, 0.15, 0.6))
+        src(c, "#000000", 0.55 * a); c.rectangle(-400, -62, 820, 60); c.fill()
+        for i in range(12):
+            bx = -380 + i * 66
+            src(c, "#E9DFC4", a); rrect(c, bx, -56, 58, 48, 8); c.fill()
+            src(c, "#B08A3E", a); c.rectangle(bx + 25, -56, 8, 48); c.fill()
+        glow(c, 0, -32, 360, C["yel"], 0.25 * a)
+    c.restore()
+    # smoke from exhaust
+    if not o.get("sink"):
+        for i in range(4):
+            ph = (t * 0.6 + i * 0.25) % 1
+            src(c, "#9AA7C0", 0.25 * (1 - ph)); c.arc(-322 - 80 * ph, -130 - 90 * ph, 16 + 30 * ph, 0, 6.3); c.fill()
+    # foam / wake at the water line
+    if o.get("wake", True):
+        src(c, "#E9F0FA", 0.55 * (1 - k))
+        for i in range(10):
+            xx = -560 + i * 115 + 20 * math.sin(t * 3 + i)
+            c.save(); c.translate(xx, -2); c.scale(1, 0.28); c.arc(0, 0, 30 + 10 * math.sin(t * 4 + i), 0, 6.3); c.restore(); c.fill()
+    if k > 0:
+        src(c, "#E9F0FA", 0.5 * k)
+        for i in range(6):
+            c.save(); c.translate(-200 + i * 90, -4); c.scale(1, 0.3); c.arc(0, 0, 40 + 30 * k, 0, 6.3); c.restore(); c.fill()
+    c.restore()
+
+
+def pr_bales(c, x, y, s, t, o):
+    """Pyramid of tightly wrapped drug bales (cream plastic, brown tape crosses); y = bottom. o.n: bales in the bottom
+    row (default 4); o.rows: rows (default 3); o.text: a tag on the front (e.g. «300»); o.wet: dark water sheen."""
+    n = int(o.get("n", 4)); rows = int(o.get("rows", 3))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, n * 80, 0, 6.3); c.fill(); c.restore()
+    bw, bh = 150, 100
+    for r in range(rows):
+        m = n - r
+        if m <= 0:
+            break
+        for i in range(m):
+            bx = -m * bw / 2 + i * bw + 4; by = -(r + 1) * bh
+            src(c, "#D9CFB4"); rrect(c, bx, by + 4, bw - 8, bh - 6, 16); c.fill()
+            src(c, "#FFFFFF", 0.25); rrect(c, bx + 10, by + 10, bw - 40, 18, 8); c.fill()
+            src(c, "#8A6630"); c.rectangle(bx + bw / 2 - 12, by + 4, 16, bh - 6); c.fill()
+            c.rectangle(bx, by + bh / 2 - 6, bw - 8, 12); c.fill()
+            if o.get("wet"):
+                src(c, "#3D6B9A", 0.25); rrect(c, bx, by + bh * 0.55, bw - 8, bh * 0.4, 14); c.fill()
+    if o.get("text"):
+        tw = 190
+        src(c, C["red"]); rrect(c, -tw / 2, -rows * bh - 90, tw, 70, 10); c.fill()
+        label(c, o["text"], 0, -rows * bh - 55, 46, "#FFFFFF", LABF, shadow=False)
+    c.restore()
+
+
+PROPS.update(narcosub=pr_narcosub, bales=pr_bales)
