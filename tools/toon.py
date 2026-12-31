@@ -9299,3 +9299,86 @@ def pr_listing(c, x, y, s, t, o):
 
 
 PROPS.update(listing=pr_listing)
+
+
+# ============================================================ walk-through metal detector, x-ray body with gold (crime21 2026-12-31)
+def pr_detector(c, x, y, s, t, o):
+    """Airport walk-through metal detector arch (grey frame, light bar on top); y = floor.
+    o.alarm -> from o.at s (default 0.3) the lamp turns red and blinks with a red glow; otherwise the lamp is green.
+    o.text: sign above (e.g. «ЗЕЛЁНЫЙ КОРИДОР»)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    w, h = 300, 620
+    al = bool(o.get("alarm")) and t >= float(o.get("at", 0.3))
+    blink = (t * 4) % 1 < 0.55
+    if al:
+        glow(c, 0, -h / 2, 420, C["red"], 0.35 if blink else 0.12)
+    for sx in (-1, 1):
+        g = cairo.LinearGradient(sx * w / 2 - 30, 0, sx * w / 2 + 30, 0)
+        g.add_color_stop_rgb(0, *hexc("#7C8799")[:3]); g.add_color_stop_rgb(0.5, *hexc("#C9D1DD")[:3]); g.add_color_stop_rgb(1, *hexc("#5E6878")[:3])
+        c.set_source(g); rrect(c, sx * w / 2 - 30, -h, 60, h, 10); c.fill()
+        for i in range(6):
+            src(c, "#3A4352", 0.6); c.rectangle(sx * w / 2 - 18, -h + 60 + i * 90, 36, 6); c.fill()
+    src(c, "#B7C0CE"); rrect(c, -w / 2 - 40, -h - 70, w + 80, 80, 14); c.fill()
+    lamp = C["red"] if al else "#33D17A"
+    a = (1.0 if blink else 0.35) if al else 0.9
+    src(c, lamp, a); rrect(c, -90, -h - 52, 180, 34, 12); c.fill()
+    glow(c, 0, -h - 35, 120, lamp, 0.5 * a)
+    if o.get("text"):
+        label(c, o["text"], 0, -h - 130, 40, "#33D17A" if not al else C["red"], HEADF)
+    c.restore()
+
+
+def pr_xray(c, x, y, s, t, o):
+    """X-ray scanner view of a standing faceless body (glowing blue outline) with gold bars strapped around the waist
+    and both calves, glinting; a scan line sweeps down; y = feet. o.bars: False -> no gold (empty body).
+    o.shoes: also small bars in the shoes. o.text: label under the figure."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#06142A", 0.85); rrect(c, -260, -1010, 520, 1040, 26); c.fill()
+    src(c, "#2E7DFF", 0.5); c.set_line_width(4); rrect(c, -260, -1010, 520, 1040, 26); c.stroke()
+    # grid
+    src(c, "#2E7DFF", 0.12); c.set_line_width(2)
+    for i in range(1, 10):
+        c.move_to(-260, -1010 + i * 104); c.line_to(260, -1010 + i * 104); c.stroke()
+    # body
+    body = "#7FB8FF"
+    c.set_line_width(10)
+    src(c, body, 0.25)
+    c.arc(0, -880, 62, 0, 6.3); c.fill()
+    c.move_to(-120, -780); c.line_to(120, -780); c.line_to(100, -420); c.line_to(-100, -420); c.close_path(); c.fill()
+    for sx in (-1, 1):
+        c.move_to(sx * 120, -780); c.line_to(sx * 165, -480); c.line_to(sx * 135, -470); c.line_to(sx * 100, -700); c.close_path(); c.fill()
+        c.move_to(sx * 15, -420); c.line_to(sx * 100, -420); c.line_to(sx * 85, -20); c.line_to(sx * 25, -20); c.close_path(); c.fill()
+    src(c, body, 0.9); c.set_line_width(5)
+    c.arc(0, -880, 62, 0, 6.3); c.stroke()
+    c.move_to(-120, -780); c.line_to(120, -780); c.line_to(100, -420); c.line_to(-100, -420); c.close_path(); c.stroke()
+    for sx in (-1, 1):
+        c.move_to(sx * 120, -780); c.line_to(sx * 165, -480); c.line_to(sx * 135, -470); c.line_to(sx * 100, -700); c.close_path(); c.stroke()
+        c.move_to(sx * 15, -420); c.line_to(sx * 100, -420); c.line_to(sx * 85, -20); c.line_to(sx * 25, -20); c.close_path(); c.stroke()
+    if o.get("bars", True):
+        def bar(bx, by, bw, bh):
+            g = cairo.LinearGradient(0, by, 0, by + bh)
+            g.add_color_stop_rgb(0, *hexc("#FFE38A")[:3]); g.add_color_stop_rgb(0.5, *hexc("#E7B53A")[:3]); g.add_color_stop_rgb(1, *hexc("#9C6E14")[:3])
+            c.set_source(g); rrect(c, bx, by, bw, bh, 5); c.fill()
+        k = 0.6 + 0.4 * math.sin(t * 5)
+        glow(c, 0, -500, 220, C["yel"], 0.25 * k)
+        src(c, "#F3EEE2", 0.55); c.rectangle(-125, -545, 250, 90); c.fill()      # bandage belt
+        for i in range(5):
+            bar(-115 + i * 47, -535, 40, 70)
+        for sx in (-1, 1):
+            glow(c, sx * 58, -190, 90, C["yel"], 0.22 * k)
+            src(c, "#F3EEE2", 0.55); c.rectangle(sx * 58 - 48, -250, 96, 120); c.fill()
+            bar(sx * 58 - 38, -240, 34, 100); bar(sx * 58 + 4, -240, 34, 100)
+        if o.get("shoes"):
+            for sx in (-1, 1):
+                bar(sx * 55 - 25, -40, 50, 22)
+    # scan line
+    sy = -1000 + ((t * 0.55) % 1) * 1020
+    g = cairo.LinearGradient(0, sy - 40, 0, sy + 4)
+    g.add_color_stop_rgba(0, 0.18, 0.49, 1, 0); g.add_color_stop_rgba(1, 0.5, 0.8, 1, 0.55)
+    c.set_source(g); c.rectangle(-258, sy - 40, 516, 44); c.fill()
+    if o.get("text"):
+        label(c, o["text"], 0, 80, 50, C["yel"], HEADF)
+    c.restore()
+
+
+PROPS.update(detector=pr_detector, xray=pr_xray)

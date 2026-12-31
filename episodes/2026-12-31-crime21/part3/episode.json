@@ -1,0 +1,435 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Актриса и золото",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Актриса и золото — часть 3 из 3\nПо версии финансовой полиции Индии, через эту цепочку за год прошло 127 кг золота — в 9 раз больше, чем нашли на актрисе. Год под стражей без приговора, штраф больше 100 крор рупий, суды до Верховного. В апреле 2026-го она вышла на свободу — но дело не закрыто, приговора нет.\nПоймали всю сеть или только курьера? Сеть или курьер 👇 Начало — в части 1.\nОтправь тому, кто думает, что таможню не обмануть.\n\n#криминал #реальныеистории #truecrime #контрабанда #золото #индия #суд #новости",
+ "package": {
+  "title": "Актриса и золото — часть 3",
+  "source": "Kannada film actress (public figure, not named in the videos) arrested 3 Mar 2025 at Kempegowda airport, Bengaluru, after an Emirates flight from Dubai with 14.2 kg of 24-carat gold bars on her body (waist, legs, shoes/pockets; crepe bandage/tape) worth Rs 12.56 crore. Cross-checked 2026-12-31: Tribune/PTI 04.03.2025 (Emirates, DRI, 4 Dubai trips in 15 days, claimed to be DGP's daughter, called local police to escort her home, 14 days judicial custody); Oneindia 05.03.2025 (DRI statement: 14.2 kg concealed on person, Rs 12.56 cr; flat: gold jewellery Rs 2.06 cr + cash Rs 2.67 cr, total Rs 17.29 cr; specific intelligence); Gulf News/IANS 05.03.2025 (4 DRI officers after tip-off, belt and clothing, police personnel picked her up and escorted her home; Lavelle Road flat raid; stepfather distanced himself); Wikipedia (stored 2026-12-14: EK566, waist and calves, adhesive tape, shoes and pockets, metal detector at green channel, claimed no dutiable goods, stepfather DGP K. Ramachandra Rao, State Protocol Officer, YouTube, man in white gown at Dubai airport, hawala, default bail 20.05.2025, COFEPOSA 1 year 16.07.2025, Rs 102 cr DRI penalty (The Hindu 05.09.2025)); Organiser 13.03.2025 (her statement: first time, learned from YouTube, call from foreign number 1 Mar, Gate A Terminal 3 Dubai, crepe bandages, jeans and shoes); Business Today 26.02.2026 (ED prosecution complaint before special PMLA court: >127 kg in one year, carrier, hawala, co-accused actor friend and a Ballari gold dealer, Rs 102 cr penalty); Deccan Herald 17.07.2025 (1-year COFEPOSA detention, no bail) and 23.04.2026 (released after detention ended; ED: 127.287 kg worth Rs 102.55 cr; SC upheld detention the week before; co-accused US citizen); LiveLaw 22/23.04.2026 (released 22 Apr 2026, sureties accepted 17 Apr, HC dismissed challenge Dec 2025); The News Minute 23.04.2026 (released, case remains under investigation); LawChakra 04.2026. No verdict found as of 2026-12-31 -> status as of April 2026. Actress, co-accused and stepfather not named; roles only; political angle omitted. USD at ~87 INR/USD (Mar 2025)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "14 КИЛО|ПОД ОДЕЖДОЙ",
+   "subtitle": "БАНГАЛОР · 03.03.2025",
+   "status": "АРЕСТ",
+   "bg": "vault",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "Сто двадцать семь килограммов золота — за один год.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "counter",
+    "to": 127,
+    "suf": " КГ",
+    "label": "ЗА ОДИН ГОД",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Так считает финансовая полиция Индии.",
+     "Так считает [финансовая полиция] Индии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "airport",
+   "info": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "red",
+     "acc": []
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.66,
+     "s": 0.82,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Это дело актрисы, пойманной с золотом.",
+     "Дело [актрисы], пойманной с золотом."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "xray",
+     "x": 0.5,
+     "y": 0.97,
+     "s": 0.72
+    }
+   ],
+   "parts": [
+    [
+     "На ней было четырнадцать кило.",
+     "На ней было [14 кг]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "×9",
+    "label": "127 КГ",
+    "y": 0.24
+   },
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "А всего — в девять раз больше.",
+     "А всего — {в 9 раз больше}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "$12 МЛН",
+    "label": "ПО ВЕРСИИ СЛЕДСТВИЯ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.0,
+     "n": 7
+    }
+   ],
+   "parts": [
+    [
+     "Почти двенадцать миллионов долларов.",
+     "Почти [$12 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "info": null,
+   "props": [],
+   "parts": [
+    [
+     "По версии обвинения, она была курьером.",
+     "По версии обвинения — [курьер]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: финал ещё не написан.",
+     "Финал {ещё не написан}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 1.0,
+     "hit": true
+    }
+   ],
+   "sticker": "1. ЗАЛОГ",
+   "parts": [
+    [
+     "Май. Суд отпускает её под залог.",
+     "[Май]. Суд отпускает под [залог]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "cell",
+   "sticker": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "cool",
+     "acc": []
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но из тюрьмы она не выходит.",
+     "Но из тюрьмы {не выходит}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "1 ГОД",
+    "label": "ПОД СТРАЖЕЙ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Год под стражей — без приговора.",
+     "[1 год] под стражей — {без приговора}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "sticker": "2. ШТРАФ",
+   "props": [
+    {
+     "k": "note",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "text": "ШТРАФ"
+    }
+   ],
+   "parts": [
+    [
+     "Налоговая разведка выписывает штраф.",
+     "Налоговая разведка: [штраф]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sticker": null,
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "₹102 КРОРА",
+    "label": "ШТРАФ",
+    "y": 0.24
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Больше ста крор рупий.",
+     "Больше [100 крор] рупий."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "sticker": "3. СУДЫ",
+   "figs": [],
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 1.0,
+     "hit": true
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Высокий суд штата: задержание законно.",
+     "Высокий суд: задержание [законно]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "sfx": "boom",
+   "parts": [
+    [
+     "Верховный суд Индии — тоже.",
+     "[Верховный суд] — тоже."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 22,
+    "m": "АПРЕЛЬ",
+    "year": 2026,
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Апрель двадцать шестого. Год прошёл.",
+     "[Апрель 2026]. Год прошёл."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "prison",
+   "info": null,
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.4,
+     "s": 0.8,
+     "dir": 1,
+     "rim": "warm",
+     "acc": [],
+     "move": 50
+    }
+   ],
+   "props": [],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Ворота тюрьмы открываются.",
+     "Ворота тюрьмы [открываются]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.9,
+     "n": 3
+    }
+   ],
+   "stamp": "НЕ ЗАКРЫТО",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Но дело не закрыто.",
+     "Но дело {не закрыто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "dir": 1,
+     "rim": "warm",
+     "acc": []
+    }
+   ],
+   "parts": [
+    [
+     "На апрель двадцать шестого она на свободе.",
+     "[Апрель 2026] — на свободе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "figs": [],
+   "parts": [
+    [
+     "Приговора нет. Пока суд не решил — она невиновна.",
+     "Приговора {нет}. До суда — [невиновна]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Поймали всю сеть или только курьера? Пиши: сеть или курьер.",
+     "Всю [сеть] или только [курьера]? Пиши!"
+    ]
+   ]
+  }
+ ]
+}
