@@ -1,0 +1,505 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото фараона",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото фараона — часть 2 из 3\nКто взял браслет из сейфа и как золото фараона за считанные дни прошло через ювелирную лавку и мастерскую — за 180 000 египетских фунтов, как обычный лом. Последняя остановка — плавильня.\nВаша версия — браслет ещё можно спасти или уже нет? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #кража #музей #египет #золото #новости",
+ "package": {
+  "title": "Золото фараона — часть 2",
+  "source": "Theft of the gold bracelet of King Amenemope (21st dynasty, ~3000 years, lapis lazuli beads, found in Tanis in the tomb of Psusennes I) from an iron safe in the restoration lab of the Egyptian Museum, Cairo. Cross-checked 2027-01-01: Arab News/AFP 18.09.2025 (restoration specialist stole it on 9 Sept while on duty; metal safe in conservation lab; reported missing Saturday [13 Sept]; to be shown in 'Treasures of the Pharaohs' in Rome; silver trader -> gold dealer 180,000 EGP ($3,735) -> foundry worker 194,000 EGP ($4,025) -> melted with scrap; confessions; security video of shop) + CBS News 19.09.2025 (safe in restoration laboratory; air, sea and land crossings on alert; 4 arrested; acquaintance with silver shop; ~$3,800/~$4,000; melted) + Smithsonian 19.09.2025 (itemizing artifacts for shipment abroad; photo circulated; 4 suspects; melted) + Masrawy 31.12.2025 (Interior Ministry account: theft 9.9, report 13.9 by deputy director, iron safe; jeweller in Sayeda Zeinab, prior acquaintance; 180,000 / 194,000 EGP; verdict) + Youm7 31.12.2025 (15 yrs restorer, 15 yrs jeweller, 5,000 EGP fines for workshop owner and smelter who acted in good faith; stones destroyed to hide identity) + Egypt Independent 02.01.2026 (verdict 'on Wednesday'; 37 g; blue bead removed; Sayeda Zeinab; 180,000 EGP) + Shorouk 01.08.2026, Masrawy 01.08.2026, Okaz (Court of Cassation rejected jeweller's appeal, 15 years final; 37.25 g; she took it while returning another piece; financial distress). AP/Yahoo + SCMP: anger/outrage in Egypt. Convicted persons and all others referred to by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ФАРАОНА",
+   "subtitle": "КАИР · 09.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "scales",
+     "bracelet": true,
+     "text": "37.25 g",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5
+    }
+   ],
+   "parts": [
+    [
+     "Золото фараона кладут на весы. Как лом.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Каир, 2025-й. Пропал браслет фараона.",
+     "[Каир], [2025]. Пропал браслет [фараона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. РЕСТАВРАТОР",
+   "bg": "office",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "stand",
+     "x": 0.32,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Его взяла реставратор этого музея.",
+     "Его взяла {реставратор} музея."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "parts": [
+    [
+     "Позже она сама во всём признается.",
+     "Позже она {признается}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 9,
+    "m": "СЕНТЯБРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Девятое сентября. Её рабочая смена.",
+     "[9 сентября]. Рабочая смена."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.85
+    }
+   ],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "hold",
+     "x": 0.4,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "Она кладёт в сейф другой экспонат.",
+     "Кладёт в сейф {другой экспонат}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.68,
+     "y": 0.86,
+     "s": 0.85
+    },
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.42,
+     "y": 0.62,
+     "s": 0.35
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И забирает браслет фараона.",
+     "И {забирает} браслет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "mood": "night",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 3,
+     "s": 2.2
+    }
+   ],
+   "parts": [
+    [
+     "По её словам, ей нужны были деньги.",
+     "Ей нужны были [деньги]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но как продать золото фараона?",
+     "Но как продать {золото фараона}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "frame": "close",
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.8
+    }
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "С браслета убирают синий камень.",
+     "Синий камень — {долой}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "parts": [
+    [
+     "Так его уже не узнать.",
+     "Так его {не узнать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ЛАВКА",
+   "bg": "jeweller",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.25,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red",
+     "move": 50
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.72,
+     "s": 0.62,
+     "dir": -1,
+     "rim": "cool"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Она несёт его знакомому ювелиру.",
+     "Знакомому [ювелиру]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "jeweller",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Лавка — в старом районе Сайида Зейнаб.",
+     "Район [Сайида Зейнаб]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. МАСТЕРСКАЯ",
+   "bg": "black",
+   "props": [
+    {
+     "k": "scales",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.5,
+     "text": "37.25 g"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Золото уходит в мастерскую как лом.",
+     "В мастерскую — {как лом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 3,
+     "s": 2.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 180000,
+    "suf": " £E",
+    "label": "ЕГИПЕТСКИХ ФУНТОВ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "За сто восемьдесят тысяч фунтов.",
+     "За [180 000] фунтов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "$3735",
+    "label": "ЗА 3000 ЛЕТ",
+    "y": 0.22
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Это меньше четырёх тысяч долларов.",
+     "Меньше [4000] долларов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "note",
+     "text": "ЧЕК?",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.6
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Документов никто не спрашивает.",
+     "{Документов} никто не спрашивает."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 4,
+     "s": 2.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 180000,
+    "to": 194000,
+    "suf": " £E",
+    "label": "ЕЩЁ ДОРОЖЕ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "И браслет перепродают снова.",
+     "И его {перепродают снова}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "4. ПЕЧЬ",
+   "info": null,
+   "bg": "black",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "furnace",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 1.05
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Покупатель — рабочий плавильни.",
+     "Покупатель — {плавильщик}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "furnace",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 1.05,
+     "bracelet": true,
+     "drop": 0
+    }
+   ],
+   "frame": "close",
+   "focus": [
+    0.6,
+    0.62
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Браслет фараона — в щипцах.",
+     "Браслет фараона — {в щипцах}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "sfx": "tick",
+   "parts": [
+    [
+     "Печь уже разогрета.",
+     "Печь {разогрета}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.62,
+    0.66
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Три тысячи лет — и одно движение…",
+     "[3000 лет] — и {одно движение}…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

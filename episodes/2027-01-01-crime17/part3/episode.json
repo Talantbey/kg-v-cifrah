@@ -1,0 +1,465 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото фараона",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото фараона — часть 3 из 3\nЧем закончилась история браслета Аменемопе: запись камеры в лавке, четыре задержания, приговор в Каире 31 декабря 2025-го и решение кассационного суда в августе 2026-го. Золото, которому 3000 лет, ушло меньше чем за 4000 долларов.\nКто виноват больше — вор или музей? Пиши: вор или музей 👇 Начало — в части 1.\nОтправь тому, кто любит историю.\n\n#криминал #реальныеистории #truecrime #кража #музей #египет #приговор #новости",
+ "package": {
+  "title": "Золото фараона — часть 3",
+  "source": "Theft of the gold bracelet of King Amenemope (21st dynasty, ~3000 years, lapis lazuli beads, found in Tanis in the tomb of Psusennes I) from an iron safe in the restoration lab of the Egyptian Museum, Cairo. Cross-checked 2027-01-01: Arab News/AFP 18.09.2025 (restoration specialist stole it on 9 Sept while on duty; metal safe in conservation lab; reported missing Saturday [13 Sept]; to be shown in 'Treasures of the Pharaohs' in Rome; silver trader -> gold dealer 180,000 EGP ($3,735) -> foundry worker 194,000 EGP ($4,025) -> melted with scrap; confessions; security video of shop) + CBS News 19.09.2025 (safe in restoration laboratory; air, sea and land crossings on alert; 4 arrested; acquaintance with silver shop; ~$3,800/~$4,000; melted) + Smithsonian 19.09.2025 (itemizing artifacts for shipment abroad; photo circulated; 4 suspects; melted) + Masrawy 31.12.2025 (Interior Ministry account: theft 9.9, report 13.9 by deputy director, iron safe; jeweller in Sayeda Zeinab, prior acquaintance; 180,000 / 194,000 EGP; verdict) + Youm7 31.12.2025 (15 yrs restorer, 15 yrs jeweller, 5,000 EGP fines for workshop owner and smelter who acted in good faith; stones destroyed to hide identity) + Egypt Independent 02.01.2026 (verdict 'on Wednesday'; 37 g; blue bead removed; Sayeda Zeinab; 180,000 EGP) + Shorouk 01.08.2026, Masrawy 01.08.2026, Okaz (Court of Cassation rejected jeweller's appeal, 15 years final; 37.25 g; she took it while returning another piece; financial distress). AP/Yahoo + SCMP: anger/outrage in Egypt. Convicted persons and all others referred to by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ФАРАОНА",
+   "subtitle": "КАИР · 09.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "furnace",
+     "x": 0.42,
+     "y": 0.86,
+     "s": 1.0,
+     "bracelet": true,
+     "drop": 1
+    }
+   ],
+   "parts": [
+    [
+     "Браслет фараона плавят вместе с ломом.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "mood": "night",
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Каир, 2025-й. Украден браслет фараона.",
+     "[Каир], [2025]. Украден браслет [фараона]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "goldbars",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0,
+     "n": 3
+    }
+   ],
+   "stamp": "ПЕРЕПЛАВЛЕН",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Три тысячи лет истории — просто золото.",
+     "[3000 лет] — {просто золото}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЗАПИСЬ",
+   "stamp": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.2,
+     "mode": "alert",
+     "text": "REC"
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но камера в лавке всё записала.",
+     "Но {камера} всё записала."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "jeweller",
+   "props": [
+    {
+     "k": "scales",
+     "bracelet": true,
+     "text": "37.25 g",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Золото фараона на прилавке, как обычный лом.",
+     "На прилавке — {как лом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 18,
+    "m": "СЕНТЯБРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Восемнадцатое сентября.",
+     "[18 сентября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "mood": "danger",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Полиция задерживает четверых.",
+     "Задержаны {четверо}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "fx": [],
+   "bg": "black",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 4,
+    "hl": [
+     1,
+     2
+    ],
+    "label": "4 ЗАДЕРЖАННЫХ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Реставратора, ювелира, мастера и плавильщика.",
+     "Реставратор, ювелир, мастер, [плавильщик]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "city",
+   "props": [],
+   "figs": [
+    {
+     "k": "crowd",
+     "n": 7,
+     "x": 0.5,
+     "s": 0.55,
+     "rim": "red"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И Египет взрывается от ярости.",
+     "Египет {в ярости}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 4,
+     "s": 2.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$4000",
+    "label": "ВСЯ ЦЕНА",
+    "y": 0.22
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Бесценная вещь — за четыре тысячи долларов.",
+     "Бесценное — за [$4000]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "parts": [
+    [
+     "И её уже не вернуть.",
+     "Её {не вернуть}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СУД",
+   "bg": "court",
+   "mood": "night",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Тридцать первое декабря. Приговор.",
+     "[31 декабря]. Приговор."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "15 ЛЕТ",
+    "label": "РЕСТАВРАТОРУ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Реставратору — пятнадцать лет тюрьмы.",
+     "Реставратору — {15 лет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "15 ЛЕТ",
+    "label": "ЮВЕЛИРУ",
+    "y": 0.22
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Ювелиру — тоже пятнадцать.",
+     "Ювелиру — тоже {15}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "scales",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.3,
+     "text": "37.25 g"
+    }
+   ],
+   "parts": [
+    [
+     "Двое других не знали, что это древность.",
+     "Не знали, что это [древность]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.8,
+     "n": 2,
+     "s": 2.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "5000 £E",
+    "label": "ШТРАФ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Им — штраф по пять тысяч фунтов.",
+     "Штраф — по [5000] фунтов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но ювелир с приговором не согласен.",
+     "Но ювелир {не согласен}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. КАССАЦИЯ",
+   "bg": "court",
+   "mood": "night",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он идёт в кассационный суд.",
+     "Он идёт в {кассацию}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "stamp": "ПРИГОВОР",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "parts": [
+    [
+     "Август 2026-го. Приговор окончательный.",
+     "Август [2026]. Приговор {окончательный}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "stamp": "УНИЧТОЖЕН",
+   "stamp_at": 0.4,
+   "sfx": "heart",
+   "parts": [
+    [
+     "А браслета фараона больше нет.",
+     "А браслета {больше нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Кто виноват больше — вор или музей? Пиши в комментариях.",
+     "Кто виноват — [вор] или [музей]?"
+    ]
+   ]
+  }
+ ]
+}

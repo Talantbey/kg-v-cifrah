@@ -9427,3 +9427,75 @@ def pr_crates(c, x, y, s, t, o):
 
 
 PROPS.update(crates=pr_crates)
+
+
+def pr_furnace(c, x, y, s, t, o):
+    """Small workshop smelting furnace (brick, open glowing mouth with flames) and a crucible of molten gold in front;
+    y = bottom; o.bracelet -> the Egyptian gold band hangs in tongs over the crucible (o.drop 0..1 lowers it in);
+    o.melt -> only a bright pool of molten gold, no bracelet."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    # brick body
+    src(c, "#3A1E18"); rrect(c, -260, -520, 360, 520, 18); c.fill()
+    src(c, "#1E0F0C", 0.7); c.set_line_width(4)
+    for r in range(13):
+        yy = -520 + r * 40
+        c.move_to(-260, yy); c.line_to(100, yy); c.stroke()
+        off = 0 if r % 2 else 45
+        for bx in range(-260 + off, 100, 90):
+            c.move_to(bx, yy); c.line_to(bx, yy + 40); c.stroke()
+    # chimney
+    src(c, "#2A1612"); c.rectangle(-160, -760, 120, 250); c.fill()
+    fl = 0.5 + 0.5 * math.sin(t * 9)
+    # mouth
+    glow(c, -80, -300, 260, "#FF8A1E", 0.35 + 0.1 * fl)
+    src(c, "#120604"); c.arc(-80, -300, 110, math.pi, 0); c.rectangle(-190, -300, 220, 90); c.fill()
+    for i in range(6):
+        ph = t * 7 + i * 1.3
+        fx = -160 + i * 32; fh = 90 + 45 * math.sin(ph)
+        c.move_to(fx - 22, -212); c.curve_to(fx - 20, -212 - fh * 0.6, fx + 8, -212 - fh * 0.8, fx + 4, -212 - fh)
+        c.curve_to(fx + 14, -212 - fh * 0.6, fx + 26, -240, fx + 22, -212); c.close_path()
+        src(c, ("#FFD23A", "#FF8A1E", "#FF4A14")[i % 3], 0.9); c.fill()
+    # crucible in front
+    cx, cy = 230, 0
+    src(c, "#4A4F5C"); c.move_to(cx - 120, cy - 200); c.line_to(cx + 120, cy - 200); c.line_to(cx + 85, cy); c.line_to(cx - 85, cy)
+    c.close_path(); c.fill()
+    src(c, "#2E323C"); c.rectangle(cx - 130, cy - 214, 260, 22); c.fill()
+    glow(c, cx, cy - 210, 190, "#FFB21E", 0.45 + 0.15 * fl)
+    c.save(); c.translate(cx, cy - 204); c.scale(1, 0.28); c.arc(0, 0, 118, 0, 6.3); c.restore()
+    g = cairo.RadialGradient(cx, cy - 204, 10, cx, cy - 204, 120)
+    g.add_color_stop_rgba(0, *rgb("#FFF6C8")); g.add_color_stop_rgba(0.5, *rgb("#FFC83A")); g.add_color_stop_rgba(1, *rgb("#E07A10"))
+    c.set_source(g); c.fill()
+    for i in range(4):
+        bx = cx - 70 + i * 45 + 8 * math.sin(t * 3 + i); by = cy - 206 + 4 * math.sin(t * 5 + i)
+        src(c, "#FFFFFF", 0.6); c.arc(bx, by, 6, 0, 6.3); c.fill()
+    if o.get("bracelet") and not o.get("melt"):
+        d = float(o.get("drop", 0))
+        by = cy - 420 + 150 * d
+        c.save(); c.rectangle(-2000, -2000, 4000, 2000 + cy - 206); c.clip()
+        pr_bracelet(c, cx, by, 0.55, t, {"style": "band"})
+        c.restore()
+        src(c, "#8A8F9C"); c.set_line_width(12)
+        c.move_to(cx + 40, by - 80); c.line_to(cx + 260, by - 330); c.stroke()
+        c.move_to(cx - 40, by - 80); c.line_to(cx + 220, by - 350); c.stroke()
+    c.restore()
+
+
+def pr_scales(c, x, y, s, t, o):
+    """Jeweller's digital scale on a counter with a small heap of scrap gold on the pan; y = bottom;
+    o.text = display text (e.g. "37.25 g"); o.bracelet -> the Egyptian gold band lies on the pan instead."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#2A3350"); rrect(c, -230, -120, 460, 120, 16); c.fill()
+    src(c, "#1A2038"); rrect(c, -200, -95, 170, 70, 10); c.fill()
+    txt = str(o.get("text", "37.25 g"))
+    label(c, txt, -115, -50, 34, "#7CFF9A", HEADF, shadow=False)
+    src(c, "#5A6380"); c.rectangle(40, -150, 160, 30); c.fill()
+    src(c, "#C9CFDD"); c.save(); c.translate(120, -158); c.scale(1, 0.25); c.arc(0, 0, 130, 0, 6.3); c.restore(); c.fill()
+    if o.get("bracelet"):
+        pr_bracelet(c, 120, -150, 0.45, t, {"style": "band"})
+    else:
+        for i, (gx, gy, r) in enumerate(((80, -175, 26), (120, -182, 30), (160, -172, 24), (104, -200, 22), (140, -205, 20))):
+            g = _goldgrad(gx - r, gx + r); c.set_source(g); c.arc(gx, gy, r, 0, 6.3); c.fill()
+    c.restore()
+
+
+PROPS.update(furnace=pr_furnace, scales=pr_scales)

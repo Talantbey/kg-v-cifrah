@@ -1,0 +1,536 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Золото фараона",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Золото фараона — часть 1 из 3\nКаир, сентябрь 2025-го. В Египетском музее открывают сейф реставрационной лаборатории — а золотого браслета фараона Аменемопе, которому 3000 лет, там нет. Египет поднимает по тревоге аэропорты и границы, а след ведёт туда, где его никто не ждал.\nКак думаете, кто открыл сейф? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто любит загадки.\n\n#криминал #реальныеистории #truecrime #кража #музей #египет #расследование #новости",
+ "package": {
+  "title": "Золото фараона — часть 1",
+  "source": "Theft of the gold bracelet of King Amenemope (21st dynasty, ~3000 years, lapis lazuli beads, found in Tanis in the tomb of Psusennes I) from an iron safe in the restoration lab of the Egyptian Museum, Cairo. Cross-checked 2027-01-01: Arab News/AFP 18.09.2025 (restoration specialist stole it on 9 Sept while on duty; metal safe in conservation lab; reported missing Saturday [13 Sept]; to be shown in 'Treasures of the Pharaohs' in Rome; silver trader -> gold dealer 180,000 EGP ($3,735) -> foundry worker 194,000 EGP ($4,025) -> melted with scrap; confessions; security video of shop) + CBS News 19.09.2025 (safe in restoration laboratory; air, sea and land crossings on alert; 4 arrested; acquaintance with silver shop; ~$3,800/~$4,000; melted) + Smithsonian 19.09.2025 (itemizing artifacts for shipment abroad; photo circulated; 4 suspects; melted) + Masrawy 31.12.2025 (Interior Ministry account: theft 9.9, report 13.9 by deputy director, iron safe; jeweller in Sayeda Zeinab, prior acquaintance; 180,000 / 194,000 EGP; verdict) + Youm7 31.12.2025 (15 yrs restorer, 15 yrs jeweller, 5,000 EGP fines for workshop owner and smelter who acted in good faith; stones destroyed to hide identity) + Egypt Independent 02.01.2026 (verdict 'on Wednesday'; 37 g; blue bead removed; Sayeda Zeinab; 180,000 EGP) + Shorouk 01.08.2026, Masrawy 01.08.2026, Okaz (Court of Cassation rejected jeweller's appeal, 15 years final; 37.25 g; she took it while returning another piece; financial distress). AP/Yahoo + SCMP: anger/outrage in Egypt. Convicted persons and all others referred to by role only."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "ЗОЛОТО|ФАРАОНА",
+   "subtitle": "КАИР · 09.09.2025",
+   "status": "ПРИГОВОР",
+   "bg": "museum",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Сейф открывают — а золота фараона нет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "3000 ЛЕТ",
+    "label": "XXI ДИНАСТИЯ",
+    "y": 0.22
+   },
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Браслету — три тысячи лет.",
+     "Браслету — [3000 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: его цена тебя разозлит.",
+     "Досмотри: его {цена} тебя разозлит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. БРАСЛЕТ",
+   "bg": "museum",
+   "mood": "night",
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "none",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "КАИР",
+    "label": "ЕГИПЕТСКИЙ МУЗЕЙ",
+    "y": 0.22
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Каир. Египетский музей.",
+     "[Каир]. Египетский музей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "black",
+   "frame": "close",
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.9
+    }
+   ],
+   "parts": [
+    [
+     "Золото и синие шарики лазурита.",
+     "[Золото] и синий лазурит."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "palace",
+   "props": [
+    {
+     "k": "throne",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Его носил фараон Аменемопе.",
+     "Его носил фараон [Аменемопе]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "desert",
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.6
+    }
+   ],
+   "fx": [
+    "dust"
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Браслет нашли в царской гробнице.",
+     "Нашли в {царской гробнице}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "bracelet",
+     "style": "band",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 1.2
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "37 Г",
+    "label": "ЗОЛОТО",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Весит он всего тридцать семь граммов.",
+     "Весит всего [37 граммов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [
+    {
+     "k": "vitrine",
+     "item": "bracelet",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ВЫСТАВКА",
+    "label": "ЗА РУБЕЖОМ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Осенью его готовят к выставке за границей.",
+     "Его готовят к [выставке] за границей."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но до выставки он не доживёт.",
+     "Но до выставки он {не доживёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СЕЙФ",
+   "bg": "office",
+   "mood": "night",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Он лежит в лаборатории реставрации.",
+     "В лаборатории [реставрации]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "frame": "close",
+   "focus": [
+    0.62,
+    0.72
+   ],
+   "sfx": "tick",
+   "parts": [
+    [
+     "В железном сейфе.",
+     "В {железном сейфе}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 13,
+    "m": "СЕНТЯБРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тринадцатое сентября. Сейф открывают.",
+     "[13 сентября]. Сейф открывают."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "mood": "danger",
+   "stamp": "ПУСТО",
+   "stamp_at": 0.25,
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Браслета нет.",
+     "Браслета {нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "airport",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Аэропорты, порты и границы — по тревоге.",
+     "Аэропорты, порты, границы — {по тревоге}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "photo",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Фото браслета получает полиция.",
+     "Фото браслета — [полиции]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "museum",
+   "props": [],
+   "figs": [
+    {
+     "k": "woman",
+     "pose": "walk",
+     "x": 0.3,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "red",
+     "move": 40
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но искать далеко не пришлось.",
+     "Искать {далеко} не пришлось."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "board",
+   "figs": [],
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Следствие проверяет всех сотрудников.",
+     "Проверяют {всех сотрудников}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "sfx": "riser",
+   "parts": [
+    [
+     "И тут выясняется странное.",
+     "И тут — {странное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "date",
+    "d": 9,
+    "m": "СЕНТЯБРЬ",
+    "year": 2025,
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Браслет пропал ещё девятого сентября.",
+     "Пропал ещё [9 сентября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "big",
+    "text": "4 ДНЯ",
+    "label": "ТИШИНЫ",
+    "y": 0.22
+   },
+   "props": [
+    {
+     "k": "bracelet",
+     "missing": true,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "За четыре дня до тревоги.",
+     "За [4 дня] до тревоги."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.9
+    }
+   ],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.25,
+     "s": 0.62,
+     "dir": 1,
+     "rim": "cool"
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Следователи уже знают, кто открыл сейф.",
+     "Знают, {кто открыл сейф}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "cam": "shake",
+   "sfx": "riser",
+   "parts": [
+    [
+     "Это не грабитель с улицы. Это…",
+     "Это не грабитель. {Это…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
