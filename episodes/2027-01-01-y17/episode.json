@@ -1,0 +1,501 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "24 тонны монет",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "В 2019 году с охраняемой площадки в порту Эйвонмут под Бристолем исчезли 5,8 млн кенийских монет — 24 тонны в 400 с лишним ящиках 🪙\nМонеты отчеканил Королевский монетный двор для Кении, и в Британии их не принимает ни один пункт обмена. В 2026-м полиция арестовала троих по подозрению в укрывательстве краденого; обвинений пока нет, монеты не найдены.\nНайдут ли шесть миллионов монет? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #кража #монеты #Британия #Кения #расследование",
+ "youtube": {
+  "title": "Из порта исчезли 24 тонны монет — и их никто не берёт 🪙 #shorts",
+  "tags": [
+   "монеты",
+   "кража",
+   "24 тонны",
+   "Кения",
+   "шиллинги",
+   "Бристоль",
+   "Британия",
+   "Королевский монетный двор",
+   "полиция",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Avonmouth Kenyan coin theft: April 2019, >5.8 m Kenyan 5-shilling coins (Royal Mint → Kenya; crates with Royal Mint seals, stamped 'Central Bank of Kenya'), >400 wooden crates x 50 kg = 24 t, stolen from a secure yard in Avonmouth, Bristol; ~£200,000 at the time. Avon and Somerset Police (DC Eleanor Child) 18.12.2026: 3 arrested on suspicion of handling stolen goods — man 41 Birmingham (Jul 2026), woman 25 + man 28 Oldbury (Oct 2026), all on police bail, not charged; coins not recovered, believed kept somewhere in the West Midlands, possibly still in crates; all UK coin exchange companies contacted, none will accept them. Suspects not named (YouTube y17).",
+  "source": "Checked 2027-01-01: Avon and Somerset Police news 18.12.2026 'Arrests made in ongoing investigation into high-value coin theft' (5.8m five-shilling coins, >400 wooden crates, 50 kg each, 24 t, April 2019 secure yard Avonmouth, Royal Mint → Kenya, seals + 'Central Bank of Kenya' stamp, 3 arrests/ages/dates, police bail, West Midlands, coin exchanges refuse); BBC via Capital FM 19.12.2026 'Arrests after nearly six million Kenyan coins stolen' (same facts, £200,000 at the time, worth much less now); Dawan Africa 18.12.2026 (5.8m, 24 t, >400 wooden crates, ~£200,000 / Sh34m at the time, suspicion of handling stolen goods, on police bail, enquiries continuing). No charges reported as of Dec 2026."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "24 ТОННЫ|МОНЕТ",
+   "subtitle": "БРИСТОЛЬ · 18.12.2026",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "warehouse",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "crates",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4,
+     "rows": 3,
+     "stencil": "KENYA",
+     "seal": true,
+     "open": true
+    }
+   ],
+   "parts": [
+    [
+     "Из охраняемого порта исчезли двадцать четыре тонны монет.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1,
+     "mark": "5"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 5800000,
+    "label": "МОНЕТ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Почти шесть миллионов монет.",
+     "Почти [5 800 000] монет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И продать их почти невозможно.",
+     "И продать их {почти невозможно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "sea",
+   "props": [],
+   "sticker": "1. ГРУЗ",
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "АПРЕЛЬ",
+    "year": 2019,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Англия. Апрель девятнадцатого года.",
+     "Англия. [Апрель 2019]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "container",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "closed": true,
+     "col": "#2E5B8A"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Порт Эйвонмут под Бристолем.",
+     "Порт [Эйвонмут] под Бристолем."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.4,
+      0.13,
+      "БРИТАНИЯ"
+     ],
+     [
+      0.74,
+      0.3,
+      "КЕНИЯ"
+     ]
+    ],
+    "label": "МАРШРУТ",
+    "y": 0.16
+   },
+   "parts": [
+    [
+     "Британский монетный двор чеканит их для Кении.",
+     "Британский монетный двор — для [Кении]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "info": null,
+   "props": [
+    {
+     "k": "crates",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 4,
+     "rows": 3,
+     "text": "400+"
+    }
+   ],
+   "parts": [
+    [
+     "Их упаковали в четыреста с лишним ящиков.",
+     "Больше [400] деревянных ящиков."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "info": {
+    "k": "big",
+    "text": "50 КГ",
+    "label": "ОДИН ЯЩИК",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Каждый весит пятьдесят килограммов.",
+     "Каждый — [50] килограммов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "info": null,
+   "props": [
+    {
+     "k": "crates",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.1,
+     "n": 3,
+     "rows": 2,
+     "stencil": "C.B.K.",
+     "seal": true
+    }
+   ],
+   "parts": [
+    [
+     "На ящиках — «Центральный банк Кении».",
+     "На ящиках — [«Центральный банк Кении»]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПРОПАЖА",
+   "bg": "sea",
+   "props": [
+    {
+     "k": "crates",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "n": 4,
+     "rows": 3
+    }
+   ],
+   "mood": "night",
+   "parts": [
+    [
+     "Груз ждёт на охраняемой площадке.",
+     "Груз ждёт на {охраняемой} площадке."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "props": [],
+   "mood": "danger",
+   "stamp": "ПУСТО",
+   "stamp_at": 0.35,
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "А потом он просто исчезает.",
+     "А потом он просто {исчезает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.9,
+     "mark": "£"
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 200000,
+    "pre": "£",
+    "label": "ЦЕНА В 2019",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Тогда это около двухсот тысяч фунтов.",
+     "Тогда — около [200 тысяч] фунтов."
+    ]
+   ],
+   "bg": "black",
+   "mood": "night",
+   "stamp": null
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но у похитителей — проблема.",
+     "Но у похитителей — {проблема}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1,
+     "mark": "5"
+    }
+   ],
+   "parts": [
+    [
+     "В Британии эти монеты не нужны.",
+     "В Британии эти монеты {не нужны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 1.0,
+     "ring": true
+    }
+   ],
+   "figs": [],
+   "parts": [
+    [
+     "Полиция обзвонила все пункты обмена монет.",
+     "Полиция обзвонила [все] пункты обмена."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": "ОТКАЗ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Ни один их не примет.",
+     "Ни один их {не примет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕД",
+   "bg": "black",
+   "stamp": null,
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "7 ЛЕТ",
+    "label": "ПОИСКОВ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Прошло больше семи лет.",
+     "Прошло больше [7] лет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "board",
+   "info": {
+    "k": "people",
+    "n": 3,
+    "label": "АРЕСТЫ 2026",
+    "y": 0.26
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "И вот — три ареста.",
+     "И вот — [3] ареста."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Их подозревают в укрывательстве краденого.",
+     "Подозрение — {укрывательство} краденого."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.8
+    }
+   ],
+   "parts": [
+    [
+     "Обвинений им пока не предъявили.",
+     "Обвинений {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "crates",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 4,
+     "rows": 3,
+     "stencil": "KENYA"
+    }
+   ],
+   "stamp": "НЕ НАЙДЕНО",
+   "stamp_at": 0.35,
+   "mood": "danger",
+   "parts": [
+    [
+     "А сами монеты так и не нашли.",
+     "А монеты так и {не нашли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "mood": "night",
+   "frame": "close",
+   "parts": [
+    [
+     "Полиция думает: они всё ещё в тех ящиках.",
+     "Возможно — всё ещё [в тех ящиках]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Найдут ли шесть миллионов монет? Пиши: да или нет.",
+     "Найдут монеты? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

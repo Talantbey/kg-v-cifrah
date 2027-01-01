@@ -9382,3 +9382,48 @@ def pr_xray(c, x, y, s, t, o):
 
 
 PROPS.update(detector=pr_detector, xray=pr_xray)
+
+
+# --- YouTube y17 2027-01-01: «24 тонны монет» (5.8 m Kenyan coins stolen from a yard in Avonmouth, 2019) ----------
+def pr_crates(c, x, y, s, t, o):
+    """Stack of wooden shipping crates with stencilled text; y = bottom. o.n: crates in the bottom row (default 4);
+    o.rows: rows (default 3); o.stencil: text stencilled on each crate (default «KENYA»); o.seal: a red wax-seal dot on
+    each crate; o.text: a red tag above the stack (e.g. «400+»); o.open: the top-middle crate is open, full of coins."""
+    n = int(o.get("n", 4)); rows = int(o.get("rows", 3))
+    st = o.get("stencil", "KENYA")
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, n * 90, 0, 6.3); c.fill(); c.restore()
+    bw, bh = 170, 130
+    for r in range(rows):
+        m = n - r
+        if m <= 0:
+            break
+        for i in range(m):
+            bx = -m * bw / 2 + i * bw + 4; by = -(r + 1) * bh
+            src(c, "#9A6B3A"); c.rectangle(bx, by + 4, bw - 8, bh - 6); c.fill()
+            src(c, "#7A5028")
+            for k in range(1, 4):
+                c.rectangle(bx, by + 4 + k * (bh - 6) / 4 - 2, bw - 8, 3); c.fill()
+            c.set_line_width(10); src(c, "#6A4420")
+            c.rectangle(bx + 5, by + 9, bw - 18, bh - 16); c.stroke()
+            c.set_line_width(8); c.move_to(bx + 8, by + bh - 8); c.line_to(bx + bw - 16, by + 12); c.stroke()
+            label(c, st, bx + (bw - 8) / 2, by + bh / 2 + 10, 30 if len(st) <= 6 else 22, "#2A1A0C", HEADF, a=0.85,
+                  shadow=False)
+            if o.get("seal"):
+                src(c, "#B0231E"); c.arc(bx + bw - 34, by + 30, 14, 0, 6.3); c.fill()
+                src(c, "#E0524A", 0.6); c.arc(bx + bw - 38, by + 26, 5, 0, 6.3); c.fill()
+            if o.get("open") and r == rows - 1 and i == m // 2:
+                glow(c, bx + bw / 2, by, 160, C["yel"], 0.35 + 0.1 * math.sin(t * 4))
+                for q in range(9):
+                    cx = bx + 24 + (q % 5) * 28 + (q // 5) * 14; cy = by + 6 - (q // 5) * 14
+                    src(c, "#C8962E"); c.save(); c.translate(cx, cy); c.scale(1, 0.45); c.arc(0, 0, 18, 0, 6.3); c.restore(); c.fill()
+                    src(c, "#FFE28A"); c.save(); c.translate(cx, cy - 3); c.scale(1, 0.45); c.arc(0, 0, 15, 0, 6.3); c.restore(); c.fill()
+    if o.get("text"):
+        tw = 220
+        top = -min(rows, n) * bh
+        src(c, C["red"]); rrect(c, -tw / 2, top - 100, tw, 72, 10); c.fill()
+        label(c, o["text"], 0, top - 64, 46, "#FFFFFF", LABF, shadow=False)
+    c.restore()
+
+
+PROPS.update(crates=pr_crates)
