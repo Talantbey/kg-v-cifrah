@@ -1,0 +1,458 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Улика испарилась",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Улика испарилась — часть 3 из 3\nБиткоины возвращаются в прокуратуру — все 320,8. Кто их вернул и зачем, официально не сказано. Монеты продают за 11 дней, но пока они «гуляли», казна недосчиталась около 7 миллионов долларов. На март 2026-го отправитель не найден, никто не арестован.\nИспугался вор или просто передумал? Пиши 👇 Начало — в части 1.\nОтправь тому, кто думает, что блокчейн всё прощает.\n\n#криминал #реальныеистории #truecrime #биткоин #криптовалюта #фишинг #хакеры #корея",
+ "package": {
+  "title": "Улика испарилась — часть 3",
+  "source": "Gwangju District Prosecutors' Office (South Korea) — loss of 320 seized BTC to a phishing site (08.2025), discovered 01.2026, coins returned 02.2026, sold 24.02–06.03.2026. Cross-checked 2027-01-01:\nJoongAng Daily 27.01.2026 (seized 11.2021 from daughter of illegal gambling site operator; 320 BTC ≈ 41.6 bn won / $28.8M; transferred to third-party wallet afternoon of 21.08.2025; noticed during review amid personnel handover; phones/devices seized);\nThe Block 22.01.2026 (Gwangju prosecutors probe disappearance of seized bitcoin; phishing suspected);\nAsia Business Daily 28.01.2026 (audit of 5 investigators from 28.01; staff accessed a site they believed official — phishing; ~40 bn won; phones seized; no evidence of insider collusion so far);\nCasinoBeats 30.01.2026 (seized 11.2021 from gambling site suspects; five offline USB wallets; all five sent to a single unknown address; official: \"It is true that we were the victims of a phishing attack last August\"; staff searched online for a tool; audit of five investigators);\nDL News 22.02.2026 (five USB cold wallets in a sealed vault; online wallet checker was a phishing platform that drained all five during an August 2025 audit/handover check; missing found 16.01.2026; ~$22M recovered);\nFN News 19.02.2026 (Supreme Prosecutors' Office: learned of theft 16.01, identified destination wallet, real-time monitoring, blocked transactions via domestic & overseas exchanges, recovered all ~320 BTC; no suspects arrested);\nThe Block 19.02.2026 (hacker returned 320.8 BTC to authorities' wallet; exchanges blocked; identity unknown; Gyeonggi Bukbu police internal probe);\nThe Block 10.03.2026 + Cointelegraph/Invezz 03.2026 (320.8 BTC sold in batches 24.02–06.03.2026, 31.6 bn won ≈ $21.5M to treasury; hacker still at large; Seoul Gangnam police lost track of 22 BTC; DL News: Seoul police also lost ≈$2M in BTC).\nNo names used (convicted woman and staff unnamed). Status used: last reliable report March 2026 — sender not identified, nobody arrested, coins sold. No later report found today."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "УЛИКА|ИСПАРИЛАСЬ",
+   "subtitle": "Кванджу, Корея · 21.08.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 1,
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1,
+     "bal": "320,8 ₿",
+     "tag": "УЛИКА"
+    }
+   ],
+   "parts": [
+    [
+     "Украденные биткоины сами возвращаются в прокуратуру.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Корея. Полгода назад прокуратура их потеряла.",
+     "Корея. [Полгода] назад их {потеряли}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ФИШИНГ"
+    }
+   ],
+   "parts": [
+    [
+     "Попалась на фишинговый сайт.",
+     "Попалась на {фишинговый сайт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sfx": "whoosh",
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.18,
+      "ВОР"
+     ],
+     [
+      0.78,
+      0.3,
+      "ПРОКУРАТУРА"
+     ]
+    ],
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "А теперь — обратный перевод.",
+     "А теперь — [обратный перевод]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "sfx": "tick",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "320,8 ₿",
+    "label": "ВЕРНУЛОСЬ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Триста двадцать и восемь десятых биткоина.",
+     "[320,8] биткоина."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sfx": "riser",
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 5,
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.92,
+     "bal": "64 ₿"
+    }
+   ],
+   "parts": [
+    [
+     "Вернулось всё. Даже чуть больше.",
+     "Вернулось всё. [Даже чуть больше]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Но кто это сделал — неизвестно.",
+     "Но кто — {неизвестно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: в этой истории есть ещё один проигравший.",
+     "Есть ещё [один проигравший]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЗАЧЕМ",
+   "sfx": "whoosh",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Зачем вору возвращать добычу?",
+     "Зачем {возвращать добычу}?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "frame": "close",
+   "parts": [
+    [
+     "Официально причина не названа.",
+     "Причина {не названа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Известно одно: биржи для него закрыты.",
+     "Известно одно: [биржи закрыты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.4
+    }
+   ],
+   "stamp": "ЛОВУШКА",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Продать такие монеты почти невозможно.",
+     "Продать {почти невозможно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "sticker": "2. РАСПРОДАЖА",
+   "mood": "night",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "walk",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ],
+     "move": 40
+    }
+   ],
+   "parts": [
+    [
+     "Теперь прокуратура спешит.",
+     "Теперь прокуратура [спешит]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "11 ДНЕЙ",
+    "label": "РАСПРОДАЖА",
+    "y": 0.28
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "За одиннадцать дней монеты продают.",
+     "За [11 дней] монеты продают."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$21,5 МЛН",
+    "label": "В КАЗНУ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "В казну уходит тридцать один миллиард вон.",
+     "В казну — [31,6 млрд] вон."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Но пока монеты гуляли, биткоин подешевел.",
+     "Но {биткоин подешевел}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "−$7 МЛН",
+    "label": "БЫЛО $28,8 · СТАЛО $21,5",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Государство недосчиталось около семи миллионов долларов.",
+     "Казна недосчиталась {~$7 млн}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "vault",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Вот он — второй проигравший.",
+     "Вот он — {второй проигравший}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "stamp": "НЕ НАЙДЕН",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "На март двадцать шестого отправитель не найден.",
+     "На [март 2026] отправитель {не найден}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "board",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Никто не арестован.",
+     "Никто {не арестован}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Испугался вор или просто передумал? Твоя версия — в комментариях.",
+     "[Испугался] или [передумал]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

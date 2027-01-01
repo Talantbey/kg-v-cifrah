@@ -1,0 +1,505 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Улика испарилась",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Улика испарилась — часть 2 из 3\nНа флешках — ноль. Из сейфа прокуратуры исчезли почти 29 миллионов долларов. Под проверкой пять следователей, у них изымают телефоны, а прокуратура признаёт: её поймали на фишинг. Следователи находят кошелёк вора, перекрывают биржи — и вдруг монеты приходят в движение.\nВаша версия — куда отправятся биткоины? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто любит детективы.\n\n#криминал #реальныеистории #truecrime #биткоин #криптовалюта #фишинг #хакеры #корея",
+ "package": {
+  "title": "Улика испарилась — часть 2",
+  "source": "Gwangju District Prosecutors' Office (South Korea) — loss of 320 seized BTC to a phishing site (08.2025), discovered 01.2026, coins returned 02.2026, sold 24.02–06.03.2026. Cross-checked 2027-01-01:\nJoongAng Daily 27.01.2026 (seized 11.2021 from daughter of illegal gambling site operator; 320 BTC ≈ 41.6 bn won / $28.8M; transferred to third-party wallet afternoon of 21.08.2025; noticed during review amid personnel handover; phones/devices seized);\nThe Block 22.01.2026 (Gwangju prosecutors probe disappearance of seized bitcoin; phishing suspected);\nAsia Business Daily 28.01.2026 (audit of 5 investigators from 28.01; staff accessed a site they believed official — phishing; ~40 bn won; phones seized; no evidence of insider collusion so far);\nCasinoBeats 30.01.2026 (seized 11.2021 from gambling site suspects; five offline USB wallets; all five sent to a single unknown address; official: \"It is true that we were the victims of a phishing attack last August\"; staff searched online for a tool; audit of five investigators);\nDL News 22.02.2026 (five USB cold wallets in a sealed vault; online wallet checker was a phishing platform that drained all five during an August 2025 audit/handover check; missing found 16.01.2026; ~$22M recovered);\nFN News 19.02.2026 (Supreme Prosecutors' Office: learned of theft 16.01, identified destination wallet, real-time monitoring, blocked transactions via domestic & overseas exchanges, recovered all ~320 BTC; no suspects arrested);\nThe Block 19.02.2026 (hacker returned 320.8 BTC to authorities' wallet; exchanges blocked; identity unknown; Gyeonggi Bukbu police internal probe);\nThe Block 10.03.2026 + Cointelegraph/Invezz 03.2026 (320.8 BTC sold in batches 24.02–06.03.2026, 31.6 bn won ≈ $21.5M to treasury; hacker still at large; Seoul Gangnam police lost track of 22 BTC; DL News: Seoul police also lost ≈$2M in BTC).\nNo names used (convicted woman and staff unnamed). Status used: last reliable report March 2026 — sender not identified, nobody arrested, coins sold. No later report found today."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "УЛИКА|ИСПАРИЛАСЬ",
+   "subtitle": "Кванджу, Корея · 21.08.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "black",
+   "mood": "danger",
+   "figs": [],
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 1,
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.1,
+     "empty": true,
+     "tag": "УЛИКА"
+    }
+   ],
+   "parts": [
+    [
+     "На экране улики: ноль биткоинов.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Корея. Из сейфа прокуратуры пропали биткоины.",
+     "Корея. Из сейфа прокуратуры {пропали биткоины}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 320,
+    "suf": " ₿",
+    "label": "ПРОПАЛО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Улика по делу о нелегальных ставках.",
+     "[Улика] по делу о нелегальных ставках."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0,
+     "n": 5
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "$28,8 МЛН",
+    "label": "В ДОЛЛАРАХ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Почти двадцать девять миллионов долларов.",
+     "Почти [$28,8 млн]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "bg": "board",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: развязку не угадал никто.",
+     "Развязку {не угадал никто}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. СВОИ",
+   "sfx": "whoosh",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Первый вопрос: а не свои ли?",
+     "Первый вопрос: {а не свои ли?}"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 28,
+    "m": 1,
+    "year": 2026,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Двадцать восьмое января. Внутренняя проверка.",
+     "[28 января]. Внутренняя проверка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [],
+   "props": [],
+   "info": {
+    "k": "people",
+    "n": 5,
+    "label": "ПРОВЕРЯЮТ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Под проверкой пять следователей.",
+     "Под проверкой [5 следователей]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "frame": "close",
+   "props": [
+    {
+     "k": "call",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.8,
+     "mode": "incoming",
+     "name": "ИЗЪЯТО",
+     "num": "ДОКАЗАТЕЛЬСТВО"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "У них изымают телефоны.",
+     "У них {изымают телефоны}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Но сговора пока не нашли.",
+     "Но [сговора] пока не нашли."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ФИШИНГ"
+    }
+   ],
+   "stamp": "ПОЗОР",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Прокуратура признаёт: нас поймали на фишинг.",
+     "Признаёт: {нас поймали на фишинг}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "sticker": "2. ПОГОНЯ",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "mood": "night",
+   "parts": [
+    [
+     "Но у биткоина есть слабость.",
+     "Но у биткоина есть [слабость]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "board",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Каждый перевод виден всем.",
+     "Каждый перевод [виден всем]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.78,
+      0.3,
+      "ПРОКУРАТУРА"
+     ],
+     [
+      0.25,
+      0.18,
+      "ВОР"
+     ]
+    ],
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Следователи находят кошелёк вора.",
+     "Находят [кошелёк вора]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "office",
+   "props": [
+    {
+     "k": "server",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9,
+     "alert": true
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "И просят биржи его заблокировать.",
+     "Просят биржи {заблокировать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.4
+    }
+   ],
+   "stamp": "БЛОК",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Обналичить монеты теперь почти невозможно.",
+     "Обналичить теперь {почти невозможно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [
+    {
+     "k": "newspaper",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0,
+     "text": "БИТКОИНЫ ПРОПАЛИ"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А скандал растёт.",
+     "А скандал {растёт}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Полиция Сеула недосчиталась ещё двадцати двух биткоинов.",
+     "Полиция Сеула: минус [22 биткоина]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "big",
+    "text": "ФЕВРАЛЬ",
+    "label": "2026",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Февраль двадцать шестого.",
+     "[Февраль 2026]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ПЕРЕВОД…"
+    }
+   ],
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "Кошелёк вора вдруг оживает.",
+     "Кошелёк вора {вдруг оживает}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.1
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Монеты двигаются.",
+     "Монеты {двигаются}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "board",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.9,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "frame": "close",
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "И следователи видят адрес получателя…",
+     "И видят {адрес получателя…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -9499,3 +9499,46 @@ def pr_scales(c, x, y, s, t, o):
 
 
 PROPS.update(furnace=pr_furnace, scales=pr_scales)
+
+
+# ---- USB hardware (cold) wallet with a tiny balance screen (Instagram crime21 2027-01-01, Gwangju seized bitcoin)
+
+def pr_usbwallet(c, x, y, s, t, o):
+    """Row of o.n (default 1, max 5) USB hardware crypto wallets lying side by side; y = centre. Each has a
+    small OLED screen with o.bal (default «64 ₿»); o.empty: screens turn red and show «0 ₿» (after o.at s,
+    default 0); o.text: caption label under the row; o.tag: paper evidence tag text on the first wallet."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    n = max(1, min(5, int(o.get("n", 1))))
+    gap = 170 if n > 1 else 0
+    empty = o.get("empty") and t >= o.get("at", 0)
+    glow(c, 0, 0, 200 + 90 * n, C["red"] if empty else C["cool"], 0.22)
+    for i in range(n):
+        cx = (i - (n - 1) / 2) * gap
+        c.save(); c.translate(cx, 6 * math.sin(t * 2 + i)); c.rotate(math.radians(-8 + 4 * (i % 2)))
+        # metal USB plug
+        src(c, "#9AA3B2"); c.rectangle(-34, -250, 68, 70); c.fill()
+        src(c, "#5C6472"); c.rectangle(-20, -236, 14, 14); c.rectangle(6, -236, 14, 14); c.fill()
+        # body
+        src(c, "#000000", 0.4); rrect(c, -62, -176, 132, 330, 26); c.fill()
+        src(c, "#20242C"); rrect(c, -66, -184, 132, 330, 26); c.fill()
+        src(c, "#2F3540"); rrect(c, -58, -176, 116, 314, 20); c.fill()
+        # screen
+        scr = C["red"] if empty else "#38E07B"
+        src(c, "#05070A"); rrect(c, -46, -150, 92, 120, 10); c.fill()
+        glow(c, 0, -90, 80, scr, 0.25)
+        label(c, "0 ₿" if empty else o.get("bal", "64 ₿"), 0, -90, 30, scr, HEADF, shadow=False)
+        # buttons
+        src(c, "#4A5260"); c.arc(-24, 40, 16, 0, 6.3); c.fill(); c.arc(24, 40, 16, 0, 6.3); c.fill()
+        label(c, "₿", 0, 100, 40, C["yel"], HEADF, shadow=False)
+        if o.get("tag") and i == 0:
+            c.save(); c.translate(56, 90); c.rotate(0.35)
+            src(c, C["paper"]); rrect(c, 0, -26, 150, 52, 8); c.fill()
+            label(c, o["tag"], 75, 0, 22, C["ink"], HEADF, shadow=False)
+            c.restore()
+        c.restore()
+    if o.get("text"):
+        label(c, o["text"], 0, 250, 42, C["red"] if empty else "#FFFFFF", HEADF)
+    c.restore()
+
+
+PROPS.update(usbwallet=pr_usbwallet)

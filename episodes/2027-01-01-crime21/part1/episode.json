@@ -1,0 +1,479 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Улика испарилась",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Улика испарилась — часть 1 из 3\nКорея. Полиция изымает у нелегального сайта ставок 320 биткоинов и прячет их на пяти флешках в хранилище прокуратуры. Надёжнее некуда. Но однажды сотрудники решают проверить кошельки через сайт из интернета… Пять месяцев никто ничего не замечает — до новой проверки.\nКак думаете, что покажет экран? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто хранит крипту «в надёжном месте».\n\n#криминал #реальныеистории #truecrime #биткоин #криптовалюта #фишинг #хакеры #корея",
+ "package": {
+  "title": "Улика испарилась — часть 1",
+  "source": "Gwangju District Prosecutors' Office (South Korea) — loss of 320 seized BTC to a phishing site (08.2025), discovered 01.2026, coins returned 02.2026, sold 24.02–06.03.2026. Cross-checked 2027-01-01:\nJoongAng Daily 27.01.2026 (seized 11.2021 from daughter of illegal gambling site operator; 320 BTC ≈ 41.6 bn won / $28.8M; transferred to third-party wallet afternoon of 21.08.2025; noticed during review amid personnel handover; phones/devices seized);\nThe Block 22.01.2026 (Gwangju prosecutors probe disappearance of seized bitcoin; phishing suspected);\nAsia Business Daily 28.01.2026 (audit of 5 investigators from 28.01; staff accessed a site they believed official — phishing; ~40 bn won; phones seized; no evidence of insider collusion so far);\nCasinoBeats 30.01.2026 (seized 11.2021 from gambling site suspects; five offline USB wallets; all five sent to a single unknown address; official: \"It is true that we were the victims of a phishing attack last August\"; staff searched online for a tool; audit of five investigators);\nDL News 22.02.2026 (five USB cold wallets in a sealed vault; online wallet checker was a phishing platform that drained all five during an August 2025 audit/handover check; missing found 16.01.2026; ~$22M recovered);\nFN News 19.02.2026 (Supreme Prosecutors' Office: learned of theft 16.01, identified destination wallet, real-time monitoring, blocked transactions via domestic & overseas exchanges, recovered all ~320 BTC; no suspects arrested);\nThe Block 19.02.2026 (hacker returned 320.8 BTC to authorities' wallet; exchanges blocked; identity unknown; Gyeonggi Bukbu police internal probe);\nThe Block 10.03.2026 + Cointelegraph/Invezz 03.2026 (320.8 BTC sold in batches 24.02–06.03.2026, 31.6 bn won ≈ $21.5M to treasury; hacker still at large; Seoul Gangnam police lost track of 22 BTC; DL News: Seoul police also lost ≈$2M in BTC).\nNo names used (convicted woman and staff unnamed). Status used: last reliable report March 2026 — sender not identified, nobody arrested, coins sold. No later report found today."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "УЛИКА|ИСПАРИЛАСЬ",
+   "subtitle": "Кванджу, Корея · 21.08.2025",
+   "status": "РАССЛЕДУЕТСЯ",
+   "bg": "vault",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Сейф прокуратуры цел. А двадцать восемь миллионов исчезли.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "boom",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "lock",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "И замок никто не взламывал.",
+     "И замок {никто не взламывал}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Досмотри: вор сделает то, чего не ждал никто.",
+     "Вор сделает то, чего [не ждал никто]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "props": [],
+   "sticker": "1. УЛИКА",
+   "sfx": "whoosh",
+   "info": {
+    "k": "big",
+    "text": "2021",
+    "label": "НОЯБРЬ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Ноябрь двадцать первого года. Южная Корея.",
+     "[Ноябрь 2021]. Южная Корея."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "sticker": null,
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.85,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.85,
+     "rim": "cool",
+     "dir": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.8,
+     "mode": "alert",
+     "text": "СТАВКИ 24/7"
+    }
+   ],
+   "parts": [
+    [
+     "Полиция накрывает нелегальный сайт ставок.",
+     "Полиция накрывает {нелегальный} сайт ставок."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "coin",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "tick",
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 320,
+    "suf": " ₿",
+    "label": "ИЗЪЯТО",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Изъято триста двадцать биткоинов.",
+     "Изъято [320 биткоинов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 5,
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.92
+    }
+   ],
+   "parts": [
+    [
+     "Их записывают на пять флешек.",
+     "Их записывают на [5 флешек]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 1,
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.2,
+     "tag": "УЛИКА"
+    }
+   ],
+   "parts": [
+    [
+     "Холодные кошельки. Без интернета.",
+     "[Холодные кошельки]. Без интернета."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "frame": null,
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Их запирают в хранилище прокуратуры.",
+     "Их запирают в [хранилище прокуратуры]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "danger",
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "Надёжнее не бывает. Так думают все.",
+     "Надёжнее не бывает. {Так думают все}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "mood": "night",
+   "props": [],
+   "sticker": "2. ПРОВЕРКА",
+   "sfx": "whoosh",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.35,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.7,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ],
+     "dir": -1
+    }
+   ],
+   "parts": [
+    [
+     "Август двадцать пятого года. Проверка.",
+     "[Август 2025]. Проверка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.3,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.66,
+     "y": 0.86,
+     "s": 0.9,
+     "mode": "ok",
+     "text": "ПРОВЕРКА КОШЕЛЬКА"
+    }
+   ],
+   "parts": [
+    [
+     "Сотрудники ищут сайт для проверки в интернете.",
+     "Ищут [сайт для проверки] в интернете."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "frame": null,
+   "figs": [],
+   "mood": "danger",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ФИШИНГ"
+    }
+   ],
+   "stamp": "ФИШИНГ",
+   "stamp_at": 0.3,
+   "parts": [
+    [
+     "Но это фишинговая ловушка.",
+     "Но это {фишинговая ловушка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "date",
+    "d": 21,
+    "m": 8,
+    "year": 2025,
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Двадцать первое августа. День.",
+     "[21 августа]. День."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 5,
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.92,
+     "empty": true,
+     "at": 0.5
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "Все пять кошельков пустеют разом.",
+     "Все [5] кошельков {пустеют разом}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "vault",
+   "info": null,
+   "props": [
+    {
+     "k": "safe",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А в прокуратуре этого не замечают.",
+     "А в прокуратуре {не замечают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "5 МЕС.",
+    "label": "НИКТО НЕ ЗНАЕТ",
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Флешки лежат в сейфе. Пять месяцев.",
+     "Флешки в сейфе. [5 месяцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.4,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Январь двадцать шестого. Новая проверка.",
+     "[Январь 2026]. Новая проверка."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "figs": [],
+   "props": [
+    {
+     "k": "usbwallet",
+     "n": 1,
+     "x": 0.5,
+     "y": 0.73,
+     "s": 1.0,
+     "bal": "…",
+     "tag": "УЛИКА"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "Сотрудник подключает первую флешку.",
+     "Подключает [первую флешку]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "На экране — баланс…",
+     "На экране — {баланс…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
