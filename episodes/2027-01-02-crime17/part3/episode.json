@@ -1,0 +1,434 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Налёт на поезда",
+ "part": 3,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Налёт на поезда — часть 3 из 3\n14 обвиняемых, 13 арестов за одно утро, 17 пунктов обвинения — и одна статья, за которую грозит до пожизненного. Главарю, по версии следствия, 21 год. А магазин, который платил миллион, так и не назван. На ноябрь 2026-го приговора нет — все считаются невиновными до решения суда.\nКто виноват больше: налётчики или магазин? Пиши 👇 Начало — в части 1.\nОтправь тому, кто любит реальные истории.\n\n#криминал #реальныеистории #truecrime #ограбление #поезд #кроссовки #калифорния #новости",
+ "package": {
+  "title": "Налёт на поезда — часть 3",
+  "source": "Southern California freight-train cargo thefts, Feb 2024 - Aug 2026; federal indictment unsealed and 13 of 14 defendants arrested 19.11.2026. Cross-checked 2027-01-02: DOJ USAO-CDCA press release 26-221 (justice.gov/usao-cdca/pr/13-defendants-arrested-federal-indictment-charging-them-stealing-more-225-million: 14 charged, 13 arrested, 17 counts: 1 conspiracy, 14 theft/possession of interstate railroad cargo, 2 violence against railroad carriers (max life); conspiracy max 5 yrs, theft counts up to 10 yrs; at least three dozen trains from Ports of LA/Long Beach; Pico Rivera, Fullerton; pre-set locations, air hoses cut -> emergency stops; trucks and vans, lookouts, stash houses; Nike sneakers in factory cartons, Milwaukee tools; photos sent to buyers during burglaries; coordinated via Instagram; two defendants sold thousands of pairs to LA resale company 'Company 1' (not an authorized Nike reseller) May-Oct 2025 for ~$1,081,493; alleged leader 21; HSI, LAPD Commercial Crimes, Union Pacific Railroad Police, CHP Cargo Theft Interdiction, IRS-CI; DA Hochman '14-month investigation'; Essayli 'The scale of the theft is staggering'; presumed innocent) + IRS-CI copy + KTVU/FOX 11 19.11.2026 (14 charged, 13 arrested, Feb 2024-Aug 2026, >$22.5M, Instagram, $1.08M sale May-Oct 2025, company not named, unknown if charged, leader 21) + KMPH 19.11.2026 + SupplyChainBrain/USA Today 23.11.2026 (36 trains, Feb 2024-Aug 2026, air hoses, stash houses, Instagram, $1M+ to resale company) + AP via WBTV 20.11.2026 / Insurance Journal 25.11.2026 / Business Journal 19.11.2026 (more than three dozen trains, 'busting the brakes', group chats with photos/videos of themselves busting into train cars and posing with cash and merchandise, AI 'Los Trenes' images; 5-20 yrs; Essayli quote). No suspect names used; status as of Nov 2026: charged, no verdict."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "36 ПОЕЗДОВ|ОГРАБЛЕНО",
+   "subtitle": "ЛОС-АНДЖЕЛЕС · 19.11.2026",
+   "status": "АРЕСТ",
+   "bg": "board",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Главарю, по версии следствия, всего двадцать один год.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "freight",
+   "open": 0,
+   "mood": "night",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "$22,5 МЛН",
+    "label": "УЩЕРБ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Калифорния. Тридцать шесть ограбленных поездов.",
+     "[Калифорния]. [36] ограбленных поездов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: одна статья тянет на пожизненное.",
+     "Досмотри: одна статья — {на пожизненное}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. АРЕСТ",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Утро девятнадцатого ноября.",
+     "Утро [19 ноября]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "fx": [],
+   "bg": "black",
+   "props": [],
+   "mood": "night",
+   "info": {
+    "k": "people",
+    "n": 14,
+    "label": "ОБВИНЯЕМЫЕ",
+    "y": 0.3
+   },
+   "parts": [
+    [
+     "Обвиняемых — четырнадцать.",
+     "Обвиняемых — [14]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": {
+    "k": "people",
+    "n": 14,
+    "hl": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "label": "АРЕСТОВАНЫ 13",
+    "y": 0.3
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "Тринадцать арестованы в одно утро.",
+     "[13] арестованы в одно утро."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "17",
+    "label": "ПУНКТОВ ОБВИНЕНИЯ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "В обвинении — семнадцать пунктов.",
+     "В обвинении — [17 пунктов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": {
+    "k": "list",
+    "items": [
+     "СГОВОР",
+     "КРАЖА ГРУЗОВ",
+     "ХРАНЕНИЕ КРАДЕНОГО"
+    ],
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Сговор. Кражи грузов. Краденое на руках.",
+     "Сговор. Кражи. [Краденое]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "mood": "danger",
+   "bg": "freight",
+   "brake": true,
+   "sfx": "heart",
+   "cam": "shake",
+   "parts": [
+    [
+     "Но есть статья страшнее.",
+     "Но есть статья {страшнее}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. СТАТЬИ",
+   "parts": [
+    [
+     "Двоим вменяют насилие против железной дороги.",
+     "Двоим вменяют {насилие против железной дороги}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "brake": false,
+   "bg": "prison",
+   "figs": [],
+   "info": {
+    "k": "big",
+    "text": "ПОЖИЗНЕННОЕ",
+    "label": "МАКСИМУМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "За это грозит до пожизненного.",
+     "Грозит {до пожизненного}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "mood": "night",
+   "bg": "black",
+   "info": {
+    "k": "big",
+    "text": "ДО 10 ЛЕТ",
+    "label": "ЗА КАЖДУЮ КРАЖУ",
+    "y": 0.24
+   },
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "За каждую кражу — до десяти лет.",
+     "За каждую кражу — [до 10 лет]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "3. МАГАЗИН",
+   "bg": "store",
+   "sign": "КРОССОВКИ",
+   "props": [],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А магазин, который платил миллион?",
+     "А магазин, который платил [миллион]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "sign": "КРОССОВКИ",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 3,
+     "rows": 2,
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Его название не раскрывают.",
+     "Название {не раскрывают}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sign": "КРОССОВКИ",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Будет ли обвинение — пока неизвестно.",
+     "Обвинение? {Пока неизвестно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Прокурор не подбирает слов.",
+     "Прокурор {не подбирает слов}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "parts": [
+    [
+     "«Масштаб краж ошеломляет».",
+     "«Масштаб краж [ошеломляет]»."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "money",
+     "n": 4,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "И обещает: ответят и скупщики.",
+     "Ответят и [скупщики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "4. СТАТУС",
+   "props": [],
+   "stamp": "ОБВИНЕНИЕ",
+   "stamp_at": 0.35,
+   "parts": [
+    [
+     "На ноябрь двадцать шестого — обвинение, приговора нет.",
+     "На [ноябрь 2026] — {приговора нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "stamp": null,
+   "bg": "office",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "warm",
+     "acc": [
+      "tie"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Все считаются невиновными до решения суда.",
+     "Все [невиновны] до решения суда."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.9
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Кто виноват больше: налётчики или магазин? Пиши в комментариях.",
+     "[Налётчики] или [магазин]? Пиши в комментариях."
+    ]
+   ]
+  }
+ ]
+}

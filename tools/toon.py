@@ -9614,3 +9614,125 @@ def pr_atm(c, x, y, s, t, o):
 
 
 PROPS.update(bankcard=pr_bankcard, atm=pr_atm)
+
+
+# ---- 2027-01-02 crime17: freight-train cargo thefts (Southern California)
+
+_FCOLS = ["#B4472B", "#2E5BBA", "#2F7A4A", "#6C778C", "#C98A2E", "#7A2E5A", "#3A8C9A", "#8C3A2A"]
+
+
+def bg_freight(ctx, t, cam, sc):
+    """Night freight line on a city edge: sky glow, distant warehouses and a port crane, a long double-stack container
+    train on the tracks (ground 1660). sc.moving: the train rolls (default False = stopped); sc.brake: sparks and a red
+    glow at the wheels (emergency stop); sc.open: index 0..3 of a visible container standing open with shoe boxes
+    inside (None = all closed); sc.crane: False hides the port crane."""
+    rnd = random.Random(sc.get("seed", 7))
+    with Layer(ctx, cam, 0.1) as c:
+        sky(c, "#060A16", "#24304E"); stars(c, t, 50, 800, seed=5)
+        glow(c, W * 0.7, 1250, 700, "#E08A3A", 0.12)
+    with Layer(ctx, cam, 0.3) as c:
+        src(c, "#121A2E")
+        x = -400
+        while x < W + 400:
+            w = rnd.randint(160, 300); h = rnd.randint(90, 200)
+            c.rectangle(x, 1230 - h, w, h + 200); c.fill()
+            x += w + rnd.randint(10, 40)
+        if sc.get("crane", True):
+            src(c, "#1B2742"); c.set_line_width(16)
+            cx = W * 0.78
+            c.move_to(cx - 90, 1230); c.line_to(cx - 90, 760); c.move_to(cx + 90, 1230); c.line_to(cx + 90, 760)
+            c.move_to(cx - 330, 770); c.line_to(cx + 250, 770); c.move_to(cx - 90, 880); c.line_to(cx + 90, 880); c.stroke()
+            src(c, C["red"], 0.6 + 0.4 * math.sin(t * 3)); c.arc(cx + 240, 760, 9, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.55) as c:
+        src(c, "#0B1122"); c.rectangle(-400, 1290, W + 800, 400); c.fill()
+        for k in range(-2, 8):                                                  # catenary-style poles / lamps
+            px = k * 300 + 60
+            src(c, "#1A2236"); c.rectangle(px, 980, 10, 330); c.fill()
+            src(c, "#FFD27A"); c.arc(px + 5, 985, 10, 0, 6.3); c.fill(); glow(c, px + 5, 985, 90, C["warm"], 0.18)
+    with Layer(ctx, cam, 0.8) as c:
+        off = (t * 420) % 760 if sc.get("moving") else 0
+        if sc.get("brake"):
+            off = 0
+        base = 1545
+        opened = sc.get("open")
+        for i in range(-2, 5):
+            x = i * 760 - off - 120
+            # well car
+            src(c, "#1B2030"); c.rectangle(x, base - 70, 730, 60); c.fill()
+            src(c, "#2A3145"); c.rectangle(x, base - 70, 730, 10); c.fill()
+            for wx in (x + 70, x + 150, x + 580, x + 660):
+                src(c, "#05070C"); c.arc(wx, base - 6, 34, 0, 6.3); c.fill()
+                src(c, "#3A4560"); c.arc(wx, base - 6, 12, 0, 6.3); c.fill()
+                if sc.get("brake"):
+                    glow(c, wx, base + 10, 70, C["red"], 0.35 + 0.2 * math.sin(t * 20 + wx))
+            # two stacked containers
+            for lvl in range(2):
+                col = _FCOLS[(i * 3 + lvl * 5 + 17) % len(_FCOLS)]
+                cy = base - 70 - (lvl + 1) * 190
+                src(c, col); c.rectangle(x + 15, cy, 700, 186); c.fill()
+                src(c, "#000000", 0.22)
+                for kk in range(27):
+                    c.rectangle(x + 35 + kk * 26, cy + 10, 6, 166); c.fill()
+                src(c, "#000000", 0.35); c.rectangle(x + 15, cy, 700, 12); c.fill()
+                idx = i
+                if opened is not None and lvl == 0 and idx == opened:
+                    # open side: dark inside with shoe boxes
+                    src(c, "#07090F"); c.rectangle(x + 200, cy + 14, 330, 166); c.fill()
+                    for r in range(3):
+                        for k in range(5):
+                            bx = x + 212 + k * 63; by = cy + 124 - r * 52
+                            src(c, "#E0642A"); c.rectangle(bx, by, 58, 48); c.fill()
+                            src(c, "#FFFFFF", 0.85); c.rectangle(bx, by + 8, 58, 5); c.fill()
+                    glow(c, x + 365, cy + 100, 200, C["warm"], 0.25)
+                    src(c, mix(col, "#000000", 0.3)); c.rectangle(x + 530, cy + 8, 90, 178); c.fill()
+        if sc.get("brake"):
+            for q in range(26):
+                sx = (q * 137 + int(t * 60) * 53) % (W + 200) - 100
+                ang = -0.3 - (q % 5) * 0.12
+                ln = 30 + (q * 29 + int(t * 30)) % 60
+                src(c, "#FFD27A", 0.9); c.set_line_width(4)
+                c.move_to(sx, base + 10); c.line_to(sx + math.cos(ang) * ln, base + 10 + math.sin(ang) * ln); c.stroke()
+    with Layer(ctx, cam, 0.9) as c:
+        src(c, "#05080F"); c.rectangle(-400, 1550, W + 800, 700); c.fill()
+        src(c, "#4A5570"); c.rectangle(-400, 1552, W + 800, 7); c.fill(); c.rectangle(-400, 1585, W + 800, 7); c.fill()
+        src(c, "#2A2118")
+        for k in range(-20, 40):
+            c.rectangle(k * 60 - (0 if not sc.get("moving") or sc.get("brake") else (t * 420) % 60), 1562, 30, 22); c.fill()
+        src(c, "#0A0F1A"); c.rectangle(-400, 1600, W + 800, 700); c.fill()
+
+
+def pr_shoebox(c, x, y, s, t, o):
+    """Stack of orange sneaker boxes (generic, no logo; a white sneaker pictogram); y = bottom. o.n: boxes in the
+    bottom row (default 4); o.rows (default 3); o.fall: the top boxes tumble down in a loop; o.text: red tag above."""
+    n = int(o.get("n", 4)); rows = int(o.get("rows", 3))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, "#000000", 0.45); c.save(); c.scale(1, 0.12); c.arc(0, 0, n * 95, 0, 6.3); c.fill(); c.restore()
+    bw, bh = 180, 100
+
+    def box(bx, by, rot=0.0):
+        c.save(); c.translate(bx + bw / 2, by + bh / 2); c.rotate(rot)
+        src(c, "#E0642A"); c.rectangle(-bw / 2 + 3, -bh / 2, bw - 6, bh - 4); c.fill()
+        src(c, "#B84A1A"); c.rectangle(-bw / 2 + 3, -bh / 2, bw - 6, 22); c.fill()
+        src(c, "#FFFFFF", 0.92)
+        c.move_to(-40, 20); c.line_to(-40, -2); c.curve_to(-20, -2, -8, 6, 0, 12); c.line_to(40, 14); c.curve_to(48, 16, 48, 26, 40, 26)
+        c.line_to(-40, 26); c.close_path(); c.fill()
+        c.restore()
+    for r in range(rows):
+        m = n - (r % 2)
+        for i in range(m):
+            bx = -m * bw / 2 + i * bw; by = -(r + 1) * bh
+            if o.get("fall") and r == rows - 1:
+                k = (t * 0.9 + i * 0.3) % 1.0
+                box(bx + k * 60 * (1 if i % 2 else -1), by + k * k * (rows - 1) * bh, k * 1.2 * (1 if i % 2 else -1))
+            else:
+                box(bx, by)
+    if o.get("text"):
+        tw = 260; top = -rows * bh
+        src(c, C["red"]); rrect(c, -tw / 2, top - 100, tw, 72, 10); c.fill()
+        label(c, o["text"], 0, top - 64, 44, "#FFFFFF", LABF, shadow=False)
+    c.restore()
+
+
+BGS.update(freight=bg_freight)
+GROUND.update(freight=1660)
+PROPS.update(shoebox=pr_shoebox)

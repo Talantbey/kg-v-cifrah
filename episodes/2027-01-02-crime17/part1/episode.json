@@ -1,0 +1,488 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Налёт на поезда",
+ "part": 1,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Налёт на поезда — часть 1 из 3\nЮжная Калифорния. Товарные поезда из портов Лос-Анджелеса и Лонг-Бича вдруг начинают вставать в одних и тех же местах — а к контейнерам с кроссовками и инструментами уже бегут люди. 36 поездов, больше 22 миллионов долларов, два с половиной года. А потом следствие находит улику, которую оставили сами налётчики.\nКак думаете, что это за улика? 👇 Часть 2 — в профиле 👉\nОтправь тому, кто заказывает кроссовки онлайн.\n\n#криминал #реальныеистории #truecrime #ограбление #поезд #кроссовки #калифорния #новости",
+ "package": {
+  "title": "Налёт на поезда — часть 1",
+  "source": "Southern California freight-train cargo thefts, Feb 2024 - Aug 2026; federal indictment unsealed and 13 of 14 defendants arrested 19.11.2026. Cross-checked 2027-01-02: DOJ USAO-CDCA press release 26-221 (justice.gov/usao-cdca/pr/13-defendants-arrested-federal-indictment-charging-them-stealing-more-225-million: 14 charged, 13 arrested, 17 counts: 1 conspiracy, 14 theft/possession of interstate railroad cargo, 2 violence against railroad carriers (max life); conspiracy max 5 yrs, theft counts up to 10 yrs; at least three dozen trains from Ports of LA/Long Beach; Pico Rivera, Fullerton; pre-set locations, air hoses cut -> emergency stops; trucks and vans, lookouts, stash houses; Nike sneakers in factory cartons, Milwaukee tools; photos sent to buyers during burglaries; coordinated via Instagram; two defendants sold thousands of pairs to LA resale company 'Company 1' (not an authorized Nike reseller) May-Oct 2025 for ~$1,081,493; alleged leader 21; HSI, LAPD Commercial Crimes, Union Pacific Railroad Police, CHP Cargo Theft Interdiction, IRS-CI; DA Hochman '14-month investigation'; Essayli 'The scale of the theft is staggering'; presumed innocent) + IRS-CI copy + KTVU/FOX 11 19.11.2026 (14 charged, 13 arrested, Feb 2024-Aug 2026, >$22.5M, Instagram, $1.08M sale May-Oct 2025, company not named, unknown if charged, leader 21) + KMPH 19.11.2026 + SupplyChainBrain/USA Today 23.11.2026 (36 trains, Feb 2024-Aug 2026, air hoses, stash houses, Instagram, $1M+ to resale company) + AP via WBTV 20.11.2026 / Insurance Journal 25.11.2026 / Business Journal 19.11.2026 (more than three dozen trains, 'busting the brakes', group chats with photos/videos of themselves busting into train cars and posing with cash and merchandise, AI 'Los Trenes' images; 5-20 yrs; Essayli quote). No suspect names used; status as of Nov 2026: charged, no verdict."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "36 ПОЕЗДОВ|ОГРАБЛЕНО",
+   "subtitle": "ЛОС-АНДЖЕЛЕС · 19.11.2026",
+   "status": "АРЕСТ",
+   "bg": "freight",
+   "mood": "night",
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Товарный поезд встаёт сам — машинист тормоз не трогал.",
+     ""
+    ]
+   ],
+   "brake": true
+  },
+  {
+   "type": "shot",
+   "bg": "freight",
+   "mood": "danger",
+   "figs": [
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.3,
+     "s": 0.55,
+     "dir": 1,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    },
+    {
+     "k": "man",
+     "pose": "run",
+     "x": 0.62,
+     "s": 0.5,
+     "dir": 1,
+     "rim": "red"
+    }
+   ],
+   "sfx": "riser",
+   "cam": "shake",
+   "parts": [
+    [
+     "А к вагонам уже бегут люди.",
+     "А к вагонам уже {бегут люди}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: их выдала одна привычка.",
+     "Досмотри: их выдала {одна привычка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ПОРТ",
+   "bg": "sea",
+   "props": [
+    {
+     "k": "ship",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "ЛОС-АНДЖЕЛЕС",
+    "label": "ПОРТЫ ЛА И ЛОНГ-БИЧ",
+    "y": 0.24
+   },
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Лос-Анджелес. Два огромных порта.",
+     "[Лос-Анджелес]. Два огромных порта."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": null,
+   "bg": "freight",
+   "moving": true,
+   "props": [],
+   "parts": [
+    [
+     "Отсюда по стране идут поезда с контейнерами.",
+     "Отсюда идут [поезда с контейнерами]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 4,
+     "rows": 3,
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.2
+    }
+   ],
+   "parts": [
+    [
+     "Внутри — кроссовки и электроинструменты.",
+     "Внутри — [кроссовки] и [инструменты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "ФЕВРАЛЬ 2024",
+    "label": "ПЕРВЫЕ НАЛЁТЫ",
+    "y": 0.26
+   },
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но в феврале двадцать четвёртого поезда начинают вставать.",
+     "Но в [2024-м] поезда {начинают вставать}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "sticker": "2. ТОРМОЗ",
+   "bg": "freight",
+   "moving": false,
+   "figs": [],
+   "props": [],
+   "parts": [
+    [
+     "Всегда в заранее выбранном месте.",
+     "В [заранее выбранном] месте."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "brake": true,
+   "mood": "danger",
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "По версии следствия, тормоза портят нарочно.",
+     "По версии следствия, тормоза {портят нарочно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "sfx": "siren",
+   "parts": [
+    [
+     "Поезд встаёт экстренно.",
+     "Поезд встаёт {экстренно}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "brake": false,
+   "mood": "night",
+   "bg": "road",
+   "props": [
+    {
+     "k": "trailer",
+     "x": 0.45,
+     "y": 0.88,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Рядом уже ждут грузовики и фургоны.",
+     "Рядом ждут [грузовики] и [фургоны]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "freight",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "Кто-то стоит на стрёме.",
+     "Кто-то стоит {на стрёме}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "open": 0,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "crouch",
+     "x": 0.38,
+     "s": 0.5,
+     "rim": "red"
+    },
+    {
+     "k": "man",
+     "pose": "hold",
+     "x": 0.6,
+     "s": 0.5,
+     "rim": "red",
+     "acc": [
+      "bag"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "parts": [
+    [
+     "Другие залезают в контейнеры.",
+     "Другие залезают [в контейнеры]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 3,
+     "rows": 3,
+     "fall": true,
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1
+    }
+   ],
+   "parts": [
+    [
+     "Коробки уходят в грузовики.",
+     "Коробки уходят [в грузовики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "warehouse",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 4,
+     "rows": 2,
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.9
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "А потом — на тайные склады.",
+     "А потом — на {тайные склады}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [],
+   "info": {
+    "k": "counter",
+    "from": 1,
+    "to": 36,
+    "suf": "",
+    "label": "ПОЕЗДОВ",
+    "y": 0.26
+   },
+   "sfx": "riser",
+   "parts": [
+    [
+     "И так — снова и снова.",
+     "И так — {снова и снова}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "freight",
+   "moving": true,
+   "sticker": "3. УЩЕРБ",
+   "parts": [
+    [
+     "Минимум тридцать шесть поездов.",
+     "Минимум [36 поездов]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "black",
+   "moving": false,
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 22500000,
+    "pre": "$",
+    "label": "УЩЕРБ",
+    "y": 0.26
+   },
+   "props": [
+    {
+     "k": "money",
+     "n": 6,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "parts": [
+    [
+     "Ущерб — больше двадцати двух миллионов долларов.",
+     "Ущерб — больше [22 000 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [],
+   "bg": "freight",
+   "brake": true,
+   "mood": "danger",
+   "parts": [
+    [
+     "А налёты идут два с половиной года.",
+     "Налёты идут [2,5 года]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "brake": false,
+   "mood": "night",
+   "bg": "board",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.5,
+     "s": 0.85,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Следователи ищут, кто за этим стоит.",
+     "Кто [за этим стоит]?"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.62,
+     "y": 0.6,
+     "s": 0.9
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "И находят улику.",
+     "И находят [улику]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "fingerprint",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.1
+    }
+   ],
+   "mood": "danger",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Её оставили сами грабители.",
+     "Её оставили {сами грабители}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "И увидеть её мог кто угодно…",
+     "И увидеть её мог {кто угодно…}"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 2 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

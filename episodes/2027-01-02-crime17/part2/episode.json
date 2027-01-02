@@ -1,0 +1,502 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "Налёт на поезда",
+ "part": 2,
+ "parts_total": 3,
+ "speed": 1.06,
+ "caption": "Налёт на поезда — часть 2 из 3\nПо версии следствия, налёты планируют в Инстаграме — и там же снимают себя у вскрытых вагонов. Краденые кроссовки тысячами уходят в магазин перепродажи в Лос-Анджелесе: больше миллиона долларов. 14 месяцев за ними следят — и утром 19 ноября агенты стучат в дверь.\nВаша версия — кого найдут за дверью? 👇 Начало — в части 1, финал — в части 3.\nОтправь тому, кто всё выкладывает в сторис.\n\n#криминал #реальныеистории #truecrime #ограбление #поезд #кроссовки #калифорния #новости",
+ "package": {
+  "title": "Налёт на поезда — часть 2",
+  "source": "Southern California freight-train cargo thefts, Feb 2024 - Aug 2026; federal indictment unsealed and 13 of 14 defendants arrested 19.11.2026. Cross-checked 2027-01-02: DOJ USAO-CDCA press release 26-221 (justice.gov/usao-cdca/pr/13-defendants-arrested-federal-indictment-charging-them-stealing-more-225-million: 14 charged, 13 arrested, 17 counts: 1 conspiracy, 14 theft/possession of interstate railroad cargo, 2 violence against railroad carriers (max life); conspiracy max 5 yrs, theft counts up to 10 yrs; at least three dozen trains from Ports of LA/Long Beach; Pico Rivera, Fullerton; pre-set locations, air hoses cut -> emergency stops; trucks and vans, lookouts, stash houses; Nike sneakers in factory cartons, Milwaukee tools; photos sent to buyers during burglaries; coordinated via Instagram; two defendants sold thousands of pairs to LA resale company 'Company 1' (not an authorized Nike reseller) May-Oct 2025 for ~$1,081,493; alleged leader 21; HSI, LAPD Commercial Crimes, Union Pacific Railroad Police, CHP Cargo Theft Interdiction, IRS-CI; DA Hochman '14-month investigation'; Essayli 'The scale of the theft is staggering'; presumed innocent) + IRS-CI copy + KTVU/FOX 11 19.11.2026 (14 charged, 13 arrested, Feb 2024-Aug 2026, >$22.5M, Instagram, $1.08M sale May-Oct 2025, company not named, unknown if charged, leader 21) + KMPH 19.11.2026 + SupplyChainBrain/USA Today 23.11.2026 (36 trains, Feb 2024-Aug 2026, air hoses, stash houses, Instagram, $1M+ to resale company) + AP via WBTV 20.11.2026 / Insurance Journal 25.11.2026 / Business Journal 19.11.2026 (more than three dozen trains, 'busting the brakes', group chats with photos/videos of themselves busting into train cars and posing with cash and merchandise, AI 'Los Trenes' images; 5-20 yrs; Essayli quote). No suspect names used; status as of Nov 2026: charged, no verdict."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "36 ПОЕЗДОВ|ОГРАБЛЕНО",
+   "subtitle": "ЛОС-АНДЖЕЛЕС · 19.11.2026",
+   "status": "АРЕСТ",
+   "bg": "freight",
+   "mood": "danger",
+   "open": 0,
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.62,
+     "s": 0.55,
+     "rim": "red",
+     "acc": [
+      "cap"
+     ]
+    }
+   ],
+   "props": [],
+   "parts": [
+    [
+     "Налётчики снимают себя у вскрытого вагона.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "figs": [],
+   "mood": "night",
+   "props": [
+    {
+     "k": "money",
+     "n": 6,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1
+    }
+   ],
+   "sfx": "boom",
+   "cam": "shake",
+   "parts": [
+    [
+     "И позируют с пачками денег.",
+     "И позируют с [пачками денег]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "freight",
+   "brake": true,
+   "mood": "danger",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "36 ПОЕЗДОВ",
+    "label": "2024–2026",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "Лос-Анджелес. Кто-то грабит товарные поезда.",
+     "[Лос-Анджелес]. Кто-то {грабит поезда}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "brake": false,
+   "mood": "night",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "Досмотри: кто-то за это хорошо платил.",
+     "Досмотри: кто-то [хорошо платил]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "1. ЧАТ",
+   "props": [
+    {
+     "k": "chat",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.75,
+     "name": "LOS TRENES",
+     "msgs": [
+      [
+       "поезд сегодня?",
+       "in"
+      ],
+      [
+       "да. место то же",
+       "out"
+      ],
+      [
+       "грузовик готов",
+       "in"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, всё решают в Инстаграме.",
+     "По версии следствия, всё решают [в Инстаграме]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "freight",
+   "moving": true,
+   "props": [],
+   "parts": [
+    [
+     "Там выбирают поезд.",
+     "Там выбирают [поезд]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "map",
+   "moving": false,
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.32,
+      "ПОРТ"
+     ],
+     [
+      0.55,
+      0.22,
+      "ПИКО-РИВЕРА"
+     ],
+     [
+      0.8,
+      0.36,
+      "ФУЛЛЕРТОН"
+     ]
+    ],
+    "label": "ЮЖНАЯ КАЛИФОРНИЯ"
+   },
+   "parts": [
+    [
+     "Там назначают место.",
+     "Там назначают [место]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.65,
+     "scene": "none",
+     "text": "ФОТО ГРУЗА"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Фото налёта летят покупателю — прямо во время кражи.",
+     "Фото летят покупателю — {прямо во время кражи}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 1.0
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но главный покупатель — не случайный человек.",
+     "Но главный покупатель — {не случайный человек}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. ПОКУПАТЕЛЬ",
+   "mood": "night",
+   "bg": "store",
+   "sign": "КРОССОВКИ",
+   "props": [],
+   "parts": [
+    [
+     "Это магазин перепродажи кроссовок в Лос-Анджелесе.",
+     "Это [магазин кроссовок] в Лос-Анджелесе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "sign": "КРОССОВКИ",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 3,
+     "rows": 2,
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Официальным продавцом бренда он не был.",
+     "Официальным продавцом он {не был}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "shoebox",
+     "n": 4,
+     "rows": 3,
+     "x": 0.5,
+     "y": 0.84,
+     "s": 1.1
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "2025",
+    "label": "МАЙ–ОКТЯБРЬ",
+    "y": 0.24
+   },
+   "parts": [
+    [
+     "За полгода туда уходят тысячи пар.",
+     "За полгода — [тысячи пар]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "n": 6,
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.0
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 1081493,
+    "pre": "$",
+    "label": "ВЫРУЧКА",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Выручка — больше миллиона долларов.",
+     "Выручка — больше [1 000 000 $]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "props": [],
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "stand",
+     "x": 0.75,
+     "s": 0.8,
+     "rim": "cool",
+     "acc": [
+      "coat"
+     ]
+    }
+   ],
+   "mood": "danger",
+   "sfx": "heart",
+   "parts": [
+    [
+     "Но за ними уже следят.",
+     "Но за ними {уже следят}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. СЛЕДСТВИЕ",
+   "mood": "night",
+   "bg": "board",
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "point",
+     "x": 0.35,
+     "s": 0.75,
+     "rim": "cool"
+    },
+    {
+     "k": "cop",
+     "pose": "think",
+     "x": 0.68,
+     "s": 0.75,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Полиция, патруль и охрана железной дороги — вместе.",
+     "[Полиция], [патруль] и [охрана дороги] — вместе."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "info": {
+    "k": "big",
+    "text": "14 МЕСЯЦЕВ",
+    "label": "РАССЛЕДОВАНИЕ",
+    "y": 0.24
+   },
+   "figs": [
+    {
+     "k": "cop",
+     "pose": "sit",
+     "x": 0.5,
+     "s": 0.8,
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Расследование идёт четырнадцать месяцев.",
+     "Расследование — [14 месяцев]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "black",
+   "figs": [],
+   "props": [
+    {
+     "k": "mobile",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.7,
+     "scene": "none",
+     "text": "УЛИКА"
+    }
+   ],
+   "parts": [
+    [
+     "Их же фото и видео становятся уликами.",
+     "Их же видео — [улики]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [],
+   "bg": "city",
+   "info": {
+    "k": "date",
+    "d": "19",
+    "m": "НОЯБРЯ",
+    "year": "2026",
+    "y": 0.24
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Девятнадцатое ноября. Рассвет.",
+     "[19 ноября]. Рассвет."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "mood": "danger",
+   "sfx": "siren",
+   "parts": [
+    [
+     "К домам подъезжают машины агентов.",
+     "К домам подъезжают [агенты]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "fx": [],
+   "props": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.1
+    }
+   ],
+   "cam": "shake",
+   "sfx": "boom",
+   "parts": [
+    [
+     "Стук в дверь.",
+     "{Стук в дверь.}"
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "cam": "shake",
+   "sfx": "heart",
+   "parts": [
+    [
+     "А за ней…",
+     "А за ней…"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "text": "ЧАСТЬ 3 →",
+   "hold": 1.6,
+   "parts": [
+    [
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}
