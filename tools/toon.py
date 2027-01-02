@@ -9736,3 +9736,135 @@ def pr_shoebox(c, x, y, s, t, o):
 BGS.update(freight=bg_freight)
 GROUND.update(freight=1660)
 PROPS.update(shoebox=pr_shoebox)
+
+
+# ---- 2027-01-02 crime21: fake helicopter rescues near Everest (Nepal)
+
+def bg_himalaya(ctx, t, cam, sc):
+    """Night Himalaya: moonlit snowy peaks, a big pyramid peak in the middle, prayer flags and a few glowing tents of a
+    trekking camp on a snowy plateau (ground 1660). sc.tents: False hides the camp; sc.wind: blowing snow streaks."""
+    with Layer(ctx, cam, 0.05) as c:
+        sky(c, "#040816", "#1E3260"); stars(c, t, 120, 1000, seed=11); moon(c, 820, 360, 70)
+    with Layer(ctx, cam, 0.2) as c:
+        # far range
+        src(c, "#22345E")
+        c.move_to(-400, 1250)
+        pts = [(-300, 980), (-120, 1090), (60, 900), (220, 1040), (420, 860), (640, 1020), (860, 880), (1060, 1000), (1300, 900), (1500, 1250)]
+        for x, y in pts:
+            c.line_to(x, y)
+        c.close_path(); c.fill()
+        src(c, "#DCE6F8", 0.55)
+        for (x, y) in pts[1:-1]:
+            c.move_to(x - 55, y + 60); c.line_to(x, y); c.line_to(x + 55, y + 60); c.close_path(); c.fill()
+    with Layer(ctx, cam, 0.35) as c:
+        # main pyramid peak with snow and a plume
+        src(c, "#2B3F6B")
+        c.move_to(40, 1400); c.line_to(540, 640); c.line_to(1040, 1400); c.close_path(); c.fill()
+        src(c, "#1B2A4C"); c.move_to(540, 640); c.line_to(1040, 1400); c.line_to(640, 1400); c.close_path(); c.fill()
+        src(c, "#EEF3FF")
+        c.move_to(540, 640); c.line_to(430, 810); c.line_to(480, 790); c.line_to(520, 840); c.line_to(560, 790); c.line_to(610, 830)
+        c.line_to(650, 810); c.close_path(); c.fill()
+        for k in range(7):
+            u = ((t * 0.15 + k / 7.0) % 1.0)
+            src(c, "#EEF3FF", 0.14 * (1 - u)); c.arc(560 + u * 360, 650 - u * 40, 30 + u * 60, 0, 6.3); c.fill()
+    with Layer(ctx, cam, 0.6) as c:
+        src(c, "#C9D6EE"); c.move_to(-400, 1500); c.curve_to(200, 1380, 700, 1440, W + 400, 1390); c.line_to(W + 400, 2400)
+        c.line_to(-400, 2400); c.close_path(); c.fill()
+        src(c, "#8FA3C8", 0.5); c.move_to(-400, 1560); c.curve_to(300, 1500, 800, 1560, W + 400, 1500); c.line_to(W + 400, 2400)
+        c.line_to(-400, 2400); c.close_path(); c.fill()
+        # prayer flags
+        cols = ["#2E6BFF", "#FFFFFF", "#E0342A", "#2FA84F", "#F2C230"]
+        src(c, "#3A4766"); c.set_line_width(3); c.move_to(-60, 1330); c.curve_to(300, 1420, 700, 1420, W + 60, 1300); c.stroke()
+        for k in range(18):
+            u = k / 17.0
+            x = -60 + u * (W + 120); y = 1330 + math.sin(u * math.pi) * 85 - u * 30
+            sw = 6 * math.sin(t * 4 + k)
+            src(c, cols[k % 5], 0.9); c.move_to(x, y); c.line_to(x + 34, y + sw * 0.3); c.line_to(x + 30 + sw, y + 44); c.line_to(x - 4 + sw, y + 42)
+            c.close_path(); c.fill()
+        if sc.get("tents", True):
+            for tx, tc in ((180, "#E07A2A"), (430, "#F2C230"), (820, "#E0342A")):
+                src(c, tc); c.move_to(tx - 90, 1520); c.line_to(tx, 1420); c.line_to(tx + 90, 1520); c.close_path(); c.fill()
+                src(c, "#000000", 0.35); c.move_to(tx, 1420); c.line_to(tx + 90, 1520); c.line_to(tx + 10, 1520); c.close_path(); c.fill()
+                glow(c, tx, 1490, 110, C["warm"], 0.22)
+    if sc.get("wind") or "snow" in sc.get("fx", []):
+        with Layer(ctx, cam, 0.95) as c:
+            src(c, "#FFFFFF", 0.35); c.set_line_width(3)
+            for q in range(40):
+                x = (q * 97 - t * 500) % (W + 400) - 200; y = (q * 181) % 1700 + 100
+                c.move_to(x, y); c.line_to(x + 60, y + 8); c.stroke()
+
+
+def pr_heli(c, x, y, s, t, o):
+    """Rescue helicopter, side view, spinning rotor and blinking lights; y = skid line. o.dir: 1 faces right; o.fly: px/s
+    horizontal drift (loops); o.light: searchlight cone down; o.cross: red cross on the tail boom (default True);
+    o.text: label on the cabin."""
+    d = o.get("dir", 1)
+    if o.get("fly"):
+        x = ((x + o["fly"] * t * d) + 450) % (W + 900) - 450
+    bob = 10 * math.sin(t * 2.2)
+    c.save(); c.translate(x, y + bob); c.scale(s * d, s)
+    if o.get("light"):
+        g = cairo.LinearGradient(0, 0, 0, 900)
+        g.add_color_stop_rgba(0, *rgb("#FFF3C4", 0.45)); g.add_color_stop_rgba(1, *rgb("#FFF3C4", 0))
+        c.move_to(60, -40); c.line_to(-220, 900); c.line_to(420, 900); c.line_to(120, -40); c.close_path(); c.set_source(g); c.fill()
+    # skids
+    src(c, "#1A2236"); c.set_line_width(12)
+    c.move_to(-170, 0); c.line_to(190, 0); c.stroke()
+    c.move_to(-110, 0); c.line_to(-90, -50); c.move_to(110, 0); c.line_to(90, -50); c.stroke()
+    # tail boom
+    src(c, "#E8ECF4"); c.move_to(-120, -140); c.line_to(-470, -170); c.line_to(-470, -150); c.line_to(-120, -95); c.close_path(); c.fill()
+    src(c, "#C8342A"); c.move_to(-470, -170); c.line_to(-520, -260); c.line_to(-480, -260); c.line_to(-440, -165); c.close_path(); c.fill()
+    # tail rotor
+    c.save(); c.translate(-490, -215); c.rotate(t * 30); src(c, "#CCD6EA", 0.7); c.rectangle(-5, -55, 10, 110); c.fill(); c.restore()
+    # cabin
+    src(c, "#C8342A"); c.move_to(-160, -60); c.curve_to(-180, -190, -60, -230, 60, -225); c.curve_to(190, -220, 250, -150, 240, -80)
+    c.curve_to(235, -55, 200, -50, 160, -50); c.line_to(-140, -50); c.close_path(); c.fill()
+    src(c, "#FFFFFF"); c.rectangle(-150, -105, 380, 14); c.fill()
+    src(c, "#1F3766"); c.move_to(110, -200); c.curve_to(190, -195, 235, -145, 232, -100); c.line_to(110, -100); c.close_path(); c.fill()
+    src(c, "#2C4A80"); rrect(c, -60, -190, 120, 80, 10); c.fill()
+    if o.get("cross", True):
+        src(c, "#FFFFFF"); c.arc(-300, -158, 26, 0, 6.3); c.fill()
+        src(c, "#C8342A"); c.rectangle(-306, -176, 12, 36); c.fill(); c.rectangle(-318, -164, 36, 12); c.fill()
+    # mast + main rotor (blurred disc)
+    src(c, "#1A2236"); c.rectangle(-10, -260, 24, 40); c.fill()
+    c.save(); c.translate(2, -262); c.scale(1, 0.09)
+    src(c, "#DDE6F8", 0.18); c.arc(0, 0, 420, 0, 6.3); c.fill()
+    ang = t * 22
+    for k in range(2):
+        c.save(); c.rotate(ang + k * math.pi / 2); src(c, "#DDE6F8", 0.55); c.rectangle(-420, -14, 840, 28); c.fill(); c.restore()
+    c.restore()
+    on = (t * 2) % 1 < 0.3
+    glow(c, -520, -262, 40, C["red"], 0.9 if on else 0.2); glow(c, 0, -40, 30, "#7FD6FF", 0.5 if not on else 0.1)
+    if o.get("text"):
+        label(c, o["text"], 40, -60, 34, "#FFFFFF", LABF, shadow=False)
+    c.restore()
+
+
+def pr_invoice(c, x, y, s, t, o):
+    """A paper bill: title line, a few item lines and a big total; y = bottom. o.text: big total (e.g. "$12 000");
+    o.sub: header (default «СЧЁТ»); o.n: how many identical bills fanned out (1–5); o.fake: red «ФАЛЬШИВКА»-style
+    stripe with that text."""
+    n = max(1, min(5, int(o.get("n", 1))))
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(n):
+        k = i - (n - 1) / 2.0
+        c.save(); c.translate(k * 120, 0); c.rotate(k * 0.12 + 0.02 * math.sin(t * 1.5 + i))
+        src(c, "#000000", 0.35); rrect(c, -150 + 10, -460 + 12, 300, 460, 10); c.fill()
+        src(c, "#F4EFE2"); rrect(c, -150, -460, 300, 460, 10); c.fill()
+        src(c, "#C8342A"); c.rectangle(-150, -460, 300, 70); c.fill()
+        label(c, o.get("sub", "СЧЁТ"), 0, -412, 34, "#FFFFFF", LABF, shadow=False)
+        src(c, "#9AA3B5")
+        for r in range(5):
+            c.rectangle(-115, -350 + r * 44, 150 + (r * 37) % 80, 12); c.fill()
+        src(c, "#1B2A47"); c.rectangle(-120, -120, 240, 4); c.fill()
+        label(c, o.get("text", "$"), 0, -60, 52, "#1B2A47", LABF, shadow=False)
+        c.restore()
+    if o.get("fake"):
+        c.save(); c.rotate(-0.18); src(c, C["red"], 0.92); c.rectangle(-330, -300, 660, 90); c.fill()
+        label(c, o["fake"], 0, -240, 56, "#FFFFFF", LABF, shadow=False); c.restore()
+    c.restore()
+
+
+BGS.update(himalaya=bg_himalaya)
+GROUND.update(himalaya=1660)
+PROPS.update(heli=pr_heli, invoice=pr_invoice)
