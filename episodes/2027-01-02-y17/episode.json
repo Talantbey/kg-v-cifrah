@@ -1,0 +1,535 @@
+{
+ "theme": "toon",
+ "audio": "toon",
+ "title": "30 миллионов за 4 дня",
+ "part": 1,
+ "parts_total": 1,
+ "speed": 1.06,
+ "caption": "В ноябре 2023 года за четыре дня со счетов немецкого банка ушли около 30 млн евро 💳 Подрядчик банка выпустил обновление программы с ошибкой, а деньги, по версии следствия, снимали с клонированных карт — больше всего в Бразилии. Клиенты, по словам банка, ничего не потеряли.\nВ августе 2026-го полиция Бразилии вместе с немецкими коллегами провела операцию «Клон»: 21 обыск, 4 задержанных, ещё трое — под следствием в Испании и Болгарии. Приговора пока нет.\nВернут ли банку все деньги? Пиши: да или нет 👇\nПодпишись — криминальные новости каждый день.\n\n#shorts #криминал #новости #киберпреступление #банк #мошенничество #Германия #Бразилия",
+ "youtube": {
+  "title": "Банк обновил программу — и потерял 30 млн евро за 4 дня 💳 #shorts",
+  "tags": [
+   "банк",
+   "хакеры",
+   "киберпреступление",
+   "30 миллионов евро",
+   "Германия",
+   "Бразилия",
+   "клонированные карты",
+   "мошенничество",
+   "полиция",
+   "криминал",
+   "новости",
+   "shorts"
+  ]
+ },
+ "package": {
+  "title": "Commerzbank (named by Brazilian media; bank blamed technical issues at a service provider) — Nov 2023, over 4 days ~€30 m of unauthorised debits after a faulty software update at a payment service provider; cloned payment cards; cashed out mostly in Brazil, smaller share in 4 other European countries; laundering via pass-through accounts, companies, payment institutions, crypto platforms. Bank: no financial loss to customers. Operation Klonen (Polícia Federal + BKA + ZIT Frankfurt), 13.08.2026: 21 search warrants in 7 Brazilian cities, 4 arrested (Rio, Guarulhos, Goiânia, Carapicuíba), 3 more suspects to be prosecuted in Spain and Bulgaria; one suspect ran for office in 2024 and, per police, used part of the money for the campaign; court ordered seizure up to R$106 m. No trial/verdict reported (latest reports Aug 2026). No names (YouTube y17).",
+  "source": "Checked 2027-01-02: BleepingComputer 14.08.2026 'Hackers arrested over €30M bank fraud exploiting service provider flaw' (Nov 2023, four days, ~€30M, faulty update, Brazil + 4 European countries, 21 warrants / 7 cities, 4 arrests, Spain/Bulgaria, 2024 candidate, R$106M, bank: no financial loss to customers); The Record 14.08.2026 'Investigation of banking hack leads to arrests in Germany, Brazil' (Operação Klonen, Nov 2023, €30M, cloned payment cards, 4 arrests, 3 in Europe charged, candidate 2024, >$20M seized); Cybernews 16.08.2026 'Four arrested after hackers siphoned €30M from Commerzbank accounts' (Commerzbank, 4 days, 13 Aug, 21 warrants, 7 cities, R$106M); Help Net Security 17.08.2026 (faulty software update in booking process, 4 days, €30M, BKA/ZIT, candidate)."
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "hook": "30 МЛН €|ЗА 4 ДНЯ",
+   "subtitle": "ГЕРМАНИЯ · 13.08.2026",
+   "status": "АРЕСТ",
+   "bg": "bank",
+   "mood": "night",
+   "figs": [],
+   "props": [
+    {
+     "k": "bankcard",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.95,
+     "n": 3
+    }
+   ],
+   "parts": [
+    [
+     "За четыре дня из банка ушли тридцать миллионов евро.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 30000000,
+    "suf": " €",
+    "label": "УШЛО СО СЧЕТОВ",
+    "y": 0.26
+   },
+   "sfx": "boom",
+   "parts": [
+    [
+     "Тридцать миллионов. Без взлома сейфа.",
+     "[30 000 000] €. Без взлома {сейфа}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "А всплыли они на другом конце света.",
+     "А всплыли они {на другом конце света}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "city",
+   "props": [],
+   "sticker": "1. ОШИБКА",
+   "info": {
+    "k": "date",
+    "d": "",
+    "m": "НОЯБРЬ",
+    "year": 2023,
+    "y": 0.28
+   },
+   "parts": [
+    [
+     "Германия. Ноябрь двадцать третьего года.",
+     "Германия. [Ноябрь 2023]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "sticker": null,
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "code",
+     "text": "ОБНОВЛЕНИЕ"
+    }
+   ],
+   "sfx": "whoosh",
+   "parts": [
+    [
+     "Подрядчик банка обновляет программу.",
+     "Подрядчик банка [обновляет] программу."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": "close",
+   "mood": "danger",
+   "cam": "shake",
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.1,
+     "mode": "alert",
+     "text": "ОШИБКА"
+    }
+   ],
+   "sfx": "boom",
+   "parts": [
+    [
+     "В обновлении — ошибка. И лазейка.",
+     "В обновлении — {ошибка}. И {лазейка}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "2. КЛОНЫ",
+   "bg": "bank",
+   "props": [
+    {
+     "k": "bankcard",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.95,
+     "n": 5,
+     "clone": true
+    }
+   ],
+   "parts": [
+    [
+     "По версии следствия, в ход идут карты-двойники.",
+     "В ход идут {карты-двойники}."
+    ]
+   ],
+   "frame": null,
+   "mood": "night"
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "street",
+   "props": [
+    {
+     "k": "atm",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 0.95,
+     "cash": true,
+     "loop": true
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "4 ДНЯ",
+    "label": "СНЯТИЕ ЗА СНЯТИЕМ",
+    "y": 0.2
+   },
+   "parts": [
+    [
+     "Деньги снимают четыре дня подряд.",
+     "Снимают [4] дня подряд."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.88,
+     "s": 1.0,
+     "n": 6
+    }
+   ],
+   "info": {
+    "k": "big",
+    "text": "БРАЗИЛИЯ",
+    "label": "БОЛЬШЕ ВСЕГО СНЯЛИ ЗДЕСЬ",
+    "y": 0.22
+   },
+   "parts": [
+    [
+     "Больше всего — в Бразилии.",
+     "Больше всего — в [Бразилии]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "office",
+   "info": null,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.05,
+     "mode": "ok",
+     "mark": "₿",
+     "text": "КРИПТО"
+    }
+   ],
+   "parts": [
+    [
+     "Следы путают через фирмы и криптовалюту.",
+     "Следы путают через {фирмы} и [крипту]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "bank",
+   "props": [
+    {
+     "k": "bankcard",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.9,
+     "n": 1,
+     "col": "#2E8B57",
+     "num": "€ 0,00",
+     "sub": "УБЫТОК КЛИЕНТА"
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Клиенты, по словам банка, не теряют ни цента.",
+     "Клиенты {не теряют} [ни цента]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": "3. ОХОТА",
+   "bg": "board",
+   "props": [],
+   "info": {
+    "k": "big",
+    "text": "≈3 ГОДА",
+    "label": "ПО СЛЕДУ",
+    "y": 0.26
+   },
+   "sfx": "tick",
+   "parts": [
+    [
+     "Полиция идёт по следу почти три года.",
+     "По следу — почти [3] года."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "sticker": null,
+   "bg": "city",
+   "mood": "danger",
+   "info": {
+    "k": "date",
+    "d": "13",
+    "m": "АВГУСТА",
+    "year": 2026,
+    "y": 0.28
+   },
+   "sfx": "siren",
+   "parts": [
+    [
+     "Август двадцать шестого. Бразилия.",
+     "[Август 2026]. Бразилия."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "street",
+   "props": [
+    {
+     "k": "police",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 1.0
+    }
+   ],
+   "fx": [
+    "siren"
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 21,
+    "label": "ОБЫСК · 7 ГОРОДОВ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Двадцать один обыск в семи городах.",
+     "[21] обыск в [7] городах."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "info": null,
+   "props": [
+    {
+     "k": "handcuffs",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 1.0
+    }
+   ],
+   "fx": [],
+   "stamp": "АРЕСТ",
+   "stamp_at": 0.3,
+   "cam": "shake",
+   "parts": [
+    [
+     "Четверо задержаны.",
+     "[4] задержаны."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "stamp": null,
+   "bg": "map",
+   "mood": "night",
+   "props": [],
+   "info": {
+    "k": "route",
+    "pts": [
+     [
+      0.25,
+      0.3,
+      "ИСПАНИЯ"
+     ],
+     [
+      0.68,
+      0.22,
+      "БОЛГАРИЯ"
+     ]
+    ],
+    "label": "",
+    "y": 0.16
+   },
+   "parts": [
+    [
+     "Ещё троих ждут дела в Испании и Болгарии.",
+     "Ещё [3] — в Испании и Болгарии."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "info": null,
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "heart",
+   "parts": [
+    [
+     "И тут — неожиданная деталь.",
+     "И тут — {неожиданная} деталь."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "townhall",
+   "props": [],
+   "figs": [
+    {
+     "k": "man",
+     "pose": "point",
+     "x": 0.3,
+     "s": 0.9,
+     "acc": [
+      "tie"
+     ],
+     "rim": "cool"
+    }
+   ],
+   "parts": [
+    [
+     "Один подозреваемый шёл на выборы.",
+     "Один подозреваемый шёл [на выборы]."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "props": [
+    {
+     "k": "money",
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.9,
+     "n": 5
+    }
+   ],
+   "parts": [
+    [
+     "По версии полиции — и на эти деньги.",
+     "По версии полиции — {на эти деньги}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "frame": null,
+   "figs": [],
+   "bg": "black",
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.9
+    }
+   ],
+   "info": {
+    "k": "counter",
+    "from": 0,
+    "to": 106,
+    "pre": "R$ ",
+    "suf": " МЛН",
+    "label": "ИМУЩЕСТВО ПОД АРЕСТОМ",
+    "y": 0.26
+   },
+   "parts": [
+    [
+     "Под арестом — сто шесть миллионов реалов.",
+     "Под арестом — [106 млн] реалов."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "court",
+   "info": null,
+   "props": [
+    {
+     "k": "gavel",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.9
+    }
+   ],
+   "parts": [
+    [
+     "Приговора пока нет.",
+     "Приговора {пока нет}."
+    ]
+   ]
+  },
+  {
+   "type": "shot",
+   "bg": "black",
+   "props": [
+    {
+     "k": "question",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 1.0
+    }
+   ],
+   "sfx": "riser",
+   "parts": [
+    [
+     "Вернут ли банку все деньги? Пиши: да или нет.",
+     "Вернут деньги? Пиши: [да] или {нет}."
+    ]
+   ]
+  }
+ ]
+}

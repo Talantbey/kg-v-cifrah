@@ -9542,3 +9542,75 @@ def pr_usbwallet(c, x, y, s, t, o):
 
 
 PROPS.update(usbwallet=pr_usbwallet)
+
+
+# ---- generic bank card (with clones) and a street ATM (YouTube y17 2027-01-02, Commerzbank / Operation Klonen)
+
+def _bankcard(c, w, h, col, num, sub):
+    src(c, "#000000", 0.35); rrect(c, -w / 2 + 8, -h / 2 + 12, w, h, 26); c.fill()
+    g = cairo.LinearGradient(-w / 2, -h / 2, w / 2, h / 2)
+    g.add_color_stop_rgba(0, *rgb(col)); g.add_color_stop_rgba(1, *rgb(_shade(col, -0.45)))
+    c.set_source(g); rrect(c, -w / 2, -h / 2, w, h, 26); c.fill()
+    src(c, "#FFFFFF", 0.10); c.move_to(-w / 2 + 26, -h / 2); c.line_to(w * 0.1, -h / 2); c.line_to(-w * 0.2, h / 2); c.line_to(-w / 2, h / 2); c.close_path(); c.fill()
+    src(c, "#E8C56A"); rrect(c, -w / 2 + 50, -h * 0.18, 86, 66, 10); c.fill()          # chip
+    src(c, "#B0903E"); c.set_line_width(3)
+    for k in range(3):
+        c.move_to(-w / 2 + 50, -h * 0.18 + 16 + k * 17); c.line_to(-w / 2 + 136, -h * 0.18 + 16 + k * 17); c.stroke()
+    label(c, num, 0, h * 0.24, 40, "#FFFFFF", HEADF, shadow=False, spacing=2)
+    label(c, sub, -w / 2 + 40, h * 0.40, 24, "#FFFFFF", HEADF, a=0.8, align="l", shadow=False)
+    src(c, "#FFFFFF", 0.35); c.arc(w / 2 - 95, -h / 2 + 60, 26, 0, 6.3); c.fill(); c.arc(w / 2 - 60, -h / 2 + 60, 26, 0, 6.3); c.fill()
+
+
+def pr_bankcard(c, x, y, s, t, o):
+    """Generic bank card (no brand), y = centre. o.n: number of copies that slide out behind it one by one
+    (the «cloned cards»); o.col card colour; o.num number line (default «•••• 2023»); o.sub small line;
+    o.clone: copies are red-tinted with a «КОПИЯ» tag."""
+    n = int(o.get("n", 1)); col = o.get("col", "#2E5FB8"); w, h = 520, 330
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, C["cool"], 0.16)
+    for i in range(n - 1, 0, -1):
+        k = sm(p(t, 0.15 + i * 0.12, 0.35))
+        if k <= 0:
+            continue
+        c.save(); c.translate(i * 46 * k, -i * 38 * k); c.rotate(math.radians(-4 + i * 3 * k))
+        _bankcard(c, w, h, C["red"] if o.get("clone") else _shade(col, -0.1 * i), o.get("num", "•••• 2023"), "КОПИЯ" if o.get("clone") else o.get("sub", ""))
+        c.restore()
+    c.save(); c.rotate(math.radians(-6 + 1.5 * math.sin(t * 1.6)))
+    _bankcard(c, w, h, col, o.get("num", "•••• 2023"), o.get("sub", ""))
+    c.restore()
+    c.restore()
+
+
+def pr_atm(c, x, y, s, t, o):
+    """Street cash machine (generic), y = floor. o.text screen line (default «ВЫДАЧА»), o.cash: banknotes slide out
+    of the slot after 0.3 s; o.alert: red blinking screen; o.loop: the cash keeps coming out again and again."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    alert = o.get("alert")
+    glow(c, 0, -420, 360, C["red"] if alert else C["cool"], 0.22)
+    src(c, "#000000", 0.4); c.save(); c.scale(1, 0.12); c.arc(0, 0, 260, 0, 6.3); c.restore(); c.fill()
+    src(c, "#3B475E"); rrect(c, -200, -760, 400, 760, 18); c.fill()
+    src(c, "#2A3448"); rrect(c, -200, -760, 400, 90, 18); c.fill()
+    label(c, o.get("head", "ATM · 24/7"), 0, -702, 36, C["yel"], HEADF, shadow=False)
+    scol = C["red"] if (alert and int(t * 4) % 2 == 0) else "#1F6FB8"
+    src(c, "#0B0E14"); rrect(c, -150, -640, 300, 210, 12); c.fill()
+    src(c, scol); rrect(c, -136, -626, 272, 182, 8); c.fill()
+    label(c, o.get("text", "ВЫДАЧА"), 0, -520, 40, "#FFFFFF", HEADF, shadow=False)
+    src(c, "#1A2130"); rrect(c, -130, -400, 260, 150, 10); c.fill()                     # keypad
+    for r_ in range(3):
+        for k in range(3):
+            src(c, "#8C97AC"); rrect(c, -110 + k * 80, -388 + r_ * 46, 60, 34, 6); c.fill()
+    src(c, "#0B0E14"); rrect(c, -140, -210, 280, 26, 8); c.fill()                       # cash slot
+    if o.get("cash"):
+        tt = (t % 1.2) if o.get("loop") else t
+        k = sm(p(tt, 0.3, 0.5))
+        for i in range(3):
+            c.save(); c.translate(-10 + i * 10, -197 + k * (80 + i * 10)); c.rotate(math.radians(-3 + i * 3))
+            src(c, "#000000", 0.3); c.rectangle(-118, -8, 236, 100); c.fill()
+            src(c, C["money"]); c.rectangle(-120, -12, 240, 100); c.fill()
+            src(c, _shade(C["money"], -0.3)); c.set_line_width(4); c.rectangle(-108, 0, 216, 76); c.stroke()
+            label(c, "€", 0, 52, 44, _shade(C["money"], -0.5), HEADF, shadow=False)
+            c.restore()
+    c.restore()
+
+
+PROPS.update(bankcard=pr_bankcard, atm=pr_atm)
